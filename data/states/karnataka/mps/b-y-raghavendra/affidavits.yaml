@@ -802,7 +802,7 @@ affidavits:
       as_of: '2024'
       checked: '2026-12-05'
     total:
-      value: 7371145310
+      value: 737145310
       unit: inr
       source:
         name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: B.Y.Raghavendra, Shimoga'
@@ -954,7 +954,7 @@ asset_change:
   inputs:
   - affidavits[2].assets.total
   - affidavits[1].assets.total
-- value: 6697053459
+- value: 63053459
   derived: true
   formula: affidavits[3].assets.total - affidavits[2].assets.total (rupees, 2024 minus 2019)
   inputs:
