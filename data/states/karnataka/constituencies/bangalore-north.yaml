@@ -1,0 +1,75 @@
+pc_id: bangalore-north
+state: karnataka
+number:
+  value: 24
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 24 (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Bangalore North
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 24 (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-24 header 'Bangalore North-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 151
+    name: K.R.Pura
+    district: Bangalore
+  - number: 152
+    name: Byatarayanapura
+    district: Bangalore
+  - number: 153
+    name: Yeshvanthapura
+    district: Bangalore
+  - number: 155
+    name: Dasarahalli
+    district: Bangalore
+  - number: 156
+    name: Mahalakshmi Layout
+    district: Bangalore
+  - number: 157
+    name: Malleshwaram
+    district: Bangalore
+  - number: 158
+    name: Hebbal
+    district: Bangalore
+  - number: 159
+    name: Pulakeshinagar (SC)
+    district: Bangalore
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 24 entry (PDF page 208); assembly constituencies 151-159 listed under ''20 - DISTRICT : BANGALORE'' (PDF
+      pages 197-199)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order; 159 is shown there as 'Pulakeshinagar (SC)'. District is the 2008 district
+    name 'Bangalore'.
+districts:
+  value:
+  - Bangalore
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 151-159 under ''20 - DISTRICT : BANGALORE'' (PDF pages 197-199)'
+  as_of: '2008'
+  checked: '2026-12-05'

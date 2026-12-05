@@ -1,0 +1,83 @@
+elections:
+- value:
+    year: 2008
+    house: assembly
+    constituency: Yeshvanthapura
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Karnataka Assembly 2008 affidavit: Shobha Karandlaje, Yeshvanthapura'
+    url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=75
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI reports for this election are not reachable
+    from this environment (see gaps.yaml).'
+- value:
+    year: 2013
+    house: assembly
+    constituency: Rajajinagar
+    party: KJP
+    result: lost
+  source:
+    name: 'MyNeta (ADR), Karnataka 2013: List of Candidates - Rajajinagar'
+    url: https://www.myneta.info/karnataka2013/index.php?action=show_candidates&constituency_id=38
+    tier: 2
+    locator: 'Candidate list: ''S.suresh Kumar'' marked Winner; ''Shobha Karandlaje'' (KJP) not marked Winner'
+  as_of: '2013'
+  checked: '2026-12-05'
+  note: 'Position and vote counts not recorded: the ECI report for this election is not reachable from this environment (see
+    gaps.yaml).'
+- value:
+    year: 2014
+    house: lok_sabha
+    constituency: Udupi Chikmagalur
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+    url: https://www.myneta.info/ls2014/candidate.php?candidate_id=182
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2014'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI reports for this election are not reachable
+    from this environment (see gaps.yaml).'
+- value:
+    year: 2019
+    house: lok_sabha
+    constituency: Udupi Chikmagalur
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+    url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2019-05-23'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI reports for this election are not reachable
+    from this environment (see gaps.yaml).'
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Bangalore North
+    party: BJP
+    result: won
+    votes: 986049
+    vote_pct: 56.7
+    margin: 259476
+    position: 1
+    turnout_pct: 54.64
+    electors: 3215291
+    nota_votes: 13554
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-24 (Karnataka, Bangalore North): Electors Total, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: Votes (986049) and vote share over total valid votes (56.7%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Bangalore North / SHOBHA KARANDLAJE. Position 1 = 'Winner' row in Report 32.
