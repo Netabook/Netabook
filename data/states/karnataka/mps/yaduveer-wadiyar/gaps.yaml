@@ -1,0 +1,85 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5682?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/5682?locale=en
+  reason: Sansad's facebook and twitter fields are blank and no other tier 1/2 page fetched names an official account, so
+    official_accounts is not listed.
+- section: basics
+  item: earlier offices (before the 18th Lok Sabha)
+  looked_at:
+  - https://sansad.in/api_ls/member/5682?locale=en
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5682&locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+  - https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+  reason: None of the fetched pages lists an earlier office; none is recorded.
+- section: elections
+  item: elections contested before 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+  - https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+  - https://sansad.in/api_ls/member/5682?locale=en
+  reason: MyNeta and PRS list only the 2024 Lok Sabha contest for this member; no earlier election record was found on any
+    fetched page.
+- section: affidavits
+  item: movable assets total, split by holder (self/spouse/dependents) and breakdown by category
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+  - https://affidavit.eci.gov.in/CandidateCustomFilter
+  reason: MyNeta renders the movable-assets table through an obfuscated script (not in the page HTML); affidavit.eci.gov.in
+    is not reachable from this environment. Total and immovable (declared Nil) are recorded; movable is not.
+- section: affidavits
+  item: spouse income per ITR
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+  reason: MyNeta shows spouse PAN given with financial year 'None' and 'Rs 0' for every year; no spouse ITR year is shown,
+    so spouse income is not recorded.
+- section: affidavits
+  item: asset_change between elections
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+  reason: Only one affidavit (2024) is available, so no change can be derived.
+- section: parliament
+  item: bills introduced
+  looked_at:
+  - https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+  reason: PRS shows 0 private member's bills; no bill list exists to record.
+- section: parliament
+  item: committee membership period end and earlier committees
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5682&locale=en
+  reason: Sansad lists 'onwards' with no end date and no earlier positions.
+- section: mplads
+  item: entitlement, yearly released/sanctioned/spent/unspent, and works list for the 18th Lok Sabha
+  looked_at:
+  - https://mplads.gov.in/
+  - https://esakshi.mospi.gov.in/
+  reason: MPLADS and eSAKSHI portals are not reachable from this environment; mplads.yaml not written.
+- section: duties
+  item: DISHA meetings and chair/co-chair role for Mysore and Kodagu districts
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in is not reachable from this environment; duties.yaml not written.
+- section: duties
+  item: SAGY villages adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in is not reachable from this environment.
+- section: promises
+  item: MP own statements and party manifesto items for Mysore/Karnataka
+  looked_at:
+  - https://sansad.in/api_ls/member/5682?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+  reason: No official X/Facebook account is listed on any official page, so no tier 3 quote can be recorded; the BJP manifesto
+    is not on an approved source domain. promises.yaml not written.
+- section: constituency
+  item: district indicators (Census, NFHS, UDISE+, PMGSY, JJM, NCRB) for Kodagu and Mysore
+  looked_at:
+  - https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+  reason: Out of scope for this MP pass; only assembly segments and districts recorded.

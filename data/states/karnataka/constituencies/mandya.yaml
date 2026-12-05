@@ -1,0 +1,76 @@
+pc_id: mandya
+state: karnataka
+number:
+  value: 20
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 20-Mandya (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Mandya
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 20-Mandya (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-20 header ''Constituency Name & Code: Mandya-GEN'''
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 186
+    name: Malavalli (SC)
+    district: Mandya
+  - number: 187
+    name: Maddur
+    district: Mandya
+  - number: 188
+    name: Melukote
+    district: Mandya
+  - number: 189
+    name: Mandya
+    district: Mandya
+  - number: 190
+    name: Srirangapatna
+    district: Mandya
+  - number: 191
+    name: Nagamangala
+    district: Mandya
+  - number: 192
+    name: Krishnarajpet
+    district: Mandya
+  - number: 211
+    name: Krishnarajanagara
+    district: Mysore
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 20-Mandya entry (PDF page 208); assembly constituencies 186-192 listed under ''22 - DISTRICT : MANDYA'' (PDF
+      page 201) and 211 under ''26 - DISTRICT : MYSORE'' (PDF page 204)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. Districts are the 2008 district names.
+districts:
+  value:
+  - Mandya
+  - Mysore
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 186-192 under ''22 - DISTRICT : MANDYA'' (PDF page 201); 211 Krishnarajanagara under
+      ''26 - DISTRICT : MYSORE'' (PDF page 204)'
+  as_of: '2008'
+  checked: '2026-12-05'

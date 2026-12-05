@@ -1,0 +1,39 @@
+elections:
+- value:
+    year: 2019
+    house: lok_sabha
+    constituency: Koppal
+    party: INC
+    result: lost
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal and constituency list'
+    url: https://www.myneta.info/LokSabha2019/index.php?action=show_candidates&constituency_id=623
+    tier: 2
+    locator: 'List of Candidates - KOPPAL: ''Winner'' marked against Karadi Sanganna Amarappa; no ''Winner'' mark against
+      K.Rajashekar Basavaraj Hitnal'
+  as_of: '2019-05-23'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI 2019 statistical reports are on old.eci.gov.in,
+    which is not reachable (see gaps.yaml).'
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Koppal
+    party: INC
+    result: won
+    votes: 663511
+    vote_pct: 50.06
+    margin: 46357
+    position: 1
+    turnout_pct: 71.23
+    electors: 1867016
+    nota_votes: 3519
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-8 (Karnataka, Koppal): Electors Total, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: Votes (663511) and vote share over total valid votes (50.06%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Koppal / K. RAJASHEKAR BASAVARAJ HITNAL. Position 1 = 'Winner' row in Report 32.

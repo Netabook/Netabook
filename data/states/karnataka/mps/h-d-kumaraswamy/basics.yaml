@@ -1,0 +1,209 @@
+mp_id: h-d-kumaraswamy
+name:
+  value: H.D. Kumaraswamy
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+    tier: 2
+    locator: Candidate name
+  as_of: '2024'
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri H D Kumaraswamy'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Kumaraswamy&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1959-12-16'
+  source:
+    name: Sansad, Lok Sabha member biography (H D Kumaraswamy)
+    url: https://sansad.in/api_ls/member/3711?locale=en
+    tier: 1
+    locator: 'Date of birth: 16-Dec-1959'
+  as_of: '1959-12-16'
+  checked: '2026-12-05'
+party:
+  value: Janata Dal (Secular)
+  source:
+    name: Sansad, Lok Sabha member biography (H D Kumaraswamy)
+    url: https://sansad.in/api_ls/member/3711?locale=en
+    tier: 1
+    locator: 'Party: Janata Dal (Secular) (JD(S))'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Mandya
+    source:
+      name: Sansad, Lok Sabha member biography (H D Kumaraswamy)
+      url: https://sansad.in/api_ls/member/3711?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 20
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-20 (State code S10 Karnataka, PC 20); header 'Mandya-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '20-Mandya' in the ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008 (PDF
+      page 208).
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-20 header ''Constituency Name & Code: Mandya-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/3711?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/3711?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+earlier_offices:
+- value:
+    office: Elected to 11th Lok Sabha
+    from: '1996'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+    tier: 1
+    locator: 'Positions held: ''Elected to 11th Lok Sabha'', period ''1996'''
+  as_of: '1996'
+  checked: '2026-12-05'
+  note: Sansad does not name the constituency for this term (see gaps.yaml).
+- value:
+    office: Member, Karnataka Legislative Assembly
+    from: '2004'
+    to: '2008'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Karnataka Legislative Assembly'', period ''2004-08'''
+  as_of: '2004'
+  checked: '2026-12-05'
+- value:
+    office: Chief Minister, Karnataka
+    from: 2006-02
+    to: 2007-10
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+    tier: 1
+    locator: 'Positions held: ''Chief Minister, Karnataka'', period ''Feb. 2006-Oct.2007'''
+  as_of: 2006-02
+  checked: '2026-12-05'
+- value:
+    office: Re-elected to 15th Lok Sabha (2nd term)
+    from: '2009'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+    tier: 1
+    locator: 'Positions held: ''Re-elected to 15th Lok Sabha (2nd term)'', period ''2009'''
+  as_of: '2009'
+  checked: '2026-12-05'
+- value:
+    office: Member, Committee on Rural Development
+    from: '2009-08-31'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Commitee on Rural Development'', period ''31 Aug. 2009'''
+  as_of: '2009-08-31'
+  checked: '2026-12-05'
+  note: Sansad lists no end date.
+- value:
+    office: Member, Committee on Food Management in Parliament House Complex
+    from: '2009-10-15'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Food Management in Parliament House Complex'', period ''15 Oct. 2009'''
+  as_of: '2009-10-15'
+  checked: '2026-12-05'
+  note: Sansad lists no end date.
+- value:
+    office: Resigned from 15th Lok Sabha
+    from: '2013-05-21'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+    tier: 1
+    locator: 'Positions held: ''Resigned from 15th Lok Sabha'', period ''21-May-2013 - 2024'''
+  as_of: '2013-05-21'
+  checked: '2026-12-05'
+- value:
+    office: Chief Minister of Karnataka
+    from: '2018-05-23'
+    to: 2019-07
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+    tier: 1
+    locator: 'Positions held: ''Chief Minister of Karnatka'', period ''23-May-2018 - July 2019'''
+  as_of: '2018-05-23'
+  checked: '2026-12-05'
+current_roles:
+- value:
+    role: Union Cabinet Minister
+    body: Ministry of Heavy Industries
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+    tier: 1
+    locator: 'Positions held: ''Union Cabinet Minister of Heavy Industries; and Minister of Steel.'', period ''09-Jun-2024
+      -'''
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+  note: Sansad lists no end date.
+- value:
+    role: Union Cabinet Minister
+    body: Ministry of Steel
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+    tier: 1
+    locator: 'Positions held: ''Union Cabinet Minister of Heavy Industries; and Minister of Steel.'', period ''09-Jun-2024
+      -'''
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+  note: Sansad lists no end date.
+contact:
+  email:
+    value: hd.kumaraswamy@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (H D Kumaraswamy)
+      url: https://sansad.in/api_ls/member/3711?locale=en
+      tier: 1
+      locator: email field
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+  address:
+    value: 6, Kushak Road, New Delhi 110011
+    source:
+      name: Sansad, Lok Sabha member biography (H D Kumaraswamy)
+      url: https://sansad.in/api_ls/member/3711?locale=en
+      tier: 1
+      locator: 'Present address: presentFaddr / presentLaddr'
+    as_of: '2026-12-05'
+    checked: '2026-12-05'

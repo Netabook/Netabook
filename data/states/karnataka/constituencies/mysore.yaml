@@ -1,0 +1,77 @@
+pc_id: mysore
+state: karnataka
+number:
+  value: 21
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '21-Mysore' (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Mysore
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '21-Mysore' (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-21 header 'Mysore-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 208
+    name: Madikeri
+    district: Kodagu
+  - number: 209
+    name: Virajpet
+    district: Kodagu
+  - number: 210
+    name: Piriyapatna
+    district: Mysore
+  - number: 212
+    name: Hunsur
+    district: Mysore
+  - number: 215
+    name: Chamundeshwari
+    district: Mysore
+  - number: 216
+    name: Krishnaraja
+    district: Mysore
+  - number: 217
+    name: Chamaraja
+    district: Mysore
+  - number: 218
+    name: Narasimharaja
+    district: Mysore
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 21 entry (PDF page 208) lists 208, 209, 210, 212, 215, 216, 217, 218; assembly constituencies listed under
+      ''25 - DISTRICT : KODAGU'' and ''26 - DISTRICT : MYSORE'' (PDF pages 204-205)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order ('Piriyapatna', 'Chamundeshwari', 'Chamaraja'). District names are the
+    2008 order's district names 'Kodagu' and 'Mysore'. The order lists 'Chamundesh-wari' hyphenated at a line break.
+districts:
+  value:
+  - Kodagu
+  - Mysore
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 208-209 under ''25 - DISTRICT : KODAGU''; 210, 212, 215-218 under ''26 - DISTRICT :
+      MYSORE'' (PDF pages 204-205)'
+  as_of: '2008'
+  checked: '2026-12-05'

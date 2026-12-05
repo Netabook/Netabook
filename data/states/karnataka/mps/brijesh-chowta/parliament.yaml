@@ -1,0 +1,3229 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 96
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 37
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. Sansad debate participation endpoint reports 34 for the 18th Lok
+      Sabha; the 37 debates listed below come from PRS MP Track.
+  questions_count:
+    value: 214
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search returns 210 questions for this member in the
+      18th Lok Sabha; those 210 are listed below.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2024-08-05'
+      type: unstarred
+      ministry: Tourism
+      subject: Coastal Tourism
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2155_M3evEA.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2155.
+  - value:
+      date: '2024-08-06'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Inclusion of Tulu language in the Eighth Schedule
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2431_giQfLb.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2431.
+  - value:
+      date: '2024-08-07'
+      type: unstarred
+      ministry: Minority Affairs
+      subject: Waqf Property
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2636_ZSVtLd.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-08-07'
+    checked: '2026-12-05'
+    note: Question No. 2636.
+  - value:
+      date: '2024-08-08'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Hike in Airfare
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2895_brlqaL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-08-08'
+    checked: '2026-12-05'
+    note: Question No. 2895.
+  - value:
+      date: '2024-08-09'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Plastic Park in Mangalore
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3032_403ews.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-08-09'
+    checked: '2026-12-05'
+    note: Question No. 3032.
+  - value:
+      date: '2024-11-25'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Impact of Coastal Erosion
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU56_4UYYzr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-11-25'
+    checked: '2026-12-05'
+    note: Question No. 56.
+  - value:
+      date: '2024-11-25'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Strategy for increasing Medal Tally at the Olympics
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU189_1lEdyj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-11-25'
+    checked: '2026-12-05'
+    note: Question No. 189.
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Science and Technology
+      subject: BioE3 Policy in Biotechnology
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU251_klzBoe.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 251, asked jointly with 6 other member(s).
+  - value:
+      date: '2024-11-28'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Smart Cities in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU585_oGXAiw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-11-28'
+    checked: '2026-12-05'
+    note: Question No. 585.
+  - value:
+      date: '2024-11-29'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Use of Monosodium Glutamate in Food Products
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU706_zCKaYI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-11-29'
+    checked: '2026-12-05'
+    note: Question No. 706.
+  - value:
+      date: '2024-12-02'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Report on National Assessment of Shoreline Changes along Indian Coast
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1066_1TwLFz.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-12-02'
+    checked: '2026-12-05'
+    note: Question No. 1066.
+  - value:
+      date: '2024-12-03'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Blue Revolution and Coastal Infrastructure Development
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1250_ypoVbM.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-12-03'
+    checked: '2026-12-05'
+    note: Question No. 1250.
+  - value:
+      date: '2024-12-04'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Regulation of Content on Digital Media Platforms
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1455_AbofUc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-12-04'
+    checked: '2026-12-05'
+    note: Question No. 1455.
+  - value:
+      date: '2024-12-05'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Key Provisions of PMAY-U 2.0
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1756_xWEbZy.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-12-05'
+    checked: '2026-12-05'
+    note: Question No. 1756.
+  - value:
+      date: '2024-12-06'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Strengthening Infrastructure of Medical Device Industry
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1847_wI3Bow.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-12-06'
+    checked: '2026-12-05'
+    note: Question No. 1847, asked jointly with 1 other member(s).
+  - value:
+      date: '2024-12-09'
+      type: unstarred
+      ministry: Culture
+      subject: Renovation of Mangaladevi Temple, Mangalore
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2137_aBz3hY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-12-09'
+    checked: '2026-12-05'
+    note: Question No. 2137.
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Textiles
+      subject: Manufacturing Facilites under PM MITRA Parks
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2435_Zg3k5L.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-12-10'
+    checked: '2026-12-05'
+    note: Question No. 2435.
+  - value:
+      date: '2024-12-11'
+      type: starred
+      ministry: Railways
+      subject: High Capacity Rail Line between Mangalore and Bangalore
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS227_9Ayi7n.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-12-11'
+    checked: '2026-12-05'
+    note: Question No. 227.
+  - value:
+      date: '2024-12-12'
+      type: starred
+      ministry: Road Transport and Highways
+      subject: Construction of Tunnels
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS248_MiqF9K.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-12-12'
+    checked: '2026-12-05'
+    note: Question No. 248, asked jointly with 1 other member(s).
+  - value:
+      date: '2024-12-16'
+      type: unstarred
+      ministry: Tourism
+      subject: Cruise Tourism Promotion
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3449_yaira7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+    note: Question No. 3449.
+  - value:
+      date: '2024-12-17'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Climate Impact and Advancing Marine Opportunities in Dakshina Kannada
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3564_nXyfQ6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-12-17'
+    checked: '2026-12-05'
+    note: Question No. 3564.
+  - value:
+      date: '2024-12-18'
+      type: unstarred
+      ministry: Railways
+      subject: Freight Movement from New Mangalore Port
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3808_XsDR6Y.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3808.
+  - value:
+      date: '2024-12-19'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Green Hydrogen and Ammonia Production Facility in Mangalore
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4034_sxyrGk.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-12-19'
+    checked: '2026-12-05'
+    note: Question No. 4034.
+  - value:
+      date: '2024-12-20'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Connectivity of Ports
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4168_8xwkLF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2024-12-20'
+    checked: '2026-12-05'
+    note: Question No. 4168.
+  - value:
+      date: '2025-02-03'
+      type: unstarred
+      ministry: Tourism
+      subject: SASCI Scheme in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU130_5nLK49.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-02-03'
+    checked: '2026-12-05'
+    note: Question No. 130.
+  - value:
+      date: '2025-02-04'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Promotion of Coffee Cultivation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU352_fyCeMT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+    note: Question No. 352.
+  - value:
+      date: '2025-02-06'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Point of Call Status to Mangalore Airport
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU534_AQJ69E.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-02-06'
+    checked: '2026-12-05'
+    note: Question No. 534.
+  - value:
+      date: '2025-02-07'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: New Mangalore Port
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU837_8QnFSM.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-02-07'
+    checked: '2026-12-05'
+    note: Question No. 837.
+  - value:
+      date: '2025-02-10'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Promotion of PMIS in emerging Sectors of Fintech and Green Technologies
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU933_vtEohN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-02-10'
+    checked: '2026-12-05'
+    note: Question No. 933, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-02-11'
+      type: unstarred
+      ministry: Steel
+      subject: Export of Steel
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1219_zCdJ5O.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1219.
+  - value:
+      date: '2025-02-13'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: New Ring Roads
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1468_ydbmXx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-02-13'
+    checked: '2026-12-05'
+    note: Question No. 1468.
+  - value:
+      date: '2025-03-10'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Region-specific Skill Training in Mangalore
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1668_jZlhvA.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-10'
+    checked: '2026-12-05'
+    note: Question No. 1668.
+  - value:
+      date: '2025-03-11'
+      type: unstarred
+      ministry: Steel
+      subject: Proposed merger of NMDC and KIOCL
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1944_gqMjNp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-11'
+    checked: '2026-12-05'
+    note: Question No. 1944.
+  - value:
+      date: '2025-03-12'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: BharatTrade Net Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2232_Mh3VEU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+    note: Question No. 2232.
+  - value:
+      date: '2025-03-17'
+      type: starred
+      ministry: Environment, Forest and Climate Change
+      subject: Mangrove Loss and Coastal Erosion
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS239_8eIV9b.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+    note: Question No. 239.
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: NAMASTE Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2778_v7wCvU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+    note: Question No. 2778, asked jointly with 15 other member(s).
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Government e-Marketplace
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2860_kgZDkB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+    note: Question No. 2860, asked jointly with 2 other member(s).
+  - value:
+      date: '2025-03-19'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Benefits of Renewable Energy Financing Obligation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3022_0mEI2v.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-19'
+    checked: '2026-12-05'
+    note: Question No. 3022, asked jointly with 2 other member(s).
+  - value:
+      date: '2025-03-20'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Increasing of Ethanol Blending beyond 20%
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3226_Gk7HeW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-20'
+    checked: '2026-12-05'
+    note: Question No. 3226, asked jointly with 18 other member(s).
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Urban Water Transport
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3469_6HAPaY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3469, asked jointly with 12 other member(s).
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Multi-Drug Resistant Tuberculosis
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3628_zgI0ou.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3628, asked jointly with 33 other member(s).
+  - value:
+      date: '2025-03-24'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Employment Growth in Global Capability Centres
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3757_c0eyVp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-24'
+    checked: '2026-12-05'
+    note: Question No. 3757, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-03-25'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: CRCFV Initiative under PMMSY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3938_VZTno3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-25'
+    checked: '2026-12-05'
+    note: Question No. 3938.
+  - value:
+      date: '2025-03-26'
+      type: unstarred
+      ministry: Railways
+      subject: Reorganisation of Mangalore Railway Administration
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4148_vHoAwp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-26'
+    checked: '2026-12-05'
+    note: Question No. 4148.
+  - value:
+      date: '2025-03-27'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Training under PM Vishwakarma Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4430_ZSFldx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-27'
+    checked: '2026-12-05'
+    note: Question No. 4430, asked jointly with 11 other member(s).
+  - value:
+      date: '2025-03-27'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Multi Modal Logistics Parks in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4505_mXh4qr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-27'
+    checked: '2026-12-05'
+    note: Question No. 4505.
+  - value:
+      date: '2025-03-28'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Upgradation of Anganwadi Centres
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4675_oZvMNw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-28'
+    checked: '2026-12-05'
+    note: Question No. 4675, asked jointly with 13 other member(s).
+  - value:
+      date: '2025-03-28'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Development of Shipbuilding Clusters
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4726_UKFbWT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-03-28'
+    checked: '2026-12-05'
+    note: Question No. 4726.
+  - value:
+      date: '2025-04-02'
+      type: unstarred
+      ministry: Space
+      subject: Venture Capital Fund for Space Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5148_KZJznr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-04-02'
+    checked: '2026-12-05'
+    note: Question No. 5148, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Power
+      subject: Promotion and Adoption of EV Charging Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5309_qq3RmU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+    note: Question No. 5309, asked jointly with 12 other member(s).
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Waste to Energy Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5317_zjPFUU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+    note: Question No. 5317, asked jointly with 4 other member(s).
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Targets under Swachh Bharat Mission - Urban
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5332_14P1nm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+    note: Question No. 5332, asked jointly with 11 other member(s).
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Establishment of Mega Food Parks in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5374_3QSfTe.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+    note: Question No. 5374.
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Expansion of EMRS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5506_6okAa3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+    note: Question No. 5506, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-07-21'
+      type: unstarred
+      ministry: Finance
+      subject: Stand-up India Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU18_4CPqcj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-21'
+    checked: '2026-12-05'
+    note: Question No. 18, asked jointly with 32 other member(s).
+  - value:
+      date: '2025-07-21'
+      type: unstarred
+      ministry: Education
+      subject: Reconstruction/Repair of School Buildings in Disaster-Prone Areas
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU133_2biEz2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-21'
+    checked: '2026-12-05'
+    note: Question No. 133.
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Cooperation
+      subject: Primary Agriculture Cooperative Credit Societies Expansion
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU233_Cn3nZL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+    note: Question No. 233, asked jointly with 27 other member(s).
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Inclusion of Kudubi Samaja in the SC/ST List
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU236_NSKLry.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+    note: Question No. 236.
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Sustainable Modernisation of Fisheries Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU429_1EhxCL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+    note: Question No. 429, asked jointly with 6 other member(s).
+  - value:
+      date: '2025-07-23'
+      type: unstarred
+      ministry: Communication
+      subject: BharatNet Projects in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU627_9wZ8K4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-23'
+    checked: '2026-12-05'
+    note: Question No. 627.
+  - value:
+      date: '2025-07-24'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Training Centres under PM Vishwakarma Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU852_YOmvH3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-24'
+    checked: '2026-12-05'
+    note: Question No. 852.
+  - value:
+      date: '2025-07-25'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Palna Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU925_KPwyIQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-25'
+    checked: '2026-12-05'
+    note: Question No. 925, asked jointly with 19 other member(s).
+  - value:
+      date: '2025-07-25'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Maternal and Newborn Health Coverage under NHM
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1145_wxOghB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-25'
+    checked: '2026-12-05'
+    note: Question No. 1145, asked jointly with 45 other member(s).
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Employees' State Insurance Corporation (ESIC) Hospitals
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1226_9Xm9ah.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1226, asked jointly with 11 other member(s).
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Tourism
+      subject: Development of Tourist Destinations
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1289_HB7qUA.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1289.
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Waste Picker under NAMASTE Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1395_QTOEYb.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1395, asked jointly with 17 other member(s).
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Cyber Crime Prevention against Women and Children Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1459_LNIeE9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1459, asked jointly with 24 other member(s).
+  - value:
+      date: '2025-07-30'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: BIS Certification and Quality Control Order (QCO) Implementation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1615_E8lnfn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1615, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-07-30'
+      type: unstarred
+      ministry: Railways
+      subject: Vande Sadharan Train Service
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1675_rTAiUS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1675.
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Modernisation of Command Area Development and Water Management
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1851_a4zn2C.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 1851, asked jointly with 32 other member(s).
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Urban Challenge Fund
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1923_yS0X6i.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 1923.
+  - value:
+      date: '2025-08-01'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Implementation of Coastal Community Development Initiatives
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2130_Q0HxQm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-01'
+    checked: '2026-12-05'
+    note: Question No. 2130.
+  - value:
+      date: '2025-08-04'
+      type: unstarred
+      ministry: Tourism
+      subject: MICE Destinations
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2325_kmvtmq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2325.
+  - value:
+      date: '2025-08-05'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Commercialisation of Centres of Excellences for Fruits and Vegetables
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2630_ukGP1v.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2630, asked jointly with 4 other member(s).
+  - value:
+      date: '2025-08-06'
+      type: unstarred
+      ministry: Minority Affairs
+      subject: Hamari Dharohar/PM VIKAS Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2770_4eC8b9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2770.
+  - value:
+      date: '2025-08-07'
+      type: starred
+      ministry: Jal Shakti
+      subject: SBM-G Phase-II in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS276_TR2DJY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 276.
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Seaplane Service under UDAN
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3008_dFzPiX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3008, asked jointly with 11 other member(s).
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Margin Money Subsidy under PMEGP
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3019_d3QPwx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3019, asked jointly with 15 other member(s).
+  - value:
+      date: '2025-08-08'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Status of Progress of Ayushman Arogya Mandirs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3280_m9UsrY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-08'
+    checked: '2026-12-05'
+    note: Question No. 3280, asked jointly with 10 other member(s).
+  - value:
+      date: '2025-08-08'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Sagarmala Programme in Dakshina Kannada
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3394_g3SBu7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-08'
+    checked: '2026-12-05'
+    note: Question No. 3394.
+  - value:
+      date: '2025-08-11'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Status of Project Elephant
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3508_2q5nrh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3508, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-08-11'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Youth Development Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3540_XIVRUc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3540.
+  - value:
+      date: '2025-08-12'
+      type: starred
+      ministry: Rural Development
+      subject: Achievement of Objectives of DDU-GKY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS337_cOAyj5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-12'
+    checked: '2026-12-05'
+    note: Question No. 337, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-08-18'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Projects Under CSR in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3981_Wrsigb.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-18'
+    checked: '2026-12-05'
+    note: Question No. 3981.
+  - value:
+      date: '2025-08-19'
+      type: unstarred
+      ministry: Rural Development
+      subject: PMGSY Projects in Dakshina Kannada
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4181_yyIdEp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-19'
+    checked: '2026-12-05'
+    note: Question No. 4181.
+  - value:
+      date: '2025-08-20'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: National AI Mission in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4408_FdBhdj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-20'
+    checked: '2026-12-05'
+    note: Question No. 4408.
+  - value:
+      date: '2025-08-21'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Infrastructure Development and Role of MPCs under PM-JANMAN
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4640_NKggsN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-21'
+    checked: '2026-12-05'
+    note: Question No. 4640, asked jointly with 13 other member(s).
+  - value:
+      date: '2025-08-21'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Fisheries based Product Processing Enterprises in Dakshina Kannada
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4643_pL9Lz8.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-08-21'
+    checked: '2026-12-05'
+    note: Question No. 4643.
+  - value:
+      date: '2025-12-01'
+      type: unstarred
+      ministry: Education
+      subject: Establishment of Malaviya Mission Teacher Training Centres(MMTTCs)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU22_sUgT0d.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-01'
+    checked: '2026-12-05'
+    note: Question No. 22, asked jointly with 26 other member(s).
+  - value:
+      date: '2025-12-01'
+      type: unstarred
+      ministry: Education
+      subject: Central Scholarship Schemes in Dakshina Kannada District
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU28_Pfjh5d.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-01'
+    checked: '2026-12-05'
+    note: Question No. 28.
+  - value:
+      date: '2025-12-02'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Disaster Relief Assistance
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU348_opyUiY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-02'
+    checked: '2026-12-05'
+    note: Question No. 348, asked jointly with 16 other member(s).
+  - value:
+      date: '2025-12-02'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: District Export Hub
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU433_SLJdnZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-02'
+    checked: '2026-12-05'
+    note: Question No. 433.
+  - value:
+      date: '2025-12-04'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Provisions for Persons with Disabilities under PMAY-Urban
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU702_3LbjZN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+    note: Question No. 702, asked jointly with 44 other member(s).
+  - value:
+      date: '2025-12-04'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Implementation of PM e-Bus Sewa Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU824_zYw9ea.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+    note: Question No. 824.
+  - value:
+      date: '2025-12-05'
+      type: starred
+      ministry: Ports, Shipping and Waterways
+      subject: Development of Major Ports as Green Hydrogen Hubs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS85_8QpS4a.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-05'
+    checked: '2026-12-05'
+    note: Question No. 85, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Culture
+      subject: National Inventory of Intangible Cultural Heritage
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1192_9ChSNW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-08'
+    checked: '2026-12-05'
+    note: Question No. 1192, asked jointly with 7 other member(s).
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Education
+      subject: PM SHRI Schools in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1230_IUGI25.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-08'
+    checked: '2026-12-05'
+    note: Question No. 1230, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Tourism
+      subject: Development of Puttur Mahalingeshwara Temple under PRASHAD Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1318_YQiPfz.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-08'
+    checked: '2026-12-05'
+    note: Question No. 1318.
+  - value:
+      date: '2025-12-09'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Direct Benefit Transfer Systems
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1423_RTAjhN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-09'
+    checked: '2026-12-05'
+    note: Question No. 1423, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-12-09'
+      type: unstarred
+      ministry: Cooperation
+      subject: Impact of GST Rationalisation on Cooperatives
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1451_8MOh9U.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-09'
+    checked: '2026-12-05'
+    note: Question No. 1451, asked jointly with 16 other member(s).
+  - value:
+      date: '2025-12-09'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Least Developed Exporting Countries
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1556_rKFASB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-09'
+    checked: '2026-12-05'
+    note: Question No. 1556.
+  - value:
+      date: '2025-12-10'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Launch of ARKA-GKT1
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1680_SPhbSP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-10'
+    checked: '2026-12-05'
+    note: Question No. 1680, asked jointly with 6 other member(s).
+  - value:
+      date: '2025-12-10'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: AIR Stations in Dakshina Kannada
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1727_AqiWDr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-10'
+    checked: '2026-12-05'
+    note: Question No. 1727.
+  - value:
+      date: '2025-12-11'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Collaboration with Educational Institutes for Advanced Cold Chain Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1966_Crq8TX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+    note: Question No. 1966, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-12-12'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Global Partnerships in Shipping Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2132_ZUXIwX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-12'
+    checked: '2026-12-05'
+    note: Question No. 2132, asked jointly with 7 other member(s).
+  - value:
+      date: '2025-12-12'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Utilisation of Health Grants in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2257_oeLfN2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-12'
+    checked: '2026-12-05'
+    note: Question No. 2257.
+  - value:
+      date: '2025-12-15'
+      type: starred
+      ministry: Culture
+      subject: Conservation of Centrally Protected Monuments in Dakshina Kannada
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS217_AUf5T5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+    note: Question No. 217.
+  - value:
+      date: '2025-12-15'
+      type: unstarred
+      ministry: Finance
+      subject: Sukanya Samriddhi Yojana (SSY) in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2312_m66E2J.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+    note: Question No. 2312, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-12-15'
+      type: unstarred
+      ministry: Culture
+      subject: Establishment and Modernization of Museums, Cultural Spaces and Exhibitions
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2353_F5iJsZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+    note: Question No. 2353, asked jointly with 16 other member(s).
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Pradhan Mantri Matsya Sampada Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2555_xVAnz6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+    note: Question No. 2555, asked jointly with 10 other member(s).
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Rural Development
+      subject: Fund Convergence of MGNREGS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2586_QCNM8k.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+    note: Question No. 2586, asked jointly with 14 other member(s).
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: FDI for Data Centre Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2616_4G7Bcm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+    note: Question No. 2616, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Property Card Issuance under SVAMITVA
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2632_huzJBU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+    note: Question No. 2632.
+  - value:
+      date: '2025-12-17'
+      type: starred
+      ministry: New and Renewable Energy
+      subject: Offshore Wind Energy Potential in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS260_SIFlTQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-17'
+    checked: '2026-12-05'
+    note: Question No. 260.
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Status of Implementation and Outcomes of AMRUT
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3064_7uQE2o.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3064, asked jointly with 24 other member(s).
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Inclusion of Dakshina Kannada under Atal Bhujal Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3185_hK3NjR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3185.
+  - value:
+      date: '2026-01-29'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Dakshina Kannada as an Energy and Petroleum Logistics Hub
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU102_haV26z.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-01-29'
+    checked: '2026-12-05'
+    note: Question No. 102.
+  - value:
+      date: '2026-02-02'
+      type: starred
+      ministry: Finance
+      subject: First time Retail Traders
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS35_W8Y9V3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-02'
+    checked: '2026-12-05'
+    note: Question No. 35.
+  - value:
+      date: '2026-02-02'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: PMVBRY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU248_88wLXX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-02'
+    checked: '2026-12-05'
+    note: Question No. 248, asked jointly with 16 other member(s).
+  - value:
+      date: '2026-02-02'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Platform for Effective Enforcement for No Child Labour
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU450_EZHWc6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-02'
+    checked: '2026-12-05'
+    note: Question No. 450, asked jointly with 2 other member(s).
+  - value:
+      date: '2026-02-03'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Implementation of SVAMITVA Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU613_HAAKGe.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-03'
+    checked: '2026-12-05'
+    note: Question No. 613.
+  - value:
+      date: '2026-02-03'
+      type: unstarred
+      ministry: Cooperation
+      subject: Primary Agricultural Credit Societies
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU676_TIfb4s.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-03'
+    checked: '2026-12-05'
+    note: Question No. 676, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Beneficiaries under PM-SGMBY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU691_gVtLkh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+    note: Question No. 691, asked jointly with 6 other member(s).
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Strengthening Weather Forecasting System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU696_dVN9OP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+    note: Question No. 696, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: PMGKAY in Dakshina Kannada
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU717_zBKswi.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+    note: Question No. 717.
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Assessments Regarding Depleting Groundwater Levels
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU928_xVGRIE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+    note: Question No. 928, asked jointly with 22 other member(s).
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Expansion of Mangalore International Airport
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1114_wWTpA4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+    note: Question No. 1114.
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Strengthening of Adoption & Child Welfare Ecosystem
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1239_Jq4RwE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+    note: Question No. 1239, asked jointly with 2 other member(s).
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: Law and Justice
+      subject: Legal Aid Services to Divyangjans
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1372_lTMM7E.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+    note: Question No. 1372, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-02-09'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: e-Shram Portal and Unorganised Workers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1394_3kAfMj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-09'
+    checked: '2026-12-05'
+    note: Question No. 1394, asked jointly with 20 other member(s).
+  - value:
+      date: '2026-02-09'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: National Sports Governance Rules, 2026
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1414_wwOWD2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-09'
+    checked: '2026-12-05'
+    note: Question No. 1414, asked jointly with 18 other member(s).
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: 'AI-Powered Governance: SabhaSaar'
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1626_NVB9E8.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1626, asked jointly with 16 other member(s).
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: SMEC Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1658_GkAxGH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1658, asked jointly with 14 other member(s).
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Status of Insurance Claims
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1744_FzyqG5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1744.
+  - value:
+      date: '2026-02-11'
+      type: unstarred
+      ministry: Communications
+      subject: Internet Penetration in Rural Areas
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1859_AtOPAc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1859, asked jointly with 21 other member(s).
+  - value:
+      date: '2026-02-11'
+      type: unstarred
+      ministry: Statistics and Programme Implementation
+      subject: Convergence of MPLADS with Major Rural Development Schemes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1916_Mu9WOV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1916, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: PRAGATI Irrigation Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2081_2Pbbpn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 2081, asked jointly with 24 other member(s).
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Implementation of Har Khet Ko Paani in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2099_OZvrRS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 2099.
+  - value:
+      date: '2026-02-13'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: SHe Box Portal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2324_XeMGEf.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-13'
+    checked: '2026-12-05'
+    note: Question No. 2324, asked jointly with 12 other member(s).
+  - value:
+      date: '2026-02-13'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Nari Adalats
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2368_EMKDdj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-02-13'
+    checked: '2026-12-05'
+    note: Question No. 2368.
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Finance
+      subject: GST Compliance and Return-Filing Reforms
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2559_yGd6nU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+    note: Question No. 2559, asked jointly with 14 other member(s).
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Infrastructure Development and Modernisation of Sports Facilities
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2659_qUh6ik.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+    note: Question No. 2659.
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Rural Development
+      subject: National Social Assistance Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2778_FGnYWT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-10'
+    checked: '2026-12-05'
+    note: Question No. 2778, asked jointly with 20 other member(s).
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Textiles
+      subject: Extended Producer Responsibility
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2833_Xwtude.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-10'
+    checked: '2026-12-05'
+    note: Question No. 2833, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-03-11'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Grievance Redressal and National Consumer Helpline (NCH)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3040_MV7JFl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-11'
+    checked: '2026-12-05'
+    note: Question No. 3040.
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Power
+      subject: Carbon Credit Trading Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3221_uSI0Sg.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+    note: Question No. 3221, asked jointly with 9 other member(s).
+  - value:
+      date: '2026-03-13'
+      type: unstarred
+      ministry: External Affairs
+      subject: Indian Council for Cultural Relations
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3478_CQWjvx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-13'
+    checked: '2026-12-05'
+    note: Question No. 3478, asked jointly with 20 other member(s).
+  - value:
+      date: '2026-03-13'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Maritime Development Fund
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3513_2GkA3L.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-13'
+    checked: '2026-12-05'
+    note: Question No. 3513, asked jointly with 13 other member(s).
+  - value:
+      date: '2026-03-13'
+      type: unstarred
+      ministry: AYUSH
+      subject: Recognised AYUSH Colleges
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3518_B4h5qP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-13'
+    checked: '2026-12-05'
+    note: Question No. 3518, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Finance
+      subject: Pradhan Mantri Mudra Yojana (PMMY)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3691_GgWvH0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+    note: Question No. 3691, asked jointly with 39 other member(s).
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Youth Exchange Programmes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3716_84Oj00.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+    note: Question No. 3716, asked jointly with 12 other member(s).
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: PMKVY in Dakshina Kannada District
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3760_4rWpcV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+    note: Question No. 3760.
+  - value:
+      date: '2026-03-17'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Rashtriya Gram Swaraj Abhiyan
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3946_gHPRrX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+    note: Question No. 3946, asked jointly with 21 other member(s).
+  - value:
+      date: '2026-03-17'
+      type: unstarred
+      ministry: Cooperation
+      subject: Dirghavadhi Krishak Punji Sahakar Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3954_APbfTL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+    note: Question No. 3954, asked jointly with 13 other member(s).
+  - value:
+      date: '2026-03-17'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: SHRESHTA Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4130_QjBcPm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+    note: Question No. 4130.
+  - value:
+      date: '2026-03-18'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: PB-SHABD News Sharing Service
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4152_bHXaJ2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+    note: Question No. 4152, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-03-18'
+      type: unstarred
+      ministry: Planning
+      subject: Sustainable Development Goals
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4246_OERyKP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+    note: Question No. 4246.
+  - value:
+      date: '2026-03-18'
+      type: unstarred
+      ministry: Communications
+      subject: Mobile Numbering System in India
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4297_pFOFgq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+    note: Question No. 4297, asked jointly with 2 other member(s).
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Tribal Entrepreneurship through NSTFDC
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4396_pII2Au.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+    note: Question No. 4396, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: PM SVANidhi Scheme in Dakshina Kannada
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4448_CoNSTo.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+    note: Question No. 4448.
+  - value:
+      date: '2026-03-20'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Status of NMR and U5MR
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4619_0GpANm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-20'
+    checked: '2026-12-05'
+    note: Question No. 4619, asked jointly with 18 other member(s).
+  - value:
+      date: '2026-03-20'
+      type: unstarred
+      ministry: AYUSH
+      subject: Identification of Primary Research Centres under Ayurgyan Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4636_ulBi9L.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-20'
+    checked: '2026-12-05'
+    note: Question No. 4636, asked jointly with 20 other member(s).
+  - value:
+      date: '2026-03-23'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Strengthening Anti-Doping Framework , Sports Integrity Standards
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4879_OipXqL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-23'
+    checked: '2026-12-05'
+    note: Question No. 4879, asked jointly with 4 other member(s).
+  - value:
+      date: '2026-03-23'
+      type: unstarred
+      ministry: Education
+      subject: Integration of App Based Numeracy learning tools Vedic Mathematics
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4881_sDt2Ek.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-23'
+    checked: '2026-12-05'
+    note: Question No. 4881, asked jointly with 2 other member(s).
+  - value:
+      date: '2026-03-23'
+      type: unstarred
+      ministry: Finance
+      subject: Review of Performance of Regional Rural Banks (RRBs)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4978_kMUxcy.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-23'
+    checked: '2026-12-05'
+    note: Question No. 4978, asked jointly with 2 other member(s).
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Rights of Persons with Disabilities Act
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5071_lC3NAu.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5071, asked jointly with 9 other member(s).
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Rural Development
+      subject: Saansad Adarsh Gram Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5074_tmp1fl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5074, asked jointly with 36 other member(s).
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Women Pradhans in Panchayati Raj Institutions
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5227_AFGJce.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5227, asked jointly with 2 other member(s).
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: EPOS Device Equipped in Fair Price Shops
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5331_Ptyo2D.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5331, asked jointly with 17 other member(s).
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Railways
+      subject: Upgradation of Mangaluru Central Railway Station as World Class Railway Station
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5333_FFagoK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5333.
+  - value:
+      date: '2026-03-27'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Deployment and Utilisation of BHISHM Cubes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5539_PKNctS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+    note: Question No. 5539, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-03-27'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Operational Gaps in Ayushman Bharat - PMJAY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5614_GTiwah.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+    note: Question No. 5614, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-03-27'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Development of Green Ports and Maritime Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5663_hHUyGX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+    note: Question No. 5663, asked jointly with 2 other member(s).
+  - value:
+      date: '2026-03-30'
+      type: unstarred
+      ministry: Tourism
+      subject: Development of Water Sports Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5822_JLYO2i.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-03-30'
+    checked: '2026-12-05'
+    note: Question No. 5822.
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Audit of Free Ration Beneficiaries under NFSA
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5999_M1ljuZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+    note: Question No. 5999.
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Seismograph Network
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6187_9oX7xR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+    note: Question No. 6187, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Development of Multi-Modal Logistics Parks under Bharatmala Pariyojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6229_tqfnHG.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6229, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Power
+      subject: Review of Performance of DISCOMs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6243_Is6yqK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6243, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Social Security for Unorganised Workers through Shram Portal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3_UiQpso.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+    note: Question No. 3, asked jointly with 17 other member(s).
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Culture
+      subject: Kala Sanskriti Vikas Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU18_PdOGK0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+    note: Question No. 18, asked jointly with 20 other member(s).
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Finance
+      subject: Credit Flow under MUDRA, Stand-Up India and CGTMSE in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU37_IuSCyo.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+    note: Question No. 37.
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Strengthening Skill Development Ecosystem
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU228_PpCP2E.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+    note: Question No. 228, asked jointly with 41 other member(s).
+  - value:
+      date: '2026-07-21'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Features of BHAVYA
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU295_jJC6Kf.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-21'
+    checked: '2026-12-05'
+    note: Question No. 295, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-07-21'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Mangaluru Fishing Harbour
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU433_rD6vSr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-21'
+    checked: '2026-12-05'
+    note: Question No. 433.
+  - value:
+      date: '2026-07-21'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Land Port Management System (VINIMAY)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU450_FqJlLC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-21'
+    checked: '2026-12-05'
+    note: Question No. 450, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: Parliamentary Affairs
+      subject: Upgraded National Youth Parliament Scheme (NYPS 2.0) Portal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU485_iQ0szT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+    note: Question No. 485, asked jointly with 11 other member(s).
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Support for Fabless and Embedded-system Start-ups
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU511_v5thBI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+    note: Question No. 511.
+  - value:
+      date: '2026-07-23'
+      type: starred
+      ministry: Road Transport and Highways
+      subject: Four-laning of National Highway-75
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS67_Uic3Ri.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-23'
+    checked: '2026-12-05'
+    note: Question No. 67.
+  - value:
+      date: '2026-07-23'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Progress under PMKSY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU739_FmZGx6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-23'
+    checked: '2026-12-05'
+    note: Question No. 739, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-07-24'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Development of Inland Waterways
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU965_5fcYwz.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-24'
+    checked: '2026-12-05'
+    note: Question No. 965, asked jointly with 5 other member(s).
+  - value:
+      date: '2026-07-24'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: AB-PMJAY Claim-Settlement Timelines
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1048_TsVJhX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-24'
+    checked: '2026-12-05'
+    note: Question No. 1048.
+  - value:
+      date: '2026-07-27'
+      type: unstarred
+      ministry: Culture
+      subject: Digitisation of Tulu and Coastal Kannada Manuscripts and Archives
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1244_AUUBqJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-27'
+    checked: '2026-12-05'
+    note: Question No. 1244.
+  - value:
+      date: '2026-07-28'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Post-Matric and Pre-Matric Scholarship Schemes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1398_LwMUnr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1398, asked jointly with 17 other member(s).
+  - value:
+      date: '2026-07-28'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Climate-Resilient Mixed Plantation Systems
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1551_zT4lNZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1551.
+  - value:
+      date: '2026-07-29'
+      type: unstarred
+      ministry: Railways
+      subject: Safety of ROBs, RUBs and Level-Crossings in the Country
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1632_4x5OPv.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1632.
+  - value:
+      date: '2026-07-30'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Branding and Marketing of Marine ODOP Products
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1916_neyRw1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1916.
+  - value:
+      date: '2026-07-31'
+      type: unstarred
+      ministry: AYUSH
+      subject: Implementation of AYUSH Quality Mark
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2078_U0V4DS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2078, asked jointly with 19 other member(s).
+  - value:
+      date: '2026-07-31'
+      type: unstarred
+      ministry: Defence
+      subject: ECHS Facilities in Mangaluru
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2149_mBZviJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2149.
+  - value:
+      date: '2026-08-03'
+      type: unstarred
+      ministry: Tourism
+      subject: Tourism skilling in Dakshina Kannada
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2374_Tp0HD7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-08-03'
+    checked: '2026-12-05'
+    note: Question No. 2374.
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: SVAMITVA Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2553_19L3xE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2553, asked jointly with 34 other member(s).
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Coastal Erosion and Climate-Resilient Fishing Villages
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2670_oBXL24.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2670, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Clean Planting Material for Plantation Crops
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2738_nbcjsE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2738.
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Advanced Digital Skilling in Coastal Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2895_rJvt3S.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2895.
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Implementation of MAHA Water Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3032_wL2qqT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+    note: Question No. 3032, asked jointly with 13 other member(s).
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Expansion of Mangaluru International Airport
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3124_xAfAHR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+    note: Question No. 3124.
+  - value:
+      date: '2026-08-07'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Tele Mental Health Assistance
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3403_cIvvGd.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3403.
+  - value:
+      date: '2026-08-10'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Entrepreneurship Development Programme in Dakshina Kannada
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3632_SgZjyi.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-08-10'
+    checked: '2026-12-05'
+    note: Question No. 3632.
+  - value:
+      date: '2026-08-11'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Post-Harvest Loss and Bycatch from Marine Fisheries
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3796_iJa8gB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3796.
+  - value:
+      date: '2026-08-12'
+      type: starred
+      ministry: Railways
+      subject: Review of Capacity Enhancement on Mangaluru Rail Corridors
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS358_gcB7hu.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+    note: Question No. 358.
+  - value:
+      date: '2026-08-12'
+      type: unstarred
+      ministry: Statistics and Programme Implementation
+      subject: Programme Implementation and MPLADS Reforms
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4006_lcz5Wb.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Captain Brijesh Chowta, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+      tier: 1
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+    note: Question No. 4006, asked jointly with 9 other member(s).
+  debates:
+  - value:
+      date: '2024-07-02'
+      title: Motion of Thanks on the President's Address
+      type: Motion of Thanks on the President's Address
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2024-07-02'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-24'
+      title: Regarding plight of Arecanut farmers affected by spread of yellow disease in Dakshina Kannada Parliamentary Constituency
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2024-07-24'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-29'
+      title: Regarding prevalence of drug abuse in Dakshina Kannada
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2024-07-29'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-30'
+      title: (i) General Discussion on the Budget�2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu
+        and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-01'
+      title: Discussion on the Demands for Grants Nos. 25 and 26 under the control of the Ministry of Education
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2024-08-01'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-02'
+      title: Discussion on the Demands for Grants Nos. 46 and 47 under the control of the Ministry of Health and Family Welfare
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2024-08-02'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-05'
+      title: Discussion on the Demands for Grants Nos. 43 and 44 under the control of the Ministry of Fisheries, Animal Husbandry
+        and Dairying
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2024-08-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-04'
+      title: Motion of Thanks on the President's Address
+      type: Motion of Thanks on the President's Address
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-07'
+      title: Regarding need to introduce a mandatory internship progamme for Nursing students to ensure quality healthcare
+        in hospitals
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-02-07'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-11'
+      title: Discussion on The Union Budget � 2025-2026
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-02-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-11'
+      title: Regarding need for a long term plan for conservation of Olive Ridley Turtles along the coast of Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-03-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-17'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-19'
+      title: Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-03-19'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-19'
+      title: Request to the Government to Abolish Religious-Based Reservation in Contracts and Protect OBC Rights
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-03-19'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-19'
+      title: Regarding rolled back the decision of Karnataka government for approving a 4 per cent reservation for Muslim
+        contractors in government tenders
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-03-19'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-21'
+      title: Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers
+        Welfare
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-28'
+      title: Request for Urgent Land Acquisition and Coordination for Mangalore Airport Expansion
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-03-28'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-03'
+      title: Issue of Difficulty Faced by Veterans in Availing Disability Pension
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-25'
+      title: Regarding need to expedite implementation of Mangaluru-Lakshadweep dedicated Jetty project
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-07-25'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-06'
+      title: Regarding need to reclassify the districts in Dakshina Kannada and other Western Ghat districts of Karnataka
+        as hilly terrain and accordingly relax the norms under PMGSY-IV for road connectivity therein
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-08-06'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-06'
+      title: The Merchant Shipping Bill, 2024
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-08-06'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-11'
+      title: Regarding need to impress upon the Government of Karnataka to implement Ayushman Bharat Scheme in the State
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-01'
+      title: Regarding need to exclude arecanut from the Duty Free Quota Free Preferential Trade Scheme
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-12-01'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-05'
+      title: Urgent Demand to Prevent Banned Organisations from Re-emerging Through Political Fronts and Safeguard National
+        Security
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-12-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-10'
+      title: Regarding need to include Mangalore International Airport in the list of �Points of Call� under bilateral air
+        service agreements
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-12-10'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-11'
+      title: Request for Timely Reimbursements and Improved Functioning of ECHS
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-02'
+      title: Regarding need to prioritize the Mangalore Offshore Wind Zone in Karnataka to meet the demand of non-fossil energy
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2026-02-02'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-13'
+      title: Regarding need for establishment of a marine Finfish Hatchery in Dakshina Kannada in Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2026-02-13'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-12'
+      title: Regarding need for comprehensive measures to address the problems of sea erosion along costal stretches of Dakshina
+        Kannada district, particularly Ullal-Someshwara belt in Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-16'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-18'
+      title: Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers
+        Welfare
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-24'
+      title: The Finance Bill, 2026
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-25'
+      title: Regarding need to expedite operationalization of approved Nari Adalats in Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-30'
+      title: Regarding need for early identification and effective support system to address neurodevelopmental disorders
+        among children in the country
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2026-03-30'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-20'
+      title: Regarding need to undertake a scientific study on diseases affecting arecanut in coastal and Malnad Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-03'
+      title: Regarding need for comprehensive measures for smooth processing of reimbursement claims of beneficiaries under
+        Ex-Servicemen Contributory Health Scheme
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2026-08-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-11'
+      title: Regarding need to evaluate the Restructured Weather-Based Crop Insurance Scheme (RWBCIS) for plantation crops
+        to ensure protection to farmers
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Brijesh Chowta'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+      tier: 2
+      locator: Debates (Participated in 37 Debates)
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+  committees:
+  - value:
+      committee: Committee on Energy
+      role: Member
+      from: '2024-09-26'
+    source:
+      name: Sansad, Lok Sabha member positions held (Captain Brijesh Chowta)
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5627&locale=en
+      tier: 1
+      locator: '''26-Sep-2024 onwards: Member, Committee on Energy'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'

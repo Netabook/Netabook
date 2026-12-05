@@ -1,0 +1,121 @@
+mp_id: k-rajashekar-hitnal
+name:
+  value: K. Rajashekar Basavaraj Hitnal
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+    tier: 2
+    locator: Candidate name
+  as_of: '2024'
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri K Rajashekar Basavaraj Hitnal'; PRS lists 'K Rajashekar Basavaraj Hitnal'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha member biography (K Rajashekar Basavaraj Hitnal)
+    url: https://sansad.in/api_ls/member/5719?locale=en
+    tier: 1
+    locator: 'Lok Sabha members list gender field: Male (https://sansad.in/api_ls/member?loksabha=18&searchText=Rajashekar&page=1&size=10&locale=en)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1979-06-01'
+  source:
+    name: Sansad, Lok Sabha member biography (K Rajashekar Basavaraj Hitnal)
+    url: https://sansad.in/api_ls/member/5719?locale=en
+    tier: 1
+    locator: 'Date of birth: 01-Jun-1979'
+  as_of: '1979-06-01'
+  checked: '2026-12-05'
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (K Rajashekar Basavaraj Hitnal)
+    url: https://sansad.in/api_ls/member/5719?locale=en
+    tier: 1
+    locator: 'Party: Indian National Congress (INC)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Koppal
+    source:
+      name: Sansad, Lok Sabha member biography (K Rajashekar Basavaraj Hitnal)
+      url: https://sansad.in/api_ls/member/5719?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 8
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-8 (State code S10 Karnataka, PC 8); header ''Constituency Name & Code: Koppal-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '8-Koppal' in the ECI Delimitation Order, 2008 (PDF page 207).
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-8 header 'Koppal-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5719?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5719?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+earlier_offices: []
+current_roles:
+- value:
+    role: Member
+    body: Committee on Commerce
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5719&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Commerce'', period ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: India-BALTICS Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5719&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India-BALTICS Parliamentary Frienship Group'', period ''25 Feb 2026 onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position. Group name as spelled by Sansad.
+contact:
+  email:
+    value: rajuk.hitnal@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (K Rajashekar Basavaraj Hitnal)
+      url: https://sansad.in/api_ls/member/5719?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Sansad also lists rajuk.hitnal@gmail.com.
+  address:
+    value: 901, 9th Floor, Tower-2, B.K.S. Marg, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (K Rajashekar Basavaraj Hitnal)
+      url: https://sansad.in/api_ls/member/5719?locale=en
+      tier: 1
+      locator: Present address
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
