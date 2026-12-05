@@ -1,0 +1,79 @@
+pc_id: raichur
+state: karnataka
+number:
+  value: 6
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 6 (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Raichur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 6 (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: ST
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-6 header 'Raichur-ST'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: The 2008 Delimitation Order lists '6-Raichur (ST)' (PDF page 207).
+assembly_segments:
+  value:
+  - number: 36
+    name: Shorapur (ST)
+    district: Gulbarga
+  - number: 37
+    name: Shahapur
+    district: Gulbarga
+  - number: 38
+    name: Yadgir
+    district: Gulbarga
+  - number: 53
+    name: Raichur Rural (ST)
+    district: Raichur
+  - number: 54
+    name: Raichur
+    district: Raichur
+  - number: 55
+    name: Manvi (ST)
+    district: Raichur
+  - number: 56
+    name: Devadurga (ST)
+    district: Raichur
+  - number: 57
+    name: Lingsugur (SC)
+    district: Raichur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 6 entry (PDF page 207); assembly constituencies 36-38 listed under ''4 – DISTRICT : GULBARGA'' (PDF page
+      182) and 53-57 under ''6 – DISTRICT : RAICHUR'' (PDF pages 184-185)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. Districts are the 2008 district names; the order lists segments 36, 37
+    and 38 under Gulbarga district.
+districts:
+  value:
+  - Gulbarga
+  - Raichur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 36-38 under ''4 – DISTRICT : GULBARGA'' (PDF page 182); 53-57 under ''6 – DISTRICT :
+      RAICHUR'' (PDF pages 184-185)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: District names as in the 2008 order.

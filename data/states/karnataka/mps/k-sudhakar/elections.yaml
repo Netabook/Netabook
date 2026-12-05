@@ -1,0 +1,80 @@
+elections:
+- value:
+    year: 2013
+    house: assembly
+    constituency: Chikkaballapur
+    party: INC
+    result: won
+  source:
+    name: 'MyNeta (ADR), Karnataka 2013 affidavit: K.Sudhakar, Chikkaballapur'
+    url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=306
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2013'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: no approved reachable source (see gaps.yaml).'
+- value:
+    year: 2018
+    house: assembly
+    constituency: Chikkaballapur
+    party: INC
+    result: won
+  source:
+    name: 'MyNeta (ADR), Karnataka 2018 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+    url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6377
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2018'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: no approved reachable source (see gaps.yaml).'
+- value:
+    year: 2019
+    house: assembly
+    constituency: Chikkaballapur
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Karnataka 2018 (Chikkaballapur bye-election 05-12-2019) affidavit: Dr. K.sudhakar'
+    url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=8701
+    tier: 2
+    locator: 'Candidate header: (Winner), constituency line: bye election on 05-12-2019'
+  as_of: 2019-12
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: no approved reachable source (see gaps.yaml).
+    Bye-election held 05-12-2019 per MyNeta.'
+- value:
+    year: 2023
+    house: assembly
+    constituency: Chikkaballapur
+    party: BJP
+    result: lost
+  source:
+    name: MyNeta (ADR), Karnataka 2023 list of candidates, Chikkaballapur
+    url: https://www.myneta.info/karnataka2023/index.php?action=show_candidates&constituency_id=742
+    tier: 2
+    locator: 'Candidate table, SNo 4 Dr. K. Sudhakar, BJP (no Winner mark); row SNo 8 Pradeep Eshwar, INC, marked Winner'
+  as_of: '2023'
+  checked: '2026-12-05'
+  note: 'The page lists Dr. K. Sudhakar (BJP) as a candidate for Chikkaballapur and marks Pradeep Eshwar (INC) as Winner; his affidavit is at https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795. Votes, vote share, margin, turnout, electors and NOTA not recorded: no approved reachable source (see gaps.yaml).'
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Chikkballapur
+    party: BJP
+    result: won
+    votes: 822619
+    vote_pct: 53.97
+    margin: 163460
+    position: 1
+    turnout_pct: 77.26
+    electors: 1981767
+    nota_votes: 6596
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-27 (Karnataka, Chikkballapur): Electors Total, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: Votes (822619) and vote share over total valid votes (53.97%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Chikkballapur / DR.K.SUDHAKAR. Position 1 = 'Winner' row in Report 32.

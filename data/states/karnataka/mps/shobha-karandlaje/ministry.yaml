@@ -1,0 +1,56 @@
+tenures:
+- value:
+    ministry: Ministry of Agriculture and Farmers Welfare
+    role: mos
+    from: '2021-07-07'
+    to: '2024-06-09'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4616&locale=en
+    tier: 1
+    locator: 'Positions held: ''Union Minister of State, Ministry of Agriculture and Farmers Welfare'', period ''7 July 2021
+      - 9 June 2024'''
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+  note: Sansad lists 'Union Minister of State' with no independent-charge wording.
+- value:
+    ministry: Ministry of Food Processing Industries
+    role: mos
+    from: '2023-12-07'
+    to: '2024-06-09'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4616&locale=en
+    tier: 1
+    locator: 'Positions held: ''Union Minister of State, Ministry of Food Processing Industries'', period ''7 Dec. 2023 -
+      9 June 2024'''
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+  note: Sansad lists 'Union Minister of State' with no independent-charge wording.
+- value:
+    ministry: Ministry of Micro, Small and Medium Enterprises
+    role: mos
+    from: '2024-06-11'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4616&locale=en
+    tier: 1
+    locator: 'Positions held: ''Union Minister of State in the Ministry of Micro, Small and Medium Enterprises; and Minister
+      of State in the Ministry of Labour and Employment'', period ''11-Jun-2024 onwards'''
+  as_of: '2024-06-11'
+  checked: '2026-12-05'
+  note: Sansad lists no end date.
+- value:
+    ministry: Ministry of Labour and Employment
+    role: mos
+    from: '2024-06-11'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4616&locale=en
+    tier: 1
+    locator: 'Positions held: ''Union Minister of State in the Ministry of Micro, Small and Medium Enterprises; and Minister
+      of State in the Ministry of Labour and Employment'', period ''11-Jun-2024 onwards'''
+  as_of: '2024-06-11'
+  checked: '2026-12-05'
+  note: Sansad lists no end date.
+commitments: []

@@ -59,10 +59,10 @@ gaps:
   - https://affidavit.eci.gov.in/
   reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in is not reachable; dates not shown on the MyNeta page.
 - section: affidavits
-  item: liabilities 2024 as integer rupees
+  item: liabilities 2024, calculated-sum figure differs from the total as per affidavit
   looked_at:
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
-  reason: MyNeta's own pages show Rs 12,62,52,711.74 and Rs 12,62,52,719.38; the integer 12,62,52,712 is read from MyNeta's compare page and recorded as shown there.
+  reason: MyNeta shows Rs 12,62,52,711.74 as Grand Total of Liabilities (as per affidavit) and Rs 12,62,52,719.38 as its calculated sum; the page does not explain the difference.
 - section: parliament
   item: question list for the 18th Lok Sabha
   looked_at:

@@ -230,17 +230,17 @@ affidavits:
       as_of: '2024'
       checked: '2026-12-05'
   liabilities:
-    value: 126252712
+    value: 126252711.74
     unit: inr
     source:
-      name: 'MyNeta (ADR), comparison of profiles: K. Rajashekar Basavaraj Hitnal'
-      url: https://www.myneta.info/compare_profile.php?group_id=V5MyZDRucWMMnEU8ARTm
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
       tier: 2
-      locator: 'Compare page: Total Liabilities, Lok Sabha 2024 row'
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
     as_of: '2024'
     checked: '2026-12-05'
-    note: MyNeta 2024 page shows Rs 12,62,52,711.74 under Grand Total of Liabilities and Rs 12,62,52,719.38 under Assets &
-      Liabilities; the compare page shows 12,62,52,712 (integer rupees). Value shown here is the compare-page figure.
+    note: The same page's calculated-sum figure (Totals, Calculated as Sum of Values, and the Assets & Liabilities header)
+      is Rs 12,62,52,719.38; the figure shown is the total as per the affidavit.
   government_dues:
     value: 0
     unit: inr

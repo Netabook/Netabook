@@ -1,0 +1,363 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 87
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Gaddigoudar Parvatagouda Chandanagouda'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-gaddigoudar
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Gaddigoudar Parvatagouda Chandanagouda'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-gaddigoudar
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Gaddigoudar Parvatagouda Chandanagouda'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-gaddigoudar
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 1
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Gaddigoudar Parvatagouda Chandanagouda'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-gaddigoudar
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. Sansad debate participation endpoint also reports 1 for the 18th
+      Lok Sabha.
+  questions_count:
+    value: 16
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Gaddigoudar Parvatagouda Chandanagouda'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-gaddigoudar
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search also returns 16; those 16 are listed below.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Gaddigoudar Parvatagouda Chandanagouda'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-gaddigoudar
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2024-11-25'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Air Pollution caused by Stubble Burning
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU69_5FZjsC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-11-25'
+    checked: '2026-12-05'
+    note: Question No. 69, asked jointly with 1 other member(s).
+  - value:
+      date: '2024-11-25'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Letter of Intent for Hosting Olympic Games
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU201_7axcIA.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-11-25'
+    checked: '2026-12-05'
+    note: Question No. 201.
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Damage of Foodgranis
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU270_oP3IHl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 270.
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Railways
+      subject: Insurance to Victims of Rail Accidents
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU429_Wd3MNb.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 429, asked jointly with 4 other member(s).
+  - value:
+      date: '2024-11-28'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Impact of Hoax Calls to Aviation Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU576_ScRIsM.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-11-28'
+    checked: '2026-12-05'
+    note: Question No. 576, asked jointly with 9 other member(s).
+  - value:
+      date: '2024-11-29'
+      type: unstarred
+      ministry: External Affairs
+      subject: Visits by Foreign Dignitaries to India
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU768_DSqPJm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-11-29'
+    checked: '2026-12-05'
+    note: Question No. 768.
+  - value:
+      date: '2024-12-02'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Death of Tigers in Ranthambore National Park
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU978_jkSOqQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-12-02'
+    checked: '2026-12-05'
+    note: Question No. 978, asked jointly with 1 other member(s).
+  - value:
+      date: '2024-12-03'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Minimum Support Price for Rabi Crops
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1232_mylGDQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-12-03'
+    checked: '2026-12-05'
+    note: Question No. 1232.
+  - value:
+      date: '2024-12-06'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Pollution Clinic in RML Hospital
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1972_G11zMC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-12-06'
+    checked: '2026-12-05'
+    note: Question No. 1972.
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Textiles
+      subject: Establishment of CFCs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2323_gq7PQg.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-12-10'
+    checked: '2026-12-05'
+    note: Question No. 2323.
+  - value:
+      date: '2024-12-11'
+      type: unstarred
+      ministry: Railways
+      subject: Model Railway Stations in the Country
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2611_aGRHOV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-12-11'
+    checked: '2026-12-05'
+    note: Question No. 2611.
+  - value:
+      date: '2024-12-12'
+      type: unstarred
+      ministry: Power
+      subject: Green Hydrogen Hub
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2804_tcygKN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-12-12'
+    checked: '2026-12-05'
+    note: Question No. 2804.
+  - value:
+      date: '2024-12-16'
+      type: unstarred
+      ministry: Education
+      subject: One Nation One Subscription
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3302_48x7n6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+    note: Question No. 3302.
+  - value:
+      date: '2024-12-17'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: National Mission on Natural Farming
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3498_9lU9CD.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-12-17'
+    checked: '2026-12-05'
+    note: Question No. 3498.
+  - value:
+      date: '2024-12-19'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Increase in Domestic Air Traffic
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4062_PRFwPQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-12-19'
+    checked: '2026-12-05'
+    note: Question No. 4062.
+  - value:
+      date: '2024-12-20'
+      type: starred
+      ministry: Women and Child Development
+      subject: Anganwadi Centres
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS366_WGt5oE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P.C. Gaddigoudar, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3984
+      tier: 1
+    as_of: '2024-12-20'
+    checked: '2026-12-05'
+    note: Question No. 366, asked jointly with 1 other member(s).
+  debates:
+  - value:
+      date: '2025-04-03'
+      title: Request for Inclusion of Badami Temple Complexes in the UNESCO World Heritage Site List
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Gaddigoudar Parvatagouda Chandanagouda'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-gaddigoudar
+      tier: 2
+      locator: Debates (Participated in 1 Debates)
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+  bills: []
+  committees:
+  - value:
+      committee: Committee on Personnel, Public Grievances, Law and Justice
+      role: Member
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3984&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Personnel, Public, Grievances, Law and Justice'', period ''26-Sep-2024
+        onwards'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
+- lok_sabha: 17
+  attendance_pct:
+    value: 91
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: P.C. Gaddigoudar'
+      url: https://prsindia.org/mptrack/17-lok-sabha/pc-gaddigoudar
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 01-06-2019 to 10-02-2024.'
+  attendance_state_avg:
+    value: 71
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: P.C. Gaddigoudar'
+      url: https://prsindia.org/mptrack/17-lok-sabha/pc-gaddigoudar
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 79
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: P.C. Gaddigoudar'
+      url: https://prsindia.org/mptrack/17-lok-sabha/pc-gaddigoudar
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+  debates_count:
+    value: 5
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: P.C. Gaddigoudar'
+      url: https://prsindia.org/mptrack/17-lok-sabha/pc-gaddigoudar
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS state average 15.8, national average 46.7. Sansad debate participation endpoint reports 26 for the 17th Lok
+      Sabha.
+  questions_count:
+    value: 76
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: P.C. Gaddigoudar'
+      url: https://prsindia.org/mptrack/17-lok-sabha/pc-gaddigoudar
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS state average 210, national average 210. Sansad questions search also returns 76.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: P.C. Gaddigoudar'
+      url: https://prsindia.org/mptrack/17-lok-sabha/pc-gaddigoudar
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS state average N/A, national average 1.5.
