@@ -1,0 +1,28 @@
+tenures:
+- value:
+    ministry: Ministry of Jal Shakti
+    role: mos
+    from: '2024-06-09'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+    tier: 1
+    locator: '''Union Minister of State in the Ministry of Jal Shakti; and Minister of State in the Ministry of Railways'',
+      period ''09-Jun-2024 -'''
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+  note: Sansad lists no end date. Sansad's wording is 'Minister of State'; independent charge is not stated.
+- value:
+    ministry: Ministry of Railways
+    role: mos
+    from: '2024-06-09'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+    tier: 1
+    locator: '''Union Minister of State in the Ministry of Jal Shakti; and Minister of State in the Ministry of Railways'',
+      period ''09-Jun-2024 -'''
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+  note: Sansad lists no end date. Sansad's wording is 'Minister of State'; independent charge is not stated.
+commitments: []

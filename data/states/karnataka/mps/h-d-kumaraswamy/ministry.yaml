@@ -1,0 +1,28 @@
+tenures:
+- value:
+    ministry: Heavy Industries
+    role: cabinet
+    from: '2024-06-09'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+    tier: 1
+    locator: 'Positions held: ''Union Cabinet Minister of Heavy Industries; and Minister of Steel.'', period ''09-Jun-2024
+      -'''
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+  note: Sansad lists no end date.
+- value:
+    ministry: Steel
+    role: cabinet
+    from: '2024-06-09'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+    tier: 1
+    locator: 'Positions held: ''Union Cabinet Minister of Heavy Industries; and Minister of Steel.'', period ''09-Jun-2024
+      -'''
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+  note: Sansad lists no end date.
+commitments: []
