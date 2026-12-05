@@ -21,6 +21,7 @@ excluded" once the owner rules it out for good.
 | 6 | 2019 Lok Sabha results detail (votes, vote %, margin, turnout, NOTA) | 2026-12-05 | old.eci.gov.in resets the connection; results.eci.gov.in no longer serves 2019. | ECI 2019 statistical reports reachable. |
 | 7 | Assets split by holder (self / spouse / dependents) | 2026-12-06 | MyNeta shows per-column values; a holder total would need summing, which the brief forbids. | An official per-holder total is found (e.g. the affidavit PDF). |
 | 8 | MP's own-words promises | 2026-12-05 | Tier 3 quotes need an official account listed on an official page; many MPs have none on sansad.in. | Official accounts are sourced for the MP. |
+| 13 | SAGY adopted villages per MP | 2026-12-06 | saanjhi.dord.gov.in public reports list gram panchayats by district/block/phase but never the adopting MP; phases stop at VIII (2023, before the 18th Lok Sabha); site says last updated 14/12/2022. MP-wise data only behind Dashboard/MIS logins. | A public MP-wise SAGY report appears. |
 
 ## Before go-live
 
