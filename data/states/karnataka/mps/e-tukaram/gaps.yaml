@@ -97,12 +97,9 @@ gaps:
 - section: promises
   item: MP's own public statements and party-manifesto items relevant to Bellary / Karnataka
   looked_at:
+  - https://sansad.in/ls/members/biography/5823?from=members
   - https://sansad.in/api_ls/member/5823?locale=en
-  reason: No official X/Facebook account is listed on an official page (see basics gap), so no tier 3 quote can be used, and no manifesto page on an approved domain was fetched. promises.yaml not written.
-- section: constituency
-  item: district indicators (Census, NFHS-5, UDISE+, PMGSY, JJM, health facilities, income, NCRB) for Bellary district
-  looked_at: []
-  reason: Not researched in this pass; only assembly segments and district from the ECI Delimitation Order are recorded.
+  reason: No official X or Facebook account is named on the sansad.in profile (its facebook and twitter fields are blank), so basics.yaml has no official_accounts and no tier 3 quote is possible. No manifesto page on an approved domain was fetched. promises.yaml not written.
 - section: constituency
   item: district placement of Vijayanagara and Kampli after the 2021 creation of Vijayanagara district
   looked_at:
