@@ -1,0 +1,396 @@
+affidavits:
+- election_year: 2019
+  house: lok_sabha
+  constituency: Koppal
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+    url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+    tier: 2
+  education:
+    value:
+      qualification: 12th Pass (PUC-Science)
+      institution: JSS College, Dharwad
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+      tier: 2
+      locator: Educational Details
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: 'Declared: ''PUC-Science JSS College,Dharwad 1997-98''. MyNeta category: 12th Pass. Year of completion is given
+      as a range, so not recorded as a single year.'
+  occupation_self:
+    value: Business And Agriculture
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+      tier: 2
+      locator: Self Profession
+    as_of: '2019'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Housewife and Business
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2019'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: (1) Business Income (2) Agriculture Income (3)Interest (4 )ZP salary. Spouse: Business And House Wife. Dependent:
+      (blank).'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2019'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 50682000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: 'Declared total of immovable assets (self 3,06,32,000 + spouse 2,00,50,000) as shown on MyNeta: Rs 5,06,82,000.'
+    total:
+      value: 84922164
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2019'
+      checked: '2026-12-05'
+  liabilities:
+    value: 38412374
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), comparison of profiles: K. Rajashekar Basavaraj Hitnal'
+      url: https://www.myneta.info/compare_profile.php?group_id=V5MyZDRucWMMnEU8ARTm
+      tier: 2
+      locator: 'Compare page: Total Liabilities, Lok Sabha 2019 row'
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: MyNeta 2019 page shows Rs 3,84,12,374.04 under Grand Total of Liabilities; the compare page shows 3,84,12,374.
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2018-19
+      self: 3438178
+      spouse: 459689
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2017-18
+      self: 3157031
+      spouse: 333683
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2018'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2016-17
+      self: 2828003
+      spouse: 288984
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2017'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2015-16
+      self: 2531885
+      spouse: 200520
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2016'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2014-15
+      self: 2429837
+      spouse: 180150
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2015'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2019'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2019'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2024
+  house: lok_sabha
+  constituency: Koppal
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+    tier: 2
+  education:
+    value:
+      qualification: 12th Pass (PUC-Science)
+      institution: JSS College, Dharwad
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''PUC-Science JSS College,Dharwad,1997-98''. MyNeta category: 12th Pass. Year of completion is given
+      as a range, so not recorded as a single year.'
+  occupation_self:
+    value: Business
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Housework and Business
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Business,Agriculture,interest. Spouse: Business. Dependent: NiL.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    total:
+      value: 290429579
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+  liabilities:
+    value: 126252712
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), comparison of profiles: K. Rajashekar Basavaraj Hitnal'
+      url: https://www.myneta.info/compare_profile.php?group_id=V5MyZDRucWMMnEU8ARTm
+      tier: 2
+      locator: 'Compare page: Total Liabilities, Lok Sabha 2024 row'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: MyNeta 2024 page shows Rs 12,62,52,711.74 under Grand Total of Liabilities and Rs 12,62,52,719.38 under Assets &
+      Liabilities; the compare page shows 12,62,52,712 (integer rupees). Value shown here is the compare-page figure.
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2023-24
+      self: 9175268
+      spouse: 1444363
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2022-23
+      self: 6738209
+      spouse: 1192074
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 5832984
+      spouse: 1337312
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 3821965
+      spouse: 499513
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 3260784
+      spouse: 480051
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 3
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+        tier: 2
+        locator: 'Cases where Convicted: No Cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: PCR 424/2022 CC 3891/2022, Spl C.4/2024
+        court: Prl JMFC Koppal; affidavit adds 'know it is committed to Prl District & Session Judge Koppal'
+        sections:
+        - act: Mines and Minerals (Development and Regulation) Act
+          section: 4(1), 4(1A), 21(1), 21(2), 44(1), 44(2), 44(3) (as stated in the affidavit)
+          description: 'As stated in the affidavit: ''Under Sec.4(1) (1- A) 22 R/W CRPC and Rule 3(1) 42(1)Mines and minerals
+            development and Regulation Act of MMRD and Sec.21(1) and 21(2) and 44(1), 44(2) and 44(3) of MMRD Act'' (no description
+            given)'
+        charges_framed: true
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending'
+      as_of: '2022-11-21'
+      checked: '2026-12-05'
+      note: 'Declared: charges framed 21 Nov 2022; appeal filed: ''An appeal has been filed against the submission of the
+        charge-sheet in Karnataka High Court Dharwada Bench, Writ Petition No. 100501/2023''. Case number as printed: ''PCR
+        424/2022CC3891/2022, .Spl C.4/2024)''. Date is the declared date charges were framed.'
+    - value:
+        case_number: PCR 425/2022 CC 3305/2022
+        sections:
+        - act: Mines and Minerals (Development and Regulation) Act
+          section: 4(1), 4(1A), 21(1), 21(2), 44(1), 44(2), 44(3) (as stated in the affidavit)
+          description: 'As stated in the affidavit: ''Under Sec.4(1) (1- A) 22 R/W CRPC and Rule 3(1) 42(1)Mines and minerals
+            development and Regulation Act of MMRD and Sec.21(1) and 21(2) and 44(1), 44(2) and 44(3) of MMRD Act'' (no description
+            given)'
+        charges_framed: true
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending'
+      as_of: '2022-10-14'
+      checked: '2026-12-05'
+      note: 'Declared: charges framed 14 Oct 2022; appeal filed: ''An appeal has been filed against the submission of the
+        charge-sheet in Karnataka High Court Darawada Bench, Writ Petition No. 103272/2023''. Court not stated in the affidavit.
+        Date is the declared date charges were framed.'
+    - value:
+        case_number: FIR 77/2024
+        sections:
+        - act: Indian Penal Code
+          section: 171E
+          description: Punishment for bribery
+        charges_framed: false
+        status: pending
+        police_station: Karatagi PS, Koppal District
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: 'Declared: FIR ''77/2024, Karatagi police station,Karatagi Taluk,Koppal District''; charges framed: No; appeal
+        filed: No. Description as printed on the MyNeta page (''Punishment for bribery (IPC Section-171E)''). FIR date and
+        court not stated in the affidavit as shown.'
