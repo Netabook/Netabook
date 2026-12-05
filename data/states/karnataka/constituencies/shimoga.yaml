@@ -1,0 +1,77 @@
+pc_id: shimoga
+state: karnataka
+number:
+  value: 14
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '14-Shimoga' (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Shimoga
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '14-Shimoga' (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-14 header 'Shimoga-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 111
+    name: Shimoga Rural
+    district: Shimoga
+  - number: 112
+    name: Bhadravati
+    district: Shimoga
+  - number: 113
+    name: Shimoga
+    district: Shimoga
+  - number: 114
+    name: Tirthahalli
+    district: Shimoga
+  - number: 115
+    name: Shikaripura
+    district: Shimoga
+  - number: 116
+    name: Sorab
+    district: Shimoga
+  - number: 117
+    name: Sagar
+    district: Shimoga
+  - number: 118
+    name: Byndoor
+    district: Udupi
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 14 entry (PDF page 208); assembly constituencies 111-117 listed under ''15 – DISTRICT : SHIMOGA'' (PDF pages
+      192-193) and 118 under ''16 – DISTRICT : UDUPI'' (PDF page 193)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the district listing of the 2008 order (the PC entry spells 'Shikaripur'). 111 Shimoga
+    Rural is listed as '(SC)' (reserved for Scheduled Castes) in the order. Districts are the 2008 district names.
+districts:
+  value:
+  - Shimoga
+  - Udupi
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 111-117 under ''15 – DISTRICT : SHIMOGA'' and 118 under ''16 – DISTRICT : UDUPI'' (PDF
+      pages 192-193)'
+  as_of: '2008'
+  checked: '2026-12-05'

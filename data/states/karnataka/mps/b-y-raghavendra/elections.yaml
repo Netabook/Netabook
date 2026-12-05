@@ -1,0 +1,70 @@
+elections:
+- value:
+    year: 2014
+    house: assembly
+    constituency: Shikaripura
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
+      Shikaripura'
+    url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
+    tier: 2
+    locator: 'Candidate header: (Winner); constituency: SHIKARIPURA : BYE- ELECTION ON 21-08-2014'
+  as_of: '2014-08-21'
+  checked: '2026-12-05'
+  note: 'Bye-election; date is the poll date shown in the MyNeta page title. Votes, vote share, margin, turnout, electors
+    and NOTA not recorded: no approved source fetched (see gaps.yaml).'
+- value:
+    year: 2018
+    house: lok_sabha
+    constituency: Shimoga
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha bye-election 03-11-2018 (listed under Loksabha 2014) affidavit: B.y.raghavendra, Shimoga'
+    url: https://www.myneta.info/ls2014/candidate.php?candidate_id=10208
+    tier: 2
+    locator: 'Candidate header: (Winner); constituency: SHIMOGA : BYE ELECTION ON 03-11-2018'
+  as_of: '2018-11-06'
+  checked: '2026-12-05'
+  note: Bye-election (poll 03-11-2018 per MyNeta page title). Date is the election date given by Sansad positions held ('6
+    Nov. 2018'). Votes, vote share, margin, turnout, electors and NOTA not recorded (see gaps.yaml).
+- value:
+    year: 2019
+    house: lok_sabha
+    constituency: Shimoga
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: B.Y.Raghavendra, Shimoga'
+    url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7055
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2019-05-23'
+  checked: '2026-12-05'
+  note: 'Date is the start of term per PRS. Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI 2019
+    statistical reports are on old.eci.gov.in, which is refused by the network (see gaps.yaml).'
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Shimoga
+    party: BJP
+    result: won
+    votes: 778721
+    vote_pct: 56.72
+    margin: 243715
+    position: 1
+    turnout_pct: 78.61
+    electors: 1753615
+    nota_votes: 4332
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-14 (Karnataka, Shimoga): Electors Total, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: 'Votes (778721) and vote share over total valid votes (56.72%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Shimoga / B.Y.RAGHAVENDRA. Position 1 = ''Winner'' row in Report 32. Runner-up: Geetha Shivarajkumar (INC),
+    535006 votes.'
