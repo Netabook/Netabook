@@ -126,21 +126,32 @@ gaps:
     reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
     recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
 - section: duties
-  item: DISHA meetings and role
+  item: DISHA district committee meetings held (per year, of 4 expected)
   looked_at:
   - https://disha.gov.in/
-  reason: disha.gov.in returns HTTP 401 (login required). duties.yaml not written.
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
 - section: duties
-  item: SAGY villages adopted
+  item: SAGY villages adopted (all phases)
   looked_at:
   - https://saanjhi.gov.in/
-  reason: saanjhi.gov.in is not reachable (connection fails).
+  - https://saanjhi.dord.gov.in/
+  reason: 'saanjhi.gov.in only shows a redirect page to saanjhi.dord.gov.in (fetched 2026-12-05). source not yet approved: saanjhi.dord.gov.in (dord.gov.in).'
 - section: promises
   item: MP's own statements and BJP manifesto items for Dharwad / Karnataka / his ministries
   looked_at:
-  - https://sansad.in/api_ls/member/3982?locale=en
-  reason: No official X or Facebook account URL could be taken from a tier 1/2 page (see basics gap), so tier 3 quotes cannot
-    be used; the party manifesto site is not approved. promises.yaml not written.
+    - https://sansad.in/api_ls/member/3982?locale=en
+  reason: No official X or Facebook account URL could be taken from a tier 1/2 page (see basics gap), so tier 3 quotes
+    cannot be used; promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Dharwad, its district or Karnataka (BJP 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://www.bjp.org/
+    - https://bjp.org/
+    - http://www.bjp.org/
+  reason: bjp.org did not respond on 2026-12-06 (HTTP/2 INTERNAL_ERROR and timeouts at 25-30 s, with a browser User-Agent,
+    www and non-www, HTTP and HTTPS, HTTP/1.1 retry), so no manifesto text could be read. Nothing recorded.
 - section: ministry
   item: commitments with official progress data (budget announcements, stated targets, outcome budgets)
   looked_at:

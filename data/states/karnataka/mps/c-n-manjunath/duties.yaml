@@ -1,0 +1,61 @@
+disha:
+- district:
+    value: Ramanagara
+    source:
+      name: DISHA - Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level
+      url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      tier: 1
+      locator: Karnataka, PDF page 10, row 24 (RAMANAGARA)
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: as_of is the Last-Modified date of the PDF as served by disha.gov.in; the list carries no date of its own.
+  role:
+    value: chair
+    source:
+      name: DISHA - Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level
+      url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      tier: 1
+      locator: Karnataka, PDF page 10, row 24 (RAMANAGARA), constituency column 'Bangalore Rural'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  meetings: []
+- district:
+    value: Bengaluru Urban
+    source:
+      name: DISHA - Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level
+      url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      tier: 1
+      locator: Karnataka, PDF page 9, row 5 (BENGALURU URBAN)
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: as_of is the Last-Modified date of the PDF as served by disha.gov.in; the list carries no date of its own.
+  role:
+    value: co_chair
+    source:
+      name: DISHA - Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level
+      url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      tier: 1
+      locator: Karnataka, PDF page 9, row 5 (BENGALURU URBAN), constituency column 'Bangalore Rural'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  meetings: []
+- district:
+    value: Tumakuru
+    source:
+      name: DISHA - Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level
+      url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      tier: 1
+      locator: Karnataka, PDF page 10, row 26 (TUMAKURU)
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: as_of is the Last-Modified date of the PDF as served by disha.gov.in; the list carries no date of its own.
+  role:
+    value: co_chair
+    source:
+      name: DISHA - Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level
+      url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      tier: 1
+      locator: Karnataka, PDF page 10, row 26 (TUMAKURU), constituency column 'Bangalore Rural'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  meetings: []
