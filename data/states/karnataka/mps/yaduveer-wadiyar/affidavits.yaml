@@ -18,8 +18,8 @@ affidavits:
       locator: Educational Details
     as_of: '2024'
     checked: '2026-12-05'
-    note: 'Declared: ''B.A. From (Double Major in Economics & English) from University of Amherst Massachusetts, USA In 2015''.
-      MyNeta category: Graduate.'
+    note: 'Declared: ''B.A. From (Double Major in Economics & English) from University of Amherst Massachusetts, USA In
+      2015''. MyNeta category: Graduate.'
   occupation_self:
     value: Company Director
     source:
@@ -48,6 +48,16 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 94688187
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 0
       unit: inr
@@ -70,6 +80,24 @@ affidavits:
       as_of: '2024'
       checked: '2026-12-05'
       note: MyNeta displays 'Rs 9,46,88,187'.
+    breakdown:
+      value:
+        cash: 180000
+        bank_deposits: 2291566
+        investments: 26716621
+        jewellery: 46600000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles, other. Rows not mapped to a category and not included: (b)
+        LIC or other insurance Policies: 1,89,00,000."
   liabilities:
     value: 0
     unit: inr

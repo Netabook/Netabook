@@ -52,15 +52,6 @@ gaps:
   reason: The schema requires the declared occupation of self, and these MyNeta pages show no profession or occupation line,
     so the affidavits are not written (the pages show total assets and liabilities, education 'B.A', and no criminal cases).
 - section: affidavits
-  item: movable assets total and breakdown (2014, 2019, 2024)
-  looked_at:
-  - https://www.myneta.info/ls2014/candidate.php?candidate_id=840
-  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
-  - https://affidavit.eci.gov.in/
-  reason: MyNeta renders the movable-assets table through an obfuscated script (not in the page HTML); affidavit.eci.gov.in
-    returns 403. Movable is not recorded; total and immovable are.
-- section: affidavits
   item: legal description of IPC section 171E
   looked_at:
   - https://www.indiacode.nic.in/
@@ -100,29 +91,44 @@ gaps:
   reason: PRS shows 0 private member's bills for the 18th Lok Sabha; earlier-term committee memberships are not listed with
     Lok Sabha terms by Sansad.
 - section: mplads
-  item: whole section (entitlement, year totals, works)
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
   looked_at:
   - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
   - https://esakshi.mospi.gov.in/
-  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=170&house=LS
-  reason: MPLADS dashboard data is served through an encrypted client-side API; esakshi.mospi.gov.in is not reachable; the
-    Sansad MPLADS fund endpoint returns an empty list.
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
 - section: duties
-  item: DISHA meetings and role
+  item: DISHA district committee meetings held (per year, of 4 expected)
   looked_at:
   - https://disha.gov.in/
-  reason: disha.gov.in returns HTTP 401 (login required).
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
 - section: duties
-  item: SAGY villages adopted
+  item: SAGY villages adopted (all phases)
   looked_at:
-  - https://saanjhi.gov.in/
-  reason: saanjhi.gov.in is not reachable (connection fails).
+  - https://saanjhi.dord.gov.in/GPWiseVDPStatus.aspx
+  - https://saanjhi.dord.gov.in/GPRanking.aspx
+  - https://saanjhi.dord.gov.in/Baseline_panchayat.aspx
+  - https://saanjhi.dord.gov.in/NationalReport.aspx
+  - https://saanjhi.dord.gov.in/Sagy2Chart.aspx
+  reason: 'Checked 2026-12-06. The public SAGY portal (saanjhi.dord.gov.in) lists identified gram panchayats by state, district and block (phase-wise VDP report, GP ranking, baseline survey) but does not name the MP who adopted each one, so no village can be attributed to this MP. The phase selector stops at Phase VIII (2023), before the 18th Lok Sabha; the Phase VII and VIII state drill-downs returned an error, and every page shows "last updated 14/12/2022". The portal offers Dashboard and MIS logins; no public MP-wise report was found. Not recorded.'
 - section: promises
   item: MP's own statements and BJP manifesto items for Bijapur / Karnataka
   looked_at:
-  - https://sansad.in/api_ls/member/170?locale=en
-  reason: No official X or Facebook account is listed on Sansad (fields blank), so no tier 3 source is allowed; the party
-    manifesto site is not an approved source. promises.yaml not written.
+    - https://sansad.in/api_ls/member/170?locale=en
+  reason: No official X or Facebook account is listed on Sansad (fields blank), so no tier 3 source is allowed;
+    promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Bijapur, its district or Karnataka (BJP 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://www.bjp.org/
+    - https://bjp.org/
+    - http://www.bjp.org/
+  reason: bjp.org did not respond on 2026-12-06 (HTTP/2 INTERNAL_ERROR and timeouts at 25-30 s, with a browser User-Agent,
+    www and non-www, HTTP and HTTPS, HTTP/1.1 retry), so no manifesto text could be read. Nothing recorded.
 - section: archive
   item: web.archive.org copies of sources
   looked_at:

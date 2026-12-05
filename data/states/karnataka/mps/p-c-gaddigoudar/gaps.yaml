@@ -43,21 +43,14 @@ gaps:
   - https://sansad.in/api_ls/member/positionHeld?mpCode=3984&locale=en
   reason: Sansad lists no Assembly or earlier Lok Sabha contests; no source covers contests that were lost.
 - section: affidavits
-  item: movable assets total and breakdown for 2004, 2014, 2019, 2024 (and breakdown for 2009)
-  looked_at: &id001
+  item: assets split by self / spouse / dependents (by_holder)
+  looked_at:
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
   - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
   - https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
   - https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
   - https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
-  reason: MyNeta renders the movable-assets table through a script that is not in the page HTML for these years (2009 shows
-    a movable total only for all holders); affidavit.eci.gov.in returns 403. Total assets and immovable assets are recorded;
-    movable is not computed by subtraction.
-- section: affidavits
-  item: by-holder split (self, spouse, dependents) of assets
-  looked_at: *id001
-  reason: Declared values by holder are shown only for immovable assets and liabilities in the page text; the total-asset
-    split by holder was not readable, so by_holder is not recorded.
+  reason: 'MyNeta shows movable assets in separate columns per holder (self, spouse, dependents, and HUF where listed), but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded. by_holder is not recorded.'
 - section: affidavits
   item: occupation (self) for 2004 and 2009
   looked_at:
@@ -80,7 +73,12 @@ gaps:
   reason: Fields not shown on these MyNeta pages.
 - section: affidavits
   item: ITR income for 2004, 2009; spouse and dependent ITR for 2014, 2019, 2024
-  looked_at: *id001
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+  - https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+  - https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+  - https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
   reason: MyNeta shows 'Rs 0' for spouse/dependents with PAN not given or no financial year; not recorded.
 - section: affidavits
   item: original ECI affidavit documents (2004-2024)
@@ -108,29 +106,48 @@ gaps:
   - https://prsindia.org/mptrack/18th-lok-sabha/p-c-gaddigoudar
   reason: PRS shows 0 private member bills; bills list left empty.
 - section: mplads
-  item: whole section (entitlement, year totals, works)
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
   looked_at:
   - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
   - https://esakshi.mospi.gov.in/
-  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=3984&house=LS
-  reason: MPLADS dashboard data is served through a client-side API not readable here; esakshi.mospi.gov.in fails; the Sansad
-    MPLADS fund endpoint returned an empty list.
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
 - section: duties
-  item: DISHA meetings and role
+  item: DISHA district committee meetings held (per year, of 4 expected)
   looked_at:
   - https://disha.gov.in/
-  reason: disha.gov.in not reachable (login required / blocked).
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
 - section: duties
-  item: SAGY villages adopted
+  item: SAGY villages adopted (all phases)
   looked_at:
-  - https://saanjhi.gov.in/
-  reason: saanjhi.gov.in not reachable.
+  - https://saanjhi.dord.gov.in/GPWiseVDPStatus.aspx
+  - https://saanjhi.dord.gov.in/GPRanking.aspx
+  - https://saanjhi.dord.gov.in/Baseline_panchayat.aspx
+  - https://saanjhi.dord.gov.in/NationalReport.aspx
+  - https://saanjhi.dord.gov.in/Sagy2Chart.aspx
+  reason: 'Checked 2026-12-06. The public SAGY portal (saanjhi.dord.gov.in) lists identified gram panchayats by state, district and block (phase-wise VDP report, GP ranking, baseline survey) but does not name the MP who adopted each one, so no village can be attributed to this MP. The phase selector stops at Phase VIII (2023), before the 18th Lok Sabha; the Phase VII and VIII state drill-downs returned an error, and every page shows "last updated 14/12/2022". The portal offers Dashboard and MIS logins; no public MP-wise report was found. Not recorded.'
+- section: duties
+  item: DISHA Gadag district committee, listed as Special Invitee
+  looked_at:
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  reason: The list shows Gaddigoudar Parvatagouda Chandanagouda as 'Special Invitee' for Gadag (PDF page 10, row 14). The schema role values are chair, co_chair, member only, so it is not recorded as a role.
 - section: promises
   item: whole section (own statements and BJP manifesto items for Bagalkot / Karnataka)
   looked_at:
-  - https://sansad.in/api_ls/member/3984?locale=en
-  reason: No official X/Facebook account is listed on an official page (so no tier 3 quote is permitted) and no manifesto
-    document on an approved domain was fetched.
+    - https://sansad.in/api_ls/member/3984?locale=en
+  reason: No official X or Facebook account is named on an official page, so no tier 3 quote can be used; promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Bagalkot, its district or Karnataka (BJP 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://www.bjp.org/
+    - https://bjp.org/
+    - http://www.bjp.org/
+  reason: bjp.org did not respond on 2026-12-06 (HTTP/2 INTERNAL_ERROR and timeouts at 25-30 s, with a browser User-Agent,
+    www and non-www, HTTP and HTTPS, HTTP/1.1 retry), so no manifesto text could be read. Nothing recorded.
 - section: affidavits
   item: self occupation, 2004 affidavit
   looked_at:

@@ -59,6 +59,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2008'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 141347
+        bank_deposits: 1849736
+        investments: 110339451
+        jewellery: 4807721
+        other: 59714092
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2008 affidavit: H D Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=1526
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2008'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: (a) NSS,
+        Postal Savings etc: 50,000."
   liabilities:
     value: 256877558
     unit: inr
@@ -119,6 +138,18 @@ affidavits:
     checked: '2026-12-05'
     note: The MyNeta page for this year has no Self Profession line; no occupation is recorded.
   assets:
+    movable:
+      value: 281296170
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+        tier: 2
+        locator: 'Details of Movable Assets: Totals (Calculated as Sum of Values)'
+      as_of: '2009'
+      checked: '2026-12-05'
+      note: MyNeta shows no affidavit gross-total row for this table; the figure recorded is MyNeta's 'Totals (Calculated as
+        Sum of Values)'.
     immovable:
       value: 210387307
       unit: inr
@@ -139,6 +170,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2009'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 452701
+        bank_deposits: 11881427
+        investments: 135064451
+        jewellery: 3871000
+        other: 129976591
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2009'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: (a) NSS,
+        Postal Savings etc: 50,000."
   liabilities:
     value: 336237223
     unit: inr
@@ -252,8 +302,8 @@ affidavits:
     as_of: '2013'
     checked: '2026-12-05'
   occupation_spouse:
-    value: Public Servant & Entrerrencur,Carrying on Business of Petrol and Petroleum Project under The name & Style of Nikhil
-      Co.,Carrying The Business of Serial Production under the name and Style of Nikhil Creations
+    value: Public Servant & Entrerrencur,Carrying on Business of Petrol and Petroleum Project under The name & Style of
+      Nikhil Co.,Carrying The Business of Serial Production under the name and Style of Nikhil Creations
     source:
       name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
       url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
@@ -262,6 +312,16 @@ affidavits:
     as_of: '2013'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 1084886894
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2013'
+      checked: '2026-12-05'
     immovable:
       value: 292820219
       unit: inr
@@ -282,6 +342,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2013'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 8144103
+        bank_deposits: 95864548
+        investments: 975582308
+        jewellery: 7448000
+        other: 63208171
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2013'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: (a) NSS,
+        Postal Savings etc: 50,000; Personal loans/advance given: 11,62,00,676."
   liabilities:
     value: 662123454
     unit: inr
@@ -354,7 +433,8 @@ affidavits:
       locator: Educational Details
     as_of: '2014'
     checked: '2026-12-05'
-    note: 'Declared: ''Bachelor of Science National college,Jayanagara,Bangalore in the year 1978-79''. MyNeta category: Graduate.'
+    note: 'Declared: ''Bachelor of Science National college,Jayanagara,Bangalore in the year 1978-79''. MyNeta category:
+      Graduate.'
   occupation_self:
     value: Public Servant & Agriculturist
     source:
@@ -374,6 +454,16 @@ affidavits:
     as_of: '2014'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 1104090348
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: H D Kumara Swamy, Chikkballapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2014'
+      checked: '2026-12-05'
     total:
       value: 1497830567
       unit: inr
@@ -384,6 +474,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2014'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 5551480
+        bank_deposits: 96051400
+        investments: 1047285308
+        jewellery: 7447000
+        other: 12046636
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: H D Kumara Swamy, Chikkballapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2014'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: (a) NSS,
+        Postal Savings etc: 50,000; Personal loans/advance given: 11,56,05,546."
   liabilities:
     value: 722317354
     unit: inr
@@ -445,8 +554,8 @@ affidavits:
         sections:
         - act: Code of Criminal Procedure
           section: '200'
-          description: Declared as '200 of Cr.P.C' in the case details; the source page lists no IPC sections for this case
-            and gives no description of this section.
+          description: Declared as '200 of Cr.P.C' in the case details; the source page lists no IPC sections for this case and
+            gives no description of this section.
         charges_framed: true
         status: pending
       source:
@@ -474,7 +583,8 @@ affidavits:
       locator: Educational Details
     as_of: '2018'
     checked: '2026-12-05'
-    note: 'Declared: ''B.Sc. from National College, Jayanagar Bangalore University Year 1978-79''. MyNeta category: Graduate.'
+    note: 'Declared: ''B.Sc. from National College, Jayanagar Bangalore University Year 1978-79''. MyNeta category:
+      Graduate.'
   occupation_self:
     value: Public Servant & Agriculturist
     source:
@@ -485,8 +595,8 @@ affidavits:
     as_of: '2018'
     checked: '2026-12-05'
   occupation_spouse:
-    value: Entrepreneur, Carrying on Business of Petrol and Petroleum Product under the name of Style of Nikhil & Co and Business
-      of Movie Production under the name and Style of Channambika Films Director in Kasthuri Medias Pvt Ltd
+    value: Entrepreneur, Carrying on Business of Petrol and Petroleum Product under the name of Style of Nikhil & Co and
+      Business of Movie Production under the name and Style of Channambika Films Director in Kasthuri Medias Pvt Ltd
     source:
       name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
       url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
@@ -495,6 +605,16 @@ affidavits:
     as_of: '2018'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 1020382437
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2018'
+      checked: '2026-12-05'
     immovable:
       value: 651026000
       unit: inr
@@ -515,6 +635,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2018'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 5450854
+        bank_deposits: 21314306
+        investments: 687962000
+        jewellery: 11785000
+        other: 48028353
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: Personal
+        loans/advance given: 24,57,79,431."
   liabilities:
     value: 1048784562
     unit: inr
@@ -525,8 +664,8 @@ affidavits:
       locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
     as_of: '2018'
     checked: '2026-12-05'
-    note: MyNeta's header 'Liabilities' figure is its own calculated sum of the declared items (Rs 1,04,94,12,330); the 'Grand
-      Total of Liabilities (as per affidavit)' figure is recorded here.
+    note: MyNeta's header 'Liabilities' figure is its own calculated sum of the declared items (Rs 1,04,94,12,330); the
+      'Grand Total of Liabilities (as per affidavit)' figure is recorded here.
   government_dues:
     value: 607768
     unit: inr
@@ -848,8 +987,7 @@ affidavits:
           description: Criminal breach of trust by public servant, or by banker, merchant or agent
         - act: Indian Penal Code
           section: '418'
-          description: Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to
-            protect
+          description: Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to protect
         - act: Indian Penal Code
           section: '420'
           description: Cheating and dishonestly inducing delivery of property
@@ -892,7 +1030,8 @@ affidavits:
       locator: Educational Details
     as_of: '2018'
     checked: '2026-12-05'
-    note: 'Declared: ''B.Sc. from National College, Jayanagar Bangalore University Year 1978-79''. MyNeta category: Graduate.'
+    note: 'Declared: ''B.Sc. from National College, Jayanagar Bangalore University Year 1978-79''. MyNeta category:
+      Graduate.'
   occupation_self:
     value: Public Servant & Agriculturist
     source:
@@ -903,8 +1042,8 @@ affidavits:
     as_of: '2018'
     checked: '2026-12-05'
   occupation_spouse:
-    value: Entrepreneur, Carrying on Business of Petrol and Petroleum Product under the name of Style of Nikhil & Co and Business
-      of Movie Production under the name and Style of Channambika Films Director in Kasthuri Medias Pvt Ltd
+    value: Entrepreneur, Carrying on Business of Petrol and Petroleum Product under the name of Style of Nikhil & Co and
+      Business of Movie Production under the name and Style of Channambika Films Director in Kasthuri Medias Pvt Ltd
     source:
       name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
       url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
@@ -913,6 +1052,16 @@ affidavits:
     as_of: '2018'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 1020382437
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2018'
+      checked: '2026-12-05'
     immovable:
       value: 651026000
       unit: inr
@@ -933,6 +1082,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2018'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 5450854
+        bank_deposits: 21314306
+        investments: 687962000
+        jewellery: 11785000
+        other: 48028353
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: Personal
+        loans/advance given: 24,57,80,001."
   liabilities:
     value: 1048784562
     unit: inr
@@ -943,8 +1111,8 @@ affidavits:
       locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
     as_of: '2018'
     checked: '2026-12-05'
-    note: MyNeta's header 'Liabilities' figure is its own calculated sum of the declared items (Rs 1,04,94,12,330); the 'Grand
-      Total of Liabilities (as per affidavit)' figure is recorded here.
+    note: MyNeta's header 'Liabilities' figure is its own calculated sum of the declared items (Rs 1,04,94,12,330); the
+      'Grand Total of Liabilities (as per affidavit)' figure is recorded here.
   government_dues:
     value: 607768
     unit: inr
@@ -1266,8 +1434,7 @@ affidavits:
           description: Criminal breach of trust by public servant, or by banker, merchant or agent
         - act: Indian Penal Code
           section: '418'
-          description: Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to
-            protect
+          description: Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to protect
         - act: Indian Penal Code
           section: '420'
           description: Cheating and dishonestly inducing delivery of property
@@ -1310,8 +1477,8 @@ affidavits:
       locator: Educational Details
     as_of: '2023'
     checked: '2026-12-05'
-    note: 'Declared: ''Bachelor of Science Year 1978-1979, National College Jayanagar Bangalore Universtiy''. MyNeta category:
-      Graduate.'
+    note: 'Declared: ''Bachelor of Science Year 1978-1979, National College Jayanagar Bangalore Universtiy''. MyNeta
+      category: Graduate.'
   occupation_self:
     value: Public Serviant and Agriculturist
     source:
@@ -1342,6 +1509,16 @@ affidavits:
     as_of: '2023'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 964305842
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
     immovable:
       value: 928476952
       unit: inr
@@ -1362,6 +1539,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2023'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 4977505
+        bank_deposits: 8879483
+        investments: 688407220
+        vehicles: 5167069
+        jewellery: 30458500
+        other: 31588606
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 62,000;
+        Personal loans/advance given: 19,48,29,693."
   liabilities:
     value: 766722351
     unit: inr
@@ -1618,8 +1815,7 @@ affidavits:
           description: Criminal breach of trust by public servant, or by banker, merchant or agent
         - act: Indian Penal Code
           section: '418'
-          description: Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to
-            protect
+          description: Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to protect
         - act: Indian Penal Code
           section: '420'
           description: Cheating and dishonestly inducing delivery of property
@@ -1662,7 +1858,8 @@ affidavits:
       locator: Educational Details
     as_of: '2024'
     checked: '2026-12-05'
-    note: 'Declared: ''Bachelor of Science 1978 - 79 National College Jayanagar Bangalore University''. MyNeta category: Graduate.'
+    note: 'Declared: ''Bachelor of Science 1978 - 79 National College Jayanagar Bangalore University''. MyNeta category:
+      Graduate.'
   occupation_self:
     value: Social Worker, Politician and Agriculturist
     source:
@@ -1683,8 +1880,8 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   income_sources:
-    value: 'Self: Salary income and Agricultural Income. Spouse: Business income Rental Income and interest Income. Dependent:
-      Not Applicable.'
+    value: 'Self: Salary income and Agricultural Income. Spouse: Business income Rental Income and interest Income.
+      Dependent: Not Applicable.'
     source:
       name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
       url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
@@ -1693,6 +1890,16 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 1022396659
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 1149932130
       unit: inr
@@ -1713,6 +1920,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2024'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 8730527
+        bank_deposits: 17696386
+        investments: 687357000
+        vehicles: 2371813
+        jewellery: 34723471
+        other: 32291751
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 62,000;
+        Personal loans/advance given: 23,91,63,713."
   liabilities:
     value: 821806608
     unit: inr
@@ -1907,8 +2134,7 @@ affidavits:
           description: Criminal breach of trust by public servant, or by banker, merchant or agent
         - act: Indian Penal Code
           section: '418'
-          description: Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to
-            protect
+          description: Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to protect
         - act: Indian Penal Code
           section: '420'
           description: Cheating and dishonestly inducing delivery of property

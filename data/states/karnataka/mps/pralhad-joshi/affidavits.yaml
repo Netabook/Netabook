@@ -29,6 +29,18 @@ affidavits:
     checked: '2026-12-05'
     note: The MyNeta page for this affidavit shows no profession field; logged in gaps.yaml.
   assets:
+    movable:
+      value: 474147
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+        url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+        tier: 2
+        locator: 'Details of Movable Assets: Totals (Calculated as Sum of Values)'
+      as_of: '2004'
+      checked: '2026-12-05'
+      note: MyNeta shows no affidavit gross-total row for this table; the figure recorded is MyNeta's 'Totals (Calculated as
+        Sum of Values)'.
     immovable:
       value: 7286041
       unit: inr
@@ -49,6 +61,23 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2004'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 20000
+        vehicles: 364147
+        jewellery: 90000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+        url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2004'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': bank_deposits, investments, other. Rows not mapped to a category and
+        not included: (b) LIC or other insurance Policies: 7,25,000."
   liabilities:
     value: 30067745
     unit: inr
@@ -103,8 +132,8 @@ affidavits:
         - act: Indian Penal Code
           section: '435'
           description: Mischief by destroying or moving, etc., a land- mark fixed by public authority Mischief by fire or
-            explosive substance with intent to cause damage to amount of one hundred or (in case of agricultural produce)
-            ten rupees
+            explosive substance with intent to cause damage to amount of one hundred or (in case of agricultural
+            produce) ten rupees
         - act: Indian Penal Code
           section: '506'
           description: criminal intimidation
@@ -228,8 +257,8 @@ affidavits:
       locator: Educational Details
     as_of: '2009'
     checked: '2026-12-05'
-    note: 'Declared: ''S.S.L.C From New English School Hubli In 1978 & B.A From Kadasiddeshwara Arts Collage Hubli Affiliated
-      to The Karnataka University Dharwad In 1983''. MyNeta category: Graduate.'
+    note: 'Declared: ''S.S.L.C From New English School Hubli In 1978 & B.A From Kadasiddeshwara Arts Collage Hubli
+      Affiliated to The Karnataka University Dharwad In 1983''. MyNeta category: Graduate.'
   occupation_self:
     value: Not shown on source page
     source:
@@ -287,9 +316,9 @@ affidavits:
         locator: 'Details of Movable Assets: rows i to vii, ''Rs'' total column'
       as_of: '2009'
       checked: '2026-12-05'
-      note: 'Movable assets only. Cash: row i; bank_deposits: row ii; investments: row iii (bonds, debentures, shares); vehicles:
-        row v; jewellery: row vi; other: row vii (other assets). LIC policies (row iv(b)) are marked on the page as not counted
-        in total assets and are not included.'
+      note: 'Movable assets only. Cash: row i; bank_deposits: row ii; investments: row iii (bonds, debentures, shares);
+        vehicles: row v; jewellery: row vi; other: row vii (other assets). LIC policies (row iv(b)) are marked on the
+        page as not counted in total assets and are not included.'
   liabilities:
     value: 3182357
     unit: inr
@@ -359,6 +388,16 @@ affidavits:
     as_of: '2014'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 13992058
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2014'
+      checked: '2026-12-05'
     immovable:
       value: 27987600
       unit: inr
@@ -379,6 +418,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2014'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 60000
+        bank_deposits: 1602116
+        investments: 2317600
+        vehicles: 545000
+        jewellery: 3678500
+        other: 3196752
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2014'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc:
+        13,06,076; (b) LIC or other insurance Policies: 12,61,014; Personal loans/advance given: 25,000."
   liabilities:
     value: 6739989
     unit: inr
@@ -480,6 +539,18 @@ affidavits:
     as_of: '2019'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 30425512.28
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: Movable (30425512.28) plus immovable (80958935) does not equal the declared total (111384447); each figure is
+        recorded as shown on the page.
     immovable:
       value: 80958935
       unit: inr
@@ -500,6 +571,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2019'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 370000
+        bank_deposits: 1770997.95
+        investments: 4119588.85
+        vehicles: 290334
+        jewellery: 3701500
+        other: 13819198.13
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc:
+        61,99,891.80; Personal loans/advance given: 1,54,000."
   liabilities:
     value: 51736254
     unit: inr
@@ -640,8 +731,8 @@ affidavits:
       locator: Educational Details
     as_of: '2024'
     checked: '2026-12-05'
-    note: 'Declared: ''Bachelor of Arts Kadasiddeshwar Arts College Hubli affiliated to the Karnataka University Dharwad 1983''.
-      MyNeta category: Graduate.'
+    note: 'Declared: ''Bachelor of Arts Kadasiddeshwar Arts College Hubli affiliated to the Karnataka University Dharwad
+      1983''. MyNeta category: Graduate.'
   occupation_self:
     value: Social Service & Business
     source:
@@ -670,6 +761,16 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 89837988
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 121122965
       unit: inr
@@ -691,6 +792,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2024'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 210000
+        bank_deposits: 9235812
+        investments: 16269105
+        jewellery: 6675400
+        other: 12600930
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: (a) NSS,
+        Postal Savings etc: 34,53,155; (b) LIC or other insurance Policies: 27,73,697; Personal loans/advance given:
+        3,86,19,885."
   liabilities:
     value: 80123332
     unit: inr
