@@ -794,6 +794,24 @@ affidavits:
       checked: '2026-12-05'
     items: []
 asset_change:
+- value: 6652486
+  derived: true
+  formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2009 minus 2004)
+  inputs:
+  - affidavits[1].assets.total
+  - affidavits[0].assets.total
+- value: 27566984
+  derived: true
+  formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2014 minus 2009)
+  inputs:
+  - affidavits[2].assets.total
+  - affidavits[1].assets.total
+- value: 69404789
+  derived: true
+  formula: affidavits[3].assets.total - affidavits[2].assets.total (rupees, 2019 minus 2014)
+  inputs:
+  - affidavits[3].assets.total
+  - affidavits[2].assets.total
 - value: 99576506
   derived: true
   formula: affidavits[4].assets.total - affidavits[3].assets.total (rupees, 2024 minus 2019)
