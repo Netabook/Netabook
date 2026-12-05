@@ -1,0 +1,160 @@
+---
+/** MPLADS: term-to-date totals exactly as the portal states them, works by status and sector,
+ *  sanctioned vs spent for completed works, and a searchable works table.
+ *  No per-year data exists, so nothing here is drawn as a time series. */
+import Cite from "../Cite.astro";
+import CiteLite from "./CiteLite.astro";
+import SourceLine from "./SourceLine.astro";
+import { formatInr, formatInrExact, formatDate } from "../../../lib/format.ts";
+import { ranked, pctOf } from "../../../lib/profile-view.ts";
+interface Props { M: any; file: string }
+const { M, file } = Astro.props;
+
+const works = (M.works ?? []).map((w: any, i: number) => ({ w, i, v: w.value }));
+const notes = (M.notes ?? []).map((n: any, i: number) => ({ n, i }));
+/** First "Rs 1,23,456.78" in a portal note, as a number. The note text itself is shown verbatim. */
+const rs = (t: string) => { const m = t.match(/Rs\s*([\d,]+(?:\.\d+)?)/); return m ? Number(m[1].replace(/,/g, "")) : null; };
+const TERM = [
+  ["Allocated limit", /^Allocated Limit/i], ["Works recommended", /^Works Recommended/i], ["Works sanctioned", /^Works Sanctioned/i],
+  ["Expenditure on completed and ongoing works", /^Expenditure/i], ["Works completed", /^Works Completed/i],
+] as const;
+const termRows = TERM.map(([label, re]) => { const x = notes.find((y: any) => re.test(y.n.value)); return x ? { label, ...x, amt: rs(x.n.value) } : null; }).filter(Boolean) as any[];
+const termMax = Math.max(1, ...termRows.map((r) => r.amt ?? 0));
+const otherNotes = notes.filter((x: any) => !termRows.some((r) => r.i === x.i));
+
+const ST = ["sanctioned", "ongoing", "completed", "not_started", "cancelled"] as const;
+const STL: Record<string, string> = { sanctioned: "Sanctioned", ongoing: "Ongoing", completed: "Completed", not_started: "Not started", cancelled: "Cancelled" };
+const byStatus = ST.map((s) => { const l = works.filter((x: any) => x.v.status === s); return { s, n: l.length, amt: l.reduce((t: number, x: any) => t + x.v.sanctioned_amount, 0) }; }).filter((r) => r.n > 0);
+const sectorName = (s: string) => s.replace(/^\d+(\.\d+)*\s+/, "");
+const bySector = ranked(works, (x: any) => sectorName(x.v.sector), 8).map((r) => ({ ...r, label: r.other ? `${r.other} other sectors` : r.label }));
+const secMax = Math.max(1, ...bySector.filter((r) => !r.other).map((r) => r.n));
+const secAmt = (label: string) => works.filter((x: any) => sectorName(x.v.sector) === label).reduce((t: number, x: any) => t + x.v.sanctioned_amount, 0);
+const done = works.filter((x: any) => x.v.status === "completed" && x.v.spent_amount != null).sort((a: any, b: any) => b.v.sanctioned_amount - a.v.sanctioned_amount);
+const doneTop = done.slice(0, 12);
+const doneMax = Math.max(1, ...doneTop.flatMap((x: any) => [x.v.sanctioned_amount, x.v.spent_amount]));
+const sumS = done.reduce((t: number, x: any) => t + x.v.sanctioned_amount, 0), sumP = done.reduce((t: number, x: any) => t + x.v.spent_amount, 0);
+const sectors = [...new Set(works.map((x: any) => sectorName(x.v.sector)))].sort() as string[];
+const districts = [...new Set(works.map((x: any) => x.v.district))].sort() as string[];
+const PAGE = 20;
+---
+<div class="blk-grid two">
+  <figure class="chart span">
+    <h3 class="sub-h">Term to date, as the portal states it</h3>
+    <p class="sub-s">Each line is the portal's own text, unchanged. Bars share one scale, from the amount in that text.</p>
+    {termRows.length ? (
+      <ul class="hbars term">
+        {termRows.map((r) => (
+          <li class="hbar">
+            <span class="hbar-l"><b>{r.label}</b><span class="verb">“{r.n.value}”<Cite fact={r.n} file={file} path={`notes[${r.i}]`} label={r.label} value={r.n.value} /></span></span>
+            <span class="hbar-v">{r.amt != null ? formatInr(r.amt) : ""}</span>
+            <span class="hbar-t">{r.amt ? <b style={`width:${pctOf(r.amt, termMax)}%`}></b> : null}</span>
+          </li>
+        ))}
+      </ul>
+    ) : <p class="pending">Not yet researched</p>}
+    {otherNotes.length > 0 && <ul class="plain">{otherNotes.map((x: any) => <li><span>“{x.n.value}”<Cite fact={x.n} file={file} path={`notes[${x.i}]`} label="MPLADS portal" value={x.n.value} /></span></li>)}</ul>}
+  </figure>
+
+  {works.length > 0 ? (
+    <>
+      <figure class="chart">
+        <h3 class="sub-h">Works by stage</h3>
+        <p class="sub-s">{works.length} works listed on the portal. Stage is the portal's status for each work; shades step from sanctioned to completed and do not rank anything.</p>
+        <div class="seg st" role="img" aria-label={byStatus.map((r) => `${STL[r.s]} ${r.n}`).join(", ")}>
+          {byStatus.map((r) => <b class={`s-${r.s}`} style={`flex:${r.n}`}></b>)}
+        </div>
+        <ul class="st-legend">
+          {byStatus.map((r) => <li><i class={`sw s-${r.s}`}></i><span>{STL[r.s]}</span><b class="num">{r.n}</b><small class="num">{formatInr(r.amt)} sanctioned</small></li>)}
+        </ul>
+        <p class="sub-s" style="margin:0!important">Amounts are sums of the listed works, calculated by netabook.</p>
+      </figure>
+
+      <figure class="chart">
+        <h3 class="sub-h">Works by sector</h3>
+        <p class="sub-s">Number of works in each portal sector, with the sanctioned amount (sum of listed works).</p>
+        <ul class="hbars">
+          {bySector.map((r) => (
+            <li class={`hbar ${r.other ? "other" : ""}`}>
+              <span class="hbar-l">{r.label}{!r.other && <small class="muted num" style="display:block">{formatInr(secAmt(r.label))} sanctioned</small>}</span>
+              <span class="hbar-v">{r.n}</span>
+              {!r.other && <span class="hbar-t"><b style={`width:${pctOf(r.n, secMax)}%`}></b></span>}
+            </li>
+          ))}
+        </ul>
+      </figure>
+
+      <figure class="chart span">
+        <h3 class="sub-h">Completed works: sanctioned and spent</h3>
+        {done.length ? (
+          <>
+            <p class="sub-s">{doneTop.length < done.length ? `The ${doneTop.length} largest of ${done.length} completed works with a recorded spend` : `${done.length} completed work${done.length > 1 ? "s" : ""} with a recorded spend`}, on one scale. Listed works total {formatInr(sumS)} sanctioned and {formatInr(sumP)} spent (sums calculated by netabook).</p>
+            <div class="legend"><span><i class="sw d2"></i>Sanctioned</span><span><i class="sw"></i>Spent</span></div>
+            <ul class="hbars pair">
+              {doneTop.map((x: any) => (
+                <li class="hbar tip-host" tabindex="0">
+                  <span class="hbar-l">{x.v.description}</span>
+                  <span class="hbar-v">{formatInr(x.v.spent_amount)}<span class="muted" style="font-weight:500"> of {formatInr(x.v.sanctioned_amount)}</span></span>
+                  <span class="hbar-t two"><b class="d2" style={`width:${pctOf(x.v.sanctioned_amount, doneMax)}%`}></b><b class="in" style={`width:${pctOf(x.v.spent_amount, doneMax)}%`}></b></span>
+                  <span class="tip l"><b>{sectorName(x.v.sector)}</b><br /><span class="tk">Sanctioned</span> {formatInrExact(x.v.sanctioned_amount)}<br /><span class="tk">Spent</span> {formatInrExact(x.v.spent_amount)}</span>
+                </li>
+              ))}
+            </ul>
+          </>
+        ) : <p class="pending">No completed works with a recorded spend are listed yet</p>}
+        <SourceLine file={file} label="MPLADS works" items={works.map((x: any) => ({ fact: x.w, path: `works[${x.i}]` }))} />
+      </figure>
+
+      <div class="span works" data-works data-page={PAGE}>
+        <h3 class="sub-h">All {works.length} works</h3>
+        <p class="sub-s">Search by place or description, or filter by stage and sector. Figures are exact.</p>
+        <div class="filters" hidden>
+          <input type="search" data-q placeholder="Search works" aria-label="Search works" />
+          <select data-f="status" aria-label="Stage"><option value="">All stages</option>{byStatus.map((r) => <option value={r.s}>{STL[r.s]} ({r.n})</option>)}</select>
+          <select data-f="sector" aria-label="Sector"><option value="">All sectors</option>{sectors.map((s) => <option value={s}>{s}</option>)}</select>
+          {districts.length > 1 && <select data-f="district" aria-label="District"><option value="">All districts</option>{districts.map((s) => <option value={s}>{s}</option>)}</select>}
+          <span class="count muted" aria-live="polite"></span>
+        </div>
+        <div class="scroll-x"><table class="ledger works-t">
+          <thead><tr><th>Work</th><th>Sector</th><th>District</th><th>Sanctioned on</th><th>Stage</th><th class="r">Sanctioned</th><th class="r">Spent</th></tr></thead>
+          <tbody>{works.map((x: any) => (
+            <tr data-row data-status={x.v.status} data-sector={sectorName(x.v.sector)} data-district={x.v.district} data-q={`${x.v.description} ${x.v.district} ${x.v.taluk ?? ""} ${x.v.village ?? ""} ${x.v.work_id}`.toLowerCase()}>
+              <td class="w-d">{x.v.description}<CiteLite fact={x.w} file={file} path={`works[${x.i}]`} label={`MPLADS work ${x.v.work_id}`} value={`${STL[x.v.status]} · sanctioned ${formatInr(x.v.sanctioned_amount)}`} exact={`${STL[x.v.status]} · sanctioned ${formatInrExact(x.v.sanctioned_amount)}${x.v.spent_amount != null ? ` · spent ${formatInrExact(x.v.spent_amount)}` : ""}`} /></td>
+              <td data-l="Sector">{sectorName(x.v.sector)}</td>
+              <td data-l="District">{[x.v.village, x.v.taluk, x.v.district].filter(Boolean).join(", ")}</td>
+              <td class="num" data-l="Sanctioned on">{x.v.sanctioned_date ? formatDate(x.v.sanctioned_date) : "—"}</td>
+              <td data-l="Stage"><span class="st-tag"><i class={`sw s-${x.v.status}`}></i>{STL[x.v.status]}</span></td>
+              <td class="num r" data-l="Sanctioned">{formatInrExact(x.v.sanctioned_amount)}</td>
+              <td class="num r" data-l="Spent">{x.v.spent_amount != null ? formatInrExact(x.v.spent_amount) : <span class="muted">Not recorded</span>}</td>
+            </tr>
+          ))}</tbody>
+        </table></div>
+        <p class="muted" data-none hidden>No works match.</p>
+        <button type="button" class="more" data-more hidden>Show all</button>
+      </div>
+    </>
+  ) : <div class="span"><p class="pending">No works listed on the portal yet</p></div>}
+</div>
+
+<script is:inline>
+  for (const root of document.querySelectorAll("[data-works]")) {
+    const rows = [...root.querySelectorAll("[data-row]")], size = +root.dataset.page;
+    const q = root.querySelector("[data-q]"), sels = [...root.querySelectorAll("select[data-f]")];
+    const more = root.querySelector("[data-more]"), none = root.querySelector("[data-none]"), count = root.querySelector(".count");
+    let all = false;
+    const apply = () => {
+      const t = (q.value || "").trim().toLowerCase(); let m = 0, shown = 0;
+      for (const r of rows) {
+        let ok = !t || r.dataset.q.includes(t);
+        for (const s of sels) if (s.value && r.dataset[s.dataset.f] !== s.value) ok = false;
+        if (ok) m++;
+        const show = ok && (all || m <= size); r.hidden = !show; shown += show;
+      }
+      count.textContent = `${m} of ${rows.length} works`;
+      none.hidden = m > 0; more.hidden = all || m <= size; more.textContent = `Show all ${m}`;
+    };
+    root.querySelector(".filters").hidden = false;
+    q.addEventListener("input", apply); sels.forEach((s) => s.addEventListener("change", apply));
+    more.addEventListener("click", () => { all = true; apply(); });
+    apply();
+  }
+</script>

@@ -5,6 +5,8 @@ import Cite from "../../components/Cite.astro";
 import Block from "../../components/profile/Block.astro";
 import Nyr from "../../components/profile/Nyr.astro";
 import SourceLine from "../../components/profile/SourceLine.astro";
+import Mplads from "../../components/profile/Mplads.astro";
+import SourceSheet from "../../components/profile/SourceSheet.astro";
 import { loadState, slugify, type MpData } from "../../../lib/load-data.ts";
 import { formatInr, formatInrExact, formatInrAxis, formatCount, formatDate, formatPct, promiseLabel } from "../../../lib/format.ts";
 import { niceAxis, yearOf, initials, HOUSE, MIN_ROLE, perMonth, ranked, latestChecked, tipSide, pctOf } from "../../../lib/profile-view.ts";
@@ -53,13 +55,15 @@ const sparkPts = affs.map((x: any, k: number) => ({
   x: y1 === y0 ? (k / Math.max(1, affs.length - 1)) * 100 : ((x.a.election_year - y0) / (y1 - y0)) * 100,
   y: pctOf(x.a.assets.total.value, aMax),
 }));
-const withImm = affs.filter((x: any) => x.a.assets.immovable);
-const withBreak = [...affs].reverse().find((x: any) => x.a.assets.breakdown);
+const withSplit = affs.filter((x: any) => x.a.assets.immovable || x.a.assets.movable);
+/* category small multiples across affidavits, one shared scale for every category */
+const catsPresent = ASSET_CATEGORIES.filter((c) => affs.some((x: any) => x.a.assets.breakdown?.value[c] != null));
+const catMaxRaw = Math.max(1, ...affs.flatMap((x: any) => catsPresent.map((c) => x.a.assets.breakdown?.value[c] ?? 0)));
+const catAxis = niceAxis(catMaxRaw, 2);
+const catLatest = (c: string) => [...affs].reverse().find((x: any) => x.a.assets.breakdown?.value[c] != null);
+const anyBreak = affs.some((x: any) => x.a.assets.breakdown);
 const CAT: Record<string, string> = { cash: "Cash", bank_deposits: "Bank deposits", investments: "Investments", vehicles: "Vehicles", jewellery: "Jewellery",
   agricultural_land: "Agricultural land", non_agricultural_land: "Non-agricultural land", buildings: "Buildings", other: "Other" };
-const breakRows = withBreak ? ASSET_CATEGORIES.filter((c) => withBreak.a.assets.breakdown.value[c] != null)
-  .map((c) => ({ c, v: withBreak.a.assets.breakdown.value[c] as number })).sort((p, q) => q.v - p.v) : [];
-const breakMax = Math.max(1, ...breakRows.map((r) => r.v));
 const anyCaseItems = affs.some((x: any) => x.a.cases.items.length);
 const anyItr = affs.some((x: any) => x.a.itr_income?.length);
 
@@ -114,6 +118,8 @@ const hasTimeline = els.length + officeRows.length + minRows.length + comRows.le
 const gaps = S.gaps?.gaps ?? [];
 const gapsBy = new Map<string, any[]>();
 for (const g of gaps) gapsBy.set(g.section, [...(gapsBy.get(g.section) ?? []), g]);
+/* duties gaps split between DISHA and SAGY cards */
+const sagyGaps = (gapsBy.get("duties") ?? []).filter((g: any) => /sagy|adarsh/i.test(g.item));
 const COV = [
   { k: "basics", label: "Basics", has: !!S.basics },
   { k: "elections", label: "Elections", has: !!S.elections },
@@ -121,15 +127,22 @@ const COV = [
   { k: "parliament", label: "Parliament", has: !!S.parliament },
   ...(entry.union_minister ? [{ k: "ministry", label: "Ministry", has: !!S.ministry }] : []),
   { k: "mplads", label: "MPLADS funds", has: !!S.mplads },
-  { k: "duties", label: "DISHA & Adarsh Gram", has: !!S.duties },
+  { k: "duties", label: "DISHA roles", has: !!S.duties?.disha?.length },
+  { k: "sagy", label: "Adarsh Gram (SAGY)", has: !!S.duties?.sagy },
   { k: "promises", label: "Promises", has: !!S.promises },
   { k: "constituency", label: "Constituency", has: !!pc },
   { k: "districts", label: "District figures", has: districts.length > 0 },
 ];
 const covN = COV.filter((c) => c.has).length;
+const mpSan = (() => {
+  const i = (S.mplads?.notes ?? []).findIndex((n: any) => /^Works Sanctioned/i.test(n.value));
+  if (i < 0) return null;
+  const n = S.mplads.notes[i], num = (n.value.match(/number\s+([\d,]+)/) ?? [])[1], amt = (n.value.match(/Rs\s*([\d,]+(?:\.\d+)?)/) ?? [])[1];
+  return num ? { i, n, num: Number(num.replace(/,/g, "")), amt: amt ? Number(amt.replace(/,/g, "")) : null } : null;
+})();
 const WHAT: Record<string, string> = {
   mplads: "Money released, sanctioned and spent under the MP Local Area Development Scheme, and the works.",
-  duties: "DISHA district committee meetings and Adarsh Gram (SAGY) villages adopted.",
+  duties: "DISHA district committee roles (chairperson or co-chairperson).", sagy: "Villages adopted under the Saansad Adarsh Gram Yojana.",
   promises: "Statements and manifesto items, quoted with source; a status is set only after review.",
   ministry: "Ministry tenures and commitments.", districts: "Official district indicators for the districts in this constituency.",
   constituency: "Assembly segments and districts.", basics: "", elections: "Every election contested.", affidavits: "Assets, liabilities, education and cases as declared.", parliament: "Attendance, questions, debates and bills.",
@@ -142,7 +155,7 @@ const minister = ministry?.tenures?.length ? [...ministry.tenures].sort((a: any,
 const NAV = [
   ["glance", "At a glance", true], ["timeline", "Timeline", hasTimeline], ["elections", "Elections", !!S.elections], ["assets", "Assets", !!S.affidavits],
   ["cases", "Cases", !!S.affidavits], ["parliament", "Parliament", !!S.parliament], ...(entry.union_minister ? [["ministry", "Ministry", !!S.ministry]] : []),
-  ...(S.mplads ? [["mplads", "MPLADS", true]] : []), ...(S.duties ? [["duties", "Duties", true]] : []), ...(S.promises ? [["promises", "Promises", true]] : []),
+  ...(S.mplads ? [["mplads", "MPLADS", true]] : []), ...(S.duties?.disha?.length ? [["duties", "DISHA", true]] : []), ...(S.promises ? [["promises", "Promises", true]] : []),
   ["constituency", "Constituency", !!pc], ...(COV.some((c) => !c.has) ? [["not-yet", "Not yet researched", false]] : []), ["coverage", "Research notes", true],
 ] as [string, string, boolean][];
 
@@ -287,14 +300,15 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
           <span class="tile-v"><span class="num">{B.current_roles.length}</span></span>
           <span class="tile-s">Committees and other bodies listed on Sansad</span>
         </a>
-        <a class="tile" href={S.mplads ? "#mplads" : "#not-yet"}>
-          <span class="tile-k">MPLADS funds</span>
-          {S.mplads ? <span class="tile-s">{S.mplads.years.length} years on record</span> : <Nyr inline />}
-        </a>
-        <a class="tile" href={S.promises ? "#promises" : "#not-yet"}>
-          <span class="tile-k">Promises</span>
-          {S.promises ? <><span class="tile-v"><span class="num">{S.promises.promises.length}</span></span><span class="tile-s">quoted with source</span></> : <Nyr inline />}
-        </a>
+        <div class="tile w2">
+          <span class="tile-k"><a href={S.mplads ? "#mplads" : "#not-yet"}>MPLADS funds</a></span>
+          {mpSan ? (
+            <>
+              <span class="tile-v"><span class="num">{mpSan.num}</span><span class="u">works sanctioned</span><Cite fact={mpSan.n} file={f("mplads")} path={`notes[${mpSan.i}]`} label="Works sanctioned, 18th Lok Sabha" value={mpSan.n.value} /></span>
+              <span class="tile-s">{mpSan.amt != null && <>Amount <b class="num">{formatInr(mpSan.amt)}</b> · exact <b class="num">{formatInrExact(mpSan.amt)}</b>, as the portal states it</>}</span>
+            </>
+          ) : S.mplads ? <><span class="tile-v"><span class="num">{S.mplads.works?.length ?? 0}</span><span class="u">works listed</span></span><span class="tile-s">MPLADS portal</span></> : <Nyr inline />}
+        </div>
       </div>
     </section>
 
@@ -442,36 +456,60 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
             <SourceLine file={f("affidavits")} label="Assets and liabilities" items={affs.flatMap((x: any) => [{ fact: x.a.assets.total, path: `affidavits[${x.i}].assets.total` }, { fact: x.a.liabilities, path: `affidavits[${x.i}].liabilities` }])} />
           </figure>
 
-          <div class="chart" style="align-content:start">
-            <h3 class="sub-h">Immovable property within the total</h3>
-            <p class="sub-s">Land and buildings declared, against the same affidavit's total assets.</p>
-            {withImm.length ? (
-              <ul class="hbars">
-                {[...withImm].reverse().map((x: any) => (
-                  <li class="hbar">
+          <figure class="chart span">
+            <h3 class="sub-h">Movable and immovable, by affidavit</h3>
+            <p class="sub-s">Each bar is the declared total on the same scale as the chart above, split as the affidavit splits it. Movable: cash, deposits, investments, vehicles, jewellery. Immovable: land and buildings.</p>
+            <div class="legend" aria-hidden="true"><span><i class="sw"></i>Movable</span><span><i class="sw hatch"></i>Immovable</span><span><i class="sw ns"></i>Not split in the source</span></div>
+            <ul class="hbars comp">
+              {[...affs].reverse().map((x: any) => {
+                const A = x.a.assets, tot = A.total.value, mv = A.movable?.value, im = A.immovable?.value;
+                const rest = Math.max(0, tot - (mv ?? 0) - (im ?? 0));
+                return (
+                  <li class="hbar tip-host" tabindex="0">
                     <span class="hbar-l">{x.a.election_year} · {sameYear(x.a) ? x.a.constituency : HOUSE[x.a.house]}</span>
-                    <span class="hbar-v">{formatInr(x.a.assets.immovable.value)}<Cite fact={x.a.assets.immovable} file={f("affidavits")} path={`affidavits[${x.i}].assets.immovable`} label={`Immovable assets, ${affLabel(x.a)}`} value={formatInr(x.a.assets.immovable.value)} exact={formatInrExact(x.a.assets.immovable.value)} /> <span class="muted" style="font-weight:500">of {formatInr(x.a.assets.total.value)}</span></span>
-                    <span class="hbar-t" title={`${formatInrExact(x.a.assets.immovable.value)} of ${formatInrExact(x.a.assets.total.value)}`}>{x.a.assets.immovable.value > 0 && <b style={`width:${pctOf(x.a.assets.immovable.value, x.a.assets.total.value)}%`}></b>}</span>
+                    <span class="hbar-v">{formatInr(tot)}</span>
+                    <span class="hbar-t stack">
+                      {mv != null && mv > 0 && <b style={`width:${pctOf(mv, aMax)}%`}></b>}
+                      {im != null && im > 0 && <b class="hatch" style={`width:${pctOf(im, aMax)}%`}></b>}
+                      {rest > 0 && (mv == null || im == null) && <b class="ns" style={`width:${pctOf(rest, aMax)}%`}></b>}
+                    </span>
+                    <span class="hbar-s">{mv != null ? <>Movable {formatInr(mv)}<Cite fact={A.movable} file={f("affidavits")} path={`affidavits[${x.i}].assets.movable`} label={`Movable assets, ${affLabel(x.a)}`} value={formatInr(mv)} exact={formatInrExact(mv)} /></> : "Movable not recorded"} · {im != null ? <>Immovable {formatInr(im)}<Cite fact={A.immovable} file={f("affidavits")} path={`affidavits[${x.i}].assets.immovable`} label={`Immovable assets, ${affLabel(x.a)}`} value={formatInr(im)} exact={formatInrExact(im)} /></> : "Immovable not recorded"}</span>
+                    <span class={`tip ${tipSide(30)}`}><b>{affLabel(x.a)}</b><br /><span class="tk">Total</span> {formatInrExact(tot)}<br /><span class="tk">Movable</span> {mv != null ? formatInrExact(mv) : "not recorded"}<br /><span class="tk">Immovable</span> {im != null ? formatInrExact(im) : "not recorded"}</span>
                   </li>
-                ))}
-              </ul>
-            ) : <Nyr />}
-          </div>
+                );
+              })}
+            </ul>
+            {withSplit.length === 0 && <Nyr />}
+          </figure>
 
-          <div class="chart" style="align-content:start">
-            <h3 class="sub-h">What the assets are{withBreak && `, ${withBreak.a.election_year}`}</h3>
-            <p class="sub-s">Asset categories as itemised in the affidavit.</p>
-            {withBreak ? (
+          <figure class="chart span">
+            <h3 class="sub-h">What the assets are, affidavit by affidavit</h3>
+            <p class="sub-s">One panel per category as itemised in the affidavits; every panel uses the same scale (0 to {formatInrAxis(catAxis.max)}). A dashed slot means that affidavit does not itemise the category.</p>
+            {anyBreak ? (
               <>
-                <ul class="hbars">
-                  {breakRows.map((r) => (
-                    <li class="hbar"><span class="hbar-l">{CAT[r.c]}</span><span class="hbar-v">{formatInr(r.v)}</span><span class="hbar-t" title={formatInrExact(r.v)}>{r.v > 0 && <b style={`width:${pctOf(r.v, breakMax)}%`}></b>}</span></li>
-                  ))}
-                </ul>
-                <SourceLine file={f("affidavits")} label="Asset breakdown" items={[{ fact: withBreak.a.assets.breakdown, path: `affidavits[${withBreak.i}].assets.breakdown` }]} />
+                <div class="multiples" style={`--n:${affs.length}`}>
+                  {catsPresent.map((c) => {
+                    const lt = catLatest(c);
+                    return (
+                      <div class="mult">
+                        <span class="mult-h"><b>{CAT[c]}</b><span class="num">{lt ? formatInr(lt.a.assets.breakdown.value[c]) : ""}</span></span>
+                        <div class="mult-plot">
+                          {affs.map((x: any, k: number) => {
+                            const v = x.a.assets.breakdown?.value[c];
+                            return v == null
+                              ? <span class="mcol ns tip-host" tabindex="0"><span class={`tip ${tipSide(((k + 0.5) / affs.length) * 100)}`}><b>{affLabel(x.a)}</b><br />{CAT[c]}: not itemised</span></span>
+                              : <span class="mcol tip-host" tabindex="0"><b class={v === 0 ? "zero" : ""} style={`--v:${pctOf(v, catAxis.max)}%`}></b><span class={`tip ${tipSide(((k + 0.5) / affs.length) * 100)}`}><b>{affLabel(x.a)}</b><br />{CAT[c]}: {formatInrExact(v)}</span></span>;
+                          })}
+                        </div>
+                        <div class="mult-x" aria-hidden="true">{affs.map((x: any) => <span>{affs.length > 4 ? `'${String(x.a.election_year).slice(2)}` : x.a.election_year}</span>)}</div>
+                      </div>
+                    );
+                  })}
+                </div>
+                <SourceLine file={f("affidavits")} label="Asset categories" items={affs.filter((x: any) => x.a.assets.breakdown).map((x: any) => ({ fact: x.a.assets.breakdown, path: `affidavits[${x.i}].assets.breakdown` }))} />
               </>
             ) : <Nyr />}
-          </div>
+          </figure>
 
           <div class="span">
             <h3 class="sub-h">Exact declared figures</h3>
@@ -493,10 +531,13 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
                 );
               })}</tbody>
             </table></div>
-            {withBreak && (
+            {anyBreak && (
               <details class="tv">
-                <summary>Asset categories, {withBreak.a.election_year}, exact</summary>
-                <table class="ledger"><tbody>{breakRows.map((r) => <tr><td>{CAT[r.c]}</td><td class="num r">{formatInrExact(r.v)}<Cite fact={withBreak.a.assets.breakdown} file={f("affidavits")} path={`affidavits[${withBreak.i}].assets.breakdown.${r.c}`} label={`${CAT[r.c]}, ${affLabel(withBreak.a)}`} value={formatInr(r.v)} exact={formatInrExact(r.v)} /></td></tr>)}</tbody></table>
+                <summary>Asset categories, every affidavit, exact</summary>
+                <div class="scroll-x"><table class="ledger">
+                  <thead><tr><th>Category</th>{[...affs].reverse().map((x: any) => <th class="r">{x.a.election_year}<br /><span style="text-transform:none;font-weight:500">{sameYear(x.a) ? x.a.constituency : houseShort(x.a.house)}</span></th>)}</tr></thead>
+                  <tbody>{catsPresent.map((c) => <tr><td>{CAT[c]}</td>{[...affs].reverse().map((x: any) => { const v = x.a.assets.breakdown?.value[c]; return v == null ? <td class="r"><span class="muted" style="font-size:0.75rem">Not itemised</span></td> : <td class="num r">{formatInrExact(v)}<Cite fact={x.a.assets.breakdown} file={f("affidavits")} path={`affidavits[${x.i}].assets.breakdown.${c}`} label={`${CAT[c]}, ${affLabel(x.a)}`} value={formatInr(v)} exact={formatInrExact(v)} /></td>; })}</tr>)}</tbody>
+                </table></div>
               </details>
             )}
             {anyItr && (
@@ -759,22 +800,20 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
 
     <!-- ================= optional sections, rendered only when researched ================= -->
     {S.mplads && (
-      <Block id="mplads" no={n()} title="MPLADS funds" note="MP Local Area Development Scheme, per financial year.">
-        <div class="scroll-x"><table class="ledger">
-          <thead><tr><th>Year</th><th class="r">Released</th><th class="r">Sanctioned</th><th class="r">Spent</th><th class="r">Unspent</th></tr></thead>
-          <tbody>{S.mplads.years.map((y: any, i: number) => (
-            <tr><td class="num">{y.value.year}<Cite fact={y} file={f("mplads")} path={`years[${i}]`} label={`MPLADS ${y.value.year}`} /></td>
-              {(["released", "sanctioned", "spent", "unspent"] as const).map((k) => <td class="num r">{formatInrExact(y.value[k])}</td>)}</tr>
-          ))}</tbody>
-        </table></div>
+      <Block id="mplads" no={n()} title="MPLADS funds" note={`MP Local Area Development Scheme, ${ord(B.lok_sabha)} Lok Sabha, from the MoSPI MPLADS portal. The portal gives term-to-date totals and a works list, not year-by-year figures, so nothing here is drawn over time.`}>
+        <Mplads M={S.mplads} file={f("mplads")} />
       </Block>
     )}
-    {S.duties && (
-      <Block id="duties" no={n()} title="Duties of the role" note="DISHA committee meetings · Adarsh Gram (SAGY) villages.">
-        <ul class="plain">
-          {(S.duties.disha ?? []).flatMap((d: any, i: number) => d.meetings.map((m: any, j: number) => <li><span>DISHA, {d.district.value}, {m.value.year}: {m.value.held} of {m.value.expected} meetings expected by the guidelines<Cite fact={m} file={f("duties")} path={`disha[${i}].meetings[${j}]`} label="DISHA meetings" /></span></li>))}
-          {(S.duties.sagy?.villages ?? []).map((v: any, i: number) => <li><span>Adarsh Gram: {v.value.village}, {v.value.district}<Cite fact={v} file={f("duties")} path={`sagy.villages[${i}]`} label="SAGY village" /></span>{v.value.recorded_progress && <small>Recorded progress: {v.value.recorded_progress}</small>}</li>)}
+    {S.duties?.disha?.length > 0 && (
+      <Block id="duties" no={n()} title="DISHA committees" note="District Development Coordination and Monitoring Committees the MP is nominated to chair or co-chair. Meeting counts are not shown: they are recorded per district, not per MP.">
+        <ul class="seg-tiles disha">
+          {S.duties.disha.map((d: any, i: number) => (
+            <li><span>{d.role.value === "chair" ? "Chairperson" : d.role.value === "co_chair" ? "Co-chairperson" : "Member"}<Cite fact={d.role} file={f("duties")} path={`disha[${i}].role`} label={`DISHA role, ${d.district.value}`} value={d.role.value === "chair" ? "Chairperson" : d.role.value === "co_chair" ? "Co-chairperson" : "Member"} /></span><b>{d.district.value} district<Cite fact={d.district} file={f("duties")} path={`disha[${i}].district`} label="DISHA district" value={d.district.value} /></b></li>
+          ))}
         </ul>
+        {S.duties.sagy?.villages?.length > 0 && (
+          <ul class="plain" style="margin-top:1rem">{S.duties.sagy.villages.map((v: any, i: number) => <li><span>Adarsh Gram: {v.value.village}, {v.value.district}<Cite fact={v} file={f("duties")} path={`sagy.villages[${i}]`} label="SAGY village" value={v.value.village} /></span>{v.value.recorded_progress && <small>Recorded progress: {v.value.recorded_progress}</small>}</li>)}</ul>
+        )}
       </Block>
     )}
     {S.promises && (
@@ -814,7 +853,7 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
       <Block id="not-yet" no={n()} title="Not yet researched" note="These sections have no researched data yet. That says nothing about the MP. Where we looked, and why it is missing, is listed under each.">
         <div class="nyr-grid">
           {COV.filter((c) => !c.has).map((c) => {
-            const g = gapsBy.get(c.k) ?? [];
+            const g = c.k === "sagy" ? sagyGaps : gapsBy.get(c.k) ?? [];
             return (
               <article class="nyr-card">
                 <span class="tag">Not yet researched</span>
@@ -845,4 +884,5 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
       </div>
     </Block>
   </div>
+  <SourceSheet />
 </Base>
