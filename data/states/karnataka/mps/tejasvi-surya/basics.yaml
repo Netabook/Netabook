@@ -1,0 +1,214 @@
+mp_id: tejasvi-surya
+name:
+  value: Tejasvi Surya
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+    tier: 2
+    locator: Candidate name
+  as_of: '2024'
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri Tejasvi Surya'; PRS 17th Lok Sabha page lists 'L. S. Tejasvi Surya'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Tejasvi&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1990-11-16'
+  source:
+    name: Sansad, Lok Sabha member biography (Tejasvi Surya)
+    url: https://sansad.in/api_ls/member/5182?locale=en
+    tier: 1
+    locator: 'Date of birth: 16-Nov-1990'
+  as_of: '1990-11-16'
+  checked: '2026-12-05'
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (Tejasvi Surya)
+    url: https://sansad.in/api_ls/member/5182?locale=en
+    tier: 1
+    locator: 'Party: Bharatiya Janata Party (BJP)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Bangalore South
+    source:
+      name: Sansad, Lok Sabha member biography (Tejasvi Surya)
+      url: https://sansad.in/api_ls/member/5182?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 26
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet name S10-26 (State code S10 Karnataka, PC 26); header 'Bangalore South-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '26-Bangalore South' in the ECI Delimitation Order, 2008 (PDF page 209).
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-26 header ''Constituency Name & Code: Bangalore South-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Sansad members list also leaves categoryCode blank for this member, where reserved seats show (SC) or (ST).
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5182?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5182?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+official_accounts:
+- value: https://www.facebook.com/surya.tejasvi.ls/
+  source:
+    name: Sansad, Lok Sabha member biography (Tejasvi Surya)
+    url: https://sansad.in/api_ls/member/5182?locale=en
+    tier: 1
+    locator: facebook field
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+  note: Sansad lists no X/Twitter account (field blank).
+earlier_offices:
+- value:
+    office: Member of Parliament, 17th Lok Sabha (Bangalore South)
+    from: '2019-05-23'
+    to: '2024-06-05'
+  source:
+    name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: L. S. Tejasvi Surya'
+    url: https://prsindia.org/mptrack/17-lok-sabha/l-s-tejasvi-surya
+    tier: 2
+    locator: Start of Term / End of Term
+  as_of: '2024-06-05'
+  checked: '2026-12-05'
+current_roles:
+- value:
+    role: Member
+    body: Joint Committee on the Foreign Contribution (Regulation) Amendment Bill, 2026
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5182&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Joint Committee on the Foreign Contribution (Regulation) Amendment Bill, 2026'', period
+      ''03 Sep 2026 onwards'''
+  as_of: '2026-09-03'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: India-Japan Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5182&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India-Japan Parliamentary Friendship Group'', period ''25 Feb 2026 onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: Joint Committee on the Viksit Bharat Shiksha Adhishthan Bill, 2025
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5182&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Joint Committee on the Viksit Bharat Shiksha Adhishthan Bill, 2025'', period ''10-Feb-2026
+      -'''
+  as_of: '2026-02-10'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Chairperson
+    body: The Select Committee on the Jan Vishwas (Amendment Of Provisions) Bill, 2025
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5182&locale=en
+    tier: 1
+    locator: 'Positions held: ''Chairperson , The Select Committee on the Jan Vishwas (Amendment Of Provisions) Bill,2025'',
+      period ''01-Oct-2025 - onwards'''
+  as_of: '2025-10-01'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: Committee on Science and Technology, Environment, Forests and Climate Change
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5182&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Science and Technology, Environment, Forests and Climate Change'', period
+      ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: committee on Agriculture, Animal Husbandry and Food Processing
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5182&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member of committee on Agriculture, Animal Husbandry and Food Processing'', period ''26 Sept
+      2024   onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: Committee on Public Accounts
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5182&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Public Accounts'', period ''14-Aug-2024 -'''
+  as_of: '2024-08-14'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: The Joint Committee on The Waqf (Amendment) Bill, 2024
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5182&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, The Joint Committee on The Waqf (Amendment) Bill, 2024'', period ''13-Aug-2024 -'''
+  as_of: '2024-08-13'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: tejasvi.surya@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Tejasvi Surya)
+      url: https://sansad.in/api_ls/member/5182?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Sansad also lists contact@tejasvisurya.in.
+  address:
+    value: No. 34, Lodhi Estate, New Delhi 110003
+    source:
+      name: Sansad, Lok Sabha member biography (Tejasvi Surya)
+      url: https://sansad.in/api_ls/member/5182?locale=en
+      tier: 1
+      locator: Present address
+    as_of: '2026-12-05'
+    checked: '2026-12-05'

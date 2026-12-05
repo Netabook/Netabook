@@ -1,0 +1,92 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5757?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/5757?locale=en
+  reason: Sansad's facebook and twitter fields are blank and no other tier 1/2 page fetched names an account, so official_accounts is not listed.
+- section: basics
+  item: earlier offices (MLA, MLC, Rajya Sabha, minister)
+  looked_at:
+  - https://sansad.in/api_ls/member/5757?locale=en
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5757&locale=en
+  reason: Sansad lists no earlier offices; earlier_offices is left empty because none was found, not because none was confirmed.
+- section: elections
+  item: elections contested before 2024
+  looked_at:
+  - https://www.myneta.info/search_myneta.php?q=Radhakrishna+Doddamani
+  - https://www.myneta.info/LokSabha2019/index.php?action=show_candidates&constituency_id=620
+  - https://sansad.in/api_ls/member/5757?locale=en
+  reason: Sansad notes one term (18th Lok Sabha) and the MyNeta name search shows only the 2024 Gulbarga candidacy. No earlier contest was found on a fetched page; the MyNeta search matches by name spelling, so Assembly/Council contests under a different spelling cannot be ruled out.
+- section: affidavits
+  item: movable assets total and breakdown (cash, deposits, investments, vehicles, jewellery), 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+  - https://affidavit.eci.gov.in/
+  - https://ceo.karnataka.gov.in/
+  reason: MyNeta renders the movable-assets table through a script (not in the page HTML); affidavit.eci.gov.in and ceo.karnataka.gov.in are not reachable from this environment. Movable is not recorded; total and immovable are.
+- section: affidavits
+  item: legal description of IPC sections 420, 468, 471, 34
+  looked_at:
+  - https://www.indiacode.nic.in/
+  - https://indiacode.gov.in/
+  reason: 'source not yet approved: indiacode.gov.in (www.indiacode.nic.in only shows a move notice). Descriptions use the wording on the MyNeta page.'
+- section: affidavits
+  item: original ECI affidavit link and date cognizance taken for the declared case
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta does not link the ECI affidavit and shows no cognizance date; affidavit.eci.gov.in is not reachable.
+- section: affidavits
+  item: affidavits before 2024
+  looked_at:
+  - https://www.myneta.info/search_myneta.php?q=Radhakrishna+Doddamani
+  reason: No earlier affidavit found (see elections gap); asset_change cannot be derived with one affidavit.
+- section: parliament
+  item: list of debates from sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=5757&loksabha=18&house=LS
+  reason: Sansad reports 4 debate participations but the per-debate list endpoint was not found; the 3 debates listed come from PRS MP Track.
+- section: parliament
+  item: questions count difference
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/radhakrishna
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5757
+  reason: PRS reports 49 questions and Sansad search returns 47; the 47 from Sansad are listed and the difference was not reconciled.
+- section: parliament
+  item: private member bills list, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/radhakrishna
+  reason: PRS shows 0 private member's bills; bills list left empty accordingly.
+- section: mplads
+  item: whole section (entitlement, year totals, works)
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://esakshi.mospi.gov.in/
+  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5757&house=LS
+  reason: MPLADS portal data is not served in page HTML; esakshi.mospi.gov.in is not reachable; the sansad MPLADS fund endpoint returned an empty list.
+- section: duties
+  item: DISHA meetings and role
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in requires login / is not reachable from this environment.
+- section: duties
+  item: SAGY villages adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in is not reachable from this environment.
+- section: promises
+  item: own statements and party-manifesto items
+  looked_at:
+  - https://sansad.in/api_ls/member/5757?locale=en
+  reason: No official X/Facebook account is named on an official page (so no tier 3 quote is allowed), and the party manifesto is not on an approved domain.
+- section: constituency
+  item: district indicators for Gulbarga (and Yadgir, for segment Gurmitkal)
+  looked_at:
+  - https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+  reason: Out of scope for this MP pass; district datasets not collected.

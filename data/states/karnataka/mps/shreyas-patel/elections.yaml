@@ -1,0 +1,40 @@
+elections:
+- value:
+    year: 2023
+    house: assembly
+    constituency: Holenarasipur
+    party: INC
+    result: lost
+  source:
+    name: 'MyNeta (ADR), Karnataka Assembly 2023: winners list'
+    url: https://www.myneta.info/Karnataka2023/index.php?action=show_winners&sort=default
+    tier: 2
+    locator: 'Row: ''H D Revanna, HOLENARASIPUR, JD(S)'''
+  as_of: '2023'
+  checked: '2026-12-05'
+  note: 'MyNeta lists H D Revanna (JD(S)) as the winner for Holenarasipur; Shreyas M Patel (INC) is a candidate there per
+    his affidavit (https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008). Votes, vote share, margin, turnout,
+    electors and NOTA are not recorded: not on any fetched approved page (see gaps.yaml).'
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Hassan
+    party: INC
+    result: won
+    votes: 672988
+    vote_pct: 49.98
+    margin: 42649
+    position: 1
+    turnout_pct: 78.06
+    electors: 1738818
+    nota_votes: 8541
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-16 (Karnataka, Hassan): Electors Total, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: 'Votes (672988) and vote share over total valid votes (49.98%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Hassan / SHREYAS. M. PATEL. Position 1 = ''Winner'' row in Report 32. Runner-up in Report 32: Prajwal
+    Revanna (JD(S)), 630339 votes.'

@@ -1,0 +1,24 @@
+elections:
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Bangalore Rural
+    party: BJP
+    result: won
+    votes: 1079002
+    vote_pct: 56.53
+    margin: 269647
+    position: 1
+    turnout_pct: 68.52
+    electors: 2802956
+    nota_votes: 10649
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-23 (Karnataka, Bangalore Rural): Electors Total, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: Votes (1079002) and vote share over total valid votes (56.53%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Bangalore Rural / DR C N MANJUNATH. Position 1 = 'Winner' row in Report 32; runner-up D K SURESH (INC),
+    809355 votes.

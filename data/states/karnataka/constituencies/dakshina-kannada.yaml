@@ -1,0 +1,74 @@
+pc_id: dakshina-kannada
+state: karnataka
+number:
+  value: 17
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 17 (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Dakshina Kannada
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 17 (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-17 header 'Dakshina Kannada-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 200
+    name: Belthangady
+    district: Dakshina Kannada
+  - number: 201
+    name: Moodabidri
+    district: Dakshina Kannada
+  - number: 202
+    name: Mangalore City North
+    district: Dakshina Kannada
+  - number: 203
+    name: Mangalore City South
+    district: Dakshina Kannada
+  - number: 204
+    name: Mangalore
+    district: Dakshina Kannada
+  - number: 205
+    name: Bantval
+    district: Dakshina Kannada
+  - number: 206
+    name: Puttur
+    district: Dakshina Kannada
+  - number: 207
+    name: Sullia
+    district: Dakshina Kannada
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Schedule, Karnataka parliamentary constituencies, entry 17 (PDF page 208); district per the heading "24 – DISTRICT
+      : DAKSHINA KANNADA" (PDF page 203)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment 207 Sullia is listed in the Order as reserved for Scheduled Castes (SC).
+districts:
+  value:
+  - Dakshina Kannada
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Assembly constituencies of district 24, Dakshina Kannada, segments 200 to 207 (PDF page 203)
+  as_of: '2008'
+  checked: '2026-12-05'

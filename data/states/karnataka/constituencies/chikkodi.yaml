@@ -1,0 +1,76 @@
+pc_id: chikkodi
+state: karnataka
+number:
+  value: 1
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Table B (Parliamentary Constituencies), Karnataka, entry '1-Chikkodi' (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Chikkodi
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Table B (Parliamentary Constituencies), Karnataka, entry '1-Chikkodi' (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-1 header 'Chikkodi-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 1
+    name: Nippani
+    district: Belgaum
+  - number: 2
+    name: Chikkodi-Sadalga
+    district: Belgaum
+  - number: 3
+    name: Athani
+    district: Belgaum
+  - number: 4
+    name: Kagwad
+    district: Belgaum
+  - number: 5
+    name: Kudachi (SC)
+    district: Belgaum
+  - number: 6
+    name: Raybag (SC)
+    district: Belgaum
+  - number: 7
+    name: Hukkeri
+    district: Belgaum
+  - number: 10
+    name: Yemkanmardi (ST)
+    district: Belgaum
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Table B entry ''1-Chikkodi'' (PDF page 207): assembly constituencies 1-7 and 10; Table A, Schedule XIV Karnataka,
+      ''1 - DISTRICT : BELGAUM'' (PDF pages 176-178)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in Table A of the 2008 order (Table B spells 'Hukeri' and 'Yemkanmardi'); '(SC)' and '(ST)'
+    as printed there. District is the 2008 district name 'Belgaum'.
+districts:
+  value:
+  - Belgaum
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Table A, Schedule XIV Karnataka, ''1 - DISTRICT : BELGAUM'' (PDF page 176): assembly constituencies 1-7 and
+      10 listed under this district'
+  as_of: '2008'
+  checked: '2026-12-05'

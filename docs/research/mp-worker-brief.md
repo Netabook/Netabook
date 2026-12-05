@@ -40,7 +40,11 @@ Work only inside your worktree. Commits must be authored as the owner:
    2. `elections.yaml` — §6.2. Every election contested: Lok Sabha **and**
       Assembly/Council.
    3. `affidavits.yaml` — §6.3–6.5. Every affidavit available since 2004, any house.
-      Money is integer rupees with `unit: inr` (₹4.2 crore → `42000000`).
+      Money is rupees with `unit: inr` (₹4.2 crore → `42000000`). Affidavit
+      amounts keep paise exactly as declared (₹5,04,02,455.94 → `50402455.94`);
+      never drop or round them. MPLADS amounts are whole rupees.
+      If the page does not show the occupation, leave `occupation_self` out and
+      log it in `gaps.yaml`; never write a placeholder as a value.
       Cases exactly as declared: `pending` or `convicted`. Section descriptions
       are the plain legal meaning of the section, nothing more.
       `asset_change` entries are `derived` with the formula and inputs.

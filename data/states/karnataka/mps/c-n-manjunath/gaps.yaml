@@ -1,0 +1,91 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5590?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/5590?locale=en
+  reason: Sansad's twitter and facebook fields are blank and no other tier 1/2 page fetched names an official account, so
+    official_accounts is not listed.
+- section: basics
+  item: earlier offices (Director, Jayadeva Institute of Cardiovascular Sciences and Research)
+  looked_at:
+  - https://sansad.in/api_ls/member/5590?locale=en
+  reason: Sansad biography states 'Director for 18 years' at the Institute with no start or end dates; PRS lists the 18th
+    Lok Sabha as first term. earlier_offices left empty.
+- section: elections
+  item: elections contested before 2024
+  looked_at:
+  - https://sansad.in/api_ls/member/5590?locale=en
+  - https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+  - https://www.myneta.info/search_myneta.php?q=manjunath
+  reason: Sansad (number of terms 1) and PRS ('First Term') show one Lok Sabha term; the MyNeta name search shows only the
+    2024 Lok Sabha affidavit for this person. No other contest is recorded; absence of earlier contests is not asserted.
+- section: affidavits
+  item: movable assets total and breakdown, 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta renders the movable-assets table through a script not present in the page HTML; affidavit.eci.gov.in is unreachable
+    from this environment. Movable total, by-holder split and category breakdown are not recorded (movable is not derived
+    from total minus immovable).
+- section: affidavits
+  item: immovable assets category breakdown and by-holder split, 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+  reason: MyNeta gives per-category totals across self, spouse and HUF; the schema holder split has no HUF field and category
+    totals for buildings would need summing, so only the immovable total is recorded.
+- section: affidavits
+  item: liabilities total (two figures on the same MyNeta page)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+  reason: The summary line shows Rs 14,81,46,643 and the liabilities table total shows Rs 14,81,46,673. The table total is
+    recorded; the difference is not explained on the page.
+- section: affidavits
+  item: original ECI affidavit document and 2024 asset_change
+  looked_at:
+  - https://affidavit.eci.gov.in/
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+  reason: MyNeta does not link the ECI affidavit and affidavit.eci.gov.in is unreachable. Only one affidavit exists for this
+    MP, so no asset_change is derived.
+- section: parliament
+  item: list of private member bills, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+  reason: PRS shows 0 private member's bills; bills list left empty.
+- section: parliament
+  item: committee memberships with periods other than those on sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5590&locale=en
+  reason: Sansad lists the Committee on Health and Family Welfare and the IBC (Amendment) Bill Select Committee with a start
+    date only. The India-Israel Parliamentary Friendship Group is a friendship group and is listed under basics current_roles
+    only.
+- section: mplads
+  item: whole section (entitlement, year totals, works)
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://esakshi.mospi.gov.in/
+  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5590&house=LS
+  reason: MPLADS dashboard data is served through an encrypted client-side API, esakshi.mospi.gov.in is unreachable and the
+    sansad MPLADS fund endpoint returned an empty list. mplads.yaml not written.
+- section: duties
+  item: DISHA meetings and role
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in is unreachable from this environment (login required / refused).
+- section: duties
+  item: SAGY village adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in is unreachable from this environment.
+- section: promises
+  item: MP own statements and BJP manifesto items for Bangalore Rural / Karnataka
+  looked_at:
+  - https://sansad.in/api_ls/member/5590?locale=en
+  - https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+  reason: No official X/Facebook account is named on any approved page, so tier 3 quotes cannot be used; no tier 1/2 page
+    fetched contains a quote with a date and venue. promises.yaml not written.

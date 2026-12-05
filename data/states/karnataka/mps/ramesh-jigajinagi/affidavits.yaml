@@ -1,0 +1,489 @@
+affidavits:
+- election_year: 2014
+  house: lok_sabha
+  constituency: Bijapur
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+    url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+    tier: 2
+  education:
+    value:
+      qualification: B.A
+      institution: New Arts College Bijapur, Karnataka University, Dharvad
+      year: '1974'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+      tier: 2
+      locator: Educational Details
+    as_of: '2014'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.A Passed in 1974, New Arts College Bijapur,Karnataka University,Dharvad.'' MyNeta category: Graduate.'
+  occupation_self:
+    value: Own Shethki
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+      tier: 2
+      locator: Self Profession
+    as_of: '2014'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Housewife
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2014'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 57497000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit), sum of self, spouse and dependent
+          columns'
+      as_of: '2014'
+      checked: '2026-12-05'
+      note: 'Declared immovable totals by holder: self Rs 5,09,97,000, spouse Rs 40,00,000, dependent1 Rs 25,00,000; the figure
+        is the all-holder total shown by MyNeta (Rs 5,74,97,000).'
+    total:
+      value: 89429828
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2014'
+      checked: '2026-12-05'
+  liabilities:
+    value: 5305043
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2014'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2014'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2013-14
+      self: 2473010
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2014'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 2
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases: 2'
+      as_of: '2014'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where convicted: No Cases'
+      as_of: '2014'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: CC No.1979/2009
+        court: J M F C first court Vijapura
+        sections:
+        - act: Indian Penal Code
+          section: 171E
+          description: 'As stated on the MyNeta page: ''bribery'' (no further description given)'
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Cognizance taken'
+      as_of: '2014'
+      checked: '2026-12-05'
+      note: 'Declared: ''J M F C first court Vijapura, CC No.1979/2009'', IPC 171E. Charges framed: ''No Cases''. Cognizance
+        taken: listed.'
+    - value:
+        case_number: CC No.2613/2010
+        court: J M F C Third Court Vijapura
+        sections:
+        - act: Indian Penal Code
+          section: 171E
+          description: 'As stated on the MyNeta page: ''bribery'' (no further description given)'
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Cognizance taken'
+      as_of: '2014'
+      checked: '2026-12-05'
+      note: 'Declared: ''J M F C Third Court Vijapura CC No.2613/2010'', IPC 171E. Charges framed: ''No Cases''. Cognizance
+        taken: listed.'
+- election_year: 2019
+  house: lok_sabha
+  constituency: Bijapur
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+    url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+    tier: 2
+  education:
+    value:
+      qualification: BA
+      institution: Uthirna New Arts College, Vijayapura, Karnataka Vishwavidyalaya, Dharwad
+      year: '1974'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+      tier: 2
+      locator: Educational Details
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: 'Declared: ''BA In 1974 From Uthirna New Arts College, Vijayapura, Karnataka Vishwavidyalaya, Dharwad''. MyNeta
+      category: Graduate.'
+  occupation_self:
+    value: Agriculture
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+      tier: 2
+      locator: Self Profession
+    as_of: '2019'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Dead
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2019'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Agriculture. Spouse: Dead. Dependent: Nil.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2019'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 466544419
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2019'
+      checked: '2026-12-05'
+    total:
+      value: 504122985
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2019'
+      checked: '2026-12-05'
+  liabilities:
+    value: 1600000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2019'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2018-19
+      self: 4432850
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2017-18
+      self: 9636810
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2018'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2016-17
+      self: 4088230
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2017'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2015-16
+      self: 19267050
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2016'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2014-15
+      self: 2672520
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2015'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2019'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2019'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2024
+  house: lok_sabha
+  constituency: Bijapur
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+    tier: 2
+  education:
+    value:
+      qualification: B.A
+      institution: New Arts College Viajayapur, Karnataka University Dharwad
+      year: '1974'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.A Degree Passed in 1974 New Arts College Viajayapur Karnataka University Dharwad''. MyNeta category:
+      Graduate.'
+  occupation_self:
+    value: Government Salary/ Rent
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Government Salary/ Rent. Dependent: Not Applicable.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Spouse entry is blank on the MyNeta page.
+  assets:
+    immovable:
+      value: 270502304
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    total:
+      value: 516315994
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+  liabilities:
+    value: 68116765
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2023-24
+      self: 2470750
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2022-23
+      self: 4375650
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 4311160
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 29300850
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 4574406
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items: []
+asset_change:
+- value: 414693157
+  derived: true
+  formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2019 minus 2014)
+  inputs:
+  - affidavits[1].assets.total
+  - affidavits[0].assets.total
+- value: 12193009
+  derived: true
+  formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2024 minus 2019)
+  inputs:
+  - affidavits[2].assets.total
+  - affidavits[1].assets.total
