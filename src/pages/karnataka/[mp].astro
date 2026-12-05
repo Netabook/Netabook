@@ -1,0 +1,274 @@
+---
+import Base from "../../layouts/Base.astro";
+import Section from "../../components/Section.astro";
+import Fact from "../../components/Fact.astro";
+import Cite from "../../components/Cite.astro";
+import NotResearched from "../../components/NotResearched.astro";
+import { loadState, type MpData } from "../../../lib/load-data.ts";
+import { formatInr, promiseLabel } from "../../../lib/format.ts";
+import { INDICATORS } from "../../../schema/place.ts";
+
+export function getStaticPaths() {
+  const state = loadState(process.cwd(), "karnataka");
+  // Go-live is MP by MP: a profile page exists only once reviewed basics are merged.
+  return state.mps.filter((mp) => mp.sections.basics).map((mp) => ({ params: { mp: mp.entry.mp_id }, props: { mp, state } }));
+}
+
+const { mp, state } = Astro.props as { mp: MpData; state: ReturnType<typeof loadState> };
+const { entry, sections: S, dir } = mp;
+const f = (k: string) => `${dir}/${k}.yaml`;
+const pcFile = `data/states/karnataka/constituencies/${mp.pcId}.yaml`;
+const pc = state.constituencies[mp.pcId];
+const districts = pc ? pc.districts.value.map((d: string) => state.districts[d.toLowerCase().replace(/[^a-z0-9]+/g, "-")]).filter(Boolean) : [];
+
+const B = S.basics;
+const name = B.name.value;
+const affs = S.affidavits?.affidavits ?? [];
+const maxAsset = Math.max(1, ...affs.map((a: any) => a.assets.total.value));
+const title = `${name} — MP for ${B.constituency.name.value} | netabook`;
+const desc = `Sourced record of ${name}, Lok Sabha MP for ${B.constituency.name.value}, Karnataka: affidavits, parliament record, MPLADS, promises and constituency data.`;
+---
+<Base title={title} description={desc}>
+  <div class="reveal">
+    <header style="padding-block: 2.5rem 2rem; display:grid; gap:0.75rem">
+      <span class="kicker">Karnataka · Lok Sabha constituency <Fact fact={B.constituency.number} file={f("basics")} path="constituency.number" as="count" /> · <Fact fact={B.constituency.name} file={f("basics")} path="constituency.name" /></span>
+      <h1>{name}</h1>
+      <p class="kicker" style="font-size:0.8rem"><Fact fact={B.party} file={f("basics")} path="party" /> · 18th Lok Sabha</p>
+    </header>
+
+    <Section no="1" title="Basics">
+      {B ? (
+        <dl class="dl">
+          <dt>Constituency</dt><dd><Fact fact={B.constituency.name} file={f("basics")} path="constituency.name" /> (No. <Fact fact={B.constituency.number} file={f("basics")} path="constituency.number" as="count" />, <Fact fact={B.constituency.reservation} file={f("basics")} path="constituency.reservation" />)</dd>
+          <dt>Gender</dt><dd><Fact fact={B.gender} file={f("basics")} path="gender" /></dd>
+          {B.date_of_birth && <><dt>Date of birth</dt><dd><Fact fact={B.date_of_birth} file={f("basics")} path="date_of_birth" /></dd></>}
+          <dt>Official profile</dt><dd><Fact fact={B.official_profile} file={f("basics")} path="official_profile" as="link" /></dd>
+          {B.earlier_offices.length > 0 && <><dt>Earlier offices</dt><dd>{B.earlier_offices.map((o: any, i: number) => <div>{o.value.office}, {o.value.from}–{o.value.to ?? ""}<Cite fact={o} file={f("basics")} path={`earlier_offices[${i}]`} /></div>)}</dd></>}
+          {B.current_roles.length > 0 && <><dt>Current roles</dt><dd>{B.current_roles.map((r: any, i: number) => <div>{r.value.role}, {r.value.body}<Cite fact={r} file={f("basics")} path={`current_roles[${i}]`} /></div>)}</dd></>}
+        </dl>
+      ) : <NotResearched />}
+    </Section>
+
+    <Section no="2" title="Elections" note="Every election contested">
+      {S.elections ? (
+        <div class="scroll-x"><table class="ledger">
+          <thead><tr><th>Year</th><th>House</th><th>Constituency</th><th>Party</th><th>Result</th><th>Votes</th><th>Vote share</th><th>Margin</th></tr></thead>
+          <tbody>{S.elections.elections.map((e: any, i: number) => (
+            <tr>
+              <td class="num">{e.value.year}<Cite fact={e} file={f("elections")} path={`elections[${i}]`} /></td>
+              <td>{e.value.house.replace("_", " ")}</td><td>{e.value.constituency}</td><td>{e.value.party}</td>
+              <td>{e.value.result}</td>
+              <td class="num">{e.value.votes?.toLocaleString("en-IN") ?? "—"}</td>
+              <td class="num">{e.value.vote_pct != null ? `${e.value.vote_pct}%` : "—"}</td>
+              <td class="num">{e.value.margin?.toLocaleString("en-IN") ?? "—"}</td>
+            </tr>
+          ))}</tbody>
+        </table></div>
+      ) : <NotResearched />}
+    </Section>
+
+    <Section no="3" title="Assets & liabilities" note="As declared in election affidavits">
+      {affs.length ? (
+        <div class="stack" style="gap:1.5rem">
+          <div class="bars" aria-label="Total declared assets by election">
+            {affs.map((a: any, i: number) => (
+              <div class="bar">
+                <span class="bar-label">{a.election_year}</span>
+                <div>
+                  <div class="bar-track"><div class="bar-fill" style={`width:${(a.assets.total.value / maxAsset) * 100}%`}></div></div>
+                  <span class="bar-value">{formatInr(a.assets.total.value)}<Cite fact={a.assets.total} file={f("affidavits")} path={`affidavits[${i}].assets.total`} /> total · liabilities <Fact fact={a.liabilities} file={f("affidavits")} path={`affidavits[${i}].liabilities`} as="inr" /></span>
+                </div>
+              </div>
+            ))}
+          </div>
+          {S.affidavits.asset_change?.map((d: any) => <p class="muted">Calculated by netabook: {d.value.toFixed(1)}% ({d.formula} from {d.inputs.join(", ")})</p>)}
+        </div>
+      ) : <NotResearched />}
+    </Section>
+
+    <Section no="4" title="Education & occupation" note="Per affidavit, as declared">
+      {affs.length ? (
+        <div class="scroll-x"><table class="ledger">
+          <thead><tr><th>Affidavit</th><th>Education</th><th>Occupation</th></tr></thead>
+          <tbody>{affs.map((a: any, i: number) => (
+            <tr>
+              <td class="num"><a href={a.document.url} target="_blank" rel="noopener noreferrer">{a.election_year}</a></td>
+              <td>{a.education.value.qualification}{a.education.value.institution && `, ${a.education.value.institution}`}<Cite fact={a.education} file={f("affidavits")} path={`affidavits[${i}].education`} /></td>
+              <td><Fact fact={a.occupation_self} file={f("affidavits")} path={`affidavits[${i}].occupation_self`} /></td>
+            </tr>
+          ))}</tbody>
+        </table></div>
+      ) : <NotResearched />}
+    </Section>
+
+    <Section no="5" title="Criminal cases" note="As declared in affidavits — pending is not a conviction">
+      {affs.length ? (
+        <div class="stack" style="gap:1.5rem">
+          {affs.map((a: any, i: number) => (
+            <div>
+              <h3>{a.election_year} affidavit</h3>
+              <p class="num">Pending: <Fact fact={a.cases.pending_count} file={f("affidavits")} path={`affidavits[${i}].cases.pending_count`} as="count" /> · Convicted: <Fact fact={a.cases.convicted_count} file={f("affidavits")} path={`affidavits[${i}].cases.convicted_count`} as="count" /></p>
+              {a.cases.items.length > 0 && (
+                <div class="scroll-x"><table class="ledger">
+                  <thead><tr><th>Case</th><th>Court</th><th>Sections</th><th>Charges framed</th><th>Status</th></tr></thead>
+                  <tbody>{a.cases.items.map((c: any, j: number) => (
+                    <tr>
+                      <td class="num">{c.value.case_number}<Cite fact={c} file={f("affidavits")} path={`affidavits[${i}].cases.items[${j}]`} /></td>
+                      <td>{c.value.court ?? "—"}</td>
+                      <td>{c.value.sections.map((s: any) => <div>{s.act} {s.section}: {s.description}</div>)}</td>
+                      <td>{c.value.charges_framed === null ? "Not stated" : c.value.charges_framed ? "Yes" : "No"}</td>
+                      <td><span class="status">{c.value.status}</span></td>
+                    </tr>
+                  ))}</tbody>
+                </table></div>
+              )}
+            </div>
+          ))}
+        </div>
+      ) : <NotResearched />}
+    </Section>
+
+    <Section no="6" title="In Parliament" note="Attendance, questions, debates, bills">
+      {S.parliament ? (
+        <div class="stack" style="gap:1.5rem">
+          {S.parliament.terms.map((t: any, i: number) => {
+            const p = `terms[${i}]`;
+            return (
+              <div>
+                <h3>{t.lok_sabha}th Lok Sabha</h3>
+                <dl class="dl">
+                  <dt>Attendance</dt><dd><Fact fact={t.attendance_pct} file={f("parliament")} path={`${p}.attendance_pct`} as="pct" />
+                    {t.attendance_state_avg && <span class="muted"> · state average <Fact fact={t.attendance_state_avg} file={f("parliament")} path={`${p}.attendance_state_avg`} as="pct" /></span>}
+                    {t.attendance_national_avg && <span class="muted"> · national average <Fact fact={t.attendance_national_avg} file={f("parliament")} path={`${p}.attendance_national_avg`} as="pct" /></span>}</dd>
+                  <dt>Debates</dt><dd><Fact fact={t.debates_count} file={f("parliament")} path={`${p}.debates_count`} as="count" /></dd>
+                  <dt>Questions</dt><dd><Fact fact={t.questions_count} file={f("parliament")} path={`${p}.questions_count`} as="count" /></dd>
+                  <dt>Private member bills</dt><dd><Fact fact={t.private_bills_count} file={f("parliament")} path={`${p}.private_bills_count`} as="count" /></dd>
+                </dl>
+                {t.questions?.length > 0 && (
+                  <details style="margin-top:1rem"><summary class="kicker" style="cursor:pointer">All {t.questions.length} questions</summary>
+                    <div class="scroll-x"><table class="ledger"><thead><tr><th>Date</th><th>Ministry</th><th>Subject</th><th>Type</th></tr></thead>
+                    <tbody>{t.questions.map((q: any, j: number) => <tr><td class="num">{q.value.date}<Cite fact={q} file={f("parliament")} path={`${p}.questions[${j}]`} /></td><td>{q.value.ministry}</td><td><a href={q.value.url} target="_blank" rel="noopener noreferrer">{q.value.subject}</a></td><td>{q.value.type}</td></tr>)}</tbody></table></div>
+                  </details>
+                )}
+                {t.debates?.length > 0 && (
+                  <details style="margin-top:0.5rem"><summary class="kicker" style="cursor:pointer">All {t.debates.length} debates</summary>
+                    <div class="scroll-x"><table class="ledger"><tbody>{t.debates.map((d: any, j: number) => <tr><td class="num">{d.value.date}<Cite fact={d} file={f("parliament")} path={`${p}.debates[${j}]`} /></td><td>{d.value.title}</td><td>{d.value.type}</td></tr>)}</tbody></table></div>
+                  </details>
+                )}
+                {t.bills?.length > 0 && (
+                  <details style="margin-top:0.5rem"><summary class="kicker" style="cursor:pointer">All {t.bills.length} bills</summary>
+                    <div class="scroll-x"><table class="ledger"><tbody>{t.bills.map((b: any, j: number) => <tr><td class="num">{b.value.introduced}<Cite fact={b} file={f("parliament")} path={`${p}.bills[${j}]`} /></td><td>{b.value.title}</td><td>{b.value.status}</td></tr>)}</tbody></table></div>
+                  </details>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      ) : <NotResearched />}
+    </Section>
+
+    <Section no="7" title="MPLADS funds" note="MP Local Area Development Scheme">
+      {S.mplads ? (
+        <div class="stack" style="gap:1.25rem">
+          <p>Entitlement per year: <Fact fact={S.mplads.entitlement_per_year} file={f("mplads")} path="entitlement_per_year" as="inr" /></p>
+          <div class="scroll-x"><table class="ledger">
+            <thead><tr><th>Year</th><th>Released</th><th>Sanctioned</th><th>Spent</th><th>Unspent</th></tr></thead>
+            <tbody>{S.mplads.years.map((y: any, i: number) => (
+              <tr><td class="num">{y.value.year}<Cite fact={y} file={f("mplads")} path={`years[${i}]`} /></td>
+                <td class="num">{formatInr(y.value.released)}</td><td class="num">{formatInr(y.value.sanctioned)}</td>
+                <td class="num">{formatInr(y.value.spent)}</td><td class="num">{formatInr(y.value.unspent)}</td></tr>
+            ))}</tbody>
+          </table></div>
+          {S.mplads.works.length > 0 && (
+            <details><summary class="kicker" style="cursor:pointer">All {S.mplads.works.length} works</summary>
+              <div class="scroll-x"><table class="ledger">
+                <thead><tr><th>Work</th><th>Sector</th><th>Place</th><th>Sanctioned</th><th>Status</th></tr></thead>
+                <tbody>{S.mplads.works.map((w: any, i: number) => (
+                  <tr><td>{w.value.description}<Cite fact={w} file={f("mplads")} path={`works[${i}]`} /></td><td>{w.value.sector}</td>
+                    <td>{[w.value.village, w.value.taluk, w.value.district].filter(Boolean).join(", ")}</td>
+                    <td class="num">{formatInr(w.value.sanctioned_amount)}</td><td>{w.value.status.replace("_", " ")}</td></tr>
+                ))}</tbody>
+              </table></div>
+            </details>
+          )}
+          {S.mplads.notes?.map((n: any, i: number) => <p class="muted">{n.value}<Cite fact={n} file={f("mplads")} path={`notes[${i}]`} /></p>)}
+        </div>
+      ) : <NotResearched />}
+    </Section>
+
+    <Section no="8" title="Duties of the role" note="DISHA committee · Adarsh Gram (SAGY)">
+      {S.duties ? (
+        <div class="stack" style="gap:1.25rem">
+          {S.duties.disha.map((d: any, i: number) => (
+            <div>
+              <h3>DISHA, <Fact fact={d.district} file={f("duties")} path={`disha[${i}].district`} /></h3>
+              <p>Role: <Fact fact={d.role} file={f("duties")} path={`disha[${i}].role`} /></p>
+              <table class="ledger"><thead><tr><th>Year</th><th>Meetings held</th><th>Expected by guidelines</th></tr></thead>
+                <tbody>{d.meetings.map((m: any, j: number) => <tr><td class="num">{m.value.year}<Cite fact={m} file={f("duties")} path={`disha[${i}].meetings[${j}]`} /></td><td class="num">{m.value.held}</td><td class="num">{m.value.expected}</td></tr>)}</tbody></table>
+            </div>
+          ))}
+          <div>
+            <h3>Adarsh Gram villages</h3>
+            {S.duties.sagy.villages.length ? (
+              <ul>{S.duties.sagy.villages.map((v: any, i: number) => <li>{v.value.village}, {v.value.district}{v.value.adopted_on && ` — adopted ${v.value.adopted_on}`}{v.value.recorded_progress && `. Recorded progress: ${v.value.recorded_progress}`}<Cite fact={v} file={f("duties")} path={`sagy.villages[${i}]`} /></li>)}</ul>
+            ) : <p class="muted">None recorded on the SAGY portal.</p>}
+          </div>
+        </div>
+      ) : <NotResearched />}
+    </Section>
+
+    <Section no="9" title="Promises & delivery" note="Quoted with source · status only after review">
+      {S.promises ? (
+        S.promises.promises.length ? (
+          <div class="stack" style="gap:2rem">
+            {S.promises.promises.map((p: any, i: number) => (
+              <article class="stack" style="gap:0.6rem">
+                <span class="kicker">{p.origin === "own" ? "Own statement" : "Party manifesto"} · {p.venue.replace("_", " ")} · {p.said_on} · {p.category}</span>
+                <blockquote class="quote">“{p.quote.value}”<Cite fact={p.quote} file={f("promises")} path={`promises[${i}].quote`} /></blockquote>
+                <div><span class="status">{promiseLabel(p)}</span>{p.last_reviewed && <span class="muted"> · reviewed {p.last_reviewed}</span>}</div>
+                {p.status && p.evidence.length > 0 && (
+                  <ul>{p.evidence.map((e: any, j: number) => <li>{e.value}<Cite fact={e} file={f("promises")} path={`promises[${i}].evidence[${j}]`} /></li>)}</ul>
+                )}
+              </article>
+            ))}
+          </div>
+        ) : <p class="muted">No promises recorded yet.</p>
+      ) : <NotResearched />}
+    </Section>
+
+    {entry.union_minister && (
+      <Section no="10" title="As Union minister">
+        {S.ministry ? (
+          <div class="stack" style="gap:1.25rem">
+            {S.ministry.tenures.map((t: any, i: number) => <p>{t.value.ministry} ({t.value.role.replaceAll("_", " ")}), from {t.value.from}{t.value.to && ` to ${t.value.to}`}<Cite fact={t} file={f("ministry")} path={`tenures[${i}]`} /></p>)}
+            {S.ministry.commitments.map((p: any, i: number) => (
+              <article class="stack" style="gap:0.6rem">
+                <blockquote class="quote">“{p.quote.value}”<Cite fact={p.quote} file={f("ministry")} path={`commitments[${i}].quote`} /></blockquote>
+                <div><span class="status">{promiseLabel(p)}</span></div>
+              </article>
+            ))}
+          </div>
+        ) : <NotResearched />}
+      </Section>
+    )}
+
+    <Section no={entry.union_minister ? "11" : "10"} title="The constituency" note="District figures; a constituency spans parts of districts">
+      {pc ? (
+        <div class="stack" style="gap:1.5rem">
+          <p>Assembly segments<Cite fact={pc.assembly_segments} file={pcFile} path="assembly_segments" />: {pc.assembly_segments.value.map((s: any) => `${s.name} (${s.district})`).join(", ")}</p>
+          {districts.length ? districts.map((d: any) => (
+            <div>
+              <h3>{d.name.value} district</h3>
+              <div class="scroll-x"><table class="ledger"><tbody>
+                {INDICATORS.filter((ind) => d.indicators[ind.id]).map((ind) => {
+                  const x = d.indicators[ind.id];
+                  return <tr><td>{ind.label}</td><td class="num">{ind.unit === "inr" ? formatInr(x.value) : ind.unit === "percent" ? `${x.value}%` : x.value.toLocaleString("en-IN")}<Cite fact={x} file={`data/states/karnataka/districts/${d.district_id}.yaml`} path={`indicators.${ind.id}`} /></td><td class="muted">{x.as_of}</td></tr>;
+                })}
+              </tbody></table></div>
+            </div>
+          )) : <NotResearched />}
+        </div>
+      ) : <NotResearched />}
+    </Section>
+  </div>
+</Base>

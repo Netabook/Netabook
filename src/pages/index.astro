@@ -1,0 +1,56 @@
+---
+import Base from "../layouts/Base.astro";
+import { loadState } from "../../lib/load-data.ts";
+const state = loadState(process.cwd(), "karnataka");
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const SECTIONS = ["basics", "elections", "affidavits", "parliament", "mplads", "duties", "promises"] as const;
+const mps = [...state.mps].sort((a, b) => a.entry.pc_number - b.entry.pc_number);
+---
+<Base title="netabook — know your MP before you vote" description="Sourced, opinion-free profiles of Karnataka's 28 Lok Sabha MPs: affidavits, parliament record, MPLADS, promises and constituency data.">
+  <div class="reveal">
+    <section style="padding-block: clamp(2.5rem, 8vw, 5.5rem) 2.5rem; display:grid; gap:1.25rem; max-width:52rem">
+      <span class="kicker">Karnataka · 18th Lok Sabha · 28 constituencies</span>
+      <h1>Know your MP<br /><em>before you vote.</em></h1>
+      <p style="font-size:1.2rem; max-width:38rem">What they declared, how they used the role, what they promised and what the records show — every line linked to its official source. No opinions.</p>
+    </section>
+
+    <section style="border-top:1px solid var(--ink); padding-top:1.5rem">
+      <label class="kicker" for="q">Find your MP — by name, constituency or party</label>
+      <input id="q" type="search" autocomplete="off" placeholder="e.g. Mysore, Dharwad, 24"
+        style="display:block; width:100%; margin:0.6rem 0 1.5rem; padding:0.85rem 1rem; font:400 1.25rem var(--body); background:transparent; border:0; border-bottom:2px solid var(--ink); border-radius:0; color:var(--ink)" />
+      <ol id="list" style="list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap:0 2rem">
+        {mps.map((m) => {
+          const B = m.sections.basics;
+          const done = SECTIONS.filter((k) => m.sections[k]).length;
+          // Unreviewed MPs show only the constituency: names and parties appear once sourced and reviewed.
+          const inner = (
+            <>
+              <span class="num" style="font-size:0.85rem; color:var(--ink-3); padding-top:0.2rem">{String(m.entry.pc_number).padStart(2, "0")}</span>
+              <span>
+                <span style="display:block; font:400 1.45rem/1.15 var(--display)">{m.entry.constituency}</span>
+                {B && <span style="display:block">{B.name.value} · {B.party.value}</span>}
+                <span class="kicker" style="display:block; margin-top:0.3rem">{B ? `${done} of ${SECTIONS.length} sections researched` : "Not yet researched"}</span>
+              </span>
+            </>
+          );
+          const search = `${m.entry.constituency} ${m.entry.pc_number} ${B ? `${B.name.value} ${B.party.value}` : ""}`.toLowerCase();
+          const row = "display:grid; grid-template-columns:2.4rem 1fr; gap:0.75rem; padding:0.9rem 0; text-decoration:none";
+          return (
+            <li data-search={search} style="border-bottom:1px solid var(--rule)">
+              {B ? <a href={`${base}/karnataka/${m.entry.mp_id}/`} style={row}>{inner}</a> : <div style={row}>{inner}</div>}
+            </li>
+          );
+        })}
+      </ol>
+      <p id="none" class="muted" hidden>No MP matches that search.</p>
+    </section>
+  </div>
+  <script is:inline>
+    const q = document.getElementById("q"), items = [...document.querySelectorAll("#list li")], none = document.getElementById("none");
+    q.addEventListener("input", () => {
+      const t = q.value.trim().toLowerCase(); let n = 0;
+      for (const li of items) { const show = !t || li.dataset.search.includes(t); li.hidden = !show; n += show; }
+      none.hidden = n > 0;
+    });
+  </script>
+</Base>

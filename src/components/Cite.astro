@@ -1,0 +1,16 @@
+---
+import { reportUrl } from "../../lib/format.ts";
+interface Props { fact: any; file: string; path: string; }
+const { fact, file, path } = Astro.props;
+const s = fact.source;
+const id = "c" + Math.random().toString(36).slice(2, 10);
+---
+<button type="button" class="cite" popovertarget={id} aria-label={`Source: ${s.name}`}>src</button><span id={id} popover class="cite-card">
+  <span class="src">{s.name}</span>{s.locator && <> · {s.locator}</>}<br />
+  <a href={s.url} target="_blank" rel="noopener noreferrer">{s.url}</a><br />
+  {fact.as_of && <>As of {fact.as_of} · </>}{fact.checked && <>checked {fact.checked}</>}
+  {s.archive_url && <><br /><a href={s.archive_url} target="_blank" rel="noopener noreferrer">Archived copy</a></>}
+  {fact.note && <><br />Note: {fact.note}</>}
+  <br /><a class="report" href={reportUrl(file, path)} target="_blank" rel="noopener noreferrer">Report an error in this fact</a>
+  <button type="button" class="cite-close" popovertarget={id} popovertargetaction="hide">Close</button>
+</span>

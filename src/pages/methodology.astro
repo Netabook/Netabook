@@ -1,0 +1,57 @@
+---
+import Base from "../layouts/Base.astro";
+import { loadApproved } from "../../schema/sources.ts";
+const approved = loadApproved("sources/approved.yaml");
+const tiers = [
+  [1, "Official government", "Election Commission, Parliament, ministries, national surveys and courts."],
+  [2, "Established non-partisan research", "Used as published; for affidavits we link the original ECI document where possible."],
+  [3, "The MP's own words", "Verified official accounts, press releases and approved news outlets — used only to quote what the MP said, never for claims about them."],
+] as const;
+---
+<Base title="Method, neutrality & sources | netabook" description="How netabook collects, sources and reviews every fact, and the rules that apply equally to every MP and party.">
+  <article class="prose reveal" style="padding-block:2.5rem">
+    <span class="kicker">Method & sources</span>
+    <h1>The rules</h1>
+    <p style="font-size:1.2rem">netabook publishes records, not opinions. These rules apply in the same way to every MP and every party.</p>
+
+    <h2 style="margin-top:2rem">Neutrality</h2>
+    <ul>
+      <li>Every fact carries its source, the date it refers to, and the date it was checked. Tap <span class="status" style="padding:0.1rem 0.3rem">src</span> next to any fact to see them.</li>
+      <li>No adjectives, ratings, scores or rankings. Comparisons are limited to official averages published by the source.</li>
+      <li>Criminal cases are shown exactly as declared in the candidate's affidavit. A pending case is not a conviction.</li>
+      <li>Where a duty does not apply to an MP (for example, Union ministers do not sign the attendance register), it is shown as "Not applicable" with the official reason — never as zero.</li>
+      <li>A section marked "Not yet researched" means only that: it is identical on every page and says nothing about the MP.</li>
+      <li>Allegations reported in the news are not included.</li>
+    </ul>
+
+    <h2 style="margin-top:2rem">What is included</h2>
+    <ul>
+      <li><strong>Affidavits</strong> filed with the Election Commission for every election contested since 2004 — education, occupation, assets, liabilities and cases.</li>
+      <li><strong>Parliament record</strong> — full lists for the current Lok Sabha, totals for earlier terms.</li>
+      <li><strong>MPLADS</strong> — funds released, sanctioned and spent, and the works funded.</li>
+      <li><strong>Duties of the role</strong> — DISHA committee meetings and Saansad Adarsh Gram Yojana villages.</li>
+      <li><strong>Promises</strong> — the MP's own quoted statements, and party-manifesto items that fall to them (their constituency, Karnataka, or a ministry they run). National party promises are not attributed to an individual MP. A status (done, partly done, not done, unclear) is shown only after review, with evidence; without evidence it is "unclear".</li>
+      <li><strong>Union ministers</strong> — also what their ministry committed to and delivered during their tenure.</li>
+      <li><strong>Constituency</strong> — official district figures. A constituency often covers parts of several districts; each number names the district it covers.</li>
+    </ul>
+
+    <h2 style="margin-top:2rem">Approved sources</h2>
+    <p>Only these sources are accepted. Adding one requires its own public review.</p>
+    {tiers.map(([t, label, note]) => (
+      <div style="margin-bottom:1.5rem">
+        <h3>Tier {t}: {label}</h3>
+        <p class="muted">{note}</p>
+        {approved.filter((a) => a.tier === t).length ? (
+          <ul class="num" style="font-size:0.85rem">{approved.filter((a) => a.tier === t).map((a) => <li>{a.name} — {a.domain}</li>)}</ul>
+        ) : <p class="muted">None approved yet.</p>}
+      </div>
+    ))}
+
+    <h2 style="margin-top:2rem">Corrections and right of reply</h2>
+    <p>Every fact has a "Report an error" link. Confirmed errors are fixed and listed publicly on the <a href={`${import.meta.env.BASE_URL.replace(/\/$/, "")}/corrections/`}>corrections page</a>.</p>
+    <p>An MP or their office may send an official response about anything on their page; it will be linked as-is, without comment, next to the fact it concerns. Contact: open an issue on <a href="https://github.com/Netabook/Netabook/issues">GitHub</a>.</p>
+
+    <h2 style="margin-top:2rem">Licence</h2>
+    <p>Data is licensed CC BY 4.0 — reuse it freely with credit to netabook and its original sources. Code is MIT-licensed.</p>
+  </article>
+</Base>
