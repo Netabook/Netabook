@@ -1,0 +1,97 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5627?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+  reason: Not shown on any fetched page.
+- section: basics
+  item: earlier offices
+  looked_at:
+  - https://sansad.in/api_ls/member/5627?locale=en
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5627&locale=en
+  reason: Sansad lists no office held before the 18th Lok Sabha, and the member biography fields for literary, social and other information name none. earlier_offices is left empty.
+- section: elections
+  item: Assembly or Council elections contested, and Lok Sabha elections before 2024
+  looked_at:
+  - https://sansad.in/api_ls/member?loksabha=18&searchText=Brijesh&page=1&size=10&locale=en
+  - https://www.myneta.info/search_myneta.php?q=Brijesh+Chowta
+  - https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+  reason: Sansad shows 1 term and PRS shows 'First Term'; the MyNeta search for the name returns only the Lok Sabha 2024 affidavit. No other election was found, but no ECI page that lists all contests by the person was available, so the absence of others is not asserted.
+- section: affidavits
+  item: movable assets total and breakdown (cash, deposits, investments, vehicles, jewellery), 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta renders the movable-assets table through a script (not in the page HTML); affidavit.eci.gov.in is not reachable from this environment. Movable is not recorded; total and immovable are. Movable is not derived as total minus immovable.
+- section: affidavits
+  item: legal description of Representation of the People Act, 1951 sections 127A and 133
+  looked_at:
+  - https://www.indiacode.nic.in/
+  - https://indiacode.gov.in/
+  reason: 'www.indiacode.nic.in only shows a notice that India Code moved to indiacode.gov.in; indiacode.gov.in is not reachable from this environment and is not on the approved list (source not yet approved: indiacode.gov.in). The descriptions use the affidavit''s own wording.'
+- section: affidavits
+  item: affidavits for elections before 2024 (any house)
+  looked_at:
+  - https://www.myneta.info/search_myneta.php?q=Brijesh+Chowta
+  reason: No earlier candidacy was found (see elections gap), so no earlier affidavit was found.
+- section: affidavits
+  item: original ECI affidavit link (2024)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+  - https://affidavit.eci.gov.in/
+  reason: The MyNeta page does not link to the ECI affidavit; affidavit.eci.gov.in is not reachable.
+- section: affidavits
+  item: spouse and other-holder ITR income (2024 affidavit)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+  reason: MyNeta shows 'Rs 0' with no PAN for spouse, HUF and dependents; it is not clear whether these were declared as zero or left blank, so only the candidate's own ITR is recorded.
+- section: affidavits
+  item: cognizance date of the pending case
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+  reason: Not stated on the MyNeta page.
+- section: parliament
+  item: per-debate list from sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=5627&loksabha=18&house=LS
+  reason: Sansad reports 34 debate participations but the per-debate list endpoint was not found; the 37 debates listed come from PRS MP Track.
+- section: parliament
+  item: 4 questions counted by PRS (214) but not returned by the Sansad questions search (210)
+  looked_at:
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5627
+  - https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+  reason: The 210 from Sansad are listed; the difference was not reconciled.
+- section: parliament
+  item: private member bills list, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
+  reason: PRS shows 0 private member's bills; bills list left empty accordingly.
+- section: mplads
+  item: whole section (entitlement, year totals, works)
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5627&house=LS
+  - https://esakshi.mospi.gov.in/
+  reason: The MPLADS site data is served through a client-side API not present in the page HTML; the sansad MPLADS fund endpoint returned an empty list; esakshi is not reachable from this environment.
+- section: duties
+  item: DISHA meetings and role
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in is not reachable from this environment.
+- section: duties
+  item: SAGY villages adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in is not reachable from this environment.
+- section: promises
+  item: MP's own statements (official X and Facebook accounts) and BJP manifesto items for Dakshina Kannada / Karnataka
+  looked_at:
+  - https://x.com/CaptBrijesh
+  - https://www.facebook.com/captbrijeshchowta/
+  reason: Both official accounts (listed on sansad.in) return only a script-rendered shell or login page without post text, so no post could be quoted exactly. The party manifesto site is not on the approved list. promises.yaml not written.
+- section: archive
+  item: web.archive.org copies of sources
+  looked_at:
+  - https://web.archive.org/save/https://x.com/CaptBrijesh
+  reason: web.archive.org is not reachable from this environment; no tier-3 sources were used.
