@@ -1,0 +1,123 @@
+mp_id: radhakrishna-doddamani
+name:
+  value: Radhakrishna
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+    tier: 2
+    locator: Candidate name
+  as_of: '2024'
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri Radhakrishna' and PRS MP Track as 'Radhakrishna'. The MyNeta affidavit page gives
+    father's name as 'Rajendrappa Doddamani'; the roster name is 'Radhakrishna Doddamani'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Radhakrishna&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1960-09-16'
+  source:
+    name: Sansad, Lok Sabha member biography (Radhakrishna)
+    url: https://sansad.in/api_ls/member/5757?locale=en
+    tier: 1
+    locator: 'Date of birth: 16-Sep-1960'
+  as_of: '1960-09-16'
+  checked: '2026-12-05'
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Radhakrishna)
+    url: https://sansad.in/api_ls/member/5757?locale=en
+    tier: 1
+    locator: 'Party: Indian National Congress (INC)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Gulbarga
+    source:
+      name: Sansad, Lok Sabha member biography (Radhakrishna)
+      url: https://sansad.in/api_ls/member/5757?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 5
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-5 header ''State/UT & Code: Karnataka-S10; Constituency Name & Code: Gulbarga-SC'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '5-Gulbarga (SC)' in the ECI Delimitation Order, 2008 (PDF page 207).
+  reservation:
+    value: SC
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-5 header 'Gulbarga-SC'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Sansad members list also shows categoryCode 'SC' for this member.
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5757?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5757?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+earlier_offices: []
+current_roles:
+- value:
+    role: Member
+    body: Committee on Personnel, Public Grievances, Law and Justice
+  source:
+    name: Sansad, Lok Sabha member positions held (Radhakrishna)
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5757&locale=en
+    tier: 1
+    locator: Entry 'Member, Committee on Personnel, Public, Grievances, Law and Justice', period '26-Sep-2024 onwards'
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+- value:
+    role: Member
+    body: India-Mauritius Parliamentary Friendship Group
+  source:
+    name: Sansad, Lok Sabha member positions held (Radhakrishna)
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5757&locale=en
+    tier: 1
+    locator: Entry 'Member,India– Mauritius Parliamentary Friendship Group', period '25 Feb 2026 Onwards'
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+contact:
+  email:
+    value: radhakrishna.mp@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Radhakrishna)
+      url: https://sansad.in/api_ls/member/5757?locale=en
+      tier: 1
+      locator: email field
+    as_of: '2026-10-15'
+    checked: '2026-12-05'
+    note: Sansad also lists radhakrishna.doddamani@gmail.com.
+  address:
+    value: 10, Rajaji Marg, New Delhi 110011
+    source:
+      name: Sansad, Lok Sabha member biography (Radhakrishna)
+      url: https://sansad.in/api_ls/member/5757?locale=en
+      tier: 1
+      locator: Present address (presentFaddr, presentLaddr)
+    as_of: '2026-10-15'
+    checked: '2026-12-05'
+    note: 'Permanent address as listed by Sansad: 5/98 Main Road Gundagurti Village, Chittapur Taluk Gulbarga District Karnataka
+      585317.'

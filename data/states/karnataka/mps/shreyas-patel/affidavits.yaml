@@ -1,0 +1,331 @@
+affidavits:
+- election_year: 2023
+  house: assembly
+  constituency: Holenarasipur
+  document:
+    name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Shreyas M Patel, Holenarasipur'
+    url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+    tier: 2
+  education:
+    value:
+      qualification: Bachelor of Business Management
+      institution: Mahajana First Grade College, Mysuru
+      year: '2012'
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Shreyas M Patel, Holenarasipur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+      tier: 2
+      locator: Educational Details
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: 'Declared: ''Bachelor of Business Management from Mahajana First Grade College, Mysuru in 2012''. MyNeta category:
+      Graduate Professional.'
+  occupation_self:
+    value: Business
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Shreyas M Patel, Holenarasipur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+      tier: 2
+      locator: Self Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Entrepreneur
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Shreyas M Patel, Holenarasipur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Business & Agriculture. Spouse: Entrepreneur. Dependent: NIL.'
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Shreyas M Patel, Holenarasipur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2023'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 354555869
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Shreyas M Patel, Holenarasipur'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit), total column'
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: Sum of self (35,25,55,869) and spouse (20,00,000) columns as printed in the 'Total' column of the same row.
+    total:
+      value: 370937282
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Shreyas M Patel, Holenarasipur'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2023'
+      checked: '2026-12-05'
+  liabilities:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Shreyas M Patel, Holenarasipur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Shreyas M Patel, Holenarasipur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Shreyas M Patel, Holenarasipur'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases / Cases where Pending'
+      as_of: '2023'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Shreyas M Patel, Holenarasipur'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+        tier: 2
+        locator: 'Cases where Convicted: No Cases'
+      as_of: '2023'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: F.C No. 2/2014-15
+        court: Assistant Forest Conservator Officer, Subramnya Sub-Division, Dakshina Kannada
+        sections:
+        - act: Karnataka Forest Act
+          section: 24(D)
+          description: Section 24(D) of the Karnataka Forest Act, as declared in the affidavit; the description of the section
+            is not given there (see gaps.yaml)
+        - act: Karnataka Forest Act
+          section: 24(E)
+          description: Section 24(E) of the Karnataka Forest Act, as declared in the affidavit; the description of the section
+            is not given there (see gaps.yaml)
+        - act: Karnataka Forest Act
+          section: 104(A)
+          description: Section 104(A) of the Karnataka Forest Act, as declared in the affidavit; the description of the section
+            is not given there (see gaps.yaml)
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Shreyas M Patel, Holenarasipur'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending'
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: 'Declared as ''Section 24(D),(E) and 104(A) of Karnataka Forest Act''. Charges Framed: No. Appeal Filed: No.'
+- election_year: 2024
+  house: lok_sabha
+  constituency: Hassan
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+    tier: 2
+  education:
+    value:
+      qualification: Bachelor of Business Management
+      institution: Mahajana First Grade College, Mysuru
+      year: '2012'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''Bachelor of Business Management, Mahajana First Grade College, Mysuru, 2012''. MyNeta category: Graduate.'
+  occupation_self:
+    value: Business
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Entrepreneur
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Business & Agriculture. Spouse: Entrepreneur. Dependent: Not Applicable.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 409498882
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit), total column'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: Sum of self (39,58,06,482) and spouse (1,36,92,400) columns as printed in the 'Total' column of the same row.
+    total:
+      value: 426710045
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+  liabilities:
+    value: 8880873
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared as ''Loans due to Individual / Entity: Unsecured Loan From Rajesh Gowda B.L, B.T. Govindaraju, Siddegowda
+      M.B.'' (self column).'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 551020
+      spouse: 1075945
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 16113198
+      spouse: 1021010
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      spouse: 798800
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      spouse: 723800
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases / Cases where Pending'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+        tier: 2
+        locator: 'Cases where Convicted: No Cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: F.C. No. 2/2014-15
+        court: Assistant Forest Conservator Officer, Subramnya Sub-Division, Dakshina Kannada
+        sections:
+        - act: Karnataka Forest Act
+          section: 24(D)
+          description: Section 24(D) of the Karnataka Forest Act, as declared in the affidavit; the description of the section
+            is not given there (see gaps.yaml)
+        - act: Karnataka Forest Act
+          section: 24(E)
+          description: Section 24(E) of the Karnataka Forest Act, as declared in the affidavit; the description of the section
+            is not given there (see gaps.yaml)
+        - act: Karnataka Forest Act
+          section: 104(A)
+          description: Section 104(A) of the Karnataka Forest Act, as declared in the affidavit; the description of the section
+            is not given there (see gaps.yaml)
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shreyas. M. Patel, Hassan'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: 'Declared as ''Section 24(D), (E), 104(A) of Karnataka Forest Act''. Charges Framed: No. Appeal Filed: No.'
+asset_change:
+- value: 55772763
+  derived: true
+  formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2024 Lok Sabha minus 2023 Assembly)
+  inputs:
+  - affidavits[1].assets.total
+  - affidavits[0].assets.total

@@ -1,0 +1,83 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5831?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter account
+  looked_at:
+  - https://sansad.in/api_ls/member/5831?locale=en
+  reason: Sansad's twitter field is blank and no other tier 1/2 page fetched names an X account.
+- section: basics
+  item: earlier offices
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/priyanka-satish-jarkiholi
+  - https://sansad.in/api_ls/member/5831?locale=en
+  reason: PRS lists 'First Term' and Sansad lists no earlier office; none recorded.
+- section: elections
+  item: other elections contested (Lok Sabha, Assembly, Council) before 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+  - https://prsindia.org/mptrack/18th-lok-sabha/priyanka-satish-jarkiholi
+  reason: 'Only the 2024 Lok Sabha contest was found (PRS: first term; Sansad: 1 term). No page fetched lists other contests,
+    so none are recorded; this is not a confirmation that there are none.'
+- section: affidavits
+  item: movable assets total and breakdown (cash, deposits, investments, vehicles, jewellery), 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta renders the movable-assets table through a script not in the page HTML; affidavit.eci.gov.in is not reachable
+    from this environment. Not derived from total minus immovable.
+- section: affidavits
+  item: assets split by holder (self, spouse, dependents)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+  reason: Not shown in the fetched MyNeta page text for movable assets.
+- section: affidavits
+  item: original ECI affidavit link and any affidavit before 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta page does not link the ECI affidavit; affidavit.eci.gov.in is not reachable; no earlier election found (see
+    elections gap).
+- section: parliament
+  item: list of debates from sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=5831&loksabha=18&house=LS
+  reason: Per-debate list endpoint not found; the 2 debates listed come from PRS MP Track.
+- section: parliament
+  item: private member bills list, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/priyanka-satish-jarkiholi
+  reason: PRS shows 0 private member's bills; bills list left empty accordingly.
+- section: mplads
+  item: whole section (entitlement, year totals, works)
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://esakshi.mospi.gov.in/
+  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5831&house=LS
+  reason: MPLADS portal data is not reachable from this environment; the sansad MPLADS fund endpoint returned an empty list.
+- section: duties
+  item: DISHA meetings and role
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in is not reachable from this environment.
+- section: duties
+  item: SAGY villages adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in is not reachable from this environment.
+- section: promises
+  item: MP's own statements and Congress manifesto items for Chikkodi / Karnataka
+  looked_at:
+  - https://facebook.com/privanka.iarkiholi
+  reason: The only official account named on Sansad is the Facebook URL above; it was not fetched or archived (login-gated,
+    and no web.archive.org copy could be saved from this environment). Party manifesto site is not on the approved list. promises.yaml
+    not written.
+- section: archive
+  item: web.archive.org copies of sources
+  looked_at:
+  - https://web.archive.org/save/
+  reason: Not attempted for any source; no tier-3 sources were used.

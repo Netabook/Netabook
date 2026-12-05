@@ -1,0 +1,280 @@
+mp_id: govind-karjol
+name:
+  value: Govind Makthappa Karjol
+  source:
+    name: Sansad, Lok Sabha member biography (Govind Makthappa Karjol)
+    url: https://sansad.in/api_ls/member/5559?locale=en
+    tier: 1
+    locator: fullName
+  as_of: 2024-06
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri Govind Makthappa Karjol'. The Sansad biography page spells the surname 'Karjol';
+    MyNeta's 2018 record spells it 'Karajol'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Karjol&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1951-01-25'
+  source:
+    name: Sansad, Lok Sabha member biography (Govind Makthappa Karjol)
+    url: https://sansad.in/api_ls/member/5559?locale=en
+    tier: 1
+    locator: 'Date of birth: 25-Jan-1951'
+  as_of: '1951-01-25'
+  checked: '2026-12-05'
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (Govind Makthappa Karjol)
+    url: https://sansad.in/api_ls/member/5559?locale=en
+    tier: 1
+    locator: 'Party: Bharatiya Janata Party (BJP)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Chitradurga
+    source:
+      name: Sansad, Lok Sabha member biography (Govind Makthappa Karjol)
+      url: https://sansad.in/api_ls/member/5559?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 18
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-18 (State code S10 Karnataka, PC 18); header 'Chitradurga-SC'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '18-Chitradurga (SC)' in the ECI Delimitation Order, 2008 (PDF page 208).
+  reservation:
+    value: SC
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-18 header ''Constituency Name & Code: Chitradurga-SC'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Sansad lists categoryCode 'SC' for this member.
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5559?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5559?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+official_accounts:
+- value: https://x.com/govind_karjol
+  source:
+    name: Sansad, Lok Sabha member biography (Govind Makthappa Karjol)
+    url: https://sansad.in/api_ls/member/5559?locale=en
+    tier: 1
+    locator: twitter field
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+  note: Named in the twitter field of the Sansad member record.
+- value: https://www.facebook.com/share/1KYwZvLUXf/
+  source:
+    name: Sansad, Lok Sabha member biography (Govind Makthappa Karjol)
+    url: https://sansad.in/api_ls/member/5559?locale=en
+    tier: 1
+    locator: facebook field
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+  note: Named in the facebook field of the Sansad member record.
+earlier_offices:
+- value:
+    office: MLA (Karnataka Legislative Assembly)
+    from: '1994-11-01'
+    to: '1999-05-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+    tier: 1
+    locator: 'Positions held: ''MLA (Karnataka Legislative Assembly)'', period ''01-Nov-1994 - 01-05-1999'''
+  as_of: '1999-05-01'
+  checked: '2026-12-05'
+  note: Dates as listed by Sansad.
+- value:
+    office: MLA (Karnataka Legislative Assembly)
+    from: '2004-06-01'
+    to: '2008-05-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+    tier: 1
+    locator: 'Positions held: ''MLA (Karnataka Legislative Assembly)'', period ''01-Jun-2004 - 01-05-2008'''
+  as_of: '2008-05-01'
+  checked: '2026-12-05'
+  note: Dates as listed by Sansad.
+- value:
+    office: MLA (Karnataka Legislative Assembly)
+    from: '2008-06-06'
+    to: '2013-06-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+    tier: 1
+    locator: 'Positions held: ''MLA (Karnataka Legislative Assembly)'', period ''06-Jun-2008 - 01-06-2013'''
+  as_of: '2013-06-01'
+  checked: '2026-12-05'
+  note: Dates as listed by Sansad.
+- value:
+    office: MLA (Karnataka Legislative Assembly)
+    from: '2013-06-06'
+    to: '2018-01-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+    tier: 1
+    locator: 'Positions held: ''MLA (Karnataka Legislative Assembly)'', period ''06-Jun-2013 - 01-01-2018'''
+  as_of: '2018-01-01'
+  checked: '2026-12-05'
+  note: Dates as listed by Sansad.
+- value:
+    office: MLA (Karnataka Legislative Assembly)
+    from: '2018-06-06'
+    to: '2023-01-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+    tier: 1
+    locator: 'Positions held: ''MLA (Karnataka Legislative Assembly)'', period ''06-Jun-2018 - 01-01-2023'''
+  as_of: '2023-01-01'
+  checked: '2026-12-05'
+  note: Dates as listed by Sansad.
+- value:
+    office: Deputy Leader of Opposition
+    from: '2004-01-01'
+    to: '2006-01-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+    tier: 1
+    locator: 'Positions held: ''Deputy Leader of Opposition'', period ''01-Jan-2004 - 01-01-2006'''
+  as_of: '2006-01-01'
+  checked: '2026-12-05'
+  note: Dates as listed by Sansad.
+- value:
+    office: Minister of Food and Civil Supplies and Minister of RDPR, Govt of Karnataka
+    from: '2006-01-01'
+    to: '2008-01-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+    tier: 1
+    locator: 'Positions held: ''Minister of Food and Civil Supplies and Minister of RDPR, Govt of Karnataka'', period ''01-Jan-2006
+      - 01-01-2008'''
+  as_of: '2008-01-01'
+  checked: '2026-12-05'
+  note: Dates as listed by Sansad.
+- value:
+    office: Minister Irrigation and Kannada and Cultural Department
+    from: '2008-01-01'
+    to: '2013-01-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+    tier: 1
+    locator: 'Positions held: ''Minister Irrigation and Kannada and Cultural Department'', period ''01-Jan-2008 - 01-01-2013'''
+  as_of: '2013-01-01'
+  checked: '2026-12-05'
+  note: Dates as listed by Sansad.
+- value:
+    office: President of The Public Accounts and Audit Committee and Member of the Government Assurance Committee
+    from: '2013-01-01'
+    to: '2015-01-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+    tier: 1
+    locator: 'Positions held: ''President of The Public Accounts and Audit Committee and Member of the Government Assurance
+      Committee'', period ''01-Jan-2013 - 01-01-2015'''
+  as_of: '2015-01-01'
+  checked: '2026-12-05'
+  note: Dates as listed by Sansad.
+- value:
+    office: Deputy Chief Minister and Minister of Social Welfare, Department and PWD and Minister Water Resources Govt of
+      Karnataka
+    from: '2019-01-01'
+    to: '2023-01-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+    tier: 1
+    locator: 'Positions held: ''Deputy Chief Minister and Minister of Social Welfare, Department and PWD and Minister Water
+      Resources Govt of Karnataka'', period ''01-Jan-2019 - 01-01-2023'''
+  as_of: '2023-01-01'
+  checked: '2026-12-05'
+  note: Dates as listed by Sansad.
+- value:
+    office: Member, Committee on the Welfare of Scheduled Castes and Scheduled Tribes (Lok Sabha)
+    from: '2024-08-14'
+    to: '2025-04-30'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on the Welfare of Scheduled Castes and Scheduled Tribes (Lok Sabha)'', period
+      ''14-Aug-2024 - 30 Apr 2025'''
+  as_of: '2025-04-30'
+  checked: '2026-12-05'
+  note: Dates as listed by Sansad.
+current_roles:
+- value:
+    role: Member
+    body: Committee on Coal, Mines and Steel
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Coal, Mines and Steel'', period ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: India-European Parliament Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India-European Parliament Parliamentary Friendship Group'', period ''25 Feb 2026 onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: gmkarjol@gmail.com
+    source:
+      name: Sansad, Lok Sabha member biography (Govind Makthappa Karjol)
+      url: https://sansad.in/api_ls/member/5559?locale=en
+      tier: 1
+      locator: email field
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: 'Sansad lists two entries in the email field: ''gmkarjol@gmail.com'' and ''gm.karjol'' (the second is not a full
+      address).'
+  address:
+    value: Flat no. 302, 3rd Floor, Hooghly Apartment, Baba Kharak Singh Marg, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (Govind Makthappa Karjol)
+      url: https://sansad.in/api_ls/member/5559?locale=en
+      tier: 1
+      locator: Present address (presentFaddr, presentLaddr)
+    as_of: '2026-12-05'
+    checked: '2026-12-05'

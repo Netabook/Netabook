@@ -1,0 +1,1746 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 83
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 17
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7.
+  questions_count:
+    value: 123
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2026-08-13'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Expansion of LPG Coverage under PMUY
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-08-13'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-13'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: FHTCs under Jal Jeevan Mission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-08-13'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-12'
+      type: unstarred
+      ministry: Communications
+      subject: Ai/Ml Based Ucc Detect System
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-11'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: National Action Plan for Senior Citizens
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-10'
+      type: starred
+      ministry: Youth Affairs and Sports
+      subject: Cycling League of India under the Fit India Movement
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-08-10'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-07'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Harit Sagar Green Port Guidelines
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-08-07'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: National Aquifer Mapping and Management Programme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Implementation of SATAT and GOBARdhan Initiatives for CBG Production
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Prime Minister
+      subject: Nuclear Energy Mission & Bharat Small Modular Reactors
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-08-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Minority Affairs
+      subject: Deployment of Artificial Intelligence Tools in Various Schemes for Minorities
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-08-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Rural Development
+      subject: Operationalisation of SHE-LEAPS
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-03'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Expansion of Skill Development Ecosystem
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-08-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-30'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Performance of the Production Linked Incentive Scheme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-07-30'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-30'
+      type: unstarred
+      ministry: Power
+      subject: Progress Made under RDSS
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-07-30'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-29'
+      type: unstarred
+      ministry: Science and Technology
+      subject: Low-interest, long-term Loans/Financial Grants under RDI Scheme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-07-29'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-28'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Incentives and Support to Ragi Farmers
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-07-28'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-20'
+      type: starred
+      ministry: Corporate Affairs
+      subject: Insolvency and Bankruptcy Code, 2016
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Finance
+      subject: Scheme for Special Assistance to States for Capital Investment
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: PM-SETU and ITI Upgradation
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Coverage under PMJUGA in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-30'
+      type: unstarred
+      ministry: Education
+      subject: Establishment of Institutional and Monitoring Framework under PM-USHA
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-30'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-27'
+      type: unstarred
+      ministry: AYUSH
+      subject: Cultivation of Medicinal Plants in Western Ghats
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Prime Minister
+      subject: The Advantages and Benefits of Bharatiya Antriksh Station
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Other Backward Classes
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-20'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Utilisation of Tele-MANAS Services
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-20'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Community Participation in Water Conservation Projects
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Status of PMAY-U and PMAY-U 2 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-18'
+      type: unstarred
+      ministry: Railways
+      subject: Deployment of Kavach System in South Western Railway Zone
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-17'
+      type: starred
+      ministry: Agriculture And Farmers Welfare
+      subject: Alternative Crops and Livelihoods for Tobacco Farmers
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Business Responsibility and Sustainability Reporting (BRSR) Core framework
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-11'
+      type: unstarred
+      ministry: Railways
+      subject: Passenger Overcrowding on Bengaluru-Mysuru Rail Corridor
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Cooperation
+      subject: National Cooperative Database
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-10'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Pepper Production in Kodagu
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-10'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Deregulation of Offences under the Companies Act, 2013
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Craftsmen Training Scheme (CTS)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Mangrove Restoration under MISHTI Scheme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-13'
+      type: unstarred
+      ministry: AYUSH
+      subject: Projects under ABIHR Component
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-13'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-13'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Adoption of Nano Urea and Nano DAP
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-13'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Swachh Bharat Mission (Grameen) - Phase II
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Transit-Oriented Development Policies
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-11'
+      type: unstarred
+      ministry: Mines
+      subject: National Critical Mineral Mission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: SMEC Scheme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Income Stress amongst Coffee Growers in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Health Programmes in Tribal Dominated Districts
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: PANKHUDI � Integrated Digital Portal
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: AYUSH
+      subject: AYUSH Nivesh Saarthi
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: External Affairs
+      subject: Passport Seva Digital Ecosystem
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Promotion of Nano Fertilizers
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Assessments Regarding Depleting Groundwater Levels
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Rationalisation of Aviation Turbine Fuel
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-04'
+      type: starred
+      ministry: Railways
+      subject: Manufacturing of Vande Bharat Sleeper Rakes
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Parliamentary Affairs
+      subject: National Youth Parliament Scheme 2 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Prime Minister
+      subject: Nuclear Power Generation
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Communications
+      subject: Financial Fraud Risk Indicator (FRI)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-03'
+      type: unstarred
+      ministry: Rural Development
+      subject: Pradhan Mantri Awas Yojana - Gramin (PMAY-G)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-03'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Drone-Based Land Surveys and Digitisation of Property Records
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-02'
+      type: unstarred
+      ministry: Finance
+      subject: GST 2 0 and India's Economic Growth
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-02-02'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Findings of Dynamic Groundwater Resources Assessment
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Status of Implementation and Outcomes of AMRUT
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-17'
+      type: starred
+      ministry: New And Renewable Energy
+      subject: Implementation of PM-SGMBY in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-17'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: FDI for Data Centre Projects
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Cybercrime Incidents
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-12'
+      type: unstarred
+      ministry: External Affairs
+      subject: India in Global Climate Diplomacy Forums
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-11'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Protection of Ancestral Land Rights of Tribals
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-10'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Price Volatility of Essential Commodities
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-10'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Finance
+      subject: Success of Unified Payments Interface
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-08'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-05'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Incidence of Food Adulteration
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-04'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Reuse of Wastewater and River Rejuvenation
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-04'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Adi Sanskriti� Digital Learning Platform
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-04'
+      type: unstarred
+      ministry: Power
+      subject: Measures to Enhance Transparency in DISCOMs Financial Reporting
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-03'
+      type: unstarred
+      ministry: Science and Technology
+      subject: National Quantum Mission (NQM)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-03'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Domestic Manufacturing of Solar Modules and Wind Turbines
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-03'
+      type: unstarred
+      ministry: Communications
+      subject: Global Mobile Personal Communication by Satellite (GMPCS)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-21'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Opportunities Under Aviation Career Guidance Programme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-08-21'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-20'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Improving The Quality Of Foodgrain
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-08-20'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-18'
+      type: unstarred
+      ministry: Tourism
+      subject: Heal in India Initiative for Medical Tourism
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-08-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-06'
+      type: unstarred
+      ministry: Mines
+      subject: Exploration and Auction of Critical and Strategic Minerals
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-08-06'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-05'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Electronic Mobility Promotion Scheme 2024
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-08-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-04'
+      type: unstarred
+      ministry: Education
+      subject: CoE for Studies in Classical Kannada
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-08-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-01'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Anganwadi Centres in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-08-01'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-31'
+      type: starred
+      ministry: Jal Shakti
+      subject: Reservoir Storage Monitoring System
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-30'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Evaluation of High-impact AI Models
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-07-30'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Steel
+      subject: Objectives of Green Steel Taxonomy
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Culture
+      subject: Digitization of Cultural Heritage under NMMA
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Swavalambini Women Entrepreneurship Programme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Employees' State Insurance Corporation (ESIC) Hospitals
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Guidelines for Investigation of Death of Wild Animals
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-24'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Realignment of National Highway for Expansion of Mysuru Airport
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-07-24'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-01'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Bharat Trade Net and Export Promotion Mission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-04-01'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-28'
+      type: unstarred
+      ministry: AYUSH
+      subject: Ayurveda Day for AYUSH Healthcare System
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-03-28'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-26'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Jan Poshan Kendra
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-03-26'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-25'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: National Mission for Sustainable Agriculture
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-03-25'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Upgradation of Anganwadis
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-20'
+      type: starred
+      ministry: Jal Shakti
+      subject: Community-based Groundwater Management Practices
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-03-20'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-20'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Support to MSMEs
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-03-20'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: International Centre for Automotive Technology
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Textiles
+      subject: Support to Silk Farmers and Wearers
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Pradhan Mantri Kaushal Vikas Yojana (PMKVY) in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: �Udyami Mitra� Portal
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-03-13'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-12'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Collaboration with IT Companies to Enhance Digital Literacy
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-11'
+      type: unstarred
+      ministry: Rural Development
+      subject: Allocation of Funds to Karnataka under PMGSY
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-03-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-10'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Rejuvenation of Cauvery River
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-03-10'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-13'
+      type: starred
+      ministry: Jal Shakti
+      subject: Funds Allocation under Atal Bhujal Yojana
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2025-02-13'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-19'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Conservation of Cauvery River Ecosystem
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-19'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-18'
+      type: unstarred
+      ministry: Communication
+      subject: 100-Day Action Plan
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-17'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Agricultural Research and Development Institutes
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-17'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-16'
+      type: unstarred
+      ministry: Finance
+      subject: Coverage of Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) in Mysore
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-13'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Ayushman Bharat Health Infrastructure Mission in Mysuru
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-13'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-12'
+      type: unstarred
+      ministry: Power
+      subject: Coal Fired Electricity Output and Emission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-11'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Establishment of Digital Hubs
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Increase of Financial Assistance under PM-KISAN
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-10'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Rural Development
+      subject: Pradhan Mantri Awas Yojana-Gramin
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-10'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: New Electric Vehicle Policy
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-10'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-09'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Economic Security for Small-Scale Shopkeepers
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-09'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-06'
+      type: unstarred
+      ministry: External Affairs
+      subject: Effectiveness of eMigrate Portal
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-06'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-06'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Mission Saksham Anganwadi
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-06'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-05'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Jal Hi AMRIT Scheme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-05'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Disaster Proofing Measures
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-04'
+      type: unstarred
+      ministry: Science and Technology
+      subject: Promotion of Research in Science and Technology at World Level
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-03'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Merchandise Exports
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-02'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Multi-sectoral Intervention in the National Clean Air Programme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-12-02'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-11-29'
+      type: starred
+      ministry: Health and Family Welfare
+      subject: New Healthcare Centers and Hospitals in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-11-29'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-11-28'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Ambitious Programme for Tribal Community
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Questions details table
+    as_of: '2024-11-28'
+    checked: '2026-12-05'
+  debates:
+  - value:
+      date: '2026-07-24'
+      title: Regarding need to set up a National Institute for Coffee Research and Climate Resilience in Kodagu, Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-07-24'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-25'
+      title: The Insolvency and Bankruptcy Code (Amendment) Bill, 2025
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-18'
+      title: Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers
+        Welfare
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-16'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-12'
+      title: Regarding the law and order situation in Karnataka
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2025-12-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-11'
+      title: Request for a Heritage Urban Development Framework for Mysore and Other Heritage Cities
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-18'
+      title: Regarding establishment of regional sports academies in Mysore and Kodagu, Karnataka to promote indigenous traditional
+        games
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2025-08-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-30'
+      title: Demand to establish an NCB Task Force unit in Mysore
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2025-07-30'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-03'
+      title: Appeal to Safeguard Bandipur Tiger Reserve and Uphold Night Ban on NH-766
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-21'
+      title: Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers
+        Welfare
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-19'
+      title: Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2025-03-19'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-12'
+      title: Request for Immediate Action to Address Health Hazards Caused by Unscientific Solid Waste Unit in Hale Kesare
+        Village, Mysuru
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-11'
+      title: Discussion on The Union Budget � 2025-2026
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2025-02-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-04'
+      title: Motion of Thanks on the President's Address
+      type: Motion of Thanks on the President's Address
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-14'
+      title: Discussion on the glorious journey of 75 years of the Constitution of India
+      type: LS - Short Duration Discussions (Rule-193)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2024-12-14'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-05'
+      title: Regarding preservation of heritage buildings in Mysore
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2024-08-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-01'
+      title: Discussion on the Demands for Grants Nos. 25 and 26 under the control of the Ministry of Education
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Yaduveer Wadiyar'
+      url: https://prsindia.org/mptrack/18-lok-sabha/yaduveer-krishnadatta-chamaraja-wadiyar
+      tier: 2
+      locator: Debates table
+    as_of: '2024-08-01'
+    checked: '2026-12-05'
+  committees:
+  - value:
+      committee: Committee on Science and Technology, Environment, Forests and Climate Change
+      role: Member
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5682&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Science and Technology, Environment, Forests and Climate Change'',
+        period ''26-Sep-2024 onwards'''
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Sansad lists no end date for this position.
