@@ -1,0 +1,56 @@
+---
+import "../styles/global.css";
+interface Props { title: string; description: string; }
+const { title, description } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="netabook" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#16161a" media="(prefers-color-scheme: dark)" />
+    <script is:inline>try { const t = localStorage.getItem("nb-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}</script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap">
+        <a class="wordmark" href={`${base}/`}>neta<em>book</em></a>
+        <nav class="nav" aria-label="Main">
+          <a href={`${base}/`}>MPs</a>
+          <a href={`${base}/methodology/`}>Method &amp; sources</a>
+          <a href={`${base}/corrections/`}>Corrections</a>
+          <button type="button" class="theme-toggle" id="theme-toggle" hidden aria-label="Switch light or dark theme">Theme</button>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap"><slot /></main>
+    <footer class="footer">
+      <div class="wrap">
+        <p>Every fact links to its source. No opinions, ratings or scores — the same rules for every MP and every party.</p>
+        <p>Data: CC BY 4.0 · Code: MIT · <a href="https://github.com/Netabook/Netabook">Source on GitHub</a></p>
+      </div>
+    </footer>
+    <script is:inline>
+      {
+        const b = document.getElementById("theme-toggle"), r = document.documentElement;
+        const cur = () => r.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        const label = () => { b.textContent = cur() === "dark" ? "Light mode" : "Dark mode"; };
+        b.hidden = false; label();
+        b.addEventListener("click", () => { const t = cur() === "dark" ? "light" : "dark"; r.dataset.theme = t; try { localStorage.setItem("nb-theme", t); } catch {} label(); });
+      }
+    </script>
+  </body>
+</html>

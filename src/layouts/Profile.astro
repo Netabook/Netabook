@@ -1,0 +1,63 @@
+---
+/** Shared frame for every profile tab: header (photo, name, one line), the tab bar, then the tab content.
+ *  Each tab is its own static page, so tabs work without JS and every tab URL can be shared. */
+import Base from "./Base.astro";
+import { TABS, type Tab, type Model } from "../profile/model.ts";
+import { initials } from "../../lib/profile-view.ts";
+import "../styles/profile.css";
+interface Props { m: Model; tab: Tab; title: string }
+const { m, tab, title } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const root = `${base}/karnataka/${m.entry.mp_id}/`;
+const B = m.B;
+const photo = B.photo;
+const seat = B.constituency.name.value;
+const tabs = TABS;
+---
+<Base title={`${title === "Overview" ? "" : `${title} · `}${m.name} — MP for ${seat} | netabook`} description={`Sourced record of ${m.name}, Lok Sabha MP for ${seat}, Karnataka: ${title.toLowerCase()}.`}>
+  <div class="pf">
+    <header class="ph">
+      {photo ? (
+        <span class="ph-img"><img src={photo.image_url} width="64" height="85" alt={m.name} loading="eager" decoding="async" fetchpriority="high" referrerpolicy="no-referrer" /></span>
+      ) : (
+        <span class="ph-img mono" aria-hidden="true">{initials(m.name)}</span>
+      )}
+      <div class="ph-t">
+        <h1>{m.name}</h1>
+        <p>{seat} · {B.party.value} · {m.role}</p>
+      </div>
+    </header>
+    {tab === "" && photo && (
+      <p class="credit">Photo: <a href={photo.file_page} target="_blank" rel="noopener noreferrer">{photo.author}</a>, {photo.license_url ? <a href={photo.license_url} target="_blank" rel="noopener noreferrer">{photo.license}</a> : photo.license} via Wikimedia Commons</p>
+    )}
+    <nav class="tabs" aria-label="Profile sections">
+      {tabs.map(([k, label]) => <a href={k ? `${root}${k}/` : root} aria-current={k === tab ? "page" : undefined}>{label}</a>)}
+    </nav>
+    <div class="tab-body">
+      <slot />
+    </div>
+  </div>
+  <script is:inline>
+    {
+      /* A link to a source entry opens the Sources list it sits in. */
+      const open = (id) => {
+        const el = id && document.getElementById(id);
+        if (!el) return;
+        for (let p = el; p; p = p.parentElement) if (p.tagName === "DETAILS") p.open = true;
+        el.scrollIntoView({ block: "center" });
+      };
+      open(decodeURIComponent(location.hash.slice(1)));
+      addEventListener("hashchange", () => open(decodeURIComponent(location.hash.slice(1))));
+      /* Long tables: first 10 rows, then "Show all". Without JS every row shows. */
+      for (const t of document.querySelectorAll("table[data-page]")) {
+        const n = +t.dataset.page, rows = [...t.tBodies[0].rows];
+        if (rows.length <= n + 5) continue;
+        rows.slice(n).forEach((r) => (r.hidden = true));
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "more"; b.textContent = `Show all ${rows.length}`;
+        b.addEventListener("click", () => { rows.forEach((r) => (r.hidden = false)); b.remove(); });
+        t.closest(".tw").after(b);
+      }
+    }
+  </script>
+</Base>

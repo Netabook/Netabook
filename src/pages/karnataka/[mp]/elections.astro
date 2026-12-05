@@ -1,0 +1,57 @@
+---
+/** Elections tab: every election on record, with vote share as the one chart. */
+import Profile from "../../../layouts/Profile.astro";
+import HBars from "../../../components/p/HBars.astro";
+import Table from "../../../components/p/Table.astro";
+import Sources from "../../../components/p/Sources.astro";
+import Nr from "../../../components/p/Nr.astro";
+import { profilePaths, model } from "../../../profile/model.ts";
+import { Book } from "../../../profile/sources.ts";
+import { formatCount } from "../../../../lib/format.ts";
+import { HOUSE } from "../../../../lib/profile-view.ts";
+
+export function getStaticPaths() { return profilePaths(); }
+const { mp, state } = Astro.props as any;
+const m = model(mp, state);
+const { f, els, won } = m;
+const bk = new Book("el");
+const newest = [...els].reverse();
+newest.forEach((x: any) => bk.add(`${x.v.year} ${HOUSE[x.v.house]} election, ${x.v.constituency}`, x.e, f("elections"), `elections[${x.i}]`));
+const res = (v: any) => (v.result === "won" ? "Won" : "Lost");
+const pc = (n?: number) => (n == null ? "Not recorded" : `${n}%`);
+const rows = newest.map((x: any) => {
+  const v = x.v;
+  return {
+    label: `${v.year} · ${HOUSE[v.house]} · ${v.constituency} · ${res(v)}`,
+    bars: [{ v: v.vote_pct ?? -1, text: v.vote_pct != null ? `${v.vote_pct}%` : "Not recorded" }],
+    tip: [v.votes != null && `${formatCount(v.votes)} votes`, v.margin != null && `margin ${formatCount(v.margin)}`, v.turnout_pct != null && `turnout ${v.turnout_pct}%`].filter(Boolean).join(" · ") || "Vote counts not recorded",
+  };
+});
+---
+<Profile m={m} tab="elections" title="Elections">
+  <section class="sec" id="elections">
+    <h2>Elections contested</h2>
+    {!els.length ? <Nr reason={m.why("elections")} /> : (
+      <>
+        <p class="note">Won {won} of {els.length} elections on record. Vote share is the share of valid votes polled in that constituency.</p>
+        <HBars rows={rows} caption="Vote share on a 0 to 100% scale, newest first. Hover or tap a row for votes and margin." />
+        <Table head={[{ label: "Year", num: true }, { label: "House" }, { label: "Constituency" }, { label: "Party" }, { label: "Result" }, { label: "Votes", num: true }, { label: "Vote share", num: true }, { label: "Margin", num: true }, { label: "Turnout", num: true }]}>
+          {newest.map((x: any) => (
+            <tr>
+              <td class="n" data-l="Year">{x.v.year}</td>
+              <td data-l="House">{HOUSE[x.v.house]}</td>
+              <td data-l="Constituency">{x.v.constituency}</td>
+              <td data-l="Party">{x.v.party}</td>
+              <td data-l="Result">{res(x.v)}</td>
+              <td class="n" data-l="Votes">{x.v.votes != null ? formatCount(x.v.votes) : "Not recorded"}</td>
+              <td class="n" data-l="Vote share">{pc(x.v.vote_pct)}</td>
+              <td class="n" data-l="Margin">{x.v.margin != null ? formatCount(x.v.margin) : "Not recorded"}</td>
+              <td class="n" data-l="Turnout">{pc(x.v.turnout_pct)}</td>
+            </tr>
+          ))}
+        </Table>
+        <Sources entries={bk.list()} />
+      </>
+    )}
+  </section>
+</Profile>

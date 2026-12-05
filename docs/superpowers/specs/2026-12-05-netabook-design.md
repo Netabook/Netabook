@@ -252,7 +252,17 @@ JD(S): H.D. Kumaraswamy (Mandya), M. Mallesh Babu (Kolar).
 - Astro, static output, GitHub Pages.
 - Pages: home (find your MP — search + Karnataka map), MP profile, constituency
   section within profile, methodology & sources page, about/neutrality policy.
-- Every fact rendered with an inline, tappable source citation.
+- Profile is tabbed, one topic per page (overview, money, parliament,
+  elections, MPLADS, cases, more). Each section ends with one "Sources"
+  disclosure listing the source of every fact in it (owner, 2026-12-06).
+- Font: Host Grotesk only.
+- **Colour rule (owner, 2026-12-06):** colour carries meaning only for a
+  figure compared with an official average (attendance vs state/national
+  average): cyan-blue above, magenta below, always with an arrow and words.
+  Everything else uses one neutral accent. No good/bad colours anywhere else
+  and no hues that read as a party colour (e.g. saffron/amber).
+- Photos: hotlinked from Wikimedia Commons (free licences only, credited);
+  never stored. Initials when no verified portrait exists.
 - **Safeguards (owner, v1):**
   - Neutrality & inclusion policy page — what is included/excluded, identical
     for every MP and party.

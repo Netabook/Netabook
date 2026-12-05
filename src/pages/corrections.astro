@@ -1,0 +1,16 @@
+---
+import Base from "../layouts/Base.astro";
+import { loadCorrections } from "../../lib/load-data.ts";
+const list = loadCorrections(process.cwd());
+---
+<Base title="Corrections | netabook" description="Every correction made to netabook's published data, with the date and reason.">
+  <article class="prose reveal" style="padding-block:2.5rem">
+    <span class="kicker">Public log</span>
+    <h1>Corrections</h1>
+    <p>Every change that corrects a published fact is listed here, newest first.</p>
+    {list.length ? (
+      <table class="ledger"><thead><tr><th>Date</th><th>What changed</th><th>Why</th></tr></thead>
+        <tbody>{[...list].reverse().map((c: any) => <tr><td class="num">{c.date}</td><td>{c.change}<br /><span class="muted num" style="font-size:0.8rem">{c.file}</span></td><td>{c.reason}</td></tr>)}</tbody></table>
+    ) : <p class="pending">No corrections yet</p>}
+  </article>
+</Base>

@@ -1,0 +1,71 @@
+---
+/** Overview tab: the key facts in one phone screen, each row linking to its tab. */
+import Profile from "../../layouts/Profile.astro";
+import StatRow from "../../components/p/StatRow.astro";
+import Cmp from "../../components/p/Cmp.astro";
+import Sources from "../../components/p/Sources.astro";
+import { profilePaths, model, isNA, has } from "../../profile/model.ts";
+import { Book } from "../../profile/sources.ts";
+import { formatInr, formatInrExact, formatPct } from "../../../lib/format.ts";
+import { HOUSE } from "../../../lib/profile-view.ts";
+
+export function getStaticPaths() { return profilePaths(); }
+const { mp, state } = Astro.props as any;
+const m = model(mp, state);
+const { B, f, last, cur, els, won, mpSan, S } = m;
+const root = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/karnataka/${m.entry.mp_id}/`;
+const bk = new Book("ov");
+bk.add("Name", B.name, f("basics"), "name");
+bk.add("Constituency", B.constituency.name, f("basics"), "constituency.name");
+bk.add("Party", B.party, f("basics"), "party");
+if (m.minister) bk.add("Role (Union ministry)", m.minister, f("ministry"), `tenures[${S.ministry.tenures.indexOf(m.minister)}]`);
+const ap = last ? `affidavits[${last.i}]` : "";
+if (last) {
+  bk.add("Declared assets", last.a.assets.total, f("affidavits"), `${ap}.assets.total`);
+  bk.add("Declared liabilities", last.a.liabilities, f("affidavits"), `${ap}.liabilities`);
+  bk.add("Pending cases", last.a.cases.pending_count, f("affidavits"), `${ap}.cases.pending_count`);
+  bk.add("Convictions", last.a.cases.convicted_count, f("affidavits"), `${ap}.cases.convicted_count`);
+}
+const att = cur?.t.attendance_pct;
+if (cur) {
+  bk.add("Attendance", att, f("parliament"), `terms[${cur.i}].attendance_pct`);
+  if (has(cur.t.attendance_state_avg)) bk.add("State average attendance", cur.t.attendance_state_avg, f("parliament"), `terms[${cur.i}].attendance_state_avg`);
+  if (has(cur.t.attendance_national_avg)) bk.add("National average attendance", cur.t.attendance_national_avg, f("parliament"), `terms[${cur.i}].attendance_national_avg`);
+}
+els.forEach((x: any) => bk.add("Election results", x.e, f("elections"), `elections[${x.i}]`));
+if (mpSan) bk.add("MPLADS works sanctioned", mpSan.n, f("mplads"), `notes[${mpSan.i}]`);
+const years = els.map((x: any) => `${x.v.year} ${x.v.house === "lok_sabha" ? "Lok Sabha" : HOUSE[x.v.house]}`);
+---
+<Profile m={m} tab="" title="Overview">
+  <section class="sec" aria-label="Key facts">
+    <div class="rows">
+      {last ? (
+        <StatRow big label="Declared assets" value={formatInr(last.a.assets.total.value)} href={`${root}money/`}>Exactly {formatInrExact(last.a.assets.total.value)} · {m.affLabel(last.a)} affidavit</StatRow>
+      ) : <StatRow label="Declared assets" value="Not yet researched" muted href={`${root}money/`} />}
+      {last && <StatRow label="Declared liabilities" value={formatInr(last.a.liabilities.value)} href={`${root}money/`}>Exactly {formatInrExact(last.a.liabilities.value)}</StatRow>}
+      {last ? (
+        <StatRow big label="Pending criminal cases" value={String(last.a.cases.pending_count.value)} href={`${root}cases/`}>Self-declared in the {last.a.election_year} affidavit · {last.a.cases.convicted_count.value} convictions declared · a pending case is not a conviction</StatRow>
+      ) : <StatRow label="Pending criminal cases" value="Not yet researched" muted href={`${root}cases/`} />}
+      {!cur ? <StatRow label="Attendance" value="Not yet researched" muted href={`${root}parliament/`} /> : isNA(att) ? (
+        <StatRow big label="Attendance" value="Not applicable" href={`${root}parliament/`}>{att.reason}</StatRow>
+      ) : (
+        <StatRow big label="Attendance" value={formatPct(att.value)} href={`${root}parliament/`}>
+          <span class="cmps">
+            {has(cur.t.attendance_state_avg) && <Cmp v={att.value} avg={cur.t.attendance_state_avg.value} what="state" />}
+            {has(cur.t.attendance_national_avg) && <Cmp v={att.value} avg={cur.t.attendance_national_avg.value} what="national" />}
+          </span>
+        </StatRow>
+      )}
+      {els.length ? (
+        <StatRow big label="Elections won" value={`${won} of ${els.length}`} href={`${root}elections/`}>{years.join(", ")}</StatRow>
+      ) : <StatRow label="Elections won" value="Not yet researched" muted href={`${root}elections/`} />}
+      {mpSan ? (
+        <StatRow label="MPLADS works sanctioned" value={String(mpSan.num)} href={`${root}mplads/`}>{mpSan.amt != null && <>Amount {formatInrExact(mpSan.amt)}, as the portal states it</>}</StatRow>
+      ) : S.mplads?.works?.length ? (
+        <StatRow label="MPLADS works listed" value={String(S.mplads.works.length)} href={`${root}mplads/`}>On the MoSPI MPLADS portal</StatRow>
+      ) : <StatRow label="MPLADS works" value="Not yet researched" muted href={`${root}mplads/`} />}
+    </div>
+    <p class="note">{m.covN} of {m.COV.length} sections researched · <a href={`${root}more/#notes`}>Research notes</a></p>
+    <Sources entries={bk.list()} />
+  </section>
+</Profile>

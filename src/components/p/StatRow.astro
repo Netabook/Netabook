@@ -1,0 +1,13 @@
+---
+/** Label left, value right, optional one line underneath. With `href` the whole row links to a tab;
+ *  with `src` the value links to its entry in the section's Sources list. */
+interface Props { label: string; value?: string; href?: string; src?: string; big?: boolean; muted?: boolean }
+const { label, value, href, src, big, muted } = Astro.props;
+const Tag = href ? "a" : "div";
+const sub = Astro.slots.has("default");
+---
+<Tag class:list={["sr", { big, muted, long: !big && (value?.length ?? 0) > 32 }]} href={href}>
+  <span class="sr-l">{label}</span>
+  <span class="sr-v">{src && !href ? <a href={`#${src}`}>{value}</a> : value}</span>
+  {sub && <span class="sr-s"><slot /></span>}
+</Tag>

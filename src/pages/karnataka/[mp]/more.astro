@@ -1,0 +1,179 @@
+---
+/** More tab: personal details, constituency, duties, ministry, promises, public life, research notes. */
+import Profile from "../../../layouts/Profile.astro";
+import StatRow from "../../../components/p/StatRow.astro";
+import Table from "../../../components/p/Table.astro";
+import Sources from "../../../components/p/Sources.astro";
+import Nr from "../../../components/p/Nr.astro";
+import { profilePaths, model, RES, ord } from "../../../profile/model.ts";
+import { Book } from "../../../profile/sources.ts";
+import { formatDate, promiseLabel } from "../../../../lib/format.ts";
+import { MIN_ROLE } from "../../../../lib/profile-view.ts";
+
+export function getStaticPaths() { return profilePaths(); }
+const { mp, state } = Astro.props as any;
+const m = model(mp, state);
+const { f, B, S, pc, pcFile, districts, entry, cur } = m;
+const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return u; } };
+
+/* personal details */
+const bp = new Book("me");
+const fb = f("basics");
+const pid: Record<string, string | undefined> = {};
+for (const [k, l, fact] of [["name", "Name", B.name], ["name_kn", "Name in Kannada", B.name_kn], ["date_of_birth", "Date of birth", B.date_of_birth], ["gender", "Gender", B.gender],
+  ["constituency.name", "Constituency", B.constituency.name], ["constituency.number", "Constituency number", B.constituency.number], ["constituency.reservation", "Reservation", B.constituency.reservation],
+  ["party", "Party", B.party], ["official_profile", "Official profile", B.official_profile], ["contact.email", "Email", B.contact?.email], ["contact.address", "Address", B.contact?.address]] as [string, string, any][]) {
+  if (fact) pid[k] = bp.add(l, fact, fb, k);
+}
+(B.official_accounts ?? []).forEach((a: any, i: number) => (pid[`acc${i}`] = bp.add("Official account", a, fb, `official_accounts[${i}]`)));
+
+/* constituency */
+const segs: any[] = pc ? pc.assembly_segments.value : [];
+const bc = new Book("seat");
+if (pc) bc.add("Assembly segments", pc.assembly_segments, pcFile, "assembly_segments");
+
+/* duties */
+const disha: any[] = S.duties?.disha ?? [];
+const sagy: any[] = S.duties?.sagy?.villages ?? [];
+const roleL = (r: string) => (r === "chair" ? "Chairperson" : r === "co_chair" ? "Co-chairperson" : "Member");
+const bdu = new Book("duties");
+disha.forEach((d: any, i: number) => { bdu.add("DISHA district", d.district, f("duties"), `disha[${i}].district`); bdu.add("DISHA role", d.role, f("duties"), `disha[${i}].role`); });
+sagy.forEach((v: any, i: number) => bdu.add("Adarsh Gram village", v, f("duties"), `sagy.villages[${i}]`));
+
+/* ministry */
+const tenures = (S.ministry?.tenures ?? []).map((t: any, i: number) => ({ t, i })).sort((a: any, b: any) => (b.t.value.from > a.t.value.from ? 1 : -1));
+const commitments = S.ministry?.commitments ?? [];
+const bm = new Book("min");
+tenures.forEach(({ t, i }: any) => bm.add("Ministry tenure", t, f("ministry"), `tenures[${i}]`));
+commitments.forEach((p: any, i: number) => bm.add("Commitment as minister", p.quote, f("ministry"), `commitments[${i}].quote`));
+
+/* promises */
+const promises = S.promises?.promises ?? [];
+const bpr = new Book("prom");
+promises.forEach((p: any, i: number) => bpr.add("Promise", p.quote, f("promises"), `promises[${i}].quote`));
+
+/* public life */
+const life = [
+  ...(B.earlier_offices ?? []).map((o: any, i: number) => ({ from: o.value.from, to: o.value.to, what: o.value.office, fact: o, file: fb, path: `earlier_offices[${i}]` })),
+  ...tenures.map(({ t, i }: any) => ({ from: t.value.from, to: t.value.to, what: `Union ${MIN_ROLE[t.value.role]}, ${t.value.ministry}`, fact: t, file: f("ministry"), path: `tenures[${i}]` })),
+  ...(cur?.t.committees ?? []).map((c: any, j: number) => ({ from: c.value.from, to: c.value.to, what: `${c.value.role}, ${c.value.committee}`, fact: c, file: f("parliament"), path: `terms[${cur.i}].committees[${j}]` })),
+].sort((a: any, b: any) => (a.from < b.from ? 1 : -1));
+const bl = new Book("life");
+life.forEach((r: any) => bl.add("Offices and positions", r.fact, r.file, r.path));
+B.current_roles.forEach((r: any, i: number) => bl.add("Current positions", r, fb, `current_roles[${i}]`));
+
+/* research notes */
+const gapsBy = m.gapsBy;
+---
+<Profile m={m} tab="more" title="More">
+  <section class="sec" id="personal">
+    <h2>Personal details</h2>
+    <div class="rows">
+      <StatRow label="Name" value={m.name} src={pid.name} />
+      {B.name_kn && <StatRow label="Name in Kannada" value={B.name_kn.value} src={pid.name_kn} />}
+      <StatRow label="Date of birth" value={B.date_of_birth ? formatDate(B.date_of_birth.value) : "Not yet researched"} src={pid.date_of_birth} muted={!B.date_of_birth} />
+      <StatRow label="Gender" value={B.gender.value[0].toUpperCase() + B.gender.value.slice(1)} src={pid.gender} />
+      <StatRow label="Constituency" value={`${B.constituency.name.value}${B.constituency.number ? `, No. ${B.constituency.number.value}` : ""}`} src={pid["constituency.name"]}>{RES[B.constituency.reservation.value]} seat · Karnataka · {ord(B.lok_sabha)} Lok Sabha</StatRow>
+      <StatRow label="Party" value={B.party.value} src={pid.party} />
+      <StatRow label="Official profile" value={host(B.official_profile.value)} src={pid.official_profile}><a href={B.official_profile.value} target="_blank" rel="noopener noreferrer">{B.official_profile.value}</a></StatRow>
+      {B.contact?.email && <StatRow label="Email" value={B.contact.email.value} src={pid["contact.email"]} />}
+      {B.contact?.address && <StatRow label="Address" value={B.contact.address.value} src={pid["contact.address"]} />}
+      {(B.official_accounts ?? []).map((a: any, i: number) => <StatRow label="Official account" value={host(a.value)} src={pid[`acc${i}`]}><a href={a.value} target="_blank" rel="noopener noreferrer">{a.value}</a></StatRow>)}
+    </div>
+    <Sources entries={bp.list()} />
+  </section>
+
+  <section class="sec" id="constituency">
+    <h2>{B.constituency.name.value} constituency</h2>
+    {pc ? (
+      <>
+        <p class="note">The Lok Sabha seat is made up of {segs.length} assembly segments.</p>
+        <Table head={[{ label: "No.", num: true }, { label: "Assembly segment" }, { label: "District" }]}>
+          {segs.map((s: any) => <tr><td class="n" data-l="No.">{s.number}</td><td data-l="Segment">{s.name}</td><td data-l="District">{s.district}</td></tr>)}
+        </Table>
+        {districts.length ? <p class="note">District figures: {districts.map((d: any) => d.name.value).join(", ")}.</p> : <Nr reason={`district figures: ${m.why("districts")}`} />}
+        <Sources entries={bc.list()} />
+      </>
+    ) : <Nr reason={m.why("constituency")} />}
+  </section>
+
+  <section class="sec" id="duties">
+    <h2>DISHA committees and Adarsh Gram</h2>
+    {disha.length ? (
+      <>
+        <p class="note">District Development Coordination and Monitoring Committees the MP is nominated to. Meeting counts are not shown: they are recorded per district, not per MP.</p>
+        <Table head={[{ label: "District" }, { label: "Role" }]}>
+          {disha.map((d: any) => <tr><td data-l="District">{d.district.value}</td><td data-l="Role">{roleL(d.role.value)}</td></tr>)}
+        </Table>
+      </>
+    ) : <Nr reason={`DISHA roles: ${m.why("duties")}`} />}
+    {sagy.length ? (
+      <Table head={[{ label: "Adarsh Gram village" }, { label: "District" }, { label: "Adopted" }, { label: "Recorded progress" }]}>
+        {sagy.map((v: any) => <tr><td data-l="Village">{v.value.village}</td><td data-l="District">{v.value.district}</td><td data-l="Adopted">{v.value.adopted_on ? formatDate(v.value.adopted_on) : "Not stated"}</td><td data-l="Progress">{v.value.recorded_progress ?? "Not stated"}</td></tr>)}
+      </Table>
+    ) : <Nr reason={`Adarsh Gram (SAGY) villages: ${m.why("sagy")}`} />}
+    <Sources entries={bdu.list()} />
+  </section>
+
+  {entry.union_minister && (
+    <section class="sec" id="ministry">
+      <h2>As Union minister</h2>
+      {S.ministry ? (
+        <>
+          <Table head={[{ label: "Role" }, { label: "Ministry" }, { label: "From" }, { label: "To" }]}>
+            {tenures.map(({ t }: any) => <tr><td data-l="Role">{MIN_ROLE[t.value.role]}</td><td data-l="Ministry">{t.value.ministry}</td><td data-l="From">{formatDate(t.value.from)}</td><td data-l="To">{t.value.to ? formatDate(t.value.to) : "No end date listed"}</td></tr>)}
+          </Table>
+          {commitments.length ? (
+            <Table head={[{ label: "Commitment as minister" }, { label: "Said on" }, { label: "Status" }]}>
+              {commitments.map((p: any) => <tr><td data-l="Commitment">“{p.quote.value}”</td><td data-l="Said on">{formatDate(p.said_on)}</td><td data-l="Status">{promiseLabel(p)}</td></tr>)}
+            </Table>
+          ) : <p class="note">No commitments recorded yet.</p>}
+          <Sources entries={bm.list()} />
+        </>
+      ) : <Nr reason={m.why("ministry")} />}
+    </section>
+  )}
+
+  <section class="sec" id="promises">
+    <h2>Promises</h2>
+    {S.promises ? (promises.length ? (
+      <>
+        <p class="note">Quoted with source. A status is shown only after review.</p>
+        <Table head={[{ label: "Promise" }, { label: "Said on" }, { label: "Origin" }, { label: "Status" }]}>
+          {promises.map((p: any) => <tr><td data-l="Promise">“{p.quote.value}”</td><td data-l="Said on">{formatDate(p.said_on)}</td><td data-l="Origin">{p.origin === "own" ? "Own statement" : "Party manifesto"}</td><td data-l="Status">{promiseLabel(p)}</td></tr>)}
+        </Table>
+        <Sources entries={bpr.list()} />
+      </>
+    ) : <p class="note">No promises recorded yet.</p>) : <Nr reason={m.why("promises")} />}
+  </section>
+
+  <section class="sec" id="timeline">
+    <h2>Public life</h2>
+    {life.length > 0 && (
+      <Table head={[{ label: "From" }, { label: "To" }, { label: "Office or position" }]}>
+        {life.map((r: any) => <tr><td data-l="From">{formatDate(r.from)}</td><td data-l="To">{r.to ? formatDate(r.to) : "No end date listed"}</td><td data-l="Position">{r.what}</td></tr>)}
+      </Table>
+    )}
+    {B.current_roles.length > 0 && (
+      <Table head={[{ label: "Current position" }, { label: "Body" }]}>
+        {B.current_roles.map((r: any) => <tr><td data-l="Position">{r.value.role}</td><td data-l="Body">{r.value.body}</td></tr>)}
+      </Table>
+    )}
+    {!life.length && !B.current_roles.length && <Nr reason="no offices are recorded yet." />}
+    <p class="note">Elections are on the <a href="../elections/">Elections</a> tab.</p>
+    <Sources entries={bl.list()} />
+  </section>
+
+  <section class="sec" id="notes">
+    <h2>Research notes</h2>
+    <p class="note">What netabook has researched for this page. This describes our research, not the MP.</p>
+    <Table head={[{ label: "Section" }, { label: "Status" }, { label: "Gaps logged", num: true }]}>
+      {m.COV.map((c) => <tr><td data-l="Section">{c.label}</td><td data-l="Status">{c.has ? "Researched" : "Not yet researched"}</td><td class="n" data-l="Gaps logged">{gapsBy.get(c.k)?.length ?? 0}</td></tr>)}
+    </Table>
+    {m.gaps.length > 0 && (
+      <Table page head={[{ label: "Section" }, { label: "Gap" }, { label: "Why" }, { label: "Pages checked" }]}>
+        {m.gaps.map((g: any) => <tr><td data-l="Section">{g.section}</td><td data-l="Gap">{g.item}</td><td data-l="Why">{g.reason}</td><td data-l="Pages checked">{g.looked_at.map((u: string, k: number) => <>{k > 0 && " · "}<a href={u} target="_blank" rel="noopener noreferrer">{host(u)}</a></>)}</td></tr>)}
+      </Table>
+    )}
+  </section>
+</Profile>
