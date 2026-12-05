@@ -1,0 +1,8 @@
+---
+/** Source marker. A real link to the source (works without JS); JS opens the source sheet. */
+import { SOURCES } from "../../design/sample.ts";
+interface Props { f: { s: string; a: string; c: string; loc?: string }; l: string; v?: string }
+const { f, l, v } = Astro.props;
+const s = SOURCES[f.s];
+---
+{"\u2060"}<a class="sm-hit" href={s.url} data-s={f.s} data-a={f.a} data-c={f.c} data-l={l} data-v={v} data-loc={f.loc} title={`Source: ${s.name}`}><span class="sm" aria-hidden="true"></span><span class="vh">Source for {l}</span></a>

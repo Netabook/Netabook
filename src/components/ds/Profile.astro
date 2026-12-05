@@ -1,0 +1,595 @@
+---
+import Src from "./Src.astro";
+import Nyr from "./Nyr.astro";
+import Na from "./Na.astro";
+import Status from "./Status.astro";
+import Sec from "./Sec.astro";
+import { INDICATOR_GROUPS, type Profile } from "../../design/sample.ts";
+import { formatInr, inrShort, n, pct, d } from "../../design/fmt.ts";
+
+interface Props { p: Profile }
+const { p } = Astro.props;
+const S = p.sections;
+const name = p.name.v;
+const affs = p.affidavits;
+const last = affs[affs.length - 1];
+const prev = affs[affs.length - 2];
+const term = p.parliament[0];
+const isNA = (x: any) => x && x.na === true;
+const STATUS_ORDER = ["done", "partly", "not_done", "unclear", "review"] as const;
+const STATUS_LABEL = { done: "Done", partly: "Partly done", not_done: "Not done", unclear: "Unclear", review: "Under review" } as const;
+
+/* sections for jump nav */
+const SECS = [
+  ["basics", "1", "Basics", S.basics], ["elections", "2", "Elections", S.elections], ["assets", "3", "Assets", S.assets],
+  ["education", "4", "Education", S.education], ["cases", "5", "Cases", S.cases], ["parliament", "6", "Parliament", S.parliament],
+  ["mplads", "7", "MPLADS", S.mplads], ["duties", "8", "Duties", S.duties], ["promises", "9", "Promises", S.promises],
+  ...(p.minister ? [["ministry", "10", "Ministry", true]] : []), ["constituency", "11", "Constituency", S.constituency],
+] as [string, string, string, boolean][];
+const researched = SECS.filter((s) => s[3]).length;
+
+/* assets: shared scale small multiples */
+const Y0 = affs[0].year, Y1 = last.year, span = Math.max(1, Y1 - Y0);
+const amax = Math.max(...affs.map((a) => a.total.v)) * 1.08;
+const series = [
+  { k: "total", label: "Total assets" }, { k: "movable", label: "Movable" },
+  { k: "immovable", label: "Immovable" }, { k: "liabilities", label: "Liabilities" },
+] as const;
+const pts = (k: string) => affs.map((a: any) => ({ x: affs.length === 1 ? 50 : ((a.year - Y0) / span) * 100, y: (a[k].v / amax) * 100, a }));
+const chg = (a: number, b: number) => { const dlt = b - a; return `${dlt >= 0 ? "+" : "−"}${inrShort(Math.abs(dlt))} (${dlt >= 0 ? "+" : "−"}${Math.abs(Math.round((dlt / a) * 100))}%)`; };
+
+/* parliament */
+const months: { key: string; label: string; c: number }[] = [];
+if (term.qList?.length) {
+  for (let y = 2024, m = 6; y < 2026 || (y === 2026 && m <= 11); m++) { if (m > 12) { m = 1; y++; } months.push({ key: `${y}-${String(m).padStart(2, "0")}`, label: `${["J","F","M","A","M","J","J","A","S","O","N","D"][m - 1]}`, c: 0 }); }
+  for (const q of term.qList) { const mo = months.find((x) => x.key === q.v.date.slice(0, 7)); if (mo) mo.c++; }
+}
+const mmax = Math.max(1, ...months.map((m) => m.c));
+const byMin = new Map<string, number>();
+for (const q of term.qList ?? []) byMin.set(q.v.ministry, (byMin.get(q.v.ministry) ?? 0) + 1);
+const minSorted = [...byMin.entries()].sort((a, b) => b[1] - a[1]);
+const minTop = minSorted.slice(0, 7);
+const minOther = minSorted.slice(7).reduce((s, x) => s + x[1], 0);
+const minMax = Math.max(1, ...minTop.map((x) => x[1]), minOther);
+const ministries = [...byMin.keys()].sort();
+
+/* mplads */
+const yrs = p.mplads.years as any[];
+const ymax = Math.max(...yrs.filter((y) => !y.na).flatMap((y) => [y.released.v, y.sanctioned.v, y.spent.v]));
+const tot = yrs.filter((y) => !y.na).reduce((s, y) => ({ rel: s.rel + y.released.v, san: s.san + y.sanctioned.v, spe: s.spe + y.spent.v }), { rel: 0, san: 0, spe: 0 });
+const util = Math.round((tot.spe / tot.rel) * 1000) / 10;
+const works = p.mplads.works;
+const agg = (key: string) => { const m = new Map<string, { c: number; amt: number }>(); for (const w of works) { const k = (w.v as any)[key]; const o = m.get(k) ?? { c: 0, amt: 0 }; o.c++; o.amt += w.v.amount; m.set(k, o); } return [...m.entries()].sort((a, b) => b[1].amt - a[1].amt); };
+const bySector = agg("sector"); const byTaluk = agg("taluk");
+const secMax = Math.max(...bySector.map((x) => x[1].amt)); const talMax = Math.max(...byTaluk.map((x) => x[1].amt));
+const WSTAT: Record<string, string> = { completed: "Completed", ongoing: "Ongoing", sanctioned: "Sanctioned", not_started: "Not started", cancelled: "Cancelled" };
+
+/* disha */
+const dishaDone = p.disha.flatMap((x) => x.meetings.filter((m) => !m.note)).reduce((s, m) => ({ held: s.held + m.v.held, exp: s.exp + 4 }), { held: 0, exp: 0 });
+
+/* promises */
+const pCount = Object.fromEntries(STATUS_ORDER.map((s) => [s, p.promises.filter((x) => x.status === s).length]));
+
+/* constituency */
+function scale(it: any) {
+  const vals = [it.A, it.B, it.state].filter((v) => typeof v === "number" && v > 0) as number[];
+  if (it.unit === "pct") return [0, 100];
+  if (it.unit === "ratio") return [0, 40];
+  if (it.unit === "per1000") return [900, 1050];
+  return [0, Math.max(...vals) * 1.15];
+}
+const fmtInd = (v: number, u: string) => (u === "pct" ? pct(v) : u === "inr" ? inrShort(v) : u === "km" ? `${n(v)} km` : u === "ratio" ? `${v}:1` : n(v));
+const pos = (v: number, [a, b]: number[]) => `${Math.max(0, Math.min(100, ((v - a) / (b - a)) * 100))}%`;
+const shareText = `${name}, MP for ${p.constituency.name.v}: sourced record on netabook`;
+---
+<header class="p-head">
+  <div class="label">Karnataka · Lok Sabha constituency No. {p.constituency.number.v}<Src f={p.constituency.number} l="Constituency number" v={String(p.constituency.number.v)} /> · {p.constituency.reservation.v}<Src f={p.constituency.reservation} l="Reservation status" v={p.constituency.reservation.v} /></div>
+  <h1 class="p-name">{name}<Src f={p.name} l="Name as on the Lok Sabha profile" v={name} /></h1>
+  {p.nameKn && p.id === "example-mp" && <div class="p-name-kn" lang="kn">{p.nameKn.v}</div>}
+  <div class="p-meta">
+    <span>MP for {p.constituency.name.v}<Src f={p.constituency.name} l="Constituency" v={p.constituency.name.v} /></span>
+    <span>{p.party.v}<Src f={p.party} l="Party" v={p.party.v} /></span>
+    <span>{p.term}</span>
+    {p.minister && <span>Union Minister of State</span>}
+  </div>
+  <div class="p-bar">
+    <button type="button" class="btn btn-ink" data-share>Share</button>
+    <a class="btn" href={p.officialProfile.v} target="_blank" rel="noopener noreferrer">Official profile ↗</a>
+    <span class="coverage" title="Sections researched so far">
+      <span class="cov-cells" aria-hidden="true">{SECS.map((s) => <i class={s[3] ? "on" : "off"}></i>)}</span>
+      {researched} of {SECS.length} sections researched · checked {d(p.name.c)}
+    </span>
+  </div>
+</header>
+
+<section aria-labelledby="glance-t">
+  <h2 id="glance-t" class="vh">At a glance</h2>
+  <div class="glance">
+    <div class="tile">
+      <span class="tile-k"><a href="#assets">Declared assets</a> <span>{last.year}</span></span>
+      <span class="tile-v">{formatInr(last.total.v)}<Src f={last.total} l={`Total assets, ${last.year} affidavit`} v={formatInr(last.total.v)} /></span>
+      {prev && <span class="tile-s">{chg(prev.total.v, last.total.v)} since {prev.year} <span class="calc">calculated by netabook</span></span>}</div>
+    <div class="tile">
+      <span class="tile-k"><a href="#assets">Liabilities</a> <span>{last.year}</span></span>
+      <span class="tile-v">{formatInr(last.liabilities.v)}<Src f={last.liabilities} l={`Liabilities, ${last.year} affidavit`} v={formatInr(last.liabilities.v)} /></span>
+      <span class="tile-s">As declared in the affidavit</span></div>
+    <div class="tile">
+      <span class="tile-k"><a href="#cases">Criminal cases</a> <span>{last.year}</span></span>
+      <span class="tile-v wrap"><span class="nowrap">{last.pending.v}<small>pending</small><Src f={last.pending} l={`Pending cases, ${last.year} affidavit`} v={String(last.pending.v)} /></span> <span class="nowrap">{last.convicted.v}<small>convicted</small><Src f={last.convicted} l={`Convictions, ${last.year} affidavit`} v={String(last.convicted.v)} /></span></span>
+      <span class="pending-note">A pending case is not a conviction.</span></div>
+    <div class="tile">
+      <span class="tile-k"><a href="#parliament">Attendance</a> <span>{term.ls}th LS</span></span>
+      {!S.parliament ? <Nyr inline /> : isNA(term.attendance) ? <><Na na={term.attendance} l="Attendance" short /><span class="tile-s">Union ministers do not sign the attendance register</span></> : (
+        <>
+          <span class="tile-v">{pct(term.attendance.v)}<Src f={term.attendance} l={`Attendance, ${term.ls}th Lok Sabha`} v={pct(term.attendance.v)} /></span>
+          <div class="bul-track" aria-hidden="true" style="height:1.1rem">
+            <span class="mk mk-state" style={`left:${term.stateAvg.v}%;height:1rem`}></span>
+            <span class="mk mk-nat" style={`left:${term.natAvg.v}%;height:1rem`}></span>
+            <span class="mk mk-dot" style={`left:${term.attendance.v}%;width:.7rem;height:.7rem`}></span>
+          </div>
+          <span class="tile-s">State avg {pct(term.stateAvg.v)} · National {pct(term.natAvg.v)}</span>
+        </>
+      )}</div>
+    <div class="tile">
+      <span class="tile-k"><a href="#parliament">Questions · Debates · Bills</a></span>
+      {!S.parliament ? <Nyr inline /> : (
+        <span class="tile-v wrap">
+          {isNA(term.questions) ? <span class="na-tag">N/A</span> : <>{n(term.questions.v)}<Src f={term.questions} l="Questions asked" v={n(term.questions.v)} /></>}
+          <small>·</small>{n(term.debates.v)}<Src f={term.debates} l="Debates participated" v={n(term.debates.v)} />
+          <small>·</small>{isNA(term.pmb) ? <span class="na-tag">N/A</span> : <>{term.pmb.v}<Src f={term.pmb} l="Private member bills" v={String(term.pmb.v)} /></>}
+        </span>
+      )}
+      {S.parliament && <span class="tile-s">{isNA(term.questions) ? "Ministers answer questions; they do not ask them" : `State avg ${term.stateAvgQ} questions · ${term.stateAvgDeb} debates`}</span>}</div>
+    <div class="tile">
+      <span class="tile-k"><a href="#mplads">MPLADS spent of released</a></span>
+      {!S.mplads ? <Nyr inline /> : (
+        <>
+          <span class="tile-v wrap">{pct(util)}<small>{inrShort(tot.spe)} of {inrShort(tot.rel)}</small></span>
+          <div class="hb-t" aria-hidden="true" style="height:.5rem"><span class="hb-f" style={`width:${util}%`}></span></div>
+          <span class="tile-s">2019–26, from yearly figures <span class="calc">calculated by netabook</span></span>
+        </>
+      )}</div>
+    <div class="tile">
+      <span class="tile-k"><a href="#duties">DISHA meetings held</a></span>
+      {!S.duties ? <Nyr inline /> : (
+        <>
+          <span class="tile-v">{dishaDone.held}<small>of {dishaDone.exp} expected</small></span>
+          <span class="tile-s">2024–25 · {p.disha.length} districts · 4 a year per guidelines <span class="calc">calculated by netabook</span></span>
+        </>
+      )}</div>
+    <div class="tile">
+      <span class="tile-k"><a href="#promises">Promises tracked</a></span>
+      {!S.promises ? <Nyr inline /> : (
+        <>
+          <span class="tile-v">{p.promises.length}</span>
+          <span class="units" aria-hidden="true">{STATUS_ORDER.flatMap((s) => Array.from({ length: pCount[s] }, () => <i class={`u u-${s}`}></i>))}</span>
+          <span class="tile-s">{STATUS_ORDER.filter((s) => pCount[s]).map((s) => `${pCount[s]} ${STATUS_LABEL[s].toLowerCase()}`).join(" · ")}</span>
+        </>
+      )}</div>
+  </div>
+</section>
+
+<div class="p-layout" style="margin-top:var(--s5)">
+  <nav class="jump" aria-label="Sections on this page">
+    <ol>{SECS.map(([id, no, t, on]) => <li><a href={`#${id}`} class={on ? "" : "off"}><span class="n">{no}</span>{t}</a></li>)}</ol>
+  </nav>
+
+  <div>
+    <Sec id="basics" n="1" t="Basics" meta={`Lok Sabha profile · checked ${d(p.name.c)}`}>
+      <dl class="rows">
+        <dt>Constituency</dt><dd>{p.constituency.name.v}<Src f={p.constituency.name} l="Constituency" v={p.constituency.name.v} /> · No. {p.constituency.number.v} · {p.constituency.reservation.v}<Src f={p.constituency.reservation} l="Reservation" v={p.constituency.reservation.v} /></dd>
+        <dt>Party</dt><dd>{p.party.v}<Src f={p.party} l="Party" v={p.party.v} /></dd>
+        <dt>Official profile</dt><dd><a href={p.officialProfile.v} style="word-break:break-all">{p.officialProfile.v.replace("https://", "")}</a><Src f={p.officialProfile} l="Official profile link" v={p.officialProfile.v} /></dd>
+        <dt>Current roles</dt><dd>{p.currentRoles.map((r) => <div>{r.v.role}, {r.v.body}<Src f={r} l="Current role" v={`${r.v.role}, ${r.v.body}`} /></div>)}</dd>
+        <dt>Earlier offices</dt><dd>{p.earlierOffices.length ? p.earlierOffices.map((o) => <div>{o.v.office}, {o.v.from}–{o.v.to}<Src f={o} l="Earlier office" v={o.v.office} /></div>) : <span class="muted">None found in official records</span>}</dd>
+      </dl>
+    </Sec>
+
+    <Sec id="elections" n="2" t="Elections" meta="Every election contested, Lok Sabha and Assembly · Election Commission results">
+      <div class="legend" aria-hidden="true"><span><i class="key key-solid"></i>Vote share, won</span><span><i class="key key-hatch"></i>Vote share, lost</span><span><i class="key key-dline"></i>50%</span></div>
+      <ol class="el" style="list-style:none;margin:0;padding:0">
+        {[...p.elections].reverse().map((e) => (
+          <li class="el-row">
+            <div><span class="el-yr">{e.v.year}</span><span class="el-house">{e.v.house}</span></div>
+            <div>
+              <div class="el-top"><span>{e.v.constituency} · {e.v.party}</span><span class={`el-res ${e.v.result}`}>{e.v.result === "won" ? "Won" : `Lost · position ${e.v.position}`}<Src f={e} l={`${e.v.year} ${e.v.house} election`} v={`${e.v.result === "won" ? "Won" : "Lost"}, ${pct(e.v.pct)} of votes, margin ${n(e.v.margin)}`} /></span></div>
+              <div class="el-bar" role="img" aria-label={`Vote share ${pct(e.v.pct)}`}><b class={e.v.result} style={`width:${e.v.pct}%`}></b><span class="half"></span></div>
+              <div class="el-nums"><span>{n(e.v.votes)} votes</span><span>{pct(e.v.pct)} share</span><span>margin {n(e.v.margin)}</span><span>turnout {pct(e.v.turnout)}</span></div>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </Sec>
+
+    <Sec id="assets" n="3" t="Assets & liabilities" meta={`${affs.length} affidavits, ${Y0}–${Y1} · as declared · self + spouse + dependents`}>
+      <div class="sm4">
+        {series.map((s) => {
+          const P = pts(s.k);
+          const lv = (last as any)[s.k];
+          return (
+            <figure class="mult" style="margin:0">
+              <figcaption class="mult-k">{s.label}</figcaption>
+              <span class="mult-v">{formatInr(lv.v)}<Src f={lv} l={`${s.label}, ${last.year} affidavit`} v={formatInr(lv.v)} /></span>
+              <div class="plot" role="img" aria-label={`${s.label}: ${affs.map((a: any) => `${a.year} ${formatInr(a[s.k].v)}`).join(", ")}`}>
+                <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points={P.map((q) => `${q.x},${100 - q.y}`).join(" ")} fill="none" stroke="var(--ink)" stroke-width="2" vector-effect="non-scaling-stroke" /></svg>
+                {P.map((q, i) => <span class={`pt ${i === P.length - 1 ? "last" : ""}`} style={`left:${q.x}%;bottom:${q.y}%`} title={`${q.a.year}: ${formatInr(q.a[s.k].v)}`}></span>)}
+              </div>
+              <div class="plot-x" aria-hidden="true"><span>{Y0}</span><span>{Y1}</span></div>
+            </figure>
+          );
+        })}
+      </div>
+      <p class="small muted" style="margin:0">All four panels share one scale, so heights compare directly. Rupee values are as declared, not adjusted for inflation.</p>
+      <div class="scroll">
+        <div class="sub">Every affidavit <span class="label">one source per row: that year's affidavit · last column <span class="calc">calculated by netabook</span></span></div>
+        <table class="tbl stack">
+          <thead><tr><th>Affidavit</th><th class="r">Total</th><th class="r">Movable</th><th class="r">Immovable</th><th class="r">Self</th><th class="r">Spouse</th><th class="r">Dependents</th><th class="r">Liabilities</th><th class="r">Change</th></tr></thead>
+          <tbody>{affs.map((a, i) => (
+            <tr>
+              <td class="lead" data-l="Affidavit">{a.year} · {a.house}<Src f={a.total} l={`All figures in this row: ${a.year} affidavit`} v={`Total ${formatInr(a.total.v)}; movable ${formatInr(a.movable.v)}; immovable ${formatInr(a.immovable.v)}; liabilities ${formatInr(a.liabilities.v)}`} /></td>
+              <td class="r" data-l="Total">{inrShort(a.total.v)}</td>
+              <td class="r" data-l="Movable">{inrShort(a.movable.v)}</td>
+              <td class="r" data-l="Immovable">{inrShort(a.immovable.v)}</td>
+              <td class="r" data-l="Self">{inrShort(a.holders.v.self)}</td>
+              <td class="r" data-l="Spouse">{inrShort(a.holders.v.spouse)}</td>
+              <td class="r" data-l="Dependents">{inrShort(a.holders.v.dependents)}</td>
+              <td class="r" data-l="Liabilities">{inrShort(a.liabilities.v)}</td>
+              <td class="r full" data-l="Change since previous">{i === 0 ? "—" : chg(affs[i - 1].total.v, a.total.v)}</td>
+            </tr>
+          ))}</tbody>
+        </table>
+      </div>
+    </Sec>
+
+    <Sec id="education" n="4" t="Education & occupation" meta="Per affidavit, shown side by side exactly as declared">
+      <div class="scroll">
+        <table class="tbl stack">
+          <thead><tr><th>Affidavit</th><th>Education</th><th>Occupation (self)</th><th>Occupation (spouse)</th></tr></thead>
+          <tbody>{affs.map((a) => (
+            <tr>
+              <td class="lead n" data-l="Affidavit">{a.year}</td>
+              <td class="full" data-l="Education">{a.education.v}<Src f={a.education} l={`Education, ${a.year} affidavit`} v={a.education.v} /></td>
+              <td class="full" data-l="Self">{a.occupation.v}<Src f={a.occupation} l={`Occupation, ${a.year}`} v={a.occupation.v} /></td>
+              <td class="full" data-l="Spouse">{a.occupationSpouse.v}<Src f={a.occupationSpouse} l={`Spouse's occupation, ${a.year}`} v={a.occupationSpouse.v} /></td>
+            </tr>
+          ))}</tbody>
+        </table>
+      </div>
+    </Sec>
+
+    <Sec id="cases" n="5" t="Criminal cases" meta="As declared in each affidavit · pending or convicted, nothing else">
+      <p class="pending-note" role="note">A pending case is not a conviction. Counts and details are copied from the affidavit; netabook does not add news reports.</p>
+      <div class="hb" style="grid-template-columns:4rem minmax(0,1fr) auto">
+        {affs.map((a) => (
+          <>
+            <span class="num small">{a.year}</span>
+            <span class="units" role="img" aria-label={`${a.pending.v} pending, ${a.convicted.v} convicted`}>
+              {a.pending.v + a.convicted.v === 0 ? <span class="small muted">None declared</span> : <>{Array.from({ length: a.pending.v }, () => <i class="ud"></i>)}{Array.from({ length: a.convicted.v }, () => <i class="ud on"></i>)}</>}
+            </span>
+            <span class="hb-v">{a.pending.v} pending<Src f={a.pending} l={`Pending cases, ${a.year}`} v={String(a.pending.v)} /> · {a.convicted.v} convicted<Src f={a.convicted} l={`Convictions, ${a.year}`} v={String(a.convicted.v)} /></span>
+          </>
+        ))}
+      </div>
+      <div class="legend" aria-hidden="true"><span><i class="key key-ring"></i>Pending (one per case)</span><span><i class="key key-dot"></i>Convicted</span></div>
+      {last.cases.length ? (
+        <div class="scroll">
+          <div class="sub">Cases in the {last.year} affidavit</div>
+          <table class="tbl stack">
+            <thead><tr><th>Case no.</th><th>Court</th><th>Legal sections, in plain words</th><th>Charges framed</th><th>Status</th></tr></thead>
+            <tbody>{last.cases.map((c: any) => (
+              <tr>
+                <td class="lead n" data-l="Case">{c.v.no}<Src f={c} l={`Case ${c.v.no}`} v={`${c.v.status}; ${c.v.court}`} /></td>
+                <td class="full" data-l="Court">{c.v.court}</td>
+                <td class="full" data-l="Sections"><ul style="margin:0;padding-left:1rem">{c.v.sections.map(([act, sec, desc]: string[]) => <li><span class="num small">{act} {sec}</span> — {desc}</li>)}</ul></td>
+                <td data-l="Charges framed">{c.v.framed === true ? "Yes" : c.v.framed === false ? "No" : "Not stated in affidavit"}</td>
+                <td data-l="Status" class="n">{c.v.status === "pending" ? "Pending" : "Convicted"}</td>
+              </tr>
+            ))}</tbody>
+          </table>
+        </div>
+      ) : <p class="empty">No cases declared in the {last.year} affidavit.</p>}
+    </Sec>
+
+    <Sec id="parliament" n="6" t="In Parliament" meta="Per term · comparisons only with the averages published by the source">
+      {!S.parliament ? <Nyr what="The parliamentary record" /> : (
+        <>
+          <div class="sub"><span>{term.ls}th Lok Sabha <span class="label">{term.period}</span></span></div>
+          <div class="grid-3">
+            {[
+              { k: "attendance", l: "Attendance", v: term.attendance, st: term.stateAvg?.v, nat: term.natAvg?.v, max: 100, f: pct },
+              { k: "questions", l: "Questions asked", v: term.questions, st: term.stateAvgQ, nat: term.natAvgQ, max: 450, f: n },
+              { k: "debates", l: "Debates taken part in", v: term.debates, st: term.stateAvgDeb, nat: term.natAvgDeb, max: 80, f: n },
+            ].map((m) => (
+              <div class="card bul">
+                <span class="mult-k">{m.l}</span>
+                {isNA(m.v) ? <Na na={m.v} l={m.l} /> : (
+                  <>
+                    <span class="tile-v">{m.f(m.v.v)}<Src f={m.v} l={`${m.l}, ${term.ls}th Lok Sabha`} v={m.f(m.v.v)} /></span>
+                    <div class="bul-track" role="img" aria-label={`${m.l}: ${m.f(m.v.v)}; state average ${m.f(m.st)}; national average ${m.f(m.nat)}`}>
+                      {[0, 25, 50, 75, 100].map((t) => <span class="bul-tick" style={`left:${t}%`}></span>)}
+                      <span class="mk mk-state" style={`left:${(m.st / m.max) * 100}%`}></span>
+                      <span class="mk mk-nat" style={`left:${(m.nat / m.max) * 100}%`}></span>
+                      <span class="mk mk-dot" style={`left:${(m.v.v / m.max) * 100}%`}></span>
+                    </div>
+                    <div class="axis" aria-hidden="true"><span>0</span><span>{m.k === "attendance" ? "100%" : m.max}</span></div>
+                    <span class="ind-v"><span>State avg {m.f(m.st)}</span><span>National avg {m.f(m.nat)}</span></span>
+                  </>
+                )}
+              </div>
+            ))}
+          </div>
+          <div class="legend" aria-hidden="true"><span><i class="key key-dot"></i>This MP</span><span><i class="key key-line"></i>Karnataka MPs' average</span><span><i class="key key-dline"></i>All MPs' average</span></div>
+
+          {months.length > 0 && (
+            <div class="grid-2">
+              <figure class="chart" style="margin:0">
+                <figcaption class="sub">Questions per month <span class="label">{months[0].key} to {months[months.length - 1].key}</span></figcaption>
+                <div class="strip" role="img" aria-label={`Questions per month: ${months.map((m) => `${m.key} ${m.c}`).join(", ")}`}>
+                  {months.map((m) => <i class={m.c ? "" : "z"} style={`height:${(m.c / mmax) * 100}%`} title={`${m.key}: ${m.c}`}></i>)}
+                </div>
+                <div class="axis" aria-hidden="true"><span>Jun 2024</span><span>Jun 2025</span><span>Nov 2026</span></div>
+                <p class="small muted" style="margin:0">Questions can be asked only while Parliament sits; flat months are between sessions.</p>
+              </figure>
+              <figure class="chart" style="margin:0">
+                <figcaption class="sub">Questions by ministry <span class="label">top 7 of {byMin.size}</span></figcaption>
+                <div class="hb" style="gap:.35rem var(--s3)">
+                  {minTop.map(([k, c]) => <><span class="hb-l">{k}</span><span class="hb-t"><span class="hb-f" style={`width:${(c / minMax) * 100}%`}></span></span><span class="hb-v">{c}</span></>)}
+                  <span class="hb-l muted">{minSorted.length - 7} others</span><span class="hb-t"><span class="hb-f open" style={`width:${(minOther / minMax) * 100}%`}></span></span><span class="hb-v">{minOther}</span>
+                </div>
+              </figure>
+            </div>
+          )}
+
+          {term.qList?.length ? (
+            <div data-list data-page="12" class="chart">
+              <div class="sub">All questions, {term.ls}th Lok Sabha <span class="label">{term.qList.length} · newest first</span></div>
+              <div class="filters" role="search">
+                <label class="vh" for="q-q">Search questions</label>
+                <input id="q-q" type="search" data-q placeholder="Search subject" />
+                <label class="vh" for="q-m">Ministry</label>
+                <select id="q-m" data-f="m"><option value="">All ministries</option>{ministries.map((m) => <option>{m}</option>)}</select>
+                <div class="seg" data-f="t" role="group" aria-label="Question type"><button type="button" data-v="" aria-pressed="true">All</button><button type="button" data-v="Starred" aria-pressed="false">Starred</button><button type="button" data-v="Unstarred" aria-pressed="false">Unstarred</button></div>
+                <span class="count" aria-live="polite"></span>
+              </div>
+              <table class="tbl stack">
+                <thead><tr><th>Date</th><th>Subject</th><th>Ministry</th><th>Type</th></tr></thead>
+                <tbody>{term.qList.map((q) => (
+                  <tr data-row data-q={`${q.v.subject} ${q.v.ministry}`.toLowerCase()} data-m={q.v.ministry} data-t={q.v.type}>
+                    <td class="n nl meta" data-l="Date">{d(q.v.date)}</td>
+                    <td class="lead" data-l="Subject">{q.v.subject}<Src f={q} l={`Question no. ${q.v.no}`} v={q.v.subject} /></td>
+                    <td class="nl meta" data-l="Ministry">{q.v.ministry}</td>
+                    <td class="nl meta" data-l="Type">{q.v.type}</td>
+                  </tr>
+                ))}</tbody>
+              </table>
+              <p class="empty" data-none hidden>No questions match these filters.</p>
+              <div class="more"><button type="button" class="btn" data-more>Show more</button><button type="button" class="btn" data-all>Show all</button></div>
+            </div>
+          ) : isNA(term.questions) ? <p class="empty">Questions list not applicable: Union ministers answer questions; they do not ask them.</p> : null}
+
+          <div class="grid-2">
+            {term.dList?.length ? (
+              <div data-list data-page="6">
+                <div class="sub">Debates <span class="label">{term.dList.length}</span></div>
+                <table class="tbl stack"><thead><tr><th>Date</th><th>Debate</th></tr></thead>
+                  <tbody>{term.dList.map((x) => <tr data-row data-q=""><td class="n nl meta" data-l="Date">{d(x.v.date)}</td><td class="lead" data-l="Debate">{x.v.title}<span class="muted small"> · {x.v.type}</span><Src f={x} l="Debate" v={x.v.title} /></td></tr>)}</tbody></table>
+                <div class="more"><button type="button" class="btn" data-more>Show more</button><span class="count small muted"></span></div>
+              </div>
+            ) : <div><div class="sub">Debates</div><p class="empty">No debates listed for this term yet.</p></div>}
+            <div>
+              <div class="sub">Private member bills <span class="label">{term.bills?.length ?? 0}</span></div>
+              {term.bills?.length ? (
+                <ul class="pc-ev" style="gap:.5rem">{term.bills.map((b) => <li>{b.v.title}<Src f={b} l="Private member bill" v={b.v.title} /><br /><span class="small muted num">Introduced {d(b.v.introduced)} · {b.v.status}</span></li>)}</ul>
+              ) : isNA(term.pmb) ? <Na na={term.pmb} l="Private member bills" /> : <p class="empty">None introduced this term.</p>}
+            </div>
+          </div>
+
+          {p.parliament[1] && (() => { const t = p.parliament[1]; return (
+            <div class="scroll">
+              <div class="sub">Earlier terms <span class="label">totals only</span></div>
+              <table class="tbl stack">
+                <thead><tr><th>Term</th><th class="r">Attendance</th><th class="r">State avg</th><th class="r">Questions</th><th class="r">Debates</th><th class="r">Private bills</th></tr></thead>
+                <tbody><tr>
+                  <td class="lead" data-l="Term">{t.ls}th Lok Sabha · {t.period}</td>
+                  <td class="r" data-l="Attendance">{pct(t.attendance.v)}<Src f={t.attendance} l={`Attendance, ${t.ls}th Lok Sabha`} v={pct(t.attendance.v)} /></td>
+                  <td class="r" data-l="State avg">{pct(t.stateAvg.v)}</td>
+                  <td class="r" data-l="Questions">{n(t.questions.v)}<Src f={t.questions} l="Questions, 17th Lok Sabha" v={n(t.questions.v)} /></td>
+                  <td class="r" data-l="Debates">{n(t.debates.v)}<Src f={t.debates} l="Debates, 17th Lok Sabha" v={n(t.debates.v)} /></td>
+                  <td class="r" data-l="Private bills">{t.pmb.v}<Src f={t.pmb} l="Private bills, 17th Lok Sabha" v={String(t.pmb.v)} /></td>
+                </tr></tbody>
+              </table>
+            </div>
+          ); })()}
+        </>
+      )}
+    </Sec>
+
+    <Sec id="mplads" n="7" t="MPLADS funds" meta={`Local Area Development fund · entitlement ${inrShort(p.mplads.entitlement.v)} a year`}>
+      {!S.mplads ? <Nyr what="MPLADS spending" /> : (
+        <>
+          <div class="grid-2">
+            <figure class="chart" style="margin:0">
+              <figcaption class="sub">Released → sanctioned → spent, per year <span class="label">scale to {inrShort(ymax)}</span></figcaption>
+              <div class="legend" aria-hidden="true"><span><i class="key key-open"></i>Released</span><span><i class="key key-hatch"></i>Sanctioned</span><span><i class="key key-solid"></i>Spent</span><span><i class="key key-dline"></i>Entitlement {inrShort(p.mplads.entitlement.v)}<Src f={p.mplads.entitlement} l="Annual MPLADS entitlement" v={formatInr(p.mplads.entitlement.v)} /></span></div>
+              <div class="flow">
+                {yrs.map((y) => (
+                  <div class="flow-row">
+                    <span class="flow-yr">{y.year}</span>
+                    {y.na ? <Na na={y.na} l={`MPLADS ${y.year}`} /> : (
+                      <div>
+                        <div class="flow-bars" role="img" aria-label={`${y.year}: released ${formatInr(y.released.v)}, sanctioned ${formatInr(y.sanctioned.v)}, spent ${formatInr(y.spent.v)}`}>
+                          {(["rel", "san", "spe"] as const).map((k) => { const v = k === "rel" ? y.released.v : k === "san" ? y.sanctioned.v : y.spent.v; return <div class={`flow-bar ${k}`}><b style={`width:${(v / ymax) * 100}%`}></b><span class="flow-ent" style={`left:${(p.mplads.entitlement.v / ymax) * 100}%`}></span></div>; })}
+                        </div>
+                        <div class="flow-nums"><span>Rel {inrShort(y.released.v)}<Src f={y.released} l={`Released, ${y.year}`} v={formatInr(y.released.v)} /></span><span>Sanc {inrShort(y.sanctioned.v)}<Src f={y.sanctioned} l={`Sanctioned, ${y.year}`} v={formatInr(y.sanctioned.v)} /></span><span>Spent {inrShort(y.spent.v)}<Src f={y.spent} l={`Spent, ${y.year}`} v={formatInr(y.spent.v)} /></span></div>
+                      </div>
+                    )}
+                  </div>
+                ))}
+              </div>
+              <p class="small muted" style="margin:0">Sanctioned can be more than released in a year because unspent money carries over. Totals 2019–26: released {inrShort(tot.rel)}, sanctioned {inrShort(tot.san)}, spent {inrShort(tot.spe)}, unspent {inrShort(tot.rel - tot.spe)} <span class="calc">calculated by netabook</span></p>
+            </figure>
+            <div class="chart">
+              <div class="sub">Works by sector <span class="label">{works.length} works · sanctioned amount</span></div>
+              <div class="hb">{bySector.map(([k, o]) => <><span class="hb-l">{k} <span class="muted">({o.c})</span></span><span class="hb-t"><span class="hb-f" style={`width:${(o.amt / secMax) * 100}%`}></span></span><span class="hb-v">{inrShort(o.amt)}</span></>)}</div>
+              <div class="sub" style="margin-top:var(--s3)">By taluk</div>
+              <div class="hb">{byTaluk.map(([k, o]) => <><span class="hb-l">{k} <span class="muted">({o.c})</span></span><span class="hb-t"><span class="hb-f hatch" style={`width:${(o.amt / talMax) * 100}%`}></span></span><span class="hb-v">{inrShort(o.amt)}</span></>)}</div>
+              <p class="small muted" style="margin:0">Totals summed from the works list <span class="calc">calculated by netabook</span></p>
+            </div>
+          </div>
+
+          <div data-list data-page="10" class="chart">
+            <div class="sub">All works <span class="label">{works.length} · from the MPLADS portal</span></div>
+            <div class="filters" role="search">
+              <label class="vh" for="w-q">Search works</label>
+              <input id="w-q" type="search" data-q placeholder="Search work or village" />
+              <label class="vh" for="w-s">Sector</label>
+              <select id="w-s" data-f="s"><option value="">All sectors</option>{bySector.map(([k]) => <option>{k}</option>)}</select>
+              <label class="vh" for="w-t">Taluk</label>
+              <select id="w-t" data-f="t"><option value="">All taluks</option>{byTaluk.map(([k]) => <option>{k}</option>)}</select>
+              <label class="vh" for="w-st">Status</label>
+              <select id="w-st" data-f="st"><option value="">Any status</option>{Object.entries(WSTAT).map(([k, l]) => <option value={k}>{l}</option>)}</select>
+              <span class="count" aria-live="polite"></span>
+            </div>
+            <table class="tbl stack">
+              <thead><tr><th>Work</th><th>Sector</th><th>Place</th><th>Year</th><th class="r">Sanctioned</th><th class="r">Spent</th><th>Status</th></tr></thead>
+              <tbody>{works.map((w) => (
+                <tr data-row data-q={`${w.v.desc} ${w.v.village} ${w.v.id}`.toLowerCase()} data-s={w.v.sector} data-t={w.v.taluk} data-st={w.v.status}>
+                  <td class="lead" data-l="Work">{w.v.desc}<Src f={w} l={`Work ${w.v.id}`} v={`${w.v.desc}: sanctioned ${formatInr(w.v.amount)}, ${WSTAT[w.v.status]}`} /> <span class="num small muted">{w.v.id}</span></td>
+                  <td data-l="Sector">{w.v.sector}</td>
+                  <td data-l="Place">{w.v.taluk.replace(" taluk", "")} · {w.v.village}</td>
+                  <td class="n" data-l="Year">{w.v.year}</td>
+                  <td class="r" data-l="Sanctioned">{inrShort(w.v.amount)}</td>
+                  <td class="r" data-l="Spent">{w.v.spent ? inrShort(w.v.spent) : "—"}</td>
+                  <td data-l="Status">{WSTAT[w.v.status]}</td>
+                </tr>
+              ))}</tbody>
+            </table>
+            <p class="empty" data-none hidden>No works match these filters.</p>
+            <div class="more"><button type="button" class="btn" data-more>Show more</button><button type="button" class="btn" data-all>Show all</button></div>
+          </div>
+        </>
+      )}
+    </Sec>
+
+    <Sec id="duties" n="8" t="Duties of the role" meta="District monitoring committee (DISHA) and Saansad Adarsh Gram Yojana">
+      {!S.duties ? <Nyr what="This section" /> : (
+        <div class="grid-2">
+          <div class="chart">
+            <div class="sub">DISHA meetings held <span class="label">guidelines expect 4 a year<Src f={{ s: "dishag", a: "2016", c: "2026-11-28" }} l="DISHA guideline: meetings expected per year" v="4 per year" /></span></div>
+            {p.disha.map((x) => (
+              <div class="card" style="display:grid;gap:.35rem;margin-bottom:var(--s2)">
+                <span class="small"><b>{x.district.v}</b><Src f={x.district} l="DISHA district" v={x.district.v} /> · {x.role.v}<Src f={x.role} l="DISHA role" v={x.role.v} /></span>
+                {x.meetings.map((m) => (
+                  <div class="hb" style="grid-template-columns:3rem auto minmax(0,1fr)">
+                    <span class="num small">{m.v.year}</span>
+                    <span class="units" role="img" aria-label={`${m.v.held} of 4 held${m.note ? ", year in progress" : ""}`}>{Array.from({ length: Math.max(4, m.v.held) }, (_, i) => <i class={`ud ${i < m.v.held ? (i >= 4 ? "on extra" : "on") : m.note ? "future" : ""}`}></i>)}</span>
+                    <span class="small">{m.v.held} of 4<Src f={m} l={`DISHA meetings held, ${x.district.v}, ${m.v.year}`} v={`${m.v.held} held`} />{m.note && <span class="muted"> · {m.note.toLowerCase()}</span>}</span>
+                  </div>
+                ))}
+              </div>
+            ))}
+            <div class="legend" aria-hidden="true"><span><i class="key key-dot"></i>Held</span><span><i class="key key-ring" style="border-width:1.5px"></i>Not held</span><span><i class="key key-ring" style="border-style:dotted;border-color:var(--rule-2)"></i>Year not over</span></div>
+          </div>
+          <div>
+            <div class="sub">Adarsh Gram villages adopted <span class="label">{p.sagy.length}</span></div>
+            <table class="tbl stack">
+              <thead><tr><th>Village</th><th>Adopted</th><th>Progress recorded on the portal</th></tr></thead>
+              <tbody>{p.sagy.map((v) => (
+                <tr><td class="lead" data-l="Village">{v.v.village}<Src f={v} l={`SAGY village ${v.v.village}`} v={`${v.v.village}, adopted ${d(v.v.adopted)}`} /><br /><span class="small muted">{v.v.gp} · {v.v.district}</span></td>
+                <td class="n" data-l="Adopted">{d(v.v.adopted)} · {v.v.phase}</td>
+                <td class="full" data-l="Progress">{v.v.progress ?? <Nyr inline />}</td></tr>
+              ))}</tbody>
+            </table>
+          </div>
+        </div>
+      )}
+    </Sec>
+
+    <Sec id="promises" n="9" t="Promises & delivery" meta="Exact words, where they were said, and the evidence behind each status">
+      {!S.promises ? <Nyr what="Promise tracking" /> : (
+        <>
+          <figure class="chart" style="margin:0">
+            <figcaption class="sub">{p.promises.length} promises by status <span class="label">one square per promise</span></figcaption>
+            <div class="hb" style="grid-template-columns:minmax(6rem,9rem) minmax(0,1fr)">
+              {STATUS_ORDER.map((s) => <><span class="small"><Status s={s} /></span><span class="unitchart" role="img" aria-label={`${pCount[s]} ${STATUS_LABEL[s]}`}>{Array.from({ length: pCount[s] }, () => <i class={`u u-${s}`}></i>)}{pCount[s] === 0 && <span class="small muted">0</span>}</span></>)}
+            </div>
+          </figure>
+          <p class="small muted" style="margin:0">A status is set by a reviewer only with the evidence listed under it, judged by what the MP's role allows. "Under review" means the review is not finished. Party-manifesto items appear only where they fall to this MP.</p>
+          <div class="grid-2">
+            {p.promises.map((x) => (
+              <article class="pc">
+                <div class="pc-head"><Status s={x.status} /><span class="label">{x.origin === "own" ? "Own words" : "Party manifesto"} · {x.cat}</span></div>
+                <blockquote class="pc-q">“{x.quote.v}”<Src f={x.quote} l="Promise, exact words" v={x.quote.v} /></blockquote>
+                <div class="pc-meta"><span>{x.where}</span><span>{d(x.said)}</span>{"deadline" in x && x.deadline && <span>Target {d(x.deadline)}</span>}</div>
+                <div class="small"><b>Evidence</b></div>
+                <ul class="pc-ev">{x.evidence.map((e) => <li>{e.v}<Src f={e} l="Evidence" v={e.v} /></li>)}</ul>
+              </article>
+            ))}
+          </div>
+        </>
+      )}
+    </Sec>
+
+    {p.minister && (
+      <Sec id="ministry" n="10" t="Ministry record" meta="Union ministers only · tenure and what the ministry committed to">
+        <ol class="el" style="list-style:none;margin:0;padding:0">
+          {p.minister.tenures.map((t: any) => (
+            <li class="el-row" style="grid-template-columns:7rem minmax(0,1fr)"><span class="num small">{d(t.v.from)} – {t.v.to ? d(t.v.to) : "now"}</span><span>{t.v.role}, {t.v.ministry}<Src f={t} l="Ministerial tenure" v={`${t.v.role}, ${t.v.ministry}`} /></span></li>
+          ))}
+        </ol>
+        <div class="grid-2">
+          {p.minister.commitments.map((x: any) => (
+            <article class="pc">
+              <div class="pc-head"><Status s={x.status} /><span class="label">Ministry commitment</span></div>
+              <blockquote class="pc-q">“{x.quote.v}”<Src f={x.quote} l="Ministry commitment" v={x.quote.v} /></blockquote>
+              <div class="pc-meta"><span>{x.where}</span><span>{d(x.said)}</span></div>
+              <ul class="pc-ev">{x.evidence.map((e: any) => <li>{e.v}<Src f={e} l="Evidence" v={e.v} /></li>)}</ul>
+            </article>
+          ))}
+        </div>
+      </Sec>
+    )}
+
+    <Sec id="constituency" n="11" t="The constituency" meta="Official district figures · each number names the district it covers">
+      {!S.constituency ? <Nyr what="Constituency data" /> : (
+        <>
+          <div class="grid-2">
+            <div>
+              <div class="sub">Assembly segments <span class="label">{p.constituencyInfo.segments.v.length}<Src f={p.constituencyInfo.segments} l="Assembly segments" v={`${p.constituencyInfo.segments.v.length} segments`} /></span></div>
+              <ul style="list-style:none;margin:0;padding:0;columns:2;column-gap:var(--s4)" class="small">
+                {p.constituencyInfo.segments.v.map(([no, nm, dist]) => <li style="break-inside:avoid;padding:.15rem 0"><span class="num muted">{no}</span> {nm} <span class:list={["mk-letter", dist === "North Hills District" && "b"]} style="position:static;display:inline-grid;transform:none;width:1.1rem;height:1.1rem;vertical-align:-.15em">{dist === "Example District" ? "A" : "B"}</span></li>)}
+              </ul>
+            </div>
+            <div>
+              <div class="sub">Districts covered</div>
+              {p.constituencyInfo.districts.map((x) => <p class="small" style="display:flex;gap:.5rem;align-items:center"><span class:list={["mk-letter", x.key === "B" && "b"]} style="position:static;transform:none">{x.key}</span><span><b>{x.name}</b> · {x.note}. Figures below cover the whole district, not only the part inside this constituency.</span></p>)}
+              <div class="legend"><span><span class="mk-letter" style="position:static;transform:none;width:1rem;height:1rem">A</span>Example District</span><span><span class="mk-letter b" style="position:static;transform:none;width:1rem;height:1rem">B</span>North Hills District</span><span><i class="key key-line"></i>Karnataka</span></div>
+            </div>
+          </div>
+          {INDICATOR_GROUPS.map((g) => (
+            <div>
+              <div class="sub" style="border-bottom:1px solid var(--ink);padding-bottom:.3rem;margin:0">{g.group}</div>
+              {g.items.map((it) => { const sc = scale(it); return (
+                <div class="ind">
+                  <span class="ind-l">{it.label}</span>
+                  <div class="bul-track" role="img" aria-label={`${it.label}: Example District ${it.A == null ? "not yet researched" : fmtInd(it.A, it.unit)}; North Hills District ${it.B == null ? "not yet researched" : fmtInd(it.B, it.unit)}${it.state ? `; Karnataka ${fmtInd(it.state, it.unit)}` : ""}`}>
+                    {it.state > 0 && <span class="mk mk-state" style={`left:${pos(it.state, sc)}`} title={`Karnataka ${fmtInd(it.state, it.unit)}`}></span>}
+                    {it.A != null && <span class="mk mk-letter" style={`left:${pos(it.A, sc)}`} title={`A: ${fmtInd(it.A, it.unit)}`}>A</span>}
+                    {it.B != null && <span class="mk mk-letter b" style={`left:${pos(it.B, sc)}`} title={`B: ${fmtInd(it.B, it.unit)}`}>B</span>}
+                  </div>
+                  <span class="ind-v">
+                    <span>A {it.A == null ? <Nyr inline /> : fmtInd(it.A, it.unit)}</span>
+                    <span>B {it.B == null ? <Nyr inline /> : fmtInd(it.B, it.unit)}</span>
+                    {it.state > 0 && <span>KA {fmtInd(it.state, it.unit)}</span>}
+                    <span>{it.a}<Src f={{ s: it.src, a: it.a, c: "2026-11-28" }} l={`${it.label}, district figures`} v={`Example District ${it.A == null ? "—" : fmtInd(it.A, it.unit)}; North Hills District ${it.B == null ? "—" : fmtInd(it.B, it.unit)}`} /></span>
+                  </span>
+                </div>
+              ); })}
+            </div>
+          ))}
+          <p class="small muted" style="margin:0">Scales: percentages run 0–100; counts start at zero. The state line appears only where the source publishes a state value. Position on a line is a number, not a rating: for some indicators a higher number is wanted, for others lower, and netabook does not mark which.</p>
+        </>
+      )}
+    </Sec>
+  </div>
+</div>

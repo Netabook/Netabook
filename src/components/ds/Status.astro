@@ -1,0 +1,7 @@
+---
+/** Neutral status badge: shape + label in one ink. Never colour-coded. */
+interface Props { s: "done" | "partly" | "not_done" | "unclear" | "review" }
+const LABEL = { done: "Done", partly: "Partly done", not_done: "Not done", unclear: "Unclear", review: "Under review" } as const;
+const { s } = Astro.props;
+---
+<span class={`st st-${s}`}><i aria-hidden="true"></i>{LABEL[s]}</span>

@@ -1,0 +1,88 @@
+---
+import Shell from "../../layouts/DesignShell.astro";
+import { HOME } from "../../design/sample.ts";
+import { href } from "../../design/fmt.ts";
+const st = (r: number, t: number) => (r === 0 ? "none" : r >= t ? "full" : "part");
+const counts = { full: HOME.filter((h) => st(h.researched, h.total) === "full").length, part: HOME.filter((h) => st(h.researched, h.total) === "part").length, none: HOME.filter((h) => h.researched === 0).length };
+const RES = { GEN: "General", SC: "SC", ST: "ST" } as Record<string, string>;
+---
+<Shell title="netabook: know your MP before you vote" current="home" shareText="netabook: sourced records of Karnataka's 28 Lok Sabha MPs">
+  <section class="hero">
+    <div style="display:grid;gap:var(--s4)">
+      <span class="label">Karnataka · 18th Lok Sabha · 28 constituencies</span>
+      <h1>Know your MP<br /><em>before you vote.</em></h1>
+      <p style="max-width:36rem;margin:0">What they declared, how they used the role, what they promised and what the records show. Every line links to an official source. No opinions, no ratings.</p>
+      <div class="search" role="search">
+        <label for="q" class="label">Find your MP: constituency, name, party or number</label>
+        <input id="q" type="search" autocomplete="off" placeholder="e.g. River Bend, 24, Example Party" form="none" data-home-q />
+      </div>
+      <p class="small muted" style="margin:0">Not sure of your constituency? It is printed on your voter ID slip. <a href={`${href("method")}#coverage`}>How research is scheduled</a></p>
+    </div>
+    <figure style="margin:0;display:grid;gap:var(--s2)">
+      <figcaption class="sub" style="width:100%">Research status <span class="label">schematic tiles, not a map to scale</span></figcaption>
+      <div class="tmap" role="list" aria-label="Constituencies by research status">
+        {Array.from({ length: 49 }, (_, i) => {
+          const h = HOME.find((x) => x.tile[0] === i % 7 && x.tile[1] === Math.floor(i / 7));
+          if (!h) return <span aria-hidden="true" style="visibility:hidden"></span>;
+          const s = st(h.researched, h.total);
+          const cls = s === "none" ? "r0" : s === "full" ? "r2" : "r1";
+          const label = `${h.no} ${h.name}: ${h.researched} of ${h.total} sections researched`;
+          return h.href ? <a role="listitem" href={href(h.href)} class={cls} style={`--p:${(h.researched / h.total) * 100}%`} title={label} aria-label={label}>{h.no}</a>
+            : <a role="listitem" href={`#pc-${h.no}`} class={cls} style={`--p:${(h.researched / h.total) * 100}%`} title={label} aria-label={label}>{h.no}</a>;
+        })}
+      </div>
+      <div class="legend">
+        <span><i class="key key-solid"></i>All sections ({counts.full})</span>
+        <span><i class="key" style="background:linear-gradient(to top,var(--c-3) 50%,var(--sheet) 50%)"></i>Some sections ({counts.part})</span>
+        <span><i class="key" style="border-style:dashed;background:var(--pending-bg)"></i>Not yet researched ({counts.none})</span>
+      </div>
+      <p class="small muted" style="margin:0;max-width:26rem">Shading shows how much netabook has checked so far. It says nothing about the MP.</p>
+    </figure>
+  </section>
+
+  <section data-list data-page="28" aria-labelledby="list-t" style="display:grid;gap:var(--s3)">
+    <div class="sub" style="border-top:1px solid var(--ink);padding-top:var(--s3)"><h2 id="list-t" style="font:400 var(--t-xl)/1.1 var(--f-display)">All 28 constituencies</h2><span class="label">by constituency number</span></div>
+    <div class="filters">
+      <label class="vh" for="q2">Filter list</label>
+      <input id="q2" type="search" data-q placeholder="Filter list" />
+      <div class="seg" data-f="st" role="group" aria-label="Research status">
+        <button type="button" data-v="" aria-pressed="true">All</button>
+        <button type="button" data-v="full" aria-pressed="false">Researched</button>
+        <button type="button" data-v="part" aria-pressed="false">Partly</button>
+        <button type="button" data-v="none" aria-pressed="false">Not yet</button>
+      </div>
+      <span class="count" aria-live="polite"></span>
+    </div>
+    <ol class="pcl">
+      {HOME.map((h) => {
+        const s = st(h.researched, h.total);
+        const inner = (
+          <>
+            <span class="no">{String(h.no).padStart(2, "0")}</span>
+            <span>
+              <span class="pc-name">{h.name}</span>
+              <span class="who">{h.mp ? <>{h.mp} · {h.party}</> : <span class="nyr-chip">Not yet researched</span>} · {RES[h.res]}</span>
+            </span>
+            <span class="res">
+              <span class="meter" aria-hidden="true">{Array.from({ length: h.total }, (_, i) => <i class={i < h.researched ? "" : "o"}></i>)}</span>
+              <span>{h.researched}/{h.total}</span>
+            </span>
+          </>
+        );
+        return (
+          <li id={`pc-${h.no}`} data-row data-q={`${h.no} ${h.name} ${h.mp ?? ""} ${h.party ?? ""}`.toLowerCase()} data-st={s}>
+            {h.href ? <a class="row" href={href(h.href)}>{inner}</a> : <div class="row">{inner}</div>}
+          </li>
+        );
+      })}
+    </ol>
+    <p class="empty" data-none hidden>No constituency matches. Try the constituency number from your voter slip.</p>
+  </section>
+  <script is:inline>
+  {
+    const top = document.querySelector("[data-home-q]"), inner = document.getElementById("q2");
+    top.addEventListener("input", () => { inner.value = top.value; inner.dispatchEvent(new Event("input")); });
+    top.addEventListener("keydown", (e) => { if (e.key === "Enter") document.getElementById("list-t").scrollIntoView(); });
+  }
+  </script>
+</Shell>

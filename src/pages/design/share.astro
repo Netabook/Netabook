@@ -1,0 +1,99 @@
+---
+import Shell from "../../layouts/DesignShell.astro";
+import { fullProfile, SOURCES } from "../../design/sample.ts";
+import { formatInr, pct, d } from "../../design/fmt.ts";
+const p = fullProfile();
+const a = p.affidavits[p.affidavits.length - 1];
+const t = p.parliament[0];
+const facts = [
+  ["Declared assets", formatInr(a.total.v), `${a.year} affidavit`, a.total],
+  ["Liabilities", formatInr(a.liabilities.v), `${a.year} affidavit`, a.liabilities],
+  ["Criminal cases", `${a.pending.v} pending · ${a.convicted.v} convicted`, `${a.year} affidavit`, a.pending],
+  ["Attendance, 18th LS", pct(t.attendance.v), `state avg ${pct(t.stateAvg.v)}`, t.attendance],
+  ["Questions asked", String(t.questions.v), `state avg ${t.stateAvgQ}`, t.questions],
+  ["Education", "B.Com", `${a.year} affidavit`, a.education],
+  ["MPLADS spent, 2019–26", "₹15.35 cr of ₹24.50 cr", "released · netabook calc.", p.mplads.years[0].released],
+  ["DISHA meetings, 2024–25", "10 of 16 expected", "2 districts", p.disha[0].meetings[0]],
+] as const;
+---
+<Shell title="Share cards | netabook" current="">
+  <style>
+    .sc-wrap { container-type: inline-size; width: 100%; }
+    .sc { background: var(--paper); border: 1px solid var(--ink); box-shadow: 0 10px 30px rgba(26,24,19,.15); display: grid; padding: 5cqw 5.5cqw; gap: 2.6cqw; font-size: 2.6cqw; line-height: 1.35; }
+    .sc-mp { aspect-ratio: 4 / 5; grid-template-rows: auto auto 1fr auto; }
+    .sc-fact { aspect-ratio: 1.91 / 1; grid-template-rows: auto 1fr auto; padding: 4cqw 4.5cqw; gap: 1.6cqw; font-size: 2.1cqw; }
+    .sc-top { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 0.5cqw double var(--ink); padding-bottom: 1.6cqw; font-family: var(--f-num); color: var(--ink-2); }
+    .sc-top b { font: 400 5.2cqw/1 var(--f-display); color: var(--ink); }
+    .sc-top b em { font-style: italic; }
+    .sc-name { font: 400 8.4cqw/1 var(--f-display); }
+    .sc-sub { font-family: var(--f-text); color: var(--ink-2); }
+    .sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 1px solid var(--ink); align-content: start; }
+    .sc-grid div { padding: 2cqw 0; border-bottom: 1px solid var(--rule); display: grid; gap: .5cqw; }
+    .sc-grid div:nth-child(odd) { padding-right: 2.5cqw; border-right: 1px solid var(--rule); }
+    .sc-grid div:nth-child(even) { padding-left: 2.5cqw; }
+    .sc-k { font: 500 2.2cqw/1.2 var(--f-num); color: var(--ink-3); }
+    .sc-v { font: 400 4.2cqw/1.1 var(--f-num); letter-spacing: -.02em; }
+    .sc-s { font: 400 1.9cqw/1.3 var(--f-num); color: var(--ink-2); background: linear-gradient(to top, var(--mark) 0 40%, transparent 40%); justify-self: start; }
+    .sc-foot { font: 400 2cqw/1.45 var(--f-num); color: var(--ink-2); border-top: 1px solid var(--ink); padding-top: 1.6cqw; display: flex; justify-content: space-between; gap: 2cqw; flex-wrap: wrap; }
+    .sc-big { font: 400 7.5cqw/1 var(--f-num); letter-spacing: -.03em; }
+    .sc-fact .sc-k { font-size: 2.3cqw; }
+    .sc-fact .sc-s { font-size: 2cqw; }
+    .sc-note { font: 500 2.1cqw/1.3 var(--f-num); border-left: .6cqw solid var(--ink); background: var(--paper-2); padding: .9cqw 1.4cqw; justify-self: start; }
+  </style>
+  <div class="doc" style="grid-template-columns:minmax(0,1fr)">
+    <div>
+      <span class="label">Share images</span>
+      <h1>Share cards for WhatsApp</h1>
+      <p class="lede">Made at build time as plain images, so they open on any phone. The source, the as-of date and the checked date are drawn inside the image, so they travel with it when forwarded.</p>
+    </div>
+    <div class="grid-2" style="align-items:start">
+      <figure style="margin:0;display:grid;gap:var(--s2)">
+        <figcaption class="sub">Per MP <span class="label">1080 × 1350 px</span></figcaption>
+        <div class="sc-wrap" style="max-width:540px">
+          <div class="sc sc-mp" role="img" aria-label={`Share card for ${p.name.v}`}>
+            <div class="sc-top"><b>neta<em>book</em></b><span>Sourced record · Karnataka</span></div>
+            <div style="display:grid;gap:1cqw"><div class="sc-name">{p.name.v}</div><div class="sc-sub">MP for {p.constituency.name.v} (No. {p.constituency.number.v}) · {p.party.v} · 18th Lok Sabha</div></div>
+            <div class="sc-grid">
+              {facts.map(([k, v, sub, f]) => (
+                <div><span class="sc-k">{k}</span><span class="sc-v">{v}</span><span class="sc-s">{SOURCES[f.s].name.replace(" — sample", "").replace(/, \d{4}$/, "")} · {sub}</span></div>
+              ))}
+            </div>
+            <div class="sc-foot"><span>All facts checked {d(a.total.c)} · A pending case is not a conviction.</span><span>netabook.in/ka/example-mp</span></div>
+          </div>
+        </div>
+      </figure>
+      <div style="display:grid;gap:var(--s5)">
+        <figure style="margin:0;display:grid;gap:var(--s2)">
+          <figcaption class="sub">Per fact <span class="label">1200 × 630 px</span></figcaption>
+          <div class="sc-wrap" style="max-width:600px">
+            <div class="sc sc-fact" role="img" aria-label="Share card for one fact: declared assets">
+              <div class="sc-top"><b>neta<em>book</em></b><span>{p.name.v} · {p.constituency.name.v}</span></div>
+              <div style="display:grid;gap:1cqw;align-content:center"><span class="sc-k">Total assets declared, {a.year} election affidavit</span><span class="sc-big">{formatInr(a.total.v)}</span><span class="sc-s">Self, spouse and dependents · as declared</span></div>
+              <div class="sc-foot"><span>Source: {SOURCES[a.total.s].name.replace(" — sample", "")} · as of {a.year} · checked {d(a.total.c)}</span><span>netabook.in/ka/example-mp#assets</span></div>
+            </div>
+          </div>
+        </figure>
+        <figure style="margin:0;display:grid;gap:var(--s2)">
+          <figcaption class="sub">Per fact, cases <span class="label">the note is part of the image</span></figcaption>
+          <div class="sc-wrap" style="max-width:600px">
+            <div class="sc sc-fact" role="img" aria-label="Share card for one fact: criminal cases">
+              <div class="sc-top"><b>neta<em>book</em></b><span>{p.name.v} · {p.constituency.name.v}</span></div>
+              <div style="display:grid;gap:1cqw;align-content:center"><span class="sc-k">Criminal cases declared, {a.year} election affidavit</span><span class="sc-big">{a.pending.v} pending · {a.convicted.v} convicted</span><span class="sc-note">A pending case is not a conviction.</span></div>
+              <div class="sc-foot"><span>Source: {SOURCES[a.pending.s].name.replace(" — sample", "")}, Part A item 5 · checked {d(a.pending.c)}</span><span>netabook.in/ka/example-mp#cases</span></div>
+            </div>
+          </div>
+        </figure>
+        <div class="card small" style="display:grid;gap:var(--s2)">
+          <b>Rules for every share image</b>
+          <ul style="margin:0;padding-left:1rem">
+            <li>Source name, as-of date and checked date are inside the image, never only in the message.</li>
+            <li>A link to the exact section, so a reader can check the fact in one tap.</li>
+            <li>Case counts always carry "A pending case is not a conviction."</li>
+            <li>No photo of the MP, no party symbol, no colour other than ink and the highlighter.</li>
+            <li>The same six facts for every MP. Missing ones print "Not yet researched".</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</Shell>

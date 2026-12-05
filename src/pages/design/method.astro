@@ -1,0 +1,83 @@
+---
+import Shell from "../../layouts/DesignShell.astro";
+import Nyr from "../../components/ds/Nyr.astro";
+import Status from "../../components/ds/Status.astro";
+import { loadApproved } from "../../../schema/sources.ts";
+import { href } from "../../design/fmt.ts";
+const approved = loadApproved("sources/approved.yaml");
+const TIERS = [
+  [1, "Official government", "Election Commission, Parliament, ministries, national surveys and courts. Used for every fact about an MP."],
+  [2, "Established non-partisan research", "Used as published; for affidavits the original Election Commission document is linked where possible."],
+  [3, "The MP's own words", "Verified official accounts, press releases and approved outlets. Used only to quote what the MP said, never for claims about them."],
+] as const;
+const toc = [["neutrality", "Neutrality rules"], ["included", "What is included"], ["coverage", "Research coverage"], ["sources", "Approved sources"], ["corrections", "Corrections & right of reply"], ["licence", "Licence"]];
+---
+<Shell title="Method, neutrality & sources | netabook" current="method">
+  <div class="doc">
+    <nav class="jump" aria-label="On this page"><ol>{toc.map(([id, t], i) => <li><a href={`#${id}`}><span class="n">{i + 1}</span>{t}</a></li>)}</ol></nav>
+    <article>
+      <span class="label">Method & sources</span>
+      <h1>The rules</h1>
+      <p class="lede">netabook publishes records, not opinions. Every rule below applies in the same way to every MP and every party, and each one is visible on the page.</p>
+
+      <h2 id="neutrality">Neutrality rules</h2>
+      <ol class="rule-list">
+        <li><b>Every fact has a source mark.</b><span>Tap the small page mark <span class="sm" aria-hidden="true"></span> beside any number to see the source, the date it refers to, the date we checked it, an archived copy and a link to report an error.</span></li>
+        <li><b>No opinion.</b><span>No adjectives, ratings, scores, grades or rankings. Charts use one ink colour; categories differ by pattern and shape, never by red or green.</span></li>
+        <li><b>No party colours.</b><span>Party is shown as plain text. The only colour on the site is a highlighter yellow used for source marks and keyboard focus.</span></li>
+        <li><b>Comparisons only with official averages.</b><span>For example, attendance is shown beside the state and national averages published by the same source. MPs are never ranked against each other.</span></li>
+        <li><b>"Not yet researched" is not a verdict.</b><Nyr inline /><span>It looks identical on every page and means only that netabook has not checked it yet.</span></li>
+        <li><b>"Not applicable" is not zero.</b><span><span class="na-tag">Not applicable</span> is used, with the official reason, where a duty does not apply: Union ministers do not sign the attendance register.</span></li>
+        <li><b>Cases exactly as declared.</b><span class="pending-note">A pending case is not a conviction.</span><span>Counts and details come from the affidavit. News allegations are not included.</span></li>
+        <li><b>Promise status needs evidence.</b><span style="display:flex;flex-wrap:wrap;gap:.3rem"><Status s="done" /><Status s="partly" /><Status s="not_done" /><Status s="unclear" /><Status s="review" /></span><span>A status is shown only with the evidence for it, judged by what the MP's role allowed.</span></li>
+        <li><b>Our calculations are labelled.</b><span><span class="calc">calculated by netabook</span> marks any number we worked out, such as the change in assets between two affidavits.</span></li>
+        <li><b>Same page for every MP.</b><span>Every profile has the same sections in the same order, whatever the party.</span></li>
+      </ol>
+
+      <h2 id="included">What is included</h2>
+      <div class="measure">
+        <table class="tbl stack">
+          <thead><tr><th>Section</th><th>What it covers</th><th>Main source</th></tr></thead>
+          <tbody>
+            {[
+              ["Basics", "Name, party, constituency, offices and current roles", "Lok Sabha"],
+              ["Elections", "Every Lok Sabha and Assembly election contested since 2004", "Election Commission"],
+              ["Assets, education, cases", "Every election affidavit since 2004, side by side", "Election Commission affidavits"],
+              ["In Parliament", "Full lists for the current term; totals for earlier terms", "Lok Sabha, PRS"],
+              ["MPLADS", "Funds released, sanctioned and spent; every work funded", "MPLADS portal"],
+              ["Duties", "DISHA meetings and Adarsh Gram villages", "DISHA, SAGY portals"],
+              ["Promises", "The MP's own quoted words, and manifesto items that fall to them", "Official accounts, manifestos"],
+              ["Ministry", "Union ministers only: tenure and ministry commitments", "Gazette, ministry reports"],
+              ["Constituency", "About 30 district indicators, each naming its district", "Census, NFHS, UDISE+ and others"],
+            ].map(([a, b, c]) => <tr><td class="lead" data-l="Section">{a}</td><td class="full" data-l="Covers">{b}</td><td data-l="Source">{c}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="coverage">Research coverage</h2>
+      <p class="measure">MPs are researched in constituency-number order, one section at a time. A profile page appears once its basics have been reviewed. Each section shows its own checked date, and figures are re-checked on a fixed schedule: Parliament lists monthly while Parliament sits, MPLADS quarterly, affidavits after each election.</p>
+
+      <h2 id="sources">Approved sources</h2>
+      <p class="measure">Only these sources are accepted, and an automatic check blocks any other. Adding a source needs its own public review.</p>
+      <div class="grid-3">
+        {TIERS.map(([t, l, note]) => (
+          <div class="card" style="display:grid;gap:var(--s2);align-content:start">
+            <span class="label">Tier {t}</span>
+            <b>{l}</b>
+            <span class="small muted">{note}</span>
+            <ul class="small" style="margin:0;padding-left:1rem;columns:1">{approved.filter((a) => a.tier === t).map((a) => <li>{a.name} <span class="num muted" style="font-size:var(--t-xs)">{a.domain}</span></li>)}</ul>
+          </div>
+        ))}
+      </div>
+
+      <h2 id="corrections">Corrections & right of reply</h2>
+      <div class="grid-2">
+        <div class="card"><h3 style="margin-top:0">Report an error</h3><p class="small">Every source sheet has a "Report an error" button that opens a pre-filled report for that one fact. Confirmed errors are fixed and listed on the <a href={href("corrections")}>corrections log</a> with the old and new value.</p></div>
+        <div class="card"><h3 style="margin-top:0">Right of reply</h3><p class="small">An MP or their office may send an official response about anything on their page. It is linked as-is, without comment, next to the fact it concerns.</p></div>
+      </div>
+
+      <h2 id="licence">Licence</h2>
+      <p class="measure">Data is CC BY 4.0: reuse it with credit to netabook and the original sources. Code is MIT-licensed.</p>
+    </article>
+  </div>
+</Shell>

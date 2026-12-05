@@ -1,0 +1,33 @@
+---
+import Shell from "../../layouts/DesignShell.astro";
+import { href } from "../../design/fmt.ts";
+const SCREENS = [
+  ["home", "Home", "Search by constituency, name, party or number; research status as schematic tiles and a filterable list of 28."],
+  ["mp-full", "MP profile: full data", "At-a-glance strip, sticky section index, all 11 sections with charts, 212 questions and 136 works with filters."],
+  ["mp-partial", "MP profile: partly researched", "Very long name, Independent MP, 3 of 10 sections not started: one identical \"Not yet researched\" state."],
+  ["mp-minister", "MP profile: Union minister", "Attendance, questions and private bills \"Not applicable\" with the official reason; §10 ministry record."],
+  ["method", "Method & sources", "Ten neutrality rules, each shown with the element that enforces it; source tiers; corrections and right of reply."],
+  ["corrections", "Corrections log", "Before → after, why, who raised it; search and filters."],
+  ["share", "Share cards", "Per MP and per fact images for WhatsApp, with source and dates inside the image."],
+  ["system", "Design system", "Tokens with contrast, type scale, spacing, components, states, chart styles and neutrality notes."],
+];
+---
+<Shell title="netabook redesign: all screens" current="">
+  <div style="padding-block:var(--s5);display:grid;gap:var(--s5)">
+    <div style="display:grid;gap:var(--s3);max-width:46rem">
+      <span class="label">Redesign preview · December 2026</span>
+      <h1 style="font:400 var(--t-xxl)/1 var(--f-display)">Denser, more visual, still neutral</h1>
+      <p class="lede" style="margin:0">Every screen below is the real Astro page with fictional sample data. Open them on a phone too: the layouts change at 640px and 1024px. Tap any small page mark <span class="sm" aria-hidden="true"></span> to open its source sheet.</p>
+    </div>
+    <ol class="rule-list" style="counter-reset:none">
+      {SCREENS.map(([k, t, dsc]) => <li style="list-style:none"><a href={href(k)} style="font:400 1.35rem/1.15 var(--f-display)">{t} →</a><span class="small">{dsc}</span></li>)}
+    </ol>
+    <div>
+      <div class="sub">Phone view, 375px <span class="label">scroll inside each frame</span></div>
+      <div style="display:flex;gap:var(--s4);overflow-x:auto;padding-bottom:var(--s3)">
+        {["home", "mp-full", "mp-minister"].map((k) => <iframe src={href(k)} title={`${k} at phone width`} loading="lazy" style="flex:none;width:375px;height:720px;border:1px solid var(--ink);border-radius:18px;background:var(--paper)"></iframe>)}
+      </div>
+    </div>
+  </div>
+</Shell>
+<style is:global>.rule-list li::before { content: none; }</style>
