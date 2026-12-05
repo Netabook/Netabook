@@ -1,0 +1,23 @@
+elections:
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Raichur
+    party: INC
+    result: won
+    votes: 670966
+    vote_pct: 52.02
+    margin: 79781
+    position: 1
+    turnout_pct: 64.9
+    electors: 2010441
+    nota_votes: 9850
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-6 (Karnataka, Raichur-ST): Electors Total, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: Votes (670966) and vote share over total valid votes (52.02%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Raichur / G. KUMAR NAIK. Position 1 = 'Winner' row in Report 32.
