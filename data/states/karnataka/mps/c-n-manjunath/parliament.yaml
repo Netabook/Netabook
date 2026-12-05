@@ -1,0 +1,564 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 92
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 13
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. Sansad debate participation endpoint also reports 13 for the 18th
+      Lok Sabha.
+  questions_count:
+    value: 25
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search also returns 25 questions for this member; those
+      25 are listed below.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2024-11-29'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Setting up of CGHS Centre
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU861_IVKjDS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2024-11-29'
+    checked: '2026-12-05'
+    note: Question No. 861.
+  - value:
+      date: '2024-12-02'
+      type: unstarred
+      ministry: Finance
+      subject: GST exemption on Artificial Limbs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1128_ICag1b.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2024-12-02'
+    checked: '2026-12-05'
+    note: Question No. 1128.
+  - value:
+      date: '2024-12-09'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: CAMPA Fund
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2288_0wvuS5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2024-12-09'
+    checked: '2026-12-05'
+    note: Question No. 2288.
+  - value:
+      date: '2024-12-17'
+      type: unstarred
+      ministry: Textiles
+      subject: Vacant Post in Silk Board
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3667_PyyXZJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2024-12-17'
+    checked: '2026-12-05'
+    note: Question No. 3667.
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Textiles
+      subject: Export of Silk Waste
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2972_ubUqYP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+    note: Question No. 2972.
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: CGHS wellness Centre in  Bengaluru
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3654_SjKKv3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3654.
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Relief Measures to Support Mango Farmers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1383_WtEe6I.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1383.
+  - value:
+      date: '2025-08-06'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Cyber Awareness Camps
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2986_Th5GfI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2025-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2986.
+  - value:
+      date: '2025-08-20'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Targets for Digital Literacy under PMGDISHA
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4580_cjHFHQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2025-08-20'
+    checked: '2026-12-05'
+    note: Question No. 4580.
+  - value:
+      date: '2025-08-21'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: AMRUT 2.0 in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4821_scbeKk.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2025-08-21'
+    checked: '2026-12-05'
+    note: Question No. 4821.
+  - value:
+      date: '2025-12-12'
+      type: starred
+      ministry: Chemicals and Fertilizers
+      subject: Nano Urea Production
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS188_IHdVvR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2025-12-12'
+    checked: '2026-12-05'
+    note: Question No. 188.
+  - value:
+      date: '2025-12-15'
+      type: unstarred
+      ministry: Tourism
+      subject: Promotion of Medical and Wellness Tourism
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2515_KcLvtf.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+    note: Question No. 2515.
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Election in Zila Panchayats
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2734_TmPmuj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+    note: Question No. 2734.
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Wayside facility on NH-275
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4583_xe9vi7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+    note: Question No. 4583.
+  - value:
+      date: '2026-03-20'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Persons Enrolled under AB-PMJAY in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4812_Ww3pzT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2026-03-20'
+    checked: '2026-12-05'
+    note: Question No. 4812.
+  - value:
+      date: '2026-03-23'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Grossly Polluting Industries
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5008_qet6GP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2026-03-23'
+    checked: '2026-12-05'
+    note: Question No. 5008.
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Problems faced by Coconut Growers in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5258_azsiq4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5258.
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Mapping of Renewable Energy Potential
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5475_FM545O.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5475.
+  - value:
+      date: '2026-03-27'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Establishment of Additional CGHS Wellness Centres in Bengaluru
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5740_vePDkZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+    note: Question No. 5740.
+  - value:
+      date: '2026-08-03'
+      type: unstarred
+      ministry: Tourism
+      subject: Promotion of Medical and Wellness Tourism
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2508_O0lRIh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2026-08-03'
+    checked: '2026-12-05'
+    note: Question No. 2508. Asked jointly with 1 other member(s).
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Institutional Framework for Auditing Artificial Intelligence
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2988_RjrNhx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2026-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2988.
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Undocumented Habitations on Private Owned Lands
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3195_CVVN3N.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+    note: Question No. 3195.
+  - value:
+      date: '2026-08-07'
+      type: starred
+      ministry: Health and Family Welfare
+      subject: Effectiveness of Telemedicine Services
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS284_ZZWF4R.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2026-08-07'
+    checked: '2026-12-05'
+    note: Question No. 284.
+  - value:
+      date: '2026-08-11'
+      type: unstarred
+      ministry: Textiles
+      subject: Silk Samagra-2 Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3889_HF40Jm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3889.
+  - value:
+      date: '2026-08-12'
+      type: unstarred
+      ministry: Communications
+      subject: Service-ready under BharatNet Project in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4109_YpVUi4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Dr. C N Manjunath, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5590
+      tier: 1
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+    note: Question No. 4109.
+  debates:
+  - value:
+      date: '2026-03-12'
+      title: Supplementary Demands for Grants � Second Batch for 2025-26
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-15'
+      title: Supplementary Demands for Grants � First Batch for 2025-26
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-04'
+      title: The Health Security Se National Security Cess Bill, 2025
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-04'
+      title: Request to Expedite STRR Project and Release Pending Land Compensation to Farmers in Bangalore Rural
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-03'
+      title: Request for Establishment of Additional CGHS Wellness Centres in Bengaluru
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-24'
+      title: The Finance Bill, 2025
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2025-03-24'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-21'
+      title: Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers
+        Welfare
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-17'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-11'
+      title: Discussion on The Union Budget � 2025-2026
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2025-02-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-09'
+      title: Request to govt. to build barricades along a stretch of 31 kilometres to prevent elephant intrusion and provide
+        same compensation to farmers as employee
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2024-08-09'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-02'
+      title: Discussion on the Demands for Grants Nos. 46 and 47 under the control of the Ministry of Health and Family Welfare
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2024-08-02'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-30'
+      title: (i) General Discussion on the Budget�2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu
+        and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-02'
+      title: Motion of Thanks on the President's Address
+      type: Motion of Thanks on the President's Address
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: C N Manjunath'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2024-07-02'
+    checked: '2026-12-05'
+  committees:
+  - value:
+      committee: Committee on Health and Family Welfare
+      role: Member
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5590&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Health and Family Welfare'', period ''26-Sep-2024 onwards'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
+  - value:
+      committee: The Select Committee on the Insolvency and Bankruptcy Code (Amendment) Bill, 2025
+      role: Member
+      from: '2025-10-01'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5590&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, The Select Committee on the Insolvency and Bankruptcy Code (Amendment) Bill, 2025'',
+        period ''01-Oct-2025 -'''
+    as_of: '2025-10-01'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
