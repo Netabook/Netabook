@@ -137,9 +137,17 @@ gaps:
 - section: promises
   item: MP's own statements and BJP manifesto items for Dharwad / Karnataka / his ministries
   looked_at:
-  - https://sansad.in/api_ls/member/3982?locale=en
-  reason: No official X or Facebook account URL could be taken from a tier 1/2 page (see basics gap), so tier 3 quotes cannot
-    be used; the party manifesto site is not approved. promises.yaml not written.
+    - https://sansad.in/api_ls/member/3982?locale=en
+  reason: No official X or Facebook account URL could be taken from a tier 1/2 page (see basics gap), so tier 3 quotes
+    cannot be used; promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Dharwad, its district or Karnataka (BJP 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://www.bjp.org/
+    - https://bjp.org/
+    - http://www.bjp.org/
+  reason: bjp.org did not respond on 2026-12-06 (HTTP/2 INTERNAL_ERROR and timeouts at 25-30 s, with a browser User-Agent,
+    www and non-www, HTTP and HTTPS, HTTP/1.1 retry), so no manifesto text could be read. Nothing recorded.
 - section: ministry
   item: commitments with official progress data (budget announcements, stated targets, outcome budgets)
   looked_at:
