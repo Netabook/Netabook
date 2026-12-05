@@ -89,12 +89,14 @@ gaps:
   - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
   reason: Not returned by the Sansad questions search, so no question document link is recorded for them.
 - section: mplads
-  item: year totals and works list for the 18th Lok Sabha
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
   looked_at:
+  - https://mplads.mospi.gov.in/
   - https://mplads.gov.in/
   - https://esakshi.mospi.gov.in/
-  - https://mplads.mospi.gov.in/
-  reason: 'On 2026-12-05 https://mplads.gov.in/ timed out (curl exit 28, --max-time 20), https://esakshi.mospi.gov.in/ did not resolve (curl exit 6), and https://mplads.mospi.gov.in/ returned HTTP 405 to a HEAD request. No MPLADS data was retrieved; mplads.yaml not written.'
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
 - section: duties
   item: DISHA district committee meetings held (per year, of 4 expected)
   looked_at:
