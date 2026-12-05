@@ -30,13 +30,6 @@ gaps:
     earlier_offices) but not the constituency, party or result of each election. MyNeta returns 'Page Not Found' for Karnataka
     2004 and 2008. Not recorded as elections.
 - section: affidavits
-  item: whole 2023 Karnataka Assembly affidavit (Hubli-Dharwad-Central)
-  looked_at:
-  - https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
-  reason: 'MyNeta declares total liabilities of Rs 91,09,975.75 (with paise). The schema requires whole rupees and rounding
-    is not allowed, so the affidavit is not recorded. Other fields on that page: total assets Rs 13,51,99,529; immovable Rs
-    10,08,65,000; govt dues Nil; no criminal cases.'
-- section: affidavits
   item: affidavits for 2004, 2008 (and earlier) elections
   looked_at:
   - https://www.myneta.info/karnataka2008/

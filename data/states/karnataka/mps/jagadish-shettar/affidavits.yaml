@@ -245,6 +245,183 @@ affidavits:
       as_of: '2018'
       checked: '2026-12-05'
     items: []
+- election_year: 2023
+  house: assembly
+  constituency: Hubli-Dharwad-Central
+  document:
+    name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+    url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+    tier: 2
+  education:
+    value:
+      qualification: LLB
+      institution: JSS, Sakri Law Vidyalaya, Hubli, Karnataka University
+      year: '1980'
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+      tier: 2
+      locator: Educational Details
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: 'Declared: ''LLB In 1980 from JSS, Sakri Law Vidyalaya, Hubli, Karnataka University''. MyNeta category: Graduate Professional.'
+  occupation_self:
+    value: Lawyer and Agriculture
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+      tier: 2
+      locator: Self Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: House work and Agriculture
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Salary Source, Rent Source, Agriculture Source. Spouse: Agriculture Source. Dependent: Nil.'
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2023'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 100865000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+        url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit), all holders'
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: Immovable assets only; MyNeta total across self, spouse and others as listed.
+    total:
+      value: 135199529
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+        url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2023'
+      checked: '2026-12-05'
+  liabilities:
+    value: 9109975.75
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2021-22
+      self: 2976900
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 1489390
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 2457800
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 1203580
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2017-18
+      self: 1173310
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2018'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2006-07
+      spouse: 146650
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2007'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+        url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2023'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Jagadish Shettar, Hubli-Dharwad-Central'
+        url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2023'
+      checked: '2026-12-05'
+    items: []
 - election_year: 2024
   house: lok_sabha
   constituency: Belgaum
@@ -430,9 +607,15 @@ asset_change:
   inputs:
   - affidavits[1].assets.total
   - affidavits[0].assets.total
-- value: 11180677
+- value: 12564224
   derived: true
-  formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2024 minus 2018)
+  formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2023 minus 2018)
   inputs:
   - affidavits[2].assets.total
   - affidavits[1].assets.total
+- value: -1383547
+  derived: true
+  formula: affidavits[3].assets.total - affidavits[2].assets.total (rupees, 2024 minus 2023)
+  inputs:
+  - affidavits[3].assets.total
+  - affidavits[2].assets.total
