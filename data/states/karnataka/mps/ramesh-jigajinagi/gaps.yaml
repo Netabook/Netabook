@@ -52,15 +52,6 @@ gaps:
   reason: The schema requires the declared occupation of self, and these MyNeta pages show no profession or occupation line,
     so the affidavits are not written (the pages show total assets and liabilities, education 'B.A', and no criminal cases).
 - section: affidavits
-  item: movable assets total and breakdown (2014, 2019, 2024)
-  looked_at:
-  - https://www.myneta.info/ls2014/candidate.php?candidate_id=840
-  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
-  - https://affidavit.eci.gov.in/
-  reason: MyNeta renders the movable-assets table through an obfuscated script (not in the page HTML); affidavit.eci.gov.in
-    returns 403. Movable is not recorded; total and immovable are.
-- section: affidavits
   item: legal description of IPC section 171E
   looked_at:
   - https://www.indiacode.nic.in/
