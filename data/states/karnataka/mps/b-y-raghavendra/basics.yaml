@@ -75,6 +75,16 @@ official_profile:
     tier: 1
   as_of: 2024-06
   checked: '2026-12-05'
+photo:
+  value: photos/mps/b-y-raghavendra.jpg
+  source:
+    name: Sansad, Lok Sabha member record
+    url: https://sansad.in/api_ls/member/4570?locale=en
+    tier: 1
+    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/42e41bbb-fc5a-43ca-adbc-e48c1cf99793?source=dsp2'
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 official_accounts:
 - value: https://www.facebook.com/byrbjp
   source:

@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 import { parse } from "yaml";
 import { SCHEMAS, MP_FILE_KINDS } from "../schema/index.ts";
@@ -147,6 +147,11 @@ export function validateRepo(root: string, today: string): { errors: Issue[]; wa
         officialAccounts.set(key, doc.official_accounts.map((a: any) => String(a?.value ?? "")).filter(Boolean));
       if (k.kind === "basics" && isObj(doc) && isObj(doc.party) && typeof doc.party.value === "string")
         mpParty.set(key, doc.party.value);
+      if (k.kind === "basics" && isObj(doc) && isObj(doc.photo) && typeof doc.photo.value === "string") {
+        const v = doc.photo.value;
+        if (v !== `photos/mps/${k.mpFolder}.jpg` || !existsSync(join(root, "public", v)))
+          errors.push({ file, path: "photo.value", message: `photo file must exist at public/photos/mps/${k.mpFolder}.jpg` });
+      }
       walk(doc, "", (n, path) => {
         const q = isObj(n.quote) ? n.quote : null;
         const src = q && isObj(q.source) ? q.source : null;

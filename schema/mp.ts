@@ -27,6 +27,8 @@ export const Basics = obj({
   house: z.literal("lok_sabha"),
   lok_sabha: int,
   official_profile: fact(httpUrl),
+  /** Official portrait stored with the site at public/<value>, e.g. photos/mps/<mp-id>.jpg; source is the record it came from. */
+  photo: fact(z.string().regex(/^photos\/mps\/[a-z0-9-]+\.jpg$/)).optional(),
   /** The MP's official social accounts (e.g. https://x.com/handle), each sourced from an official page. Tier 3 quotes must come from these. */
   official_accounts: z.array(fact(httpUrl)).optional(),
   earlier_offices: z.array(fact(obj({ office: s, from: PartialDate, to: PartialDate.optional() }))),
