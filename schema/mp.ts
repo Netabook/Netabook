@@ -74,8 +74,8 @@ export const Affidavits = obj({
       occupation_spouse: fact(s).optional(),
       income_sources: fact(s).optional(),
       assets: obj({
-        movable: money,
-        immovable: money,
+        movable: money.optional(),
+        immovable: money.optional(),
         total: money,
         by_holder: inrFact(obj({ self: count, spouse: count.optional(), dependents: count.optional() })).optional(),
         breakdown: inrFact(z.partialRecord(z.enum(ASSET_CATEGORIES), count)).optional(),
