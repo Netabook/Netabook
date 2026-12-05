@@ -39,14 +39,6 @@ gaps:
   reason: No fetched page names the constituency, party or result for these elections; MyNeta search returns no entries before
     2008 for this name.
 - section: affidavits
-  item: movable assets total and breakdown (2009, 2013, 2014, 2018, 2023, 2024)
-  looked_at:
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
-  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
-  - https://affidavit.eci.gov.in/
-  reason: MyNeta renders the movable-assets table through a script that is not in the page HTML for these years; affidavit.eci.gov.in
-    returns 403. Only 2008 shows the movable total.
-- section: affidavits
   item: immovable assets total for 2014
   looked_at:
   - https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
