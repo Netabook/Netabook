@@ -1,0 +1,420 @@
+affidavits:
+- election_year: 2019
+  house: lok_sabha
+  constituency: Bangalore South
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Tejasvi Surya, Bangalore South'
+    url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+    tier: 2
+  education:
+    value:
+      qualification: BAL, LLB
+      institution: Bangalore Institute of Legal Studies, Bangalore
+      year: '2013'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+      tier: 2
+      locator: Educational Details
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: 'Declared: ''BAL, LLB From Bangalore Institute of Legal Studies, Bangalore In 2013''. MyNeta category: Graduate
+      Professional.'
+  occupation_self:
+    value: Advocate
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+      tier: 2
+      locator: Self Profession
+    as_of: '2019'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Not Applicable
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2019'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Professional Income, Interest Income. Spouse: Not Applicable. Dependent: Not Applicable.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2019'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 1346593
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Tejasvi Surya, Bangalore South'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+        tier: 2
+        locator: Assets & Liabilities
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: MyNeta shows total assets Rs 13,46,593 and immovable assets 'Nil' for every holder. The movable-assets table on
+        MyNeta is rendered by a script and could not be read, so this movable figure equals the declared total with immovable
+        Nil; breakdown by holder and category is in gaps.yaml.
+    immovable:
+      value: 0
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Tejasvi Surya, Bangalore South'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: Declared 'Nil'.
+    total:
+      value: 1346593
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Tejasvi Surya, Bangalore South'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2019'
+      checked: '2026-12-05'
+  liabilities:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2017-18
+      self: 513220
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2018'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Tejasvi Surya, Bangalore South'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2019'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Tejasvi Surya, Bangalore South'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2019'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2024
+  house: lok_sabha
+  constituency: Bangalore South
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+    tier: 2
+  education:
+    value:
+      qualification: BA, LLB
+      institution: Bangalore Institute of Legal Studies (Affiliated to Bangalore University), Bengaluru
+      year: '2013'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''BA, LLB., Bangalore Institute of Legal Studies (Affiliated to Bangalore University) Bengaluru 2013''.
+      MyNeta category: Graduate Professional.'
+  occupation_self:
+    value: Advocate
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: NA
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Personal Income, Salary as Member of Parliament, Interest Income and Dividend Income. Spouse: NA. Dependent:
+      NA.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 41030489
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+        tier: 2
+        locator: Assets & Liabilities
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: MyNeta shows total assets Rs 4,10,30,489 and immovable assets 'Nil' for every holder. The movable-assets table
+        on MyNeta is rendered by a script and could not be read, so this movable figure equals the declared total with immovable
+        Nil; breakdown by holder and category is in gaps.yaml.
+    immovable:
+      value: 0
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: Declared 'Nil'.
+    total:
+      value: 41030489
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+  liabilities:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 4413050
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 3586300
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 1435610
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 1961070
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 1191000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 3
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+        tier: 2
+        locator: 'Cases where Convicted: No Cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: Crime No. 51/2024 dated 20-3-2024
+        police_station: Halasuru Gate PS, Bengaluru
+        court: 6th ACMM, Bengaluru
+        sections:
+        - act: Indian Penal Code
+          section: 153A
+          description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence,
+            language, etc., and doing acts prejudicial to maintenance of harmony
+        - act: Indian Penal Code
+          section: 295A
+          description: Deliberate and malicious acts, intended to outrage religious feelings of any class by insulting its
+            religion or religious beliefs
+        - act: Representation of the People Act, 1951
+          section: 123(3A)
+          description: 'Corrupt practice: promotion of, or attempt to promote, feelings of enmity or hatred between different
+            classes of citizens on grounds of religion, race, caste, community or language, by a candidate or agent for the
+            furtherance of the candidate''s election'
+        charges_framed: false
+        status: pending
+      source: &id001
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending'
+      as_of: '2024-03-20'
+      checked: '2026-12-05'
+      note: 'Declared: ''Honorable Karnataka High Court in CRL.P.No. 2772/2024 (482) vide Order dated 22-3-2024 has stayed
+        further Investigation and Proceedings in the FIR No. 51/2024 Pending before 6th ACMM, Bengaluru''. Affidavit lists
+        the other Act as ''Section- 123(3A), of The Representation of People Act 1950, 1951, 1989''.'
+    - value:
+        case_number: Crime No. 50/2024 dated 19-3-2024
+        police_station: Halasuru Gate PS, Bengaluru
+        court: 6th ACMM, Bengaluru
+        sections:
+        - act: Indian Penal Code
+          section: '143'
+          description: Punishment for being member of an unlawful assembly
+        - act: Indian Penal Code
+          section: '149'
+          description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+        - act: Indian Penal Code
+          section: '188'
+          description: Disobedience to order duly promulgated by public servant
+        - act: Indian Penal Code
+          section: '283'
+          description: Danger or obstruction in public way or line of navigation
+        - act: Indian Penal Code
+          section: '290'
+          description: Punishment for public nuisance in cases not otherwise provided for
+        - act: Indian Penal Code
+          section: '268'
+          description: Public nuisance
+        charges_framed: false
+        status: pending
+      source: *id001
+      as_of: '2024-03-19'
+      checked: '2026-12-05'
+      note: 'Declared: ''Honorable Karnataka High Court in CRL.P.No. 2773/2024 (482) vide order dated 22-3-2024 has stayed
+        further Investigation and Proceedings in the FIR No. 50/2024 Pending before 6th ACMM, Bengaluru''.'
+    - value:
+        case_number: FIR 200/2022 dated 30-3-2022; CR Case No. 12/2022
+        police_station: Civil Lines PS, New Delhi
+        court: Rouse Avenue Courts, New Delhi
+        sections:
+        - act: Indian Penal Code
+          section: '143'
+          description: Punishment for being member of an unlawful assembly
+        - act: Indian Penal Code
+          section: '147'
+          description: Punishment for rioting
+        - act: Indian Penal Code
+          section: '149'
+          description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+        - act: Indian Penal Code
+          section: '186'
+          description: Obstructing public servant in discharge of public functions
+        - act: Indian Penal Code
+          section: '188'
+          description: Disobedience to order duly promulgated by public servant
+        - act: Indian Penal Code
+          section: '332'
+          description: Voluntarily causing hurt to deter public servant from his duty
+        - act: Indian Penal Code
+          section: '353'
+          description: Assault or criminal force to deter public servant from discharge of his duty
+        charges_framed: false
+        status: pending
+      source: *id001
+      as_of: '2022-03-30'
+      checked: '2026-12-05'
+      note: 'Declared: ''Honorable Delhi High Court in CRL.M.C.No. 3867/2023 vide order dated 25-5-2023 has stayed further
+        Proceedings in the CR Case No. 12/2022 Pending before Rouse Avenue Courts, New Delhi''.'
+asset_change:
+- value: 39683896
+  derived: true
+  formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2024 minus 2019)
+  inputs:
+  - affidavits[1].assets.total
+  - affidavits[0].assets.total

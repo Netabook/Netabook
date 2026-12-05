@@ -1,0 +1,107 @@
+gaps:
+- section: basics
+  item: whole file (basics.yaml not written)
+  looked_at:
+  - https://sansad.in/api_ls/member/5182?locale=en
+  - https://sansad.in/api_ls/member?loksabha=18&searchText=Tejasvi&page=1&size=10&locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+  - https://prsindia.org/mptrack/18th-lok-sabha/tejasvi-surya
+  - https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+  reason: 'The schema requires the constituency number. No fetched page states that Bangalore South is PC 26 (sansad.in, MyNeta
+    and PRS do not show the number; www.eci.gov.in is refused by the network). Sourced values ready for basics once the number
+    is sourced: name, gender male, date of birth 1990-11-16, party BJP, reservation GEN (sansad categoryCode blank), official
+    profile https://sansad.in/ls/members/biography/5182?from=members, 17th Lok Sabha term 2019-05-23 to 2024-06-05 (PRS),
+    committee roles (sansad positions held), e-mail tejasvi.surya@mpls.sansad.in, Delhi address No. 34, Lodhi Estate.'
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5182?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+  reason: Not shown on any fetched page.
+- section: basics
+  item: Consultative Committee, Ministry of Finance membership
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5182&locale=en
+  reason: Sansad lists 'Member, Consultative Committee, Ministry of Finance' with no period, so the Lok Sabha term and dates
+    are unknown.
+- section: elections
+  item: votes, vote %, margin, position, turnout, electors, NOTA for 2019 and 2024
+  looked_at:
+  - https://results.eci.gov.in/PcResultGenJune2024/ConstituencywiseS1026.htm
+  - https://results.eci.gov.in/
+  - https://www.eci.gov.in/statistical-reports
+  - https://prsindia.org/general-election-2024
+  reason: results.eci.gov.in 2024 constituency page returns 404 (site now redirects to a 2026 bye-election); www.eci.gov.in
+    refused by the network proxy (HTTP 403).
+- section: affidavits
+  item: movable assets breakdown (cash, deposits, investments, vehicles, jewellery) and split by holder, 2019 and 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629&print=true
+  reason: MyNeta renders the movable-assets table through an obfuscated script; the table is not in the page HTML. affidavit.eci.gov.in
+    blocks automated access. Movable total recorded as declared total with immovable Nil (see note in affidavits.yaml).
+- section: affidavits
+  item: original ECI affidavit links (2019, 2024)
+  looked_at:
+  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in returns 403 to automated access.
+- section: affidavits
+  item: ITR income 2013-14 to 2016-17 (2019 affidavit)
+  looked_at:
+  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+  reason: MyNeta shows 'Rs 0' for these years; it is not clear whether these were declared as zero or left blank, so they
+    are not recorded.
+- section: affidavits
+  item: affidavit filed before 2019
+  looked_at:
+  - https://www.myneta.info/search_myneta.php?q=Tejasvi+Surya
+  reason: MyNeta search shows only Lok Sabha 2019 and 2024 for this candidate; no earlier affidavit found.
+- section: parliament
+  item: list of debates for the 18th Lok Sabha from sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=5182&loksabha=18&house=LS
+  reason: Sansad reports 30 debate participations but the per-debate list endpoint was not found; the 28 debates listed come
+    from PRS MP Track.
+- section: parliament
+  item: private member bills list, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/tejasvi-surya
+  reason: PRS shows 0 private member's bills; bills list left empty accordingly.
+- section: mplads
+  item: whole section (entitlement, year totals, works)
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://mplads.mospi.gov.in/digigov/dashboard.html
+  - https://esakshi.mospi.gov.in/
+  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5182&house=LS
+  reason: MPLADS dashboard data is served through an encrypted client-side API; esakshi.mospi.gov.in did not connect; the
+    sansad MPLADS fund endpoint returned an empty list.
+- section: duties
+  item: DISHA meetings and role
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in refused by the network proxy (HTTP 403).
+- section: duties
+  item: SAGY villages adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in connection closed by the network proxy before any response.
+- section: promises
+  item: MP's own statements and BJP manifesto items for Bangalore South / Karnataka
+  looked_at:
+  - sources/approved.yaml
+  reason: No tier-3 sources (MP's official accounts, press releases, news outlets) are on the approved list yet, and the party
+    manifesto site is not approved. promises.yaml not written.
+- section: constituency
+  item: bangalore-south.yaml (assembly segments, districts)
+  looked_at:
+  - https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+  - https://ceo.karnataka.gov.in/
+  reason: ECI delimitation order on www.eci.gov.in and ceo.karnataka.gov.in are both refused by the network proxy (HTTP 403).
+- section: archive
+  item: web.archive.org copies of sources
+  looked_at:
+  - https://web.archive.org/save/
+  reason: web.archive.org is not reachable from this environment; no tier-3 sources were used.

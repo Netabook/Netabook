@@ -1,0 +1,29 @@
+elections:
+- value:
+    year: 2019
+    house: lok_sabha
+    constituency: Bangalore South
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Tejasvi Surya, Bangalore South'
+    url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2019-05-23'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: ECI result pages could not be reached (see gaps.yaml).'
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Bangalore South
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Tejasvi Surya, Bangalore South'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: ECI result pages could not be reached (see gaps.yaml).'
