@@ -5,4 +5,5 @@ export default defineConfig({
   base: "/Netabook",
   output: "static",
   trailingSlash: "ignore",
+  devToolbar: { enabled: false },
 });
