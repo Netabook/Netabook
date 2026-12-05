@@ -116,10 +116,18 @@ gaps:
 - section: promises
   item: MP's own statements (official X and Facebook accounts) and BJP manifesto items for Shimoga / Karnataka
   looked_at:
-  - https://www.x.com/byrbjp
-  - https://www.facebook.com/byrbjp
+    - https://www.x.com/byrbjp
+    - https://www.facebook.com/byrbjp
   reason: X returns a script-only page without post text and Facebook redirects to a login page, so no post text could be
-    quoted exactly. The party manifesto site is not on the approved list. promises.yaml not written.
+    quoted exactly. promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Shimoga, its district or Karnataka (BJP 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://www.bjp.org/
+    - https://bjp.org/
+    - http://www.bjp.org/
+  reason: bjp.org did not respond on 2026-12-06 (HTTP/2 INTERNAL_ERROR and timeouts at 25-30 s, with a browser User-Agent,
+    www and non-www, HTTP and HTTPS, HTTP/1.1 retry), so no manifesto text could be read. Nothing recorded.
 - section: archive
   item: web.archive.org copies of sources
   looked_at:

@@ -125,9 +125,16 @@ gaps:
 - section: promises
   item: MP own statements and BJP manifesto items for Chikkballapur / Karnataka
   looked_at:
-  - https://sansad.in/api_ls/member/5602?locale=en
-  reason: No official X or Facebook account is listed on a tier 1/2 page, so no tier 3 quote can be recorded; the BJP manifesto
-    is not on the approved source list.
+    - https://sansad.in/api_ls/member/5602?locale=en
+  reason: No official X or Facebook account is listed on a tier 1/2 page, so no tier 3 quote can be recorded.
+- section: promises
+  item: party-manifesto items naming Chikkballapur, its district or Karnataka (BJP 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://www.bjp.org/
+    - https://bjp.org/
+    - http://www.bjp.org/
+  reason: bjp.org did not respond on 2026-12-06 (HTTP/2 INTERNAL_ERROR and timeouts at 25-30 s, with a browser User-Agent,
+    www and non-www, HTTP and HTTPS, HTTP/1.1 retry), so no manifesto text could be read. Nothing recorded.
 - section: affidavits
   item: Liabilities 2023 and Lok Sabha 2024, calculated-sum figure differs from Grand Total of Liabilities (as per affidavit)
   looked_at:

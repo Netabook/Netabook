@@ -88,7 +88,15 @@ gaps:
 - section: promises
   item: MP own statements and BJP manifesto items for Bangalore Rural / Karnataka
   looked_at:
-  - https://sansad.in/api_ls/member/5590?locale=en
-  - https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+    - https://sansad.in/api_ls/member/5590?locale=en
+    - https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
   reason: No official X/Facebook account is named on any approved page, so tier 3 quotes cannot be used; no tier 1/2 page
     fetched contains a quote with a date and venue. promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Bangalore Rural, its district or Karnataka (BJP 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://www.bjp.org/
+    - https://bjp.org/
+    - http://www.bjp.org/
+  reason: bjp.org did not respond on 2026-12-06 (HTTP/2 INTERNAL_ERROR and timeouts at 25-30 s, with a browser User-Agent,
+    www and non-www, HTTP and HTTPS, HTTP/1.1 retry), so no manifesto text could be read. Nothing recorded.

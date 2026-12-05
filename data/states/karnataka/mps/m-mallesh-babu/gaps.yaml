@@ -120,7 +120,14 @@ gaps:
 - section: promises
   item: own statements and party-manifesto items
   looked_at:
-  - https://sansad.in/api_ls/member/5655?locale=en
-  - https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
-  reason: No official X/Facebook account is listed on Sansad, so no tier 3 quote can be used; no JD(S) manifesto document
-    was found on an approved domain. promises.yaml not written.
+    - https://sansad.in/api_ls/member/5655?locale=en
+    - https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+  reason: No official X/Facebook account is listed on Sansad, so no tier 3 quote can be used; promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Kolar or Karnataka (JD(S))
+  looked_at:
+    - https://jds.ind.in/
+    - https://jds.ind.in/download.php
+  reason: jds.ind.in has a Kannada 'ಪ್ರಣಾಳಿಕೆ' section that summarises the Pancharatna programme (education, health,
+    farmers, housing, youth and women) with no document, date or constituency-specific item, and no 2024 Lok Sabha
+    manifesto document is on the site. Nothing recorded.
