@@ -1,0 +1,25 @@
+elections:
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Gulbarga
+    party: INC
+    result: won
+    votes: 652321
+    vote_pct: 50.1
+    margin: 27205
+    position: 1
+    turnout_pct: 62.48
+    electors: 2098778
+    nota_votes: 8429
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-5 (Karnataka, Gulbarga-SC): Electors Total, Polling Percentage, Votes for NOTA (including postal),
+      Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: 'Votes (652321) and vote share over total valid votes (50.1%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Gulbarga / RADHAKRISHNA. Position 1 = ''Winner'' row in Report 32. Runner-up: Dr. Umesh G Jadhav (BJP),
+    625116 votes.'
