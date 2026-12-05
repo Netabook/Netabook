@@ -19,8 +19,8 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
     note: 'Declared: ''BSc., St. Aloysius college, mangalore university 2002, Cerftificate course in business management of
-      defence officers in Indian institute of management , indore 2010''. MyNeta category: Graduate. Year 2002 is for the
-      BSc; 2010 is for the certificate course.'
+      defence officers in Indian institute of management , indore 2010''. MyNeta category: Graduate. Year 2002 is for
+      the BSc; 2010 is for the certificate course.'
   occupation_self:
     value: Business
     source:
@@ -50,6 +50,16 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 2706365
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 4350000
       unit: inr
@@ -72,17 +82,25 @@ affidavits:
       checked: '2026-12-05'
     breakdown:
       value:
+        cash: 80000
+        bank_deposits: 190939
+        vehicles: 815001
+        jewellery: 900000
         agricultural_land: 4350000
       unit: inr
       source:
         name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
         url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
         tier: 2
-        locator: 'Details of Immovable Assets: i Agricultural Land (five plots, Talapadi village, Ullal taluk)'
+        locator: 'Details of Immovable Assets: i Agricultural Land (five plots, Talapadi village, Ullal taluk); Details of
+          Movable Assets: category totals, ''Rs'' total column'
       as_of: '2024'
       checked: '2026-12-05'
-      note: Immovable assets only; the movable-assets breakdown is not recorded (see gaps.yaml). Agricultural land is declared
-        as inherited, 1/4th share in each plot.
+      note: "Immovable assets only; the movable-assets breakdown is not recorded (see gaps.yaml). Agricultural land is
+        declared as inherited, 1/4th share in each plot. Movable categories from 'Details of Movable Assets' (rows as
+        listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures,
+        shares); Vehicles: motor vehicles; Jewellery: row vii; Other: other assets. Declared 'Nil': investments, other.
+        Rows not mapped to a category and not included: Personal loans/advance given: 7,20,425."
   liabilities:
     value: 962010
     unit: inr
@@ -205,4 +223,5 @@ affidavits:
       as_of: '2024'
       checked: '2026-12-05'
       note: 'Affidavit lists ''Section 127A & 133 of The Representation of People Act 1950, 1951, 1989''. Appeal filed: Yes.
-        Declared status of appeal: ''Crl. P.No. 2675/2024 (482) Pending Before The Honble High Court of Karnataka, Bengaluru''.'
+        Declared status of appeal: ''Crl. P.No. 2675/2024 (482) Pending Before The Honble High Court of Karnataka,
+        Bengaluru''.'

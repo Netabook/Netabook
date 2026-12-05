@@ -19,12 +19,6 @@ gaps:
   - https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
   reason: Sansad shows 1 term and PRS shows 'First Term'; the MyNeta search for the name returns only the Lok Sabha 2024 affidavit. No other election was found, but no ECI page that lists all contests by the person was available, so the absence of others is not asserted.
 - section: affidavits
-  item: movable assets total and breakdown (cash, deposits, investments, vehicles, jewellery), 2024
-  looked_at:
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
-  - https://affidavit.eci.gov.in/
-  reason: MyNeta renders the movable-assets table through a script (not in the page HTML); affidavit.eci.gov.in is not reachable from this environment. Movable is not recorded; total and immovable are. Movable is not derived as total minus immovable.
-- section: affidavits
   item: legal description of Representation of the People Act, 1951 sections 127A and 133
   looked_at:
   - https://www.indiacode.nic.in/
