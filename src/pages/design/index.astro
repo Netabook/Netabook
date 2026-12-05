@@ -16,11 +16,11 @@ const SCREENS = [
   <div style="padding-block:var(--s5);display:grid;gap:var(--s5)">
     <div style="display:grid;gap:var(--s3);max-width:46rem">
       <span class="label">Redesign preview · December 2026</span>
-      <h1 style="font:400 var(--t-xxl)/1 var(--f-display)">Denser, more visual, still neutral</h1>
+      <h1 style="font:700 var(--t-h1)/1 var(--f);letter-spacing:-0.05em">A profile for every MP, drawn from the record</h1>
       <p class="lede" style="margin:0">Every screen below is the real Astro page with fictional sample data. Open them on a phone too: the layouts change at 640px and 1024px. Tap any small page mark <span class="sm" aria-hidden="true"></span> to open its source sheet.</p>
     </div>
     <ol class="rule-list" style="counter-reset:none">
-      {SCREENS.map(([k, t, dsc]) => <li style="list-style:none"><a href={href(k)} style="font:400 1.35rem/1.15 var(--f-display)">{t} →</a><span class="small">{dsc}</span></li>)}
+      {SCREENS.map(([k, t, dsc]) => <li style="list-style:none"><a href={href(k)} style="font:650 1.25rem/1.2 var(--f);letter-spacing:-0.02em">{t} →</a><span class="small">{dsc}</span></li>)}
     </ol>
     <div>
       <div class="sub">Phone view, 375px <span class="label">scroll inside each frame</span></div>

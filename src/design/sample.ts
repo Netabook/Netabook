@@ -146,7 +146,7 @@ function works(n: number) {
     const desc = kinds[Math.floor(r() * kinds.length)].replace("{v}", village).replace("{n}", String(1 + Math.floor(r() * 30)));
     const amt = Math.round((2 + r() * 38) * 1e5 / 1000) * 1000;
     const status = WORK_STATUS[Math.floor(r() * WORK_STATUS.length)];
-    const year = 2019 + Math.floor(r() * 7);
+    const year = [2019, 2022, 2023, 2024, 2025][Math.floor(r() * 5)]; /* no works in 2020-21 and 2021-22: scheme suspended */
     const spent = status === "completed" ? amt : status === "ongoing" ? Math.round(amt * (0.2 + r() * 0.6) / 1000) * 1000 : 0;
     out.push(f({ id: `W-${year}-${String(100 + i).padStart(4, "0")}`, desc, sector, taluk: TALUKS[Math.floor(r() * TALUKS.length)], village, year: `${year}-${String((year + 1) % 100).padStart(2, "0")}`, amount: amt, spent, status }, "mpladsw", `${year}`));
   }

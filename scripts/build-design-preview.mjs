@@ -16,7 +16,10 @@ const fix = (html) => html
 writeFileSync(join(out, "index.html"), fix(readFileSync(join(src, "design", "index.html"), "utf8")));
 for (const p of pages) writeFileSync(join(out, `${p}.html`), fix(readFileSync(join(src, "design", p, "index.html"), "utf8")));
 const used = new Set();
+/* only the CSS and JS the design pages link to; fonts only if that CSS uses them */
+const html = readdirSync(out).filter((f) => f.endsWith(".html")).map((f) => readFileSync(join(out, f), "utf8")).join("\n");
 for (const f of readdirSync(join(src, "_astro"))) {
+  if (!html.includes(`assets/${f}`)) continue;
   let body = readFileSync(join(src, "_astro", f));
   if (f.endsWith(".css")) {
     let css = body.toString().replace(new RegExp(`${base}/_astro/`, "g"), "./");
