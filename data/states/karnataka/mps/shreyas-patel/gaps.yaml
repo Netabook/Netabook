@@ -101,13 +101,14 @@ gaps:
   - https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
   reason: PRS shows 0 private member's bills; bills list left empty accordingly.
 - section: mplads
-  item: whole section (entitlement, year totals, works)
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
   looked_at:
   - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
   - https://esakshi.mospi.gov.in/
-  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5751&house=LS
-  reason: MPLADS dashboard data is served through a client-side API not readable here; esakshi.mospi.gov.in is not reachable;
-    the Sansad MPLADS fund endpoint returned an empty list.
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
 - section: duties
   item: DISHA meetings and role
   looked_at:
