@@ -17,7 +17,7 @@ mps:
   - { mp_id: basavaraj-bommai, name: "Basavaraj Bommai", pc_number: 10, constituency: "Haveri", party: "BJP", union_minister: false, verified: false }
   - { mp_id: pralhad-joshi, name: "Pralhad Joshi", pc_number: 11, constituency: "Dharwad", party: "BJP", union_minister: true, verified: false }
   - { mp_id: vishweshwar-hegde-kageri, name: "Vishweshwar Hegde Kageri", pc_number: 12, constituency: "Uttara Kannada", party: "BJP", union_minister: false, verified: false }
-  - { mp_id: prabha-mallikarjun, name: "Prabha Mallikarjun", pc_number: 13, constituency: "Davanagere", party: "INC", union_minister: false, verified: false }
+  - { mp_id: prabha-mallikarjun, name: "Prabha Mallikarjun", pc_number: 13, constituency: "Davanagere", party: "INC", union_minister: false, verified: true }
   - { mp_id: b-y-raghavendra, name: "B.Y. Raghavendra", pc_number: 14, constituency: "Shimoga", party: "BJP", union_minister: false, verified: false }
   - { mp_id: kota-srinivas-poojary, name: "Kota Srinivas Poojary", pc_number: 15, constituency: "Udupi Chikmagalur", party: "BJP", union_minister: false, verified: false }
   - { mp_id: shreyas-patel, name: "Shreyas Patel", pc_number: 16, constituency: "Hassan", party: "INC", union_minister: false, verified: false }
