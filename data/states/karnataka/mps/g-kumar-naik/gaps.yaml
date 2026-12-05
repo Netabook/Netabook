@@ -28,10 +28,10 @@ gaps:
   - https://affidavit.eci.gov.in/
   reason: MyNeta renders the movable-assets table through an obfuscated script that is not in the page HTML, and it was not executed; affidavit.eci.gov.in is unreachable from this environment. Movable is not recorded; total and immovable are.
 - section: affidavits
-  item: liabilities (declared with paise)
+  item: liabilities paise
   looked_at:
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
-  reason: The affidavit total is Rs 5,04,02,455.94; the schema takes whole rupees, so the value is not recorded rather than rounded.
+  reason: The affidavit total is Rs 5,04,02,455.94; the schema takes whole rupees, so 50402455 is recorded with the paise left out and noted.
 - section: affidavits
   item: original ECI affidavit link (2024)
   looked_at:
