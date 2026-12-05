@@ -1,0 +1,74 @@
+pc_id: bangalore-south
+state: karnataka
+number:
+  value: 26
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 26 (PDF page 209)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Bangalore South
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 26 (PDF page 209)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-26 header 'Bangalore South-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 166
+    name: Govindraj Nagar
+    district: Bangalore
+  - number: 167
+    name: Vijay Nagar
+    district: Bangalore
+  - number: 169
+    name: Chickpet
+    district: Bangalore
+  - number: 170
+    name: Basavanagudi
+    district: Bangalore
+  - number: 171
+    name: Padmanaba Nagar
+    district: Bangalore
+  - number: 172
+    name: B.T.M. Layout
+    district: Bangalore
+  - number: 173
+    name: Jayanagar
+    district: Bangalore
+  - number: 175
+    name: Bommanahalli
+    district: Bangalore
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 26 entry (PDF page 209); assembly constituencies 166-175 listed under ''20 – DISTRICT : BANGALORE'' (PDF
+      pages 199-200)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. District is the 2008 district name 'Bangalore'.
+districts:
+  value:
+  - Bangalore
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 166-175 under ''20 – DISTRICT : BANGALORE'' (PDF pages 199-200)'
+  as_of: '2008'
+  checked: '2026-12-05'

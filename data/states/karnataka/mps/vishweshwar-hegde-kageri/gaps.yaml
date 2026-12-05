@@ -1,0 +1,111 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5554?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/5554?locale=en
+  reason: Sansad's facebook and twitter fields are blank and no other tier 1/2 page fetched names an official account, so
+    official_accounts is not written.
+- section: elections
+  item: Lok Sabha and Assembly elections before 2008 (if any)
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5554&locale=en
+  - https://www.myneta.info/search_myneta.php?q=Vishweshwar+Hegde
+  reason: Sansad lists 'Member, Karnataka Legislative assembly (Six Terms)' for '2008- 2023', but MyNeta search returns Assembly
+    affidavits for 2008, 2013, 2018 and 2023 only. Sansad does not list the elections; no earlier election is recorded.
+- section: elections
+  item: votes, vote %, margin, turnout, electors, NOTA for Assembly elections 2008, 2013, 2018, 2023
+  looked_at:
+  - https://www.myneta.info/Karnataka2023/index.php?action=show_candidates&constituency_id=685
+  - https://old.eci.gov.in/
+  - https://ceo.karnataka.gov.in/
+  reason: MyNeta candidate pages do not carry votes. ECI Assembly statistical reports are on old.eci.gov.in and ceo.karnataka.gov.in,
+    which are unreachable from this environment. Only the won/lost result is recorded.
+- section: affidavits
+  item: 2008 Karnataka Assembly affidavit
+  looked_at:
+  - https://www.myneta.info/karnatka2008/candidate.php?candidate_id=902
+  reason: MyNeta's 2008 page shows qualification (B.com, Karnataka College, Dharwad, 1981-82), assets Rs 1,09,05,910 (movable
+    Rs 85,89,546, immovable Rs 23,16,364), liabilities Nil and no criminal cases, but shows no declared occupation of self,
+    which the schema requires. The 2008 affidavit is not recorded.
+- section: affidavits
+  item: 2004 and earlier affidavits
+  looked_at:
+  - https://www.myneta.info/search_myneta.php?q=Vishweshwar+Hegde
+  - https://affidavit.eci.gov.in/
+  reason: No MyNeta affidavit page for any election before 2008 was found; affidavit.eci.gov.in is unreachable.
+- section: affidavits
+  item: movable assets total and breakdown, 2013, 2018, 2023, 2024
+  looked_at:
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=16
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5839
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+  reason: MyNeta renders the movable-assets table through an obfuscated script that is not in the page HTML. Movable is not
+    recorded; total and immovable are.
+- section: affidavits
+  item: split of assets by self/spouse/dependents
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+  reason: MyNeta lists HUF as a separate holder column; the schema has no HUF field and the movable split is unreadable, so
+    by_holder is not recorded.
+- section: affidavits
+  item: ITR income of spouse and dependents
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+  reason: MyNeta shows spouse ITR as 'None / Rs 0' without saying whether zero was declared; only self ITR income is recorded.
+- section: affidavits
+  item: original ECI affidavit links
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in returns 403.
+- section: parliament
+  item: list of debates from sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=5554&loksabha=18&house=LS
+  reason: Sansad reports 17 debate participations; the per-debate list endpoint was not found. The 13 debates listed come
+    from PRS MP Track.
+- section: parliament
+  item: questions count difference
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+  reason: PRS reports 245 questions; the Sansad search returns 239. Both counts are recorded as published; 239 are listed.
+- section: mplads
+  item: whole section (entitlement, year totals, works)
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://esakshi.mospi.gov.in/
+  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5554&house=LS
+  reason: MPLADS dashboard data is served through an encrypted client-side API; esakshi.mospi.gov.in is unreachable; the sansad
+    MPLADS fund endpoint returns an empty list.
+- section: duties
+  item: DISHA meetings and role
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in returns HTTP 401 (login required).
+- section: duties
+  item: SAGY villages adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in is unreachable from this environment.
+- section: promises
+  item: MP's own statements and BJP manifesto items for Uttara Kannada / Karnataka
+  looked_at:
+  - https://sansad.in/api_ls/member/5554?locale=en
+  reason: No official X or Facebook account is named on a tier 1/2 page, so tier 3 social posts cannot be used. The party
+    manifesto site is not on the approved list. promises.yaml not written.
+- section: basics
+  item: dates of Speaker and Education Minister positions
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5554&locale=en
+  reason: Sansad gives the periods as '01-May-2019 - 01-05-2023' and '01-May-2008 - 01-04-2013'; the dates are read as day-month-year.
+    The body or government is not named.

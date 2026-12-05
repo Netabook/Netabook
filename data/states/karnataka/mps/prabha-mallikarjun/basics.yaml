@@ -1,0 +1,152 @@
+mp_id: prabha-mallikarjun
+name:
+  value: Prabha Mallikarjun
+  source:
+    name: Sansad, Lok Sabha member biography (Prabha Mallikarjun)
+    url: https://sansad.in/api_ls/member/5753?locale=en
+    tier: 1
+    locator: 'fullName: Dr. Prabha Mallikarjun'
+  as_of: 2024-06
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Dr. Prabha Mallikarjun'; PRS lists 'Prabha Mallikarjun'.
+gender:
+  value: female
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Prabha&page=1&size=10&locale=en
+    tier: 1
+    locator: 'gender field: Female'
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1976-03-15'
+  source:
+    name: Sansad, Lok Sabha member biography (Prabha Mallikarjun)
+    url: https://sansad.in/api_ls/member/5753?locale=en
+    tier: 1
+    locator: 'dateOfBirth: 15-Mar-1976'
+  as_of: '1976-03-15'
+  checked: '2026-12-05'
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Prabha Mallikarjun)
+    url: https://sansad.in/api_ls/member/5753?locale=en
+    tier: 1
+    locator: 'partyFname: Indian National Congress (INC)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Davanagere
+    source:
+      name: Sansad, Lok Sabha member biography (Prabha Mallikarjun)
+      url: https://sansad.in/api_ls/member/5753?locale=en
+      tier: 1
+      locator: 'constituency: Davanagere'
+    as_of: 2024-06
+    checked: '2026-12-05'
+    note: PRS spells the constituency 'Davangere'.
+  number:
+    value: 13
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-13 (State code S10 Karnataka, PC 13); header 'Davanagere-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '13-Davanagere' in the ECI Delimitation Order, 2008 (PDF page 208).
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-13 header ''Constituency Name & Code: Davanagere-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Sansad members list leaves categoryCode blank for this member, where reserved seats show (SC) or (ST).
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5753?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5753?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+official_accounts:
+- value: https://twitter.com/DrPrabhaSSM
+  source:
+    name: Sansad, Lok Sabha member biography (Prabha Mallikarjun)
+    url: https://sansad.in/api_ls/member/5753?locale=en
+    tier: 1
+    locator: twitter field
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+- value: https://www.facebook.com/SSMDVG?mibextid=ZbWKwL
+  source:
+    name: Sansad, Lok Sabha member biography (Prabha Mallikarjun)
+    url: https://sansad.in/api_ls/member/5753?locale=en
+    tier: 1
+    locator: facebook field
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+earlier_offices: []
+current_roles:
+- value:
+    role: Member
+    body: India-Ukraine Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5753&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member,India– Ukraine Parliamentary Friendship Group'', period ''25 Feb 2026 Onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: Committee on Government Assurances
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5753&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Government Assurances'', period ''04-Mar-2025 - '''
+  as_of: '2025-03-04'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: Committee on Health and Family Welfare
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5753&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Health and Family Welfare'', period ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: prabha.mallikarjun@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Prabha Mallikarjun)
+      url: https://sansad.in/api_ls/member/5753?locale=en
+      tier: 1
+      locator: email field
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+  address:
+    value: 502 Krishna, New MP Flat, Baba Kharak Singh Marg, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (Prabha Mallikarjun)
+      url: https://sansad.in/api_ls/member/5753?locale=en
+      tier: 1
+      locator: presentFaddr / presentLaddr
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: 'Delhi address as listed by Sansad. Permanent address listed: 2636/1, Shiva Parvathi M C C B Block, Davanagere,
+      Southern Extension-DVG Davanagere Karnataka 577004.'

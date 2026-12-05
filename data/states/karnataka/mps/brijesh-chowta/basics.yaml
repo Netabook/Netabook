@@ -1,0 +1,148 @@
+mp_id: brijesh-chowta
+name:
+  value: Captain Brijesh Chowta
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+    tier: 2
+    locator: Candidate name
+  as_of: '2024'
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri Captain Brijesh Chowta'; ECI Report 33 lists 'CAPTAIN BRIJESH CHOWTA'; PRS MP Track
+    and the netabook roster list 'Brijesh Chowta'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Brijesh&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1981-08-31'
+  source:
+    name: Sansad, Lok Sabha member biography (Captain Brijesh Chowta)
+    url: https://sansad.in/api_ls/member/5627?locale=en
+    tier: 1
+    locator: 'Date of birth: 31-Aug-1981'
+  as_of: '1981-08-31'
+  checked: '2026-12-05'
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (Captain Brijesh Chowta)
+    url: https://sansad.in/api_ls/member/5627?locale=en
+    tier: 1
+    locator: 'Party: Bharatiya Janata Party (BJP)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Dakshina Kannada
+    source:
+      name: Sansad, Lok Sabha member biography (Captain Brijesh Chowta)
+      url: https://sansad.in/api_ls/member/5627?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 17
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-17 (State code S10 Karnataka, PC 17); header 'Dakshina Kannada-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '17-Dakshina Kannada' in the ECI Delimitation Order, 2008 (PDF page 208).
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-17 header ''Constituency Name & Code: Dakshina Kannada-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5627?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5627?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+official_accounts:
+- value: https://x.com/CaptBrijesh
+  source:
+    name: Sansad, Lok Sabha member biography (Captain Brijesh Chowta)
+    url: https://sansad.in/api_ls/member/5627?locale=en
+    tier: 1
+    locator: twitter field
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+  note: Sansad lists 'https://x.com/CaptBrijesh?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor'; the tracking parameters
+    are removed here.
+- value: https://www.facebook.com/captbrijeshchowta/
+  source:
+    name: Sansad, Lok Sabha member biography (Captain Brijesh Chowta)
+    url: https://sansad.in/api_ls/member/5627?locale=en
+    tier: 1
+    locator: facebook field
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+earlier_offices: []
+current_roles:
+- value:
+    role: Member
+    body: 18th Lok Sabha
+  source:
+    name: Sansad, Lok Sabha member positions held (Captain Brijesh Chowta)
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5627&locale=en
+    tier: 1
+    locator: '''June 2024: Elected to 18th Lok Sabha'''
+  as_of: 2024-06
+  checked: '2026-12-05'
+- value:
+    role: Member
+    body: Committee on Energy
+  source:
+    name: Sansad, Lok Sabha member positions held (Captain Brijesh Chowta)
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5627&locale=en
+    tier: 1
+    locator: '''26-Sep-2024 onwards: Member, Committee on Energy'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+- value:
+    role: Member
+    body: India–New Zealand Parliamentary Friendship Group
+  source:
+    name: Sansad, Lok Sabha member positions held (Captain Brijesh Chowta)
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5627&locale=en
+    tier: 1
+    locator: '''25 Feb 2026 Onwards: Member, India– New Zealand Parliamentary Friendship Group'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+contact:
+  email:
+    value: captain.brijesh@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Captain Brijesh Chowta)
+      url: https://sansad.in/api_ls/member/5627?locale=en
+      tier: 1
+      locator: email field
+    as_of: '2026-10-16'
+    checked: '2026-12-05'
+  address:
+    value: AB-9, Dr. Zakir Hussain Marg, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (Captain Brijesh Chowta)
+      url: https://sansad.in/api_ls/member/5627?locale=en
+      tier: 1
+      locator: presentFaddr / presentLaddr
+    as_of: '2026-10-16'
+    checked: '2026-12-05'

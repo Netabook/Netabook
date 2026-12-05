@@ -1,0 +1,1762 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 82
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 27
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. Sansad member dashboard reports debate participation 26 for the 18th
+      Lok Sabha (https://sansad.in/api_ls/debate/participation?mpsno=5753&loksabha=18&house=LS).
+  questions_count:
+    value: 106
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search returns 104 questions for this member in the
+      18th Lok Sabha; those 104 are listed below.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2024-08-06'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Geographical Indication Tag for Butter Dosa
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2463_eGthxr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2463.
+  - value:
+      date: '2024-08-07'
+      type: starred
+      ministry: Electronics and Information Technology
+      subject: Development of IT Hub
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS221_cRbKaq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-08-07'
+    checked: '2026-12-05'
+    note: Question No. 221.
+  - value:
+      date: '2024-08-07'
+      type: unstarred
+      ministry: Railways
+      subject: New Rail Line between Davangere and Tumkuru
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2729_JRr20s.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-08-07'
+    checked: '2026-12-05'
+    note: Question No. 2729, asked jointly with 1 other member(s).
+  - value:
+      date: '2024-08-08'
+      type: starred
+      ministry: Jal Shakti
+      subject: Upper Bhadra Project
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS257_FaOdjD.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-08-08'
+    checked: '2026-12-05'
+    note: Question No. 257.
+  - value:
+      date: '2024-11-25'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Synthetic Track at Davangere District
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU33_ebALz8.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-11-25'
+    checked: '2026-12-05'
+    note: Question No. 33.
+  - value:
+      date: '2024-12-03'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Revision of MIDH Cost Norms
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1340_8ihYr3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-12-03'
+    checked: '2026-12-05'
+    note: Question No. 1340.
+  - value:
+      date: '2024-12-05'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Congestion on Road in Davanagere
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1714_NB7kPi.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-12-05'
+    checked: '2026-12-05'
+    note: Question No. 1714.
+  - value:
+      date: '2024-12-06'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: HPV Vaccination
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2006_ANcXnc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-12-06'
+    checked: '2026-12-05'
+    note: Question No. 2006.
+  - value:
+      date: '2024-12-09'
+      type: unstarred
+      ministry: Education
+      subject: Honorarium of Assistant Cooks of PM-POSHAN Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2290_uzWWPN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-12-09'
+    checked: '2026-12-05'
+    note: Question No. 2290.
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Regional Center of Maize Research Station in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2499_lO2KQO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-12-10'
+    checked: '2026-12-05'
+    note: Question No. 2499.
+  - value:
+      date: '2024-12-11'
+      type: unstarred
+      ministry: Railways
+      subject: Construction of Railway Bridges/Underpass/Link road/Footpath at Davanagere, Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2706_A1nimr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-12-11'
+    checked: '2026-12-05'
+    note: Question No. 2706.
+  - value:
+      date: '2024-12-13'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Maternal and Child Health Services
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3186_NXfpEF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-12-13'
+    checked: '2026-12-05'
+    note: Question No. 3186.
+  - value:
+      date: '2024-12-16'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Implementation of Khelo India Programme in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3412_TqvMoR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+    note: Question No. 3412.
+  - value:
+      date: '2024-12-17'
+      type: unstarred
+      ministry: Rural Development
+      subject: Amenities to Houseless People in Rural Areas
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3487_5ajIp4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-12-17'
+    checked: '2026-12-05'
+    note: Question No. 3487.
+  - value:
+      date: '2024-12-18'
+      type: unstarred
+      ministry: Railways
+      subject: Station at Sooragondanakoppa
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3895_GAopSz.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3895.
+  - value:
+      date: '2024-12-19'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Aims and Objectives achieved under JJM in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4123_u8qGOH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-12-19'
+    checked: '2026-12-05'
+    note: Question No. 4123.
+  - value:
+      date: '2024-12-20'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: National Oral Health  Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4169_yd6BCI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2024-12-20'
+    checked: '2026-12-05'
+    note: Question No. 4169.
+  - value:
+      date: '2025-02-06'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Connecting NH-4 to NH-173
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU639_u6oYAs.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-02-06'
+    checked: '2026-12-05'
+    note: Question No. 639.
+  - value:
+      date: '2025-02-07'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Oral Healthcare
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU900_TYJRl1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-02-07'
+    checked: '2026-12-05'
+    note: Question No. 900.
+  - value:
+      date: '2025-02-10'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Setting up of Indian Institute of Skills in the Country
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1107_qKvlFL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1107.
+  - value:
+      date: '2025-02-11'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Upgradation of RFL
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1325_TNXfg5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1325.
+  - value:
+      date: '2025-03-11'
+      type: unstarred
+      ministry: Rural Development
+      subject: Rural MSME Cluster
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1979_zlj0Yc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-03-11'
+    checked: '2026-12-05'
+    note: Question No. 1979.
+  - value:
+      date: '2025-03-12'
+      type: unstarred
+      ministry: Railways
+      subject: Namo Bharat Trains for Shorter Distance
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2153_T4XEzg.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+    note: Question No. 2153.
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Upgradation of EMRS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2311_qT3cxz.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-03-13'
+    checked: '2026-12-05'
+    note: Question No. 2311, asked jointly with 3 other member(s).
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Welfare of Beedi Workers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2625_4OamLx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+    note: Question No. 2625.
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Setting-up of Arecanut Board in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2790_klSLaM.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+    note: Question No. 2790.
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Financial Support for Rare Diseases
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3547_raZYdp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3547.
+  - value:
+      date: '2025-03-24'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Synthetic Track in Davangere District Stadium
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3841_ExBMdB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-03-24'
+    checked: '2026-12-05'
+    note: Question No. 3841.
+  - value:
+      date: '2025-03-25'
+      type: starred
+      ministry: Rural Development
+      subject: Saansad Adarsh Gram Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS359_Y2Skq9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-03-25'
+    checked: '2026-12-05'
+    note: Question No. 359, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-03-27'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Upgradation of SH-25 in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4591_hmVM1B.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-03-27'
+    checked: '2026-12-05'
+    note: Question No. 4591.
+  - value:
+      date: '2025-03-28'
+      type: unstarred
+      ministry: AYUSH
+      subject: AYUSH Treatment Facilities in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4685_5a4vsK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-03-28'
+    checked: '2026-12-05'
+    note: Question No. 4685.
+  - value:
+      date: '2025-04-01'
+      type: unstarred
+      ministry: Rural Development
+      subject: Creation of Jobs under MGNREGS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5001_OsSYYK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-04-01'
+    checked: '2026-12-05'
+    note: Question No. 5001.
+  - value:
+      date: '2025-04-02'
+      type: unstarred
+      ministry: Minority Affairs
+      subject: Schemes/Programmes for Religious Minorities
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5232_C56GfS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-04-02'
+    checked: '2026-12-05'
+    note: Question No. 5232.
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Road Accidents on NH-48
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5492_VKCoqW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+    note: Question No. 5492.
+  - value:
+      date: '2025-04-04'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Allowance to ASHA Workers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5583_XQpeZo.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-04-04'
+    checked: '2026-12-05'
+    note: Question No. 5583, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-04-04'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: AIIMS under Pradhan Mantri Swasthya Suraksha Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5642_18da3p.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-04-04'
+    checked: '2026-12-05'
+    note: Question No. 5642.
+  - value:
+      date: '2025-07-25'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Use of Healthcare Facilities in Rural Areas
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU999_ofIZu5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-07-25'
+    checked: '2026-12-05'
+    note: Question No. 999.
+  - value:
+      date: '2025-07-25'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Death Due to Rabies
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1041_MjHYsS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-07-25'
+    checked: '2026-12-05'
+    note: Question No. 1041, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-07-28'
+      type: starred
+      ministry: Labour and Employment
+      subject: ESI Hospitals
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS108_UnFKJR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+    note: Question No. 108.
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Production and Cultivation of Sugarcane
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1568_A0K66f.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1568.
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Shortage of CNG Supply in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2058_oCVaEB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2058.
+  - value:
+      date: '2025-08-01'
+      type: unstarred
+      ministry: AYUSH
+      subject: Integrated MBBS-BAMS Curriculum
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2294_p1lWcC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-08-01'
+    checked: '2026-12-05'
+    note: Question No. 2294.
+  - value:
+      date: '2025-08-06'
+      type: unstarred
+      ministry: Railways
+      subject: Railway Line between Harihara-Honnalli-Shivamogga
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2981_6nJSKf.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2981.
+  - value:
+      date: '2025-08-08'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Sale of Counterfeit Fertilisers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3410_C6Me29.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-08-08'
+    checked: '2026-12-05'
+    note: Question No. 3410.
+  - value:
+      date: '2025-08-11'
+      type: unstarred
+      ministry: Culture
+      subject: Designation of Harihareshwara Temple as Heritage Site
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3664_Ye2hlr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3664.
+  - value:
+      date: '2025-08-19'
+      type: unstarred
+      ministry: Textiles
+      subject: Manchester of Karnataka Growing Centre for Cotton
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4342_8KvarG.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-08-19'
+    checked: '2026-12-05'
+    note: Question No. 4342.
+  - value:
+      date: '2025-08-20'
+      type: unstarred
+      ministry: Railways
+      subject: Railway Recruitment Examinations in Kannada Language
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4557_CUCqEK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-08-20'
+    checked: '2026-12-05'
+    note: Question No. 4557.
+  - value:
+      date: '2025-08-21'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Support to Women-led MSMEs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4808_HK4EYP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-08-21'
+    checked: '2026-12-05'
+    note: Question No. 4808.
+  - value:
+      date: '2025-12-01'
+      type: starred
+      ministry: Finance
+      subject: Slowdown in Corporate Investment in the Country
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS9_AP2uDk.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-12-01'
+    checked: '2026-12-05'
+    note: Question No. 9.
+  - value:
+      date: '2025-12-02'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Impact of Climate Change on Agricultural Productivity
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU244_izqidC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-12-02'
+    checked: '2026-12-05'
+    note: Question No. 244.
+  - value:
+      date: '2025-12-03'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Challenges of Renewable Energy Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU686_Ziq1o2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-12-03'
+    checked: '2026-12-05'
+    note: Question No. 686.
+  - value:
+      date: '2025-12-05'
+      type: starred
+      ministry: Health and Family Welfare
+      subject: Data on Non-Communicable Diseases
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS84_5MyC81.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-12-05'
+    checked: '2026-12-05'
+    note: Question No. 84, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Unspent CSR funds
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1156_59r3WX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-12-08'
+    checked: '2026-12-05'
+    note: Question No. 1156, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Technical glitches in MCA 21 V3 Portal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1161_N7fANc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-12-08'
+    checked: '2026-12-05'
+    note: Question No. 1161, asked jointly with 14 other member(s).
+  - value:
+      date: '2025-12-09'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Kisan Call Centres
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1558_t7E0A8.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-12-09'
+    checked: '2026-12-05'
+    note: Question No. 1558.
+  - value:
+      date: '2025-12-10'
+      type: unstarred
+      ministry: Atomic Energy
+      subject: Electricity Generation Capacity through Nuclear Energy
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1638_Yolfxg.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-12-10'
+    checked: '2026-12-05'
+    note: Question No. 1638.
+  - value:
+      date: '2025-12-11'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Credit Gap among Women-led MSMEs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1908_QL5J4S.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+    note: Question No. 1908.
+  - value:
+      date: '2025-12-12'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Special Provision for Orphaned Children
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2283_O5q9PY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-12-12'
+    checked: '2026-12-05'
+    note: Question No. 2283.
+  - value:
+      date: '2025-12-15'
+      type: unstarred
+      ministry: Education
+      subject: Funds under Samagra Shiksha Abhiyan
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2411_5GANgO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+    note: Question No. 2411.
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Maize based Processing Clusters in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3128_nGIoi9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3128.
+  - value:
+      date: '2026-02-03'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: National Overseas Scholarship Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU534_dRwaSq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-02-03'
+    checked: '2026-12-05'
+    note: Question No. 534.
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Communications
+      subject: Urban–Rural Digital Divide
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU865_oZVCVH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+    note: Question No. 865.
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: International Year of Millets
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1016_ijyuCR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+    note: Question No. 1016.
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Impact of PM-ABHIM on Rural Health Access
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1247_1GRSuF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+    note: Question No. 1247.
+  - value:
+      date: '2026-02-09'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Independent Evaluation of National Clean Air Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1607_nzyQDH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-02-09'
+    checked: '2026-12-05'
+    note: Question No. 1607.
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Functioning of e-NAM Platform
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1722_99CmEw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1722.
+  - value:
+      date: '2026-02-11'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Electronics Manufacturing Clusters EMC 2.0
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1987_Nv2jXH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1987.
+  - value:
+      date: '2026-02-12'
+      type: starred
+      ministry: Power
+      subject: Aggregate Technical and Commercial Losses
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS181_S8jtIY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 181.
+  - value:
+      date: '2026-02-13'
+      type: unstarred
+      ministry: Law and Justice
+      subject: Undertrial Prisoners and Measures for Expedited Release
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2398_xVf817.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-02-13'
+    checked: '2026-12-05'
+    note: Question No. 2398, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Finance
+      subject: Banking and Credit Stability
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2676_4UaOdg.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+    note: Question No. 2676.
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Cooperation
+      subject: New National Cooperative Policy
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2794_QpXzCq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-03-10'
+    checked: '2026-12-05'
+    note: Question No. 2794.
+  - value:
+      date: '2026-03-11'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Global Hunger Index 2025
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3119_5Rbnyx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-03-11'
+    checked: '2026-12-05'
+    note: Question No. 3119.
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Financial and Administrative Issues in Water Supply Schemes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3321_LYu049.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+    note: Question No. 3321.
+  - value:
+      date: '2026-03-13'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Child Marriage Cases
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3549_nc4cJm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-03-13'
+    checked: '2026-12-05'
+    note: Question No. 3549.
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Corporate Transparency and Parliamentary Oversight
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3683_Ps2kO9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+    note: Question No. 3683.
+  - value:
+      date: '2026-03-17'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Ease of Doing Business
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3928_JtGICH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+    note: Question No. 3928.
+  - value:
+      date: '2026-03-18'
+      type: unstarred
+      ministry: Minority Affairs
+      subject: Empowering Minority Women & Access to Education
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4272_80e4di.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+    note: Question No. 4272.
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Financial Viability of Regional Air Connectivity
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4501_4c8kZi.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+    note: Question No. 4501.
+  - value:
+      date: '2026-03-20'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Skill Gaps, Employment & Future Readiness
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4613_iduWRh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-03-20'
+    checked: '2026-12-05'
+    note: Question No. 4613.
+  - value:
+      date: '2026-03-23'
+      type: unstarred
+      ministry: Tourism
+      subject: Safety and Hygiene at Major Tourist Destinations
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4961_drNhzh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-03-23'
+    checked: '2026-12-05'
+    note: Question No. 4961.
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Panchayati Raj Institutions
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5092_XY6rJA.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5092.
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Misinformation and Fake News
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5444_bQRa58.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5444.
+  - value:
+      date: '2026-03-27'
+      type: unstarred
+      ministry: Law and Justice
+      subject: Current Number of Pending Cases in Courts
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5553_XaHsyw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+    note: Question No. 5553.
+  - value:
+      date: '2026-03-30'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Snakebite as Notifiable Disease
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5890_Zpy8XR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-03-30'
+    checked: '2026-12-05'
+    note: Question No. 5890.
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Railways
+      subject: Status of Railway Electrification
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6003_hWPnNu.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+    note: Question No. 6003.
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: KG Basin Projects and Strategic Petroleum Reserves
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6311_GugfQK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6311.
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Air and Water Quality Monitoring Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU21_axheyN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+    note: Question No. 21.
+  - value:
+      date: '2026-07-21'
+      type: unstarred
+      ministry: Cooperation
+      subject: PACS Modernization and Rural Credit
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU297_HRf2q2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-07-21'
+    checked: '2026-12-05'
+    note: Question No. 297.
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: ONORC and PDS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU544_5N8mp3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+    note: Question No. 544.
+  - value:
+      date: '2026-07-23'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Expansion of Airport Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU716_83s0jm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-07-23'
+    checked: '2026-12-05'
+    note: Question No. 716.
+  - value:
+      date: '2026-07-27'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Khelo India Infrastructure in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1253_dKmWo0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-07-27'
+    checked: '2026-12-05'
+    note: Question No. 1253.
+  - value:
+      date: '2026-07-28'
+      type: starred
+      ministry: Heavy Industries
+      subject: Assessment of Competitiveness of Heavy Industries Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS124_jYoMAs.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-07-28'
+    checked: '2026-12-05'
+    note: Question No. 124.
+  - value:
+      date: '2026-07-29'
+      type: unstarred
+      ministry: Space
+      subject: Private Sector Participation in the Space Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1686_2XgT69.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1686, asked jointly with 2 other member(s).
+  - value:
+      date: '2026-07-29'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Review of Progress of Rooftop Solar Installations
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1698_2rIKl9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1698.
+  - value:
+      date: '2026-07-30'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Post-Harvest Losses, Food Processing Infrastructure and Farmers Income
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2012_xeUcQj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-07-30'
+    checked: '2026-12-05'
+    note: Question No. 2012.
+  - value:
+      date: '2026-07-31'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Mental Health Challenges
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2119_yQU003.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2119.
+  - value:
+      date: '2026-08-03'
+      type: unstarred
+      ministry: Finance
+      subject: Achievements of Banks in Priority Sector Lending targets in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2372_3284xL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-08-03'
+    checked: '2026-12-05'
+    note: Question No. 2372.
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Reducing Carbon Emissions
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2629_XwiPwD.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2629.
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Regulation of Digital Media Platforms
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2928_93v65c.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2928.
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Groundwater Depletion, Water Conservation and Sustainable Water Management
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3103_mwozDU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+    note: Question No. 3103, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-08-07'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Excessive Use of Fertilizers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3312_D8hQUr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3312.
+  - value:
+      date: '2026-08-10'
+      type: starred
+      ministry: Tourism
+      subject: Development of Tourism Circuits and Destinations in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS302_PgdOzD.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-08-10'
+    checked: '2026-12-05'
+    note: Question No. 302.
+  - value:
+      date: '2026-08-11'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Implementation of Schemes by PRIs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3734_NiIAyf.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3734.
+  - value:
+      date: '2026-08-12'
+      type: starred
+      ministry: Atomic Energy
+      subject: Nuclear Power Generation under Atomic Energy Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS360_7GaY3g.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Prabha Mallikarjun, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+      tier: 1
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+    note: Question No. 360.
+  debates:
+  - value:
+      date: '2026-08-12'
+      title: Regarding need to strengthen infrastructure to address the rising incidences of cyber crimes in Davanagere district,
+        Karnataka and other parts of the country
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-05'
+      title: Regarding need to formulate uniform national safety standards for privately operated buses across the country
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2026-08-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-04-16'
+      title: The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The
+        Delimitation Bill, 2026.
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2026-04-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-18'
+      title: Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers
+        Welfare
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-16'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-11'
+      title: Request for Immediate Government Intervention to Protect Jowar Growers and Ensure MSP Implementation
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-04'
+      title: The Health Security Se National Security Cess Bill, 2025
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-03'
+      title: Regarding the problems of mobile connectivity in Davangere, Karnataka
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2025-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-30'
+      title: Demand to raise the ESI ceiling and institutionalize periodic revisions
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2025-07-30'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-24'
+      title: Regarding need to increase the ceiling of insured persons under ESI Act, 1948 from Rs. 21000 To Rs. 30000 per
+        month
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2025-07-24'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-03'
+      title: Rising MRP of Essential Medicines and Its Impact on Patients
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-27'
+      title: Concerns Regarding Phase IV Guidelines of PMGSY and the Need for Provision of Alternative Roads
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2025-03-27'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-21'
+      title: Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers
+        Welfare
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-21'
+      title: Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-17'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-12'
+      title: Request to Protect Areca Nut Farmers in Karnataka by Regulating Prices, Imposing Import Duties, and Establishing
+        an Areca Nut Board
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-11'
+      title: Request for Expedited Approval and Execution of NH-173 Extension to Boost Karnataka's Economy
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2025-02-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-11'
+      title: Discussion on The Union Budget � 2025-2026
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2025-02-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-04'
+      title: Motion of Thanks on the President's Address
+      type: Motion of Thanks on the President's Address
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-16'
+      title: Demand to increase the central share in the honorarium of mid day meal workers and helpers
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-16'
+      title: Demand to raise the amount of MPLAD
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-09'
+      title: Request to govt. to upgrade SH25 as national highway from mariyammanahalli to shivamogga in the state of karnataka
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2024-08-09'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-05'
+      title: Discussion on the Demands for Grants Nos. 43 and 44 under the control of the Ministry of Fisheries, Animal Husbandry
+        and Dairying
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2024-08-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-02'
+      title: Discussion on the Demands for Grants Nos. 46 and 47 under the control of the Ministry of Health and Family Welfare
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2024-08-02'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-01'
+      title: Discussion on the Demands for Grants Nos. 25 and 26 under the control of the Ministry of Education
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2024-08-01'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-30'
+      title: (i) General Discussion on the Budget�2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu
+        and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-02'
+      title: Motion of Thanks on the President's Address
+      type: Motion of Thanks on the President's Address
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Prabha Mallikarjun'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+      tier: 2
+      locator: Debates (Participated in 27 Debates)
+    as_of: '2024-07-02'
+    checked: '2026-12-05'
+  bills: []
+  committees:
+  - value:
+      committee: India-Ukraine Parliamentary Friendship Group
+      role: Member
+      from: '2026-02-25'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5753&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member,India– Ukraine Parliamentary Friendship Group'', period ''25 Feb 2026 Onwards'''
+    as_of: '2026-02-25'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
+  - value:
+      committee: Committee on Government Assurances
+      role: Member
+      from: '2025-03-04'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5753&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Government Assurances'', period ''04-Mar-2025 - '''
+    as_of: '2025-03-04'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
+  - value:
+      committee: Committee on Health and Family Welfare
+      role: Member
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5753&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Health and Family Welfare'', period ''26-Sep-2024 onwards'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
