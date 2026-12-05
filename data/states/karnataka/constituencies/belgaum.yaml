@@ -1,0 +1,75 @@
+pc_id: belgaum
+state: karnataka
+number:
+  value: 2
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Table B, Parliamentary Constituencies, Karnataka, entry '2-Belgaum' (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Belgaum
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Table B, Parliamentary Constituencies, Karnataka, entry '2-Belgaum' (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-2 header 'Belgaum-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 8
+    name: Arabhavi
+    district: Belgaum
+  - number: 9
+    name: Gokak
+    district: Belgaum
+  - number: 11
+    name: Belgaum Uttar
+    district: Belgaum
+  - number: 12
+    name: Belgaum Dakshin
+    district: Belgaum
+  - number: 13
+    name: Belgaum Rural
+    district: Belgaum
+  - number: 16
+    name: Bailhongal
+    district: Belgaum
+  - number: 17
+    name: Saundatti Yellamma
+    district: Belgaum
+  - number: 18
+    name: Ramdurg
+    district: Belgaum
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 2 entry (PDF page 207): ''8. Arabhavi, 9. Gokak, 11. Belgaum Uttar, 12. Belgaum Dakshin, 13. Belgaum Rural,
+      16. Bailhongal, 17. Saundatti Yellamma and 18. Ramdurg''; assembly constituencies listed under ''1 - DISTRICT : BELGAUM''
+      (PDF pages 176-179)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. District is the 2008 district name 'Belgaum'.
+districts:
+  value:
+  - Belgaum
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 8, 9, 11, 12, 13, 16, 17 and 18 under ''1 - DISTRICT : BELGAUM'' (PDF pages 176-179)'
+  as_of: '2008'
+  checked: '2026-12-05'
