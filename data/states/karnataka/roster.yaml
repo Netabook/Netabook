@@ -13,7 +13,7 @@ mps:
   - { mp_id: g-kumar-naik, name: "G. Kumar Naik", pc_number: 6, constituency: "Raichur", party: "INC", union_minister: false, verified: false }
   - { mp_id: sagar-khandre, name: "Sagar Khandre", pc_number: 7, constituency: "Bidar", party: "INC", union_minister: false, verified: false }
   - { mp_id: k-rajashekar-hitnal, name: "K. Rajashekar Hitnal", pc_number: 8, constituency: "Koppal", party: "INC", union_minister: false, verified: false }
-  - { mp_id: e-tukaram, name: "E. Tukaram", pc_number: 9, constituency: "Bellary", party: "INC", union_minister: false, verified: false }
+  - { mp_id: e-tukaram, name: "E. Tukaram", pc_number: 9, constituency: "Bellary", party: "INC", union_minister: false, verified: true }
   - { mp_id: basavaraj-bommai, name: "Basavaraj Bommai", pc_number: 10, constituency: "Haveri", party: "BJP", union_minister: false, verified: false }
   - { mp_id: pralhad-joshi, name: "Pralhad Joshi", pc_number: 11, constituency: "Dharwad", party: "BJP", union_minister: true, verified: false }
   - { mp_id: vishweshwar-hegde-kageri, name: "Vishweshwar Hegde Kageri", pc_number: 12, constituency: "Uttara Kannada", party: "BJP", union_minister: false, verified: false }

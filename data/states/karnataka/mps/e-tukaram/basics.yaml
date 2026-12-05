@@ -1,0 +1,177 @@
+mp_id: e-tukaram
+name:
+  value: E. Tukaram
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+    tier: 2
+    locator: Candidate name
+  as_of: '2024'
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri E Tukaram'; PRS lists 'E Tukaram'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Tukaram&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1967-07-01'
+  source:
+    name: Sansad, Lok Sabha member biography (E Tukaram)
+    url: https://sansad.in/api_ls/member/5823?locale=en
+    tier: 1
+    locator: 'Date of birth: 01-Jul-1967'
+  as_of: '1967-07-01'
+  checked: '2026-12-05'
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (E Tukaram)
+    url: https://sansad.in/api_ls/member/5823?locale=en
+    tier: 1
+    locator: 'Party: Indian National Congress (INC)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Bellary
+    source:
+      name: Sansad, Lok Sabha member biography (E Tukaram)
+      url: https://sansad.in/api_ls/member/5823?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 9
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-9 (State code S10 Karnataka, PC 9); header ''Constituency Name & Code: Bellary-ST'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '9-Bellary (ST)' in the ECI Delimitation Order, 2008 (PDF page 207).
+  reservation:
+    value: ST
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-9 header ''Constituency Name & Code: Bellary-ST'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Sansad member biography also shows categoryCode 'ST'.
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5823?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5823?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+earlier_offices:
+- value:
+    office: Member of Legislative Assembly, Sandur (Karnataka), won the 2008 Karnataka Assembly election
+    from: '2008'
+  source:
+    name: 'MyNeta (ADR), Karnataka Assembly 2008 affidavit: E. Tukaram, Sandur'
+    url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=387
+    tier: 2
+    locator: 'Candidate header: (Winner), Sandur'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Year is that of the election won; the affidavit page gives no term start or end date.
+- value:
+    office: Member of Legislative Assembly, Sandur (Karnataka), won the 2013 Karnataka Assembly election
+    from: '2013'
+  source:
+    name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: E. Tukaram, Sandur'
+    url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+    tier: 2
+    locator: 'Candidate header: (Winner), Sandur'
+  as_of: '2013'
+  checked: '2026-12-05'
+  note: Year is that of the election won; the affidavit page gives no term start or end date.
+- value:
+    office: Member of Legislative Assembly, Sandur (Karnataka), won the 2018 Karnataka Assembly election
+    from: '2018'
+  source:
+    name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: E. Tukaram, Sandur'
+    url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+    tier: 2
+    locator: 'Candidate header: (Winner), Sandur'
+  as_of: '2018'
+  checked: '2026-12-05'
+  note: Year is that of the election won; the affidavit page gives no term start or end date.
+- value:
+    office: Member of Legislative Assembly, Sandur (Karnataka), won the 2023 Karnataka Assembly election
+    from: '2023'
+  source:
+    name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+    url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+    tier: 2
+    locator: 'Candidate header: (Winner), Sandur (ST)'
+  as_of: '2023'
+  checked: '2026-12-05'
+  note: Year is that of the election won; the affidavit page gives no term start or end date.
+current_roles:
+- value:
+    role: Member
+    body: India-Ireland Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5823&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India-Ireland Parliamentary Friendship Group'', period ''25 Feb 2026 onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: Committee on Government Assurances
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5823&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Government Assurances'', period ''04-Mar-2025 -'''
+  as_of: '2025-03-04'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: Committee on Industry
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5823&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Industry'', period ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: e.tukarammp@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (E Tukaram)
+      url: https://sansad.in/api_ls/member/5823?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Sansad also lists mpbellarypro2346@gmail.com.
+  address:
+    value: 1402, Hooghly Apartment, Baba Kharak Singh Marg (BKS Marg), New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (E Tukaram)
+      url: https://sansad.in/api_ls/member/5823?locale=en
+      tier: 1
+      locator: Present address
+    as_of: '2026-12-05'
+    checked: '2026-12-05'

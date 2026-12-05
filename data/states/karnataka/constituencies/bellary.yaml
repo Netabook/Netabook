@@ -1,0 +1,76 @@
+pc_id: bellary
+state: karnataka
+number:
+  value: 9
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '9-Bellary (ST)' (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Bellary
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '9-Bellary (ST)' (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: ST
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-9 header ''Constituency Name & Code: Bellary-ST'''
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 88
+    name: Hadagalli (SC)
+    district: Bellary
+  - number: 89
+    name: Hagaribommanahalli (SC)
+    district: Bellary
+  - number: 90
+    name: Vijayanagara
+    district: Bellary
+  - number: 91
+    name: Kampli (ST)
+    district: Bellary
+  - number: 93
+    name: Bellary (ST)
+    district: Bellary
+  - number: 94
+    name: Bellary City
+    district: Bellary
+  - number: 95
+    name: Sandur (ST)
+    district: Bellary
+  - number: 96
+    name: Kudligi (ST)
+    district: Bellary
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 9 entry (PDF page 207): ''88. Hadagalli (SC), 89. Hagaribommanahalli (SC), 90. Vijayanagara, 91. Kampli (ST),
+      93. Bellary (ST), 94. Bellary City, 95. Sandur (ST) and 96. Kudligi (ST)''; assembly constituencies 88-96 listed under
+      ''12 - DISTRICT : BELLARY'' (PDF page 189)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: District is as named in the 2008 Order. The Order lists Vijayanagara and Kampli under Bellary district; no later district
+    boundary change is recorded here.
+districts:
+  value:
+  - Bellary
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 88, 89, 90, 91, 93, 94, 95, 96 listed under ''12 - DISTRICT : BELLARY'' (PDF page 189)'
+  as_of: '2008'
+  checked: '2026-12-05'
