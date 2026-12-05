@@ -1,0 +1,76 @@
+pc_id: bidar
+state: karnataka
+number:
+  value: 7
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 7 (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Bidar
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 7 (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-7 header 'Bidar-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 42
+    name: Chincholi (SC)
+    district: Gulbarga
+  - number: 46
+    name: Aland
+    district: Gulbarga
+  - number: 47
+    name: Basavakalyan
+    district: Bidar
+  - number: 48
+    name: Homnabad
+    district: Bidar
+  - number: 49
+    name: Bidar South
+    district: Bidar
+  - number: 50
+    name: Bidar
+    district: Bidar
+  - number: 51
+    name: Bhalki
+    district: Bidar
+  - number: 52
+    name: Aurad (SC)
+    district: Bidar
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 7 entry (PDF page 207); assembly constituencies 42 and 46 listed under ''4 – DISTRICT : GULBARGA'' (PDF pages
+      182-183); 47-52 under ''5 – DISTRICT : BIDAR'' (PDF pages 183-184)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. District names are the 2008 district names.
+districts:
+  value:
+  - Gulbarga
+  - Bidar
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 42, 46 under ''4 – DISTRICT : GULBARGA''; 47-52 under ''5 – DISTRICT : BIDAR'' (PDF
+      pages 182-184)'
+  as_of: '2008'
+  checked: '2026-12-05'
