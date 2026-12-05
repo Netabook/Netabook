@@ -48,6 +48,9 @@ const CAT: Record<string, string> = { cash: "Cash", bank_deposits: "Bank deposit
   agricultural_land: "Agricultural land", non_agricultural_land: "Non-agricultural land", buildings: "Buildings", other: "Other" };
 const withBreak = newest.filter((x: any) => x.a.assets.breakdown);
 const cats = ASSET_CATEGORIES.filter((c) => withBreak.some((x: any) => x.a.assets.breakdown.value[c] != null));
+const short = (a: any) => `${a.election_year} ${a.house === "lok_sabha" ? "Lok Sabha" : HOUSE[a.house]}`;
+const colLab = (a: any) => (withBreak.filter((y: any) => short(y.a) === short(a)).length > 1 ? `${short(a)}, ${a.constituency}` : short(a));
+const noBreak = newest.filter((x: any) => !x.a.assets.breakdown);
 const b2 = new Book("cat");
 withBreak.forEach((x: any) => b2.add(`Asset categories, ${lab(x.a)}`, x.a.assets.breakdown, file, `affidavits[${x.i}].assets.breakdown`));
 
@@ -105,12 +108,13 @@ const edu = last?.a.education.value;
         <h2>What the assets are</h2>
         {cats.length ? (
           <>
-            <p class="note">Each category as declared, exact.</p>
-            <Table head={[{ label: "Category" }, ...withBreak.map((x: any) => ({ label: `${x.a.election_year} ${x.a.house === "lok_sabha" ? "LS" : "Assembly"}`, num: true }))]}>
+            <p class="note">Each category as declared, exact. "Not stated" means the affidavit gives no figure for that category.</p>
+            <Table head={[{ label: "Category" }, ...withBreak.map((x: any) => ({ label: colLab(x.a), num: true }))]}>
               {cats.map((c) => (
                 <tr><td data-l="Category">{CAT[c]}</td>{withBreak.map((x: any) => <td class="n" data-l={lab(x.a)}>{x.a.assets.breakdown.value[c] != null ? formatInrExact(x.a.assets.breakdown.value[c]) : "Not stated"}</td>)}</tr>
               ))}
             </Table>
+            {noBreak.length > 0 && <p class="note">No category breakdown recorded yet for: {noBreak.map((x: any) => lab(x.a)).join("; ")}.</p>}
             <Sources entries={b2.list()} />
           </>
         ) : <Nr reason="the affidavits on record have not been broken down by category yet." />}

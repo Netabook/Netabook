@@ -108,7 +108,8 @@ a.sr .sr-l::after { content: " →"; color: var(--ink-3); }
 .tbl { width: 100%; border-collapse: collapse; font-size: var(--t1); }
 .tbl caption { text-align: left; color: var(--ink-3); padding-bottom: 0.5rem; }
 .tbl th { text-align: left; color: var(--ink-3); padding: 0.5rem 0.5rem 0.5rem 0; border-bottom: 1px solid var(--rule-2); white-space: nowrap; }
-.tbl td { padding: 0.5rem 0.5rem 0.5rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; overflow-wrap: anywhere; }
+.tbl td { padding: 0.5rem 0.5rem 0.5rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; overflow-wrap: break-word; }
+.tbl td.n { white-space: nowrap; }
 .tbl .n { text-align: right; }
 .tbl tr > :last-child { padding-right: 0; }
 @media (max-width: 600px) {
@@ -116,6 +117,7 @@ a.sr .sr-l::after { content: " →"; color: var(--ink-3); }
   .tbl tr { display: block; padding: 0.5rem 0; border-bottom: 1px solid var(--rule); }
   .tbl td { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 0.5rem; padding: 0.125rem 0; border: 0; text-align: left !important; }
   .tbl td::before { content: attr(data-l); color: var(--ink-3); }
+  .tbl td.n { white-space: normal; }
 }
 tr[hidden], .tbl tr[hidden] { display: none !important; }
 .more { justify-self: start; padding: 0.5rem 1rem; border: 1px solid var(--rule-2); border-radius: 6px; background: transparent; color: var(--ink); font: inherit; font-size: var(--t1); cursor: pointer; }
