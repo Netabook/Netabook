@@ -1,0 +1,8 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct: { value: 85, source: &prs { name: PRS MP Track, url: "https://prsindia.org/mptrack/18-lok-sabha/x", tier: 2 }, as_of: "2026-08-12", checked: "2026-12-05" }
+    debates_count: { value: 10, source: *prs, as_of: "2026-08-12", checked: "2026-12-05" }
+    questions_count: { value: 50, source: *prs, as_of: "2026-08-12", checked: "2026-12-05" }
+    private_bills_count: { not_applicable: true, reason: Example reason, source: *prs }
+    questions:
+      - { value: { date: "2025-02-10", type: unstarred, ministry: Railways, subject: Example line, url: "https://sansad.in/ls/questions/1" }, source: { name: Lok Sabha question, url: "https://sansad.in/ls/questions/1", tier: 1 }, as_of: "2025-02-10", checked: "2026-12-05" }

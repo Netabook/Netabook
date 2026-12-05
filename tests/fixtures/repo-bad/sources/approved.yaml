@@ -1,0 +1,39 @@
+# Approved sources for netabook.
+# A fact's source.url must be on one of these domains (or a subdomain),
+# and its tier must match.
+# Adding a domain requires the owner's approval in its own PR.
+#
+# Tier 1: official government   Tier 2: established non-partisan research
+# Tier 3: the MP's own words only (verified official accounts, press releases,
+#         owner-approved news outlets) — allowed only on promise quotes.
+approved:
+  # Tier 1 — official government
+  - { domain: eci.gov.in, tier: 1, name: Election Commission of India }
+  - { domain: sansad.in, tier: 1, name: Sansad (Parliament of India) }
+  - { domain: loksabha.nic.in, tier: 1, name: Lok Sabha }
+  - { domain: mplads.gov.in, tier: 1, name: MPLADS }
+  - { domain: mplads.mospi.gov.in, tier: 1, name: MPLADS (MoSPI) }
+  - { domain: esakshi.mospi.gov.in, tier: 1, name: MPLADS eSAKSHI }
+  - { domain: disha.gov.in, tier: 1, name: DISHA }
+  - { domain: saanjhi.gov.in, tier: 1, name: Saansad Adarsh Gram Yojana }
+  - { domain: censusindia.gov.in, tier: 1, name: Census of India }
+  - { domain: rchiips.org, tier: 1, name: National Family Health Survey (IIPS) }
+  - { domain: udiseplus.gov.in, tier: 1, name: UDISE+ }
+  - { domain: pmgsy.nic.in, tier: 1, name: PMGSY }
+  - { domain: omms.nic.in, tier: 1, name: PMGSY OMMAS }
+  - { domain: ejalshakti.gov.in, tier: 1, name: Jal Jeevan Mission (eJalShakti) }
+  - { domain: jaljeevanmission.gov.in, tier: 1, name: Jal Jeevan Mission }
+  - { domain: ncrb.gov.in, tier: 1, name: National Crime Records Bureau }
+  - { domain: pib.gov.in, tier: 1, name: Press Information Bureau }
+  - { domain: indiabudget.gov.in, tier: 1, name: Union Budget }
+  - { domain: karnataka.gov.in, tier: 1, name: Government of Karnataka }
+  - { domain: des.karnataka.gov.in, tier: 1, name: Karnataka Directorate of Economics and Statistics }
+  - { domain: ecourts.gov.in, tier: 1, name: eCourts }
+  - { domain: main.sci.gov.in, tier: 1, name: Supreme Court of India }
+  - { domain: karnatakajudiciary.kar.nic.in, tier: 1, name: Karnataka judiciary }
+  # Tier 2 — established non-partisan research
+  - { domain: myneta.info, tier: 2, name: MyNeta (ADR) }
+  - { domain: adrindia.org, tier: 2, name: Association for Democratic Reforms }
+  - { domain: prsindia.org, tier: 2, name: PRS Legislative Research }
+  # Tier 3 — the MP's own words only; added by owner-approved PRs
+  - { domain: example-mp.in, tier: 3, name: Example MP official site }

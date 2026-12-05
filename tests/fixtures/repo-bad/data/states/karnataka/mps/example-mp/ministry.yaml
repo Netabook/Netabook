@@ -1,0 +1,11 @@
+tenures: []
+commitments:
+  - id: c1
+    quote: { value: "We will do X.", source: { name: MP website, url: "https://example-mp.in/speech", tier: 3 }, as_of: "2024-03-01", checked: "2026-12-05" }
+    said_on: "2024-03-01"
+    venue: speech
+    origin: own
+    category: other
+    proposed_status: partly_done
+    evidence:
+      - { value: "Partly done per MP site", source: { name: MP website, url: "https://example-mp.in/update", tier: 3 }, as_of: "2025-01-01", checked: "2026-12-05" }

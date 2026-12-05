@@ -1,0 +1,25 @@
+affidavits:
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Example
+    document: &doc { name: ECI affidavit 2024, url: "https://affidavit.eci.gov.in/show/1", tier: 1, locator: Form 26 }
+    education: { value: { qualification: Graduate, institution: Example University, year: "1995" }, source: *doc, as_of: "2024-04-03", checked: "2026-12-05" }
+    occupation_self: { value: Agriculture, source: *doc, as_of: "2024-04-03", checked: "2026-12-05" }
+    assets:
+      movable: { value: 10000000, unit: inr, source: *doc, as_of: "2024-04-03", checked: "2026-12-05" }
+      immovable: { value: 32000000, unit: inr, source: *doc, as_of: "2024-04-03", checked: "2026-12-05" }
+      total: { value: 42000000, unit: inr, source: *doc, as_of: "2024-04-03", checked: "2026-12-05" }
+    liabilities: { value: 500000, unit: inr, source: *doc, as_of: "2024-04-03", checked: "2026-12-05" }
+    cases:
+      pending_count: { value: 1, source: *doc, as_of: "2024-04-03", checked: "2026-12-05" }
+      convicted_count: { value: 0, source: *doc, as_of: "2024-04-03", checked: "2026-12-05" }
+      items:
+        - value:
+            case_number: "CC 123/2020"
+            court: Example court
+            sections: [{ act: IPC, section: "143", description: Member of unlawful assembly }]
+            charges_framed: false
+            status: pending
+          source: *doc
+          as_of: "2024-04-03"
+          checked: "2026-12-05"

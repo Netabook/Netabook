@@ -1,0 +1,9 @@
+promises:
+  - id: p1
+    quote: { value: "I will build a hospital in Example town.", source: { name: Official press release, url: "https://pib.gov.in/x", tier: 1 }, as_of: "2024-03-01", checked: "2026-12-05" }
+    said_on: "2024-03-01"
+    venue: press_release
+    origin: own
+    category: health
+    proposed_status: unclear
+    evidence: []

@@ -1,0 +1,5 @@
+district_id: example
+name: Example
+state: karnataka
+indicators:
+  literacy_total: { value: 75.6, unit: percent, source: { name: Census 2011, url: "https://censusindia.gov.in/x", tier: 1 }, as_of: "2011", checked: "2026-12-05" }

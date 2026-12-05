@@ -1,0 +1,7 @@
+pc_id: example
+state: karnataka
+number: 99
+name: Example
+reservation: GEN
+assembly_segments: { value: [{ number: 1, name: Seg A, district: Example }], source: { name: ECI delimitation, url: "https://eci.gov.in/delim", tier: 1 }, as_of: "2008", checked: "2026-12-05" }
+districts: { value: [Example], source: { name: ECI delimitation, url: "https://eci.gov.in/delim", tier: 1 }, as_of: "2008", checked: "2026-12-05" }

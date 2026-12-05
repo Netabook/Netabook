@@ -1,0 +1,118 @@
+import { readdirSync, readFileSync, statSync } from "node:fs";
+import { join, relative, sep } from "node:path";
+import { parse } from "yaml";
+import { SCHEMAS, MP_FILE_KINDS } from "../schema/index.ts";
+import { checkDates } from "../schema/fact.ts";
+import { checkSource, loadApproved, type ApprovedSource } from "../schema/sources.ts";
+
+export type Issue = { file: string; path: string; message: string };
+
+function listFiles(dir: string): string[] {
+  let out: string[] = [];
+  for (const name of readdirSync(dir)) {
+    const p = join(dir, name);
+    out = statSync(p).isDirectory() ? out.concat(listFiles(p)) : out.concat(p);
+  }
+  return out;
+}
+
+type Kind = { kind: string; idField?: string; id?: string; mpFolder?: string };
+
+/** Which schema a data file uses, from its path relative to the repo root. */
+function kindOf(rel: string): Kind | null {
+  const parts = rel.split(sep);
+  if (parts[0] !== "data" || parts[1] !== "states" || parts.length < 4) return null;
+  const rest = parts.slice(3);
+  const file = rest[rest.length - 1];
+  if (!file.endsWith(".yaml")) return null;
+  const base = file.slice(0, -5);
+  if (rest.length === 1 && base === "roster") return { kind: "roster" };
+  if (rest.length === 3 && rest[0] === "mps" && (MP_FILE_KINDS as readonly string[]).includes(base))
+    return { kind: base, mpFolder: rest[1], ...(base === "basics" ? { idField: "mp_id", id: rest[1] } : {}) };
+  if (rest.length === 2 && rest[0] === "constituencies") return { kind: "constituency", idField: "pc_id", id: base };
+  if (rest.length === 2 && rest[0] === "districts") return { kind: "district", idField: "district_id", id: base };
+  return null;
+}
+
+const isObj = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
+const isSource = (v: Record<string, unknown>) => typeof v.url === "string" && "tier" in v && "name" in v;
+
+function walk(node: unknown, path: string, visit: (n: Record<string, unknown>, path: string) => void) {
+  if (Array.isArray(node)) node.forEach((n, i) => walk(n, `${path}[${i}]`, visit));
+  else if (isObj(node)) {
+    visit(node, path);
+    for (const [k, v] of Object.entries(node)) walk(v, path ? `${path}.${k}` : k, visit);
+  }
+}
+
+function checkSourcesAndDates(doc: unknown, file: string, approved: ApprovedSource[], today: string, errors: Issue[], warnings: Issue[]) {
+  walk(doc, "", (n, path) => {
+    if (isSource(n)) {
+      const msg = checkSource(n as any, approved);
+      if (msg) errors.push({ file, path, message: msg });
+      if (n.tier === 3) {
+        if (!/(^|\.)quote\.source$/.test(path))
+          errors.push({ file, path, message: "tier 3 only allowed for an MP's own quoted words (a promise quote)" });
+        else if (!n.archive_url) warnings.push({ file, path, message: "missing archive: tier 3 source has no archive_url" });
+      }
+    }
+    if (typeof n.as_of === "string" && typeof n.checked === "string" && "source" in n) {
+      const msg = checkDates(n as { as_of: string; checked: string }, today);
+      if (msg) errors.push({ file, path, message: msg });
+    }
+  });
+}
+
+export function validateRepo(root: string, today: string): { errors: Issue[]; warnings: Issue[] } {
+  const errors: Issue[] = [];
+  const warnings: Issue[] = [];
+  const approved = loadApproved(join(root, "sources", "approved.yaml"));
+  const dataDir = join(root, "data");
+  let files: string[] = [];
+  try {
+    files = listFiles(dataDir);
+  } catch {
+    return { errors, warnings };
+  }
+
+  const rosterIds = new Map<string, Set<string>>(); // state -> mp ids
+  const mpFolders: { state: string; mp: string; file: string }[] = [];
+
+  for (const abs of files.sort()) {
+    const file = relative(root, abs);
+    const k = kindOf(file);
+    if (!k) {
+      errors.push({ file, path: "", message: "unknown file: not part of the data layout (check name and location)" });
+      continue;
+    }
+    let doc: unknown;
+    try {
+      doc = parse(readFileSync(abs, "utf8"));
+    } catch (e) {
+      errors.push({ file, path: "", message: `YAML could not be read: ${(e as Error).message.split("\n")[0]}` });
+      continue;
+    }
+    const r = SCHEMAS[k.kind].safeParse(doc);
+    if (!r.success) {
+      for (const i of r.error.issues) errors.push({ file, path: i.path.join("."), message: i.message });
+    }
+    if (k.idField && isObj(doc) && doc[k.idField] !== k.id)
+      errors.push({ file, path: k.idField, message: `${k.idField} "${String(doc[k.idField])}" must match its file/folder name "${k.id}"` });
+    const state = file.split(sep)[2];
+    if (k.kind === "roster" && r.success)
+      rosterIds.set(state, new Set((r.data as { mps: { mp_id: string }[] }).mps.map((m) => m.mp_id)));
+    if (k.mpFolder) mpFolders.push({ state, mp: k.mpFolder, file });
+    checkSourcesAndDates(doc, file, approved, today, errors, warnings);
+  }
+
+  const reported = new Set<string>();
+  for (const m of mpFolders) {
+    const key = `${m.state}/${m.mp}`;
+    if (reported.has(key)) continue;
+    if (!rosterIds.get(m.state)?.has(m.mp)) {
+      errors.push({ file: m.file, path: "", message: `MP folder "${m.mp}" is not in data/states/${m.state}/roster.yaml` });
+      reported.add(key);
+    }
+  }
+  return { errors, warnings };
+}

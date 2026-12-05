@@ -1,0 +1,14 @@
+mp_id: example-mp
+name: { value: Example Person, source: &eci { name: ECI affidavit 2024, url: "https://affidavit.eci.gov.in/show/1", tier: 1 }, as_of: "2024-04-03", checked: "2026-12-05" }
+gender: { value: female, source: *eci, as_of: "2024-04-03", checked: "2026-12-05" }
+party: { value: Example Party, source: *eci, as_of: "2024-04-03", checked: "2026-12-05" }
+constituency:
+  name: { value: Example, source: *eci, as_of: "2024-04-03", checked: "2026-12-05" }
+  number: { value: 99, source: *eci, as_of: "2024-04-03", checked: "2026-12-05" }
+  reservation: { value: GEN, source: *eci, as_of: "2024-04-03", checked: "2026-12-05" }
+house: lok_sabha
+lok_sabha: 18
+official_profile: { value: "https://sansad.in/ls/members/1", source: { name: sansad.in, url: "https://sansad.in/ls/members/1", tier: 1 }, as_of: "2026-12-05", checked: "2026-12-05" }
+earlier_offices:
+  - { value: { office: MLA, from: "2018" , to: "2023" }, source: *eci, as_of: "2024-04-03", checked: "2026-12-05" }
+current_roles: []

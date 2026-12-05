@@ -1,0 +1,5 @@
+elections:
+  - value: { year: 2024, house: lok_sabha, constituency: Example, party: Example Party, result: won, votes: 650000, vote_pct: 52.1, margin: 80000, position: 1 }
+    source: { name: ECI results 2024, url: "https://example.com/results", tier: 1 }
+    as_of: "2024-06-04"
+    checked: "2026-12-05"
