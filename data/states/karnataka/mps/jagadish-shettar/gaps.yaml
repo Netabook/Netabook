@@ -80,21 +80,32 @@ gaps:
   reason: MPLADS dashboard data is served through an encrypted client-side API; esakshi.mospi.gov.in is unreachable; the sansad
     MPLADS fund endpoint returned an empty list.
 - section: duties
-  item: DISHA role and meetings
+  item: DISHA district committee meetings held (per year, of 4 expected)
   looked_at:
   - https://disha.gov.in/
-  reason: disha.gov.in is unreachable from this environment.
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
 - section: duties
-  item: SAGY villages adopted
+  item: SAGY villages adopted (all phases)
   looked_at:
   - https://saanjhi.gov.in/
-  reason: saanjhi.gov.in is unreachable from this environment.
+  - https://saanjhi.dord.gov.in/
+  reason: 'saanjhi.gov.in only shows a redirect page to saanjhi.dord.gov.in (fetched 2026-12-05). source not yet approved: saanjhi.dord.gov.in (dord.gov.in).'
 - section: promises
   item: MP own statements and BJP manifesto items for Belgaum / Karnataka
   looked_at:
-  - https://sansad.in/api_ls/member/5733?locale=en
-  reason: No official X/Facebook account is named on any tier 1/2 page, so no tier 3 quote can be used; the party manifesto
-    site is not on the approved list. promises.yaml not written.
+    - https://sansad.in/api_ls/member/5733?locale=en
+  reason: No official X/Facebook account is named on any tier 1/2 page, so no tier 3 quote can be used; promises.yaml not
+    written.
+- section: promises
+  item: party-manifesto items naming Belgaum, its district or Karnataka (BJP 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://www.bjp.org/
+    - https://bjp.org/
+    - http://www.bjp.org/
+  reason: bjp.org did not respond on 2026-12-06 (HTTP/2 INTERNAL_ERROR and timeouts at 25-30 s, with a browser User-Agent,
+    www and non-www, HTTP and HTTPS, HTTP/1.1 retry), so no manifesto text could be read. Nothing recorded.
 - section: archive
   item: web.archive.org copies of sources
   looked_at:

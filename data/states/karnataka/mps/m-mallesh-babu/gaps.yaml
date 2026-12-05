@@ -96,19 +96,29 @@ gaps:
   - https://mplads.mospi.gov.in/
   reason: 'On 2026-12-05 https://mplads.gov.in/ timed out (curl exit 28, --max-time 20), https://esakshi.mospi.gov.in/ did not resolve (curl exit 6), and https://mplads.mospi.gov.in/ returned HTTP 405 to a HEAD request. No MPLADS data was retrieved; mplads.yaml not written.'
 - section: duties
-  item: DISHA committee chair/co-chair role and meetings
+  item: DISHA district committee meetings held (per year, of 4 expected)
   looked_at:
   - https://disha.gov.in/
-  reason: 'On 2026-12-05 https://disha.gov.in/ returned HTTP 200 to a HEAD request, but the DISHA committee record was not retrieved from it. duties.yaml not written.'
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
 - section: duties
-  item: SAGY adopted villages
+  item: SAGY villages adopted (all phases)
   looked_at:
   - https://saanjhi.gov.in/
-  reason: 'On 2026-12-05 https://saanjhi.gov.in/ returned HTTP 200 to a HEAD request, but the adopted-village record was not retrieved from it. duties.yaml not written. The member asked Lok Sabha questions on SAGY (24.03.2026, 05.08.2025) but those do not state adopted villages in the data fetched.'
+  - https://saanjhi.dord.gov.in/
+  reason: 'saanjhi.gov.in only shows a redirect page to saanjhi.dord.gov.in (fetched 2026-12-05). source not yet approved: saanjhi.dord.gov.in (dord.gov.in).'
 - section: promises
   item: own statements and party-manifesto items
   looked_at:
-  - https://sansad.in/api_ls/member/5655?locale=en
-  - https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
-  reason: No official X/Facebook account is listed on Sansad, so no tier 3 quote can be used; no JD(S) manifesto document
-    was found on an approved domain. promises.yaml not written.
+    - https://sansad.in/api_ls/member/5655?locale=en
+    - https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+  reason: No official X/Facebook account is listed on Sansad, so no tier 3 quote can be used; promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Kolar or Karnataka (JD(S))
+  looked_at:
+    - https://jds.ind.in/
+    - https://jds.ind.in/download.php
+  reason: jds.ind.in has a Kannada 'ಪ್ರಣಾಳಿಕೆ' section that summarises the Pancharatna programme (education, health,
+    farmers, housing, youth and women) with no document, date or constituency-specific item, and no 2024 Lok Sabha
+    manifesto document is on the site. Nothing recorded.

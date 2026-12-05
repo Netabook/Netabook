@@ -76,22 +76,35 @@ gaps:
   reason: MPLADS dashboard data is served through a client-side API not readable here; esakshi.mospi.gov.in is not reachable;
     the Sansad MPLADS fund endpoint returned an empty list.
 - section: duties
-  item: DISHA meetings and role
+  item: DISHA district committee meetings held (per year, of 4 expected)
   looked_at:
   - https://disha.gov.in/
-  reason: disha.gov.in returns HTTP 401 (login required).
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
 - section: duties
-  item: SAGY villages adopted
+  item: SAGY villages adopted (all phases)
   looked_at:
   - https://saanjhi.gov.in/
-  reason: saanjhi.gov.in is not reachable from this environment.
+  - https://saanjhi.dord.gov.in/
+  reason: 'saanjhi.gov.in only shows a redirect page to saanjhi.dord.gov.in (fetched 2026-12-05). source not yet approved: saanjhi.dord.gov.in (dord.gov.in).'
 - section: promises
   item: MP statements (official X and Facebook) and Congress manifesto items for Davanagere / Karnataka
   looked_at:
-  - https://x.com/DrPrabhaSSM
-  - https://www.facebook.com/SSMDVG
-  reason: Post text is not readable without a signed-in account (X returns a script shell, Facebook redirects to login), so
-    no quote can be reproduced exactly. The party manifesto site is not on the approved list. promises.yaml not written.
+    - https://x.com/DrPrabhaSSM
+    - https://www.facebook.com/SSMDVG
+  reason: Post text is not readable without a signed-in account (X returns a script shell, Facebook redirects to login),
+    so no quote can be reproduced exactly. promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Davanagere, its district or Karnataka (INC 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://manifesto.inc.in/assets/Congress-Manifesto-English-2024-Dyoxp_4E.pdf
+    - https://manifesto.inc.in/en/archive/
+  reason: The 48-page English Nyay Patra PDF was text-searched for Karnataka, Bengaluru, Mysuru and Davanagere; the only
+    Karnataka mention is page 21 (printed p. 20), item 11, 'We will collaborate with the state governments to open
+    Indira Canteens that will offer subsidised meals as has been done in Karnataka and Rajasthan.' It is a national
+    promise that names Karnataka only as an example of an existing state scheme, so it was not recorded. No release date
+    is printed in the PDF text. The 2023 Karnataka Assembly manifesto is not on an approved site.
 - section: archive
   item: web.archive.org copies of sources
   looked_at:
