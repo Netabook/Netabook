@@ -1,0 +1,131 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5751?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook account URLs
+  looked_at:
+  - https://sansad.in/api_ls/member/5751?locale=en
+  reason: Sansad's twitter field is blank and its facebook field reads 'Shreyas M Patel' (a name, not a URL); no tier 1/2
+    page fetched gives an account URL, so official_accounts is not listed.
+- section: basics
+  item: '''Zila Panchayt'' position'
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5751&locale=en
+  reason: Sansad lists 'Zila Panchayt' with no period and no role, so it is not recorded as a role.
+- section: elections
+  item: '2023 Assembly (Holenarasipur): votes, vote %, margin, turnout, electors, NOTA'
+  looked_at:
+  - https://www.myneta.info/Karnataka2023/index.php?action=show_winners&sort=default
+  - https://www.eci.gov.in/statistical-reports
+  - https://results.eci.gov.in/ResultAcGenMay2023/ConstituencywiseS10198.htm
+  reason: MyNeta pages carry no vote counts; the ECI statistical reports index is a script-rendered page and no 2023 Karnataka
+    report file was reachable (results.eci.gov.in returned 404).
+- section: elections
+  item: Earlier elections (before 2023)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+  reason: MyNeta lists only the 2023 Assembly and 2024 Lok Sabha affidavits for this candidate; no other contest was found
+    on a fetched page.
+- section: affidavits
+  item: movable assets total and breakdown (cash, deposits, investments, vehicles, jewellery), 2023 and 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta renders the movable-assets table through a script (not in the page HTML); affidavit.eci.gov.in is not reachable.
+    Movable is not recorded; total and immovable are. Movable is not calculated as total minus immovable.
+- section: affidavits
+  item: by_holder split of assets (self/spouse/dependents)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+  reason: Movable assets by holder are not readable, so the by-holder split of total assets is not recorded.
+- section: affidavits
+  item: legal description of Karnataka Forest Act sections 24(D), 24(E), 104(A) (cases, 2023 and 2024)
+  looked_at:
+  - https://www.indiacode.nic.in/
+  - https://indiacode.gov.in/
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  reason: 'The affidavit gives no description of the sections; India Code (indiacode.gov.in) is not reachable from this environment
+    and not on the approved list (source not yet approved: indiacode.gov.in). The description fields state only the section
+    as declared.'
+- section: affidavits
+  item: date of case / cognizance date and FIR details for case F.C. No. 2/2014-15
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+  reason: 'The affidavit tables show a case number and court only; no date, police station or status of appeal beyond Appeal
+    Filed: No.'
+- section: affidavits
+  item: ITR income, 2023 Assembly affidavit
+  looked_at:
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  reason: In the 2023 MyNeta page the first self ITR amount (Rs 1,61,13,198) and spouse amounts are labelled with different
+    financial years than the same amounts in the 2024 page (2022-23 vs 2021-22), so the 2023 year labels are not recorded;
+    the 2024 page values are.
+- section: affidavits
+  item: original ECI affidavit links (2023, 2024)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in is not reachable.
+- section: affidavits
+  item: affidavits before 2023
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+  reason: MyNeta lists no earlier affidavits for this candidate.
+- section: parliament
+  item: list of debates from sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=5751&loksabha=18&house=LS
+  reason: Sansad reports 21 debate participations but no per-debate list endpoint was found; the 21 debates listed come from
+    PRS MP Track.
+- section: parliament
+  item: questions listed by PRS but not returned by Sansad search
+  looked_at:
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+  - https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+  reason: PRS lists 31 questions; Sansad questions search returns 29. The two not in the Sansad list (including Unstarred,
+    19.12.2025, ASHA Workers in Karnataka) are counted in questions_count but not itemised, as no Sansad record was found.
+- section: parliament
+  item: private member bills list, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+  reason: PRS shows 0 private member's bills; bills list left empty accordingly.
+- section: mplads
+  item: whole section (entitlement, year totals, works)
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://esakshi.mospi.gov.in/
+  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5751&house=LS
+  reason: MPLADS dashboard data is served through a client-side API not readable here; esakshi.mospi.gov.in is not reachable;
+    the Sansad MPLADS fund endpoint returned an empty list.
+- section: duties
+  item: DISHA meetings and role
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in returns HTTP 401 (login required).
+- section: duties
+  item: SAGY villages adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in is not reachable (connection refused).
+- section: promises
+  item: MP's own statements and INC manifesto items for Hassan / Karnataka
+  looked_at:
+  - https://sansad.in/api_ls/member/5751?locale=en
+  reason: No official X/Facebook account URL is named on a tier 1/2 page (see basics gap), so tier 3 quotes cannot be used;
+    party manifesto site is not approved. promises.yaml not written.
+- section: archive
+  item: web.archive.org copies of sources
+  looked_at:
+  - https://web.archive.org/save/
+  reason: No tier 3 sources were used, so no archive copies were made.
