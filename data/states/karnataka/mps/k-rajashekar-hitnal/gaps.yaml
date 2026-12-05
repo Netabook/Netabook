@@ -88,5 +88,9 @@ gaps:
   reason: Sites not reachable from this environment.
 - section: promises
   item: MP's own statements and manifesto items for Koppal
-  looked_at: []
-  reason: No official account listed in official_accounts and no manifesto source on the approved list was fetched; not researched.
+  looked_at:
+  - https://sansad.in/api_ls/member/5719?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+  - https://manifesto.inc.in/
+  - https://inc.in/
+  reason: 'No official account is listed in official_accounts (the sansad.in facebook, twitter and instagram fields are blank), so no tier 3 quote can be used. The party manifesto pages (manifesto.inc.in, inc.in) are not on the approved list: source not yet approved: inc.in. Fetched pages did not show text naming Koppal.'

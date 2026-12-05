@@ -70,16 +70,15 @@ affidavits:
       as_of: '2019'
       checked: '2026-12-05'
   liabilities:
-    value: 38412374
+    value: 38412374.04
     unit: inr
     source:
-      name: 'MyNeta (ADR), comparison of profiles: K. Rajashekar Basavaraj Hitnal'
-      url: https://www.myneta.info/compare_profile.php?group_id=V5MyZDRucWMMnEU8ARTm
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
       tier: 2
-      locator: 'Compare page: Total Liabilities, Lok Sabha 2019 row'
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
     as_of: '2019'
     checked: '2026-12-05'
-    note: MyNeta 2019 page shows Rs 3,84,12,374.04 under Grand Total of Liabilities; the compare page shows 3,84,12,374.
   government_dues:
     value: 0
     unit: inr
@@ -394,3 +393,10 @@ affidavits:
       note: 'Declared: FIR ''77/2024, Karatagi police station,Karatagi Taluk,Koppal District''; charges framed: No; appeal
         filed: No. Description as printed on the MyNeta page (''Punishment for bribery (IPC Section-171E)''). FIR date and
         court not stated in the affidavit as shown.'
+asset_change:
+- value: 205507415
+  derived: true
+  formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2024 minus 2019)
+  inputs:
+  - affidavits[1].assets.total
+  - affidavits[0].assets.total
