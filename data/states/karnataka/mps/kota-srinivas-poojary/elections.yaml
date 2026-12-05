@@ -1,0 +1,24 @@
+elections:
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Udupi Chikmagalur
+    party: BJP
+    result: won
+    votes: 732234
+    vote_pct: 60.11
+    margin: 259175
+    position: 1
+    turnout_pct: 77.63
+    electors: 1585721
+    nota_votes: 11269
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-15 (Karnataka, Udupi Chikmagalur): Electors Total, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: Votes (732234) and vote share over total valid votes (60.11%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Udupi Chikmagalur / KOTA SRINIVAS POOJARY. Position 1 = 'Winner' row in Report 32. Electors 1585721 and
+    NOTA 11269 as in Report 32.
