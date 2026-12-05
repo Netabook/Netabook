@@ -33,6 +33,10 @@ Work only inside your worktree. Commits must be authored as the owner:
 2. **Sections in this order**, each in its own file under
    `data/states/karnataka/mps/<mp_id>/`:
    1. `basics.yaml` — spec §6.1. No photo; `official_profile` is the sansad.in page.
+      `official_accounts`: the MP's official X / Facebook URLs (e.g.
+      `https://x.com/handle`), each sourced from an official page (sansad.in
+      profile, the MP's affidavit, or PIB). Only list an account you saw named on
+      such a page.
    2. `elections.yaml` — §6.2. Every election contested: Lok Sabha **and**
       Assembly/Council.
    3. `affidavits.yaml` — §6.3–6.5. Every affidavit available since 2004, any house.
@@ -67,11 +71,18 @@ Work only inside your worktree. Commits must be authored as the owner:
   and list the domains under "Sources proposed" in your PR body. The owner adds
   approved domains in their own pull request (CI blocks a PR that changes the
   list together with data). Never propose any other kind of site.
-- Tier 3 (MP's own verified accounts, press releases, approved news outlets) is
-  for the `quote` of a promise only. Try to save it at
+- Tier 3 is the MP's own official X / Facebook posts, only for the `quote` of a
+  promise, and only from an account listed in `official_accounts` (the checker
+  enforces this). Quote the post's text exactly; `said_on` is the post date. Try to save it at
   `https://web.archive.org/save/<url>` and record `archive_url`
   (only web.archive.org or archive.ph links are accepted).
-- Never estimate, round, infer or fill in. Unsourced ⇒ `gaps.yaml`.
+- Never estimate, round, infer or fill in — not even by arithmetic between
+  declared values. A value must be read on a fetched page. Unsourced ⇒ `gaps.yaml`.
+- Legal section descriptions come from India Code (indiacode.nic.in) or the
+  source page itself, never from memory.
+- Partial sections are fine: write what you sourced (e.g. MPLADS year totals
+  without works, DISHA without SAGY) and log the rest as gaps. Don't drop a
+  whole file because one field is missing.
 - No adjectives or opinions, anywhere: not "poor", "only", "massive", "failed".
 - `as_of` = the date the fact refers to; `checked` = today, when you saw it.
 - Use `locator` (page, table, section) whenever the document is long.
