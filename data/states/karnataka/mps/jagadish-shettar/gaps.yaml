@@ -1,0 +1,111 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5733?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3421
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/5733?locale=en
+  reason: Sansad's twitter, facebook and instagram fields are blank and no other tier 1/2 page fetched names an account, so
+    official_accounts is not written.
+- section: elections
+  item: votes, vote %, margin, turnout, electors, NOTA for Karnataka Assembly 2013, 2018, 2023 (Hubli-Dharwad-Central)
+  looked_at:
+  - https://www.myneta.info/karnataka2023/index.php?action=show_candidates&constituency_id=678
+  - https://www.myneta.info/karnataka2018/index.php?action=show_candidates&constituency_id=373
+  - https://www.myneta.info/karnataka2013/index.php?action=show_candidates&constituency_id=183
+  - https://ceo.karnataka.gov.in/
+  reason: MyNeta candidate lists show winner and affidavit data only, not vote counts. ceo.karnataka.gov.in is unreachable
+    from this environment; no other approved page with assembly results was found.
+- section: elections
+  item: Assembly elections 1994, 1999, 2004, 2008 (and the 2023 Legislative Council election)
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+  - https://www.myneta.info/karnataka2008/
+  - https://www.myneta.info/karnataka2004/
+  reason: Sansad lists the MLA terms 1994-1999, 1999-2004, 2004-2008, 2008-2013 and the MLC term 2023-2024 (recorded in basics
+    earlier_offices) but not the constituency, party or result of each election. MyNeta returns 'Page Not Found' for Karnataka
+    2004 and 2008. Not recorded as elections.
+- section: affidavits
+  item: whole 2023 Karnataka Assembly affidavit (Hubli-Dharwad-Central)
+  looked_at:
+  - https://www.myneta.info/karnataka2023/candidate.php?candidate_id=7768
+  reason: 'MyNeta declares total liabilities of Rs 91,09,975.75 (with paise). The schema requires whole rupees and rounding
+    is not allowed, so the affidavit is not recorded. Other fields on that page: total assets Rs 13,51,99,529; immovable Rs
+    10,08,65,000; govt dues Nil; no criminal cases.'
+- section: affidavits
+  item: affidavits for 2004, 2008 (and earlier) elections
+  looked_at:
+  - https://www.myneta.info/karnataka2008/
+  - https://www.myneta.info/karnataka2004/
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta has no Karnataka 2004 or 2008 pages ('Page Not Found'); affidavit.eci.gov.in is unreachable from this environment.
+- section: affidavits
+  item: movable assets total, by-holder split and category breakdown, 2013, 2018, 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3421
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6837
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=899
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta renders the movable-assets table through a script that is not in the page HTML; affidavit.eci.gov.in is unreachable.
+    Movable is not recorded; total and immovable are.
+- section: affidavits
+  item: sources of income, 2013 and 2018
+  looked_at:
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6837
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=899
+  reason: The MyNeta pages for these affidavits have no 'Sources Of Income' section.
+- section: affidavits
+  item: ITR income rows shown as Rs 0 with no financial year
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3421
+  reason: MyNeta shows 'None ** Rs 0' for several years (spouse, HUF, dependents); it is not clear whether zero was declared
+    or the field left blank, so only rows with a financial year are recorded.
+- section: affidavits
+  item: original ECI affidavit links
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3421
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in is unreachable.
+- section: parliament
+  item: earlier Lok Sabha terms
+  looked_at:
+  - https://sansad.in/api_ls/member?loksabha=18&searchText=Shettar&page=1&size=10&locale=en
+  reason: 'Sansad lists ''noOfTerms: 1'' and PRS ''First Term''; there are no earlier Lok Sabha terms to record.'
+- section: parliament
+  item: private member bills list, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/jagadish-shettar
+  reason: PRS shows 0 private member bills; bills list left empty accordingly.
+- section: mplads
+  item: whole section (entitlement, year totals, works)
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://esakshi.mospi.gov.in/
+  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5733&house=LS
+  reason: MPLADS dashboard data is served through an encrypted client-side API; esakshi.mospi.gov.in is unreachable; the sansad
+    MPLADS fund endpoint returned an empty list.
+- section: duties
+  item: DISHA role and meetings
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in is unreachable from this environment.
+- section: duties
+  item: SAGY villages adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in is unreachable from this environment.
+- section: promises
+  item: MP own statements and BJP manifesto items for Belgaum / Karnataka
+  looked_at:
+  - https://sansad.in/api_ls/member/5733?locale=en
+  reason: No official X/Facebook account is named on any tier 1/2 page, so no tier 3 quote can be used; the party manifesto
+    site is not on the approved list. promises.yaml not written.
+- section: archive
+  item: web.archive.org copies of sources
+  looked_at:
+  - https://web.archive.org/save/
+  reason: No tier 3 sources were used, so no archive copies were needed.
