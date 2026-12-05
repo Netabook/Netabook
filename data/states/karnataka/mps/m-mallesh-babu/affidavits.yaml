@@ -38,6 +38,16 @@ affidavits:
     as_of: '2018'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 38951392
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: M Mallesh Babu, Bangarapet'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2018'
+      checked: '2026-12-05'
     immovable:
       value: 82000000
       unit: inr
@@ -59,6 +69,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2018'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 3265052
+        bank_deposits: 1973095
+        vehicles: 5879881
+        jewellery: 1640292
+        other: 5965343
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: M Mallesh Babu, Bangarapet'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': investments. Rows not mapped to a category and not included: (b) LIC
+        or other insurance Policies: 16,26,946; Personal loans/advance given: 1,86,00,773."
   liabilities:
     value: 26943291
     unit: inr
@@ -142,7 +171,8 @@ affidavits:
       locator: Educational Details
     as_of: '2023'
     checked: '2026-12-05'
-    note: 'Declared: ''MBA Degree Bangalore University Central College Bangalore in April 1997''. MyNeta category: Post Graduate.'
+    note: 'Declared: ''MBA Degree Bangalore University Central College Bangalore in April 1997''. MyNeta category: Post
+      Graduate.'
   occupation_self:
     value: Business Retail Outlet of IOCL Trade Name Sri Sai Service Station
     source:
@@ -171,6 +201,16 @@ affidavits:
     as_of: '2023'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 41409865
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
     immovable:
       value: 177360000
       unit: inr
@@ -191,6 +231,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2023'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 2943243
+        bank_deposits: 2702376
+        investments: 5483338
+        vehicles: 4212881
+        jewellery: 3562000
+        other: 2848516
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies:
+        29,00,889; Personal loans/advance given: 1,65,02,152."
   liabilities:
     value: 31827872
     unit: inr
@@ -322,7 +382,8 @@ affidavits:
         locator: 'Details of Criminal Cases: Cases where Pending'
       as_of: '2023'
       checked: '2026-12-05'
-      note: 'Declared: charges framed 20 Mar 2023; appeal filed: Yes (no details given). FIR date not stated in the affidavit.'
+      note: 'Declared: charges framed 20 Mar 2023; appeal filed: Yes (no details given). FIR date not stated in the
+        affidavit.'
     - value:
         case_number: FIR 0221/2018; CC No.0221/2018
         police_station: Bangarpeta Police Station
@@ -336,16 +397,16 @@ affidavits:
           description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
         - act: Religious Institutions (Prevention of Misuse) Act, 1988
           section: '3'
-          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act
-            1988 (no description given)'
+          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act 1988
+            (no description given)'
         - act: Religious Institutions (Prevention of Misuse) Act, 1988
           section: '6'
-          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act
-            1988 (no description given)'
+          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act 1988
+            (no description given)'
         - act: Religious Institutions (Prevention of Misuse) Act, 1988
           section: '7'
-          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act
-            1988 (no description given)'
+          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act 1988
+            (no description given)'
         charges_framed: true
         status: pending
       source:
@@ -355,8 +416,8 @@ affidavits:
         locator: 'Details of Criminal Cases: Cases where Pending'
       as_of: '2018-05-04'
       checked: '2026-12-05'
-      note: 'Declared: charges framed 07 Mar 2019; appeal filed: Yes (no details given). FIR date 04.05.2018 as stated in
-        the affidavit. Affidavit lists the other Act as ''Section 3,6,7, Religious Institutions (Prevention of Misuse) Act
+      note: 'Declared: charges framed 07 Mar 2019; appeal filed: Yes (no details given). FIR date 04.05.2018 as stated in the
+        affidavit. Affidavit lists the other Act as ''Section 3,6,7, Religious Institutions (Prevention of Misuse) Act
         1988''.'
 - election_year: 2024
   house: lok_sabha
@@ -398,8 +459,8 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   income_sources:
-    value: 'Self: Business Retail Outlet of IOCL Petrol Bunk Trade Name Shri Sai Service Station. Spouse: Agriculturist. Dependent:
-      Nil.'
+    value: 'Self: Business Retail Outlet of IOCL Petrol Bunk Trade Name Shri Sai Service Station. Spouse: Agriculturist.
+      Dependent: Nil.'
     source:
       name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
       url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
@@ -408,6 +469,16 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 61271536
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 177360000
       unit: inr
@@ -428,6 +499,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2024'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 4885818
+        bank_deposits: 2754376
+        investments: 5488124
+        vehicles: 4212881
+        jewellery: 3562000
+        other: 6353723
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies:
+        86,60,258; Personal loans/advance given: 2,53,54,357."
   liabilities:
     value: 34492248
     unit: inr
@@ -542,16 +633,16 @@ affidavits:
           description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
         - act: Religious Institutions (Prevention of Misuse) Act, 1988
           section: '3'
-          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act
-            1988 (no description given)'
+          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act 1988
+            (no description given)'
         - act: Religious Institutions (Prevention of Misuse) Act, 1988
           section: '6'
-          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act
-            1988 (no description given)'
+          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act 1988
+            (no description given)'
         - act: Religious Institutions (Prevention of Misuse) Act, 1988
           section: '7'
-          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act
-            1988 (no description given)'
+          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act 1988
+            (no description given)'
         charges_framed: true
         status: pending
       source:

@@ -35,15 +35,6 @@ gaps:
   reason: MyNeta lists declarations only for Karnataka 2018, Karnataka 2023 and Lok Sabha 2024 for this name; no other source
     fetched covers earlier elections, so none is recorded.
 - section: affidavits
-  item: movable assets total and breakdown (cash, deposits, investments, vehicles, jewellery), 2018, 2023, 2024
-  looked_at:
-  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
-  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
-  - https://affidavit.eci.gov.in/
-  reason: MyNeta renders the movable-assets table through a script (not in the page HTML); affidavit.eci.gov.in is not reachable.
-    Movable is not recorded; total and immovable are.
-- section: affidavits
   item: legal description of Religious Institutions (Prevention of Misuse) Act, 1988 sections 3, 6 and 7
   looked_at:
   - https://www.indiacode.nic.in/
