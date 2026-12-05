@@ -9,5 +9,5 @@
     "skipLibCheck": true,
     "types": ["node"]
   },
-  "include": ["schema", "lib", "scripts", "tests"]
+  "include": ["schema", "lib", "scripts", "tests", "tools"]
 }
