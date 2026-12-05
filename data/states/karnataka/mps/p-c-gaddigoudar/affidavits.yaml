@@ -20,16 +20,6 @@ affidavits:
     checked: '2026-12-05'
     note: 'Declared: ''B.A From R.L. Law College, Belgaum. and LL.B From Karnataka University Dharwar, in the year 1974''.
       MyNeta category: Graduate Professional.'
-  occupation_self:
-    value: Not shown on MyNeta page
-    source:
-      name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: P.C. Gaddigoudar, Bagalkot'
-      url: https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
-      tier: 2
-      locator: Profession fields
-    as_of: '2004'
-    checked: '2026-12-05'
-    note: The MyNeta page for this affidavit shows no self-profession entry.
   assets:
     immovable:
       value: 5000000
@@ -100,16 +90,6 @@ affidavits:
     as_of: '2009'
     checked: '2026-12-05'
     note: 'Declared: ''B.A.LL.B''. MyNeta category: Graduate Professional.'
-  occupation_self:
-    value: Not shown on MyNeta page
-    source:
-      name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C. Gaddigoudar, Bagalkot'
-      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
-      tier: 2
-      locator: Profession fields
-    as_of: '2009'
-    checked: '2026-12-05'
-    note: The MyNeta page for this affidavit shows no self-profession entry.
   assets:
     movable:
       value: 1450000

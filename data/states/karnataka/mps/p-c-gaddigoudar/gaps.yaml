@@ -131,3 +131,13 @@ gaps:
   - https://sansad.in/api_ls/member/3984?locale=en
   reason: No official X/Facebook account is listed on an official page (so no tier 3 quote is permitted) and no manifesto
     document on an approved domain was fetched.
+- section: affidavits
+  item: self occupation, 2004 affidavit
+  looked_at:
+  - https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+  reason: page does not show occupation
+- section: affidavits
+  item: self occupation, 2009 affidavit
+  looked_at:
+  - https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+  reason: page does not show occupation
