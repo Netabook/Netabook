@@ -3,8 +3,8 @@ affidavits:
   house: assembly
   constituency: Shikaripura
   document:
-    name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-      Shikaripura'
+    name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+      B.Y.Raghavendra, Shikaripura'
     url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
     tier: 2
   education:
@@ -13,20 +13,21 @@ affidavits:
       institution: Kuvempu University
       year: '1994'
     source:
-      name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-        Shikaripura'
+      name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+        B.Y.Raghavendra, Shikaripura'
       url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
       tier: 2
       locator: Educational Details
     as_of: '2014'
     checked: '2026-12-05'
     note: 'Declared: ''BBM From Kuvempu University in the year April 1994, PUC From DVS Independent Pre-University College
-      Shimoga 1990-91, SSLC From Janaseva Vidhya Samsthe, Channenahalli in the year 1988-89''. MyNeta category: Graduate Professional.'
+      Shimoga 1990-91, SSLC From Janaseva Vidhya Samsthe, Channenahalli in the year 1988-89''. MyNeta category: Graduate
+      Professional.'
   occupation_self:
     value: Agriculturist & Educationist & Businessman
     source:
-      name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-        Shikaripura'
+      name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+        B.Y.Raghavendra, Shikaripura'
       url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
       tier: 2
       locator: Self Profession
@@ -35,20 +36,31 @@ affidavits:
   occupation_spouse:
     value: House Wife & Business Woman
     source:
-      name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-        Shikaripura'
+      name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+        B.Y.Raghavendra, Shikaripura'
       url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
       tier: 2
       locator: Spouse Profession
     as_of: '2014'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 183451992
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+          B.Y.Raghavendra, Shikaripura'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2014'
+      checked: '2026-12-05'
     immovable:
       value: 113991649
       unit: inr
       source:
-        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-          Shikaripura'
+        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+          B.Y.Raghavendra, Shikaripura'
         url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
         tier: 2
         locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
@@ -58,19 +70,40 @@ affidavits:
       value: 297443641
       unit: inr
       source:
-        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-          Shikaripura'
+        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+          B.Y.Raghavendra, Shikaripura'
         url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
         tier: 2
         locator: 'Assets & Liabilities: Assets'
       as_of: '2014'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 516250
+        bank_deposits: 4676319
+        investments: 26456817
+        vehicles: 740000
+        jewellery: 4977748
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+          B.Y.Raghavendra, Shikaripura'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2014'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (a) NSS, Postal
+        Savings etc: 3,32,286; (b) LIC or other insurance Policies: 16,47,276; Personal loans/advance given:
+        14,41,05,296."
   liabilities:
     value: 5166261
     unit: inr
     source:
-      name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-        Shikaripura'
+      name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+        B.Y.Raghavendra, Shikaripura'
       url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
       tier: 2
       locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
@@ -80,8 +113,8 @@ affidavits:
     value: 0
     unit: inr
     source:
-      name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-        Shikaripura'
+      name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+        B.Y.Raghavendra, Shikaripura'
       url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
       tier: 2
       locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
@@ -95,8 +128,8 @@ affidavits:
       spouse: 780717
     unit: inr
     source:
-      name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-        Shikaripura'
+      name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+        B.Y.Raghavendra, Shikaripura'
       url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
       tier: 2
       locator: Details of PAN and status of Income Tax return
@@ -106,8 +139,8 @@ affidavits:
     pending_count:
       value: 5
       source:
-        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-          Shikaripura'
+        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+          B.Y.Raghavendra, Shikaripura'
         url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
         tier: 2
         locator: 'Details of Criminal Cases: Cases where Cognizance taken'
@@ -117,8 +150,8 @@ affidavits:
     convicted_count:
       value: 0
       source:
-        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-          Shikaripura'
+        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+          B.Y.Raghavendra, Shikaripura'
         url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
         tier: 2
         locator: 'Details of Criminal Cases: Cases where Convicted'
@@ -165,8 +198,8 @@ affidavits:
           description: 'As stated in the affidavit: ''Punishable under section 13(2) of the P.C.Act'' (no description given)'
         - act: Karnataka Land (Restriction on Transfer) Act, 1991
           section: 3 and 4 read with 9
-          description: 'As stated in the affidavit: ''3&4 R/W Section 9 of the Karnataka Land restriction on Transfer Act
-            1991'' (no description given)'
+          description: 'As stated in the affidavit: ''3&4 R/W Section 9 of the Karnataka Land restriction on Transfer Act 1991''
+            (no description given)'
         - act: Code of Criminal Procedure, 1973
           section: 204(b)
           description: 'As stated in the affidavit: ''204(b) of the Cr. P.C.'' (no description given)'
@@ -174,8 +207,8 @@ affidavits:
         cognizance_date: '2011-06-26'
         status: pending
       source:
-        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-          Shikaripura'
+        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+          B.Y.Raghavendra, Shikaripura'
         url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
         tier: 2
         locator: 'Details of Criminal Cases: Cases where Cognizance taken #1'
@@ -203,8 +236,8 @@ affidavits:
         cognizance_date: '2011-06-26'
         status: pending
       source:
-        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-          Shikaripura'
+        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+          B.Y.Raghavendra, Shikaripura'
         url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
         tier: 2
         locator: 'Details of Criminal Cases: Cases where Cognizance taken #2'
@@ -260,8 +293,8 @@ affidavits:
         cognizance_date: '2011-06-26'
         status: pending
       source:
-        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-          Shikaripura'
+        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+          B.Y.Raghavendra, Shikaripura'
         url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
         tier: 2
         locator: 'Details of Criminal Cases: Cases where Cognizance taken #3'
@@ -311,14 +344,14 @@ affidavits:
           description: 'As stated in the affidavit: ''Punishable under section 13(2) of the P.C. Act'' (no description given)'
         - act: Karnataka Land (Restriction on Transfer) Act, 1991
           section: 3 and 4 read with 9
-          description: 'As stated in the affidavit: ''3&4 r/w Section 9 of the Karnataka Land Restriction on Transfer Act
-            1991'' (no description given)'
+          description: 'As stated in the affidavit: ''3&4 r/w Section 9 of the Karnataka Land Restriction on Transfer Act 1991''
+            (no description given)'
         charges_framed: false
         cognizance_date: '2011-06-26'
         status: pending
       source:
-        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-          Shikaripura'
+        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+          B.Y.Raghavendra, Shikaripura'
         url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
         tier: 2
         locator: 'Details of Criminal Cases: Cases where Cognizance taken #4'
@@ -328,16 +361,16 @@ affidavits:
         were framed.
     - value:
         case_number: Special Case (Spl. CC) 207/2012
-        court: Court of the Principal Special Judge for CBI Cases (XXI Additional City Civil and Sessions Judge), Bangalore
-          City (CCH-4)
+        court: Court of the Principal Special Judge for CBI Cases (XXI Additional City Civil and Sessions Judge), Bangalore City
+          (CCH-4)
         sections:
         - act: Indian Penal Code
           section: 120B
           description: Punishment of criminal conspiracy
         - act: Indian Penal Code
           section: '109'
-          description: Punishment of abetment if the act abetted is committed in consequence, and where no express provision
-            is made for its punishment
+          description: Punishment of abetment if the act abetted is committed in consequence, and where no express provision is
+            made for its punishment
         - act: Indian Penal Code
           section: '420'
           description: Cheating and dishonestly inducing delivery of property
@@ -355,14 +388,14 @@ affidavits:
           description: 'As stated in the affidavit: ''12 of the prevention of corruption Act 1988'' (no description given)'
         - act: Karnataka Land (Restriction on Transfer) Act, 1991
           section: 9 read with 4
-          description: 'As stated in the affidavit: ''Section 9 R/w Sec. 4 of Karnataka Land (Restriction on Transfer) Act
-            1991'' (no description given)'
+          description: 'As stated in the affidavit: ''Section 9 R/w Sec. 4 of Karnataka Land (Restriction on Transfer) Act 1991''
+            (no description given)'
         charges_framed: false
         cognizance_date: '2012-11-16'
         status: pending
       source:
-        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit: B.Y.Raghavendra,
-          Shikaripura'
+        name: 'MyNeta (ADR), Karnataka Assembly bye-election 21-08-2014 (listed under Karnataka 2013) affidavit:
+          B.Y.Raghavendra, Shikaripura'
         url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
         tier: 2
         locator: 'Details of Criminal Cases: Cases where Cognizance taken #5'
@@ -410,6 +443,16 @@ affidavits:
     as_of: '2018'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 320902923
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha bye-election 03-11-2018 (listed under Loksabha 2014) affidavit: B.y.raghavendra, Shimoga'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=10208
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2018'
+      checked: '2026-12-05'
     immovable:
       value: 268000872
       unit: inr
@@ -430,6 +473,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2018'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 730500
+        bank_deposits: 55403276
+        investments: 119878935
+        vehicles: 5442100
+        jewellery: 14145526
+        other: 1100000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha bye-election 03-11-2018 (listed under Loksabha 2014) affidavit: B.y.raghavendra, Shimoga'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=10208
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 1,50,000;
+        (b) LIC or other insurance Policies: 52,30,000; Personal loans/advance given: 11,88,22,546."
   liabilities:
     value: 13350647
     unit: inr
@@ -440,9 +503,9 @@ affidavits:
       locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
     as_of: '2018'
     checked: '2026-12-05'
-    note: MyNeta's Assets & Liabilities header shows Rs 1,59,06,980, which also includes Rs 25,56,333 of disputed liabilities
-      declared separately (income tax appeals, AY 2007-08 and 2010-11); this value is the grand total of liabilities as per
-      affidavit.
+    note: MyNeta's Assets & Liabilities header shows Rs 1,59,06,980, which also includes Rs 25,56,333 of disputed
+      liabilities declared separately (income tax appeals, AY 2007-08 and 2010-11); this value is the grand total of
+      liabilities as per affidavit.
   government_dues:
     value: 0
     unit: inr
@@ -495,8 +558,8 @@ affidavits:
         sections:
         - act: Prevention of Corruption Act, 1988
           section: 13(2) read with 13(1)(d) and (e)
-          description: 'As stated in the affidavit: ''Section 13(2) R/w 13(1)(d) & (e) of Prevention of Corruption Act 1988''
-            (no description given)'
+          description: 'As stated in the affidavit: ''Section 13(2) R/w 13(1)(d) & (e) of Prevention of Corruption Act 1988'' (no
+            description given)'
         charges_framed: false
         status: pending
       source:
@@ -507,17 +570,16 @@ affidavits:
       as_of: '2018'
       checked: '2026-12-05'
       note: 'Affidavit lists the case under cognizance taken, none under charges framed. Declared: ''SLP(Crl) 1054/2015 Before
-        Hon''ble Supreme Court Final Judgement & Order Date 21.01.2015 Passed By Hon''ble High Court of Karnataka In W.P.
-        No 55160/2014 And To Stay Further Proceedings In P.C.R. No 16/2014 (Spl CC No 124/2015) Hon''ble Supreme Court Granted
-        Stay On 01.04.2015''.'
+        Hon''ble Supreme Court Final Judgement & Order Date 21.01.2015 Passed By Hon''ble High Court of Karnataka In
+        W.P. No 55160/2014 And To Stay Further Proceedings In P.C.R. No 16/2014 (Spl CC No 124/2015) Hon''ble Supreme
+        Court Granted Stay On 01.04.2015''.'
     - value:
         case_number: F.No ECIR/BGZO/06/2013
         court: Enforcement Directorate, Bangalore Zonal Office, Bangalore
         sections:
         - act: Prevention of Money Laundering Act, 2002
           section: '3'
-          description: 'As stated in the affidavit: ''Section 3 of Prevention of Money Laundering Act 2002'' (no description
-            given)'
+          description: 'As stated in the affidavit: ''Section 3 of Prevention of Money Laundering Act 2002'' (no description given)'
         charges_framed: false
         status: pending
       source:
@@ -547,8 +609,8 @@ affidavits:
       locator: Educational Details
     as_of: '2019'
     checked: '2026-12-05'
-    note: 'Declared: ''Pre-University Court From DVS Independent PU College Shivamoga In 1990-91 & BBM From Kuvempu University
-      In 1994''. MyNeta category: Graduate Professional.'
+    note: 'Declared: ''Pre-University Court From DVS Independent PU College Shivamoga In 1990-91 & BBM From Kuvempu
+      University In 1994''. MyNeta category: Graduate Professional.'
   occupation_self:
     value: Agriculturist, Entrepreneur & Businessman
     source:
@@ -577,6 +639,16 @@ affidavits:
     as_of: '2019'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 320977991
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: B.Y.Raghavendra, Shimoga'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7055
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2019'
+      checked: '2026-12-05'
     immovable:
       value: 353113860
       unit: inr
@@ -597,6 +669,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2019'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 856907
+        bank_deposits: 53995970
+        investments: 120203358
+        vehicles: 5442100
+        jewellery: 14905526
+        other: 1100000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: B.Y.Raghavendra, Shimoga'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7055
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 1,50,000;
+        (b) LIC or other insurance Policies: 61,30,000; Personal loans/advance given: 11,85,83,590."
   liabilities:
     value: 14150647
     unit: inr
@@ -607,9 +699,9 @@ affidavits:
       locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
     as_of: '2019'
     checked: '2026-12-05'
-    note: MyNeta's Assets & Liabilities header shows Rs 1,67,06,980, which also includes Rs 25,56,333 of disputed liabilities
-      declared separately (income tax appeals, AY 2007-08 and 2010-11); this value is the grand total of liabilities as per
-      affidavit.
+    note: MyNeta's Assets & Liabilities header shows Rs 1,67,06,980, which also includes Rs 25,56,333 of disputed
+      liabilities declared separately (income tax appeals, AY 2007-08 and 2010-11); this value is the grand total of
+      liabilities as per affidavit.
   government_dues:
     value: 0
     unit: inr
@@ -710,8 +802,8 @@ affidavits:
         sections:
         - act: Prevention of Corruption Act, 1988
           section: 13(2) read with 13(1)(d) and (e)
-          description: 'As stated in the affidavit: ''Section 13(2) R/w 13(1)(d) & (e) of Prevention of Corruption Act 1988''
-            (no description given)'
+          description: 'As stated in the affidavit: ''Section 13(2) R/w 13(1)(d) & (e) of Prevention of Corruption Act 1988'' (no
+            description given)'
         charges_framed: false
         status: pending
       source:
@@ -722,16 +814,16 @@ affidavits:
       as_of: '2019'
       checked: '2026-12-05'
       note: 'Declared: charges framed ''No''; appeal filed ''Yes'': ''SPL(Crl) 1054/2015 Before Honble Supreme Court Final
-        Judgement & Order Date 21.01.2015 Passed By Honble High Court of Karnataka In W.P. No 55160/2014 & to Stay Further
-        Proceedings in P.C.R. No 16/2014(Spl. CC No 124/2015) Honble Supreme Court Granted Stay On 01.04.2015''.'
+        Judgement & Order Date 21.01.2015 Passed By Honble High Court of Karnataka In W.P. No 55160/2014 & to Stay
+        Further Proceedings in P.C.R. No 16/2014(Spl. CC No 124/2015) Honble Supreme Court Granted Stay On
+        01.04.2015''.'
     - value:
         case_number: F.No ECIR/BGZO/06/2013
         court: Enforcement Directorate, Bangalore Zonal Office, Bangalore
         sections:
         - act: Prevention of Money Laundering Act, 2002
           section: '3'
-          description: 'As stated in the affidavit: ''Section 3 of Prevention of Money Laundering Act 2002'' (no description
-            given)'
+          description: 'As stated in the affidavit: ''Section 3 of Prevention of Money Laundering Act 2002'' (no description given)'
         charges_framed: false
         status: pending
       source:
@@ -781,8 +873,8 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   income_sources:
-    value: 'Self: Agriculture Income, Salary, Rental income, Interest on deposits, Income from investments and Business. Spouse:
-      Salary, Interest on deposits, income from investments and Business. Dependent: Not Applicable.'
+    value: 'Self: Agriculture Income, Salary, Rental income, Interest on deposits, Income from investments and Business.
+      Spouse: Salary, Interest on deposits, income from investments and Business. Dependent: Not Applicable.'
     source:
       name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: B.Y.Raghavendra, Shimoga'
       url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4005
@@ -791,6 +883,16 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 340511598
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: B.Y.Raghavendra, Shimoga'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4005
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 396633712
       unit: inr
@@ -811,6 +913,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2024'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 972400
+        bank_deposits: 12366701
+        investments: 91813225
+        vehicles: 4477700
+        jewellery: 21256775
+        other: 2600000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: B.Y.Raghavendra, Shimoga'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4005
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 1,50,000;
+        (b) LIC or other insurance Policies: 26,50,000; Personal loans/advance given: 20,42,24,798."
   liabilities:
     value: 136106691
     unit: inr
@@ -928,8 +1050,8 @@ affidavits:
           description: 'As stated in the affidavit: ''Section 125 of Representation of the People Act'' (no description given)'
         - act: Religious Institutions (Prevention of Misuse) Act, 1988
           section: '7'
-          description: 'As stated in the affidavit: ''Section 7 of Religious Institutions (Prevention of Misuse) Act 1988''
-            (no description given)'
+          description: 'As stated in the affidavit: ''Section 7 of Religious Institutions (Prevention of Misuse) Act 1988'' (no
+            description given)'
         charges_framed: false
         status: pending
       source:
