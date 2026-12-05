@@ -1,0 +1,78 @@
+pc_id: chamarajanagar
+state: karnataka
+number:
+  value: 22
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '22- Chamarajanagar (SC)' (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Chamarajanagar
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '22- Chamarajanagar (SC)' (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: SC
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-22 header 'Chamarajanagar-SC'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: The 2008 Delimitation Order entry also reads '22- Chamarajanagar (SC)'.
+assembly_segments:
+  value:
+  - number: 213
+    name: Heggadadevankote (ST)
+    district: Mysore
+  - number: 214
+    name: Nanjangud (SC)
+    district: Mysore
+  - number: 219
+    name: Varuna
+    district: Mysore
+  - number: 220
+    name: T.Narasipur (SC)
+    district: Mysore
+  - number: 221
+    name: Hanur
+    district: Chamarajanagar
+  - number: 222
+    name: Kollegal (SC)
+    district: Chamarajanagar
+  - number: 223
+    name: Chamarajanagar
+    district: Chamarajanagar
+  - number: 224
+    name: Gundlupet
+    district: Chamarajanagar
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 22 entry (PDF page 208): 213, 214, 219, 220, 221, 222, 223 and 224; districts from ''26 – DISTRICT : MYSORE''
+      (PDF pages 204-205) and ''27 – DISTRICT : CHAMARAJANAGAR'' (PDF page 205)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order, including the (SC)/(ST) marks. Districts are the 2008 district names 'Mysore'
+    and 'Chamarajanagar'.
+districts:
+  value:
+  - Mysore
+  - Chamarajanagar
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 213, 214, 219, 220 under ''26 – DISTRICT : MYSORE''; 221-224 under ''27 – DISTRICT :
+      CHAMARAJANAGAR'' (PDF pages 204-205)'
+  as_of: '2008'
+  checked: '2026-12-05'

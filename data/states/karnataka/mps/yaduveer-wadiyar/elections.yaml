@@ -1,0 +1,23 @@
+elections:
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Mysore
+    party: BJP
+    result: won
+    votes: 795503
+    vote_pct: 53.75
+    margin: 139262
+    position: 1
+    turnout_pct: 70.96
+    electors: 2094310
+    nota_votes: 4490
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-21 (Karnataka, Mysore): Electors Total, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: Votes (795503, the Total column) and vote share over total valid votes (53.75%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Mysore / YADUVEER KRISHNADATTA CHAMARAJA WADIYAR. Position 1 = 'Winner' row in Report 32.
