@@ -24,13 +24,6 @@ gaps:
   - https://sansad.in/api_ls/member/5757?locale=en
   reason: Sansad notes one term (18th Lok Sabha) and the MyNeta name search shows only the 2024 Gulbarga candidacy. No earlier contest was found on a fetched page; the MyNeta search matches by name spelling, so Assembly/Council contests under a different spelling cannot be ruled out.
 - section: affidavits
-  item: movable assets total and breakdown (cash, deposits, investments, vehicles, jewellery), 2024
-  looked_at:
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
-  - https://affidavit.eci.gov.in/
-  - https://ceo.karnataka.gov.in/
-  reason: MyNeta renders the movable-assets table through a script (not in the page HTML); affidavit.eci.gov.in and ceo.karnataka.gov.in are not reachable from this environment. Movable is not recorded; total and immovable are.
-- section: affidavits
   item: legal description of IPC sections 420, 468, 471, 34
   looked_at:
   - https://www.indiacode.nic.in/
@@ -64,27 +57,42 @@ gaps:
   - https://prsindia.org/mptrack/18th-lok-sabha/radhakrishna
   reason: PRS shows 0 private member's bills; bills list left empty accordingly.
 - section: mplads
-  item: whole section (entitlement, year totals, works)
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
   looked_at:
   - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
   - https://esakshi.mospi.gov.in/
-  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5757&house=LS
-  reason: MPLADS portal data is not served in page HTML; esakshi.mospi.gov.in is not reachable; the sansad MPLADS fund endpoint returned an empty list.
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
 - section: duties
-  item: DISHA meetings and role
+  item: DISHA district committee meetings held (per year, of 4 expected)
   looked_at:
   - https://disha.gov.in/
-  reason: disha.gov.in requires login / is not reachable from this environment.
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
 - section: duties
-  item: SAGY villages adopted
+  item: SAGY villages adopted (all phases)
   looked_at:
   - https://saanjhi.gov.in/
-  reason: saanjhi.gov.in is not reachable from this environment.
+  - https://saanjhi.dord.gov.in/
+  reason: 'saanjhi.gov.in only shows a redirect page to saanjhi.dord.gov.in (fetched 2026-12-05). source not yet approved: saanjhi.dord.gov.in (dord.gov.in).'
 - section: promises
   item: own statements and party-manifesto items
   looked_at:
-  - https://sansad.in/api_ls/member/5757?locale=en
-  reason: No official X/Facebook account is named on an official page (so no tier 3 quote is allowed), and the party manifesto is not on an approved domain.
+    - https://sansad.in/api_ls/member/5757?locale=en
+  reason: No official X or Facebook account is named on an official page, so no tier 3 quote can be used; promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Gulbarga, its district or Karnataka (INC 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://manifesto.inc.in/assets/Congress-Manifesto-English-2024-Dyoxp_4E.pdf
+    - https://manifesto.inc.in/en/archive/
+  reason: The 48-page English Nyay Patra PDF was text-searched for Karnataka, Bengaluru, Mysuru and Gulbarga; the only
+    Karnataka mention is page 21 (printed p. 20), item 11, 'We will collaborate with the state governments to open
+    Indira Canteens that will offer subsidised meals as has been done in Karnataka and Rajasthan.' It is a national
+    promise that names Karnataka only as an example of an existing state scheme, so it was not recorded. No release date
+    is printed in the PDF text. The 2023 Karnataka Assembly manifesto is not on an approved site.
 - section: constituency
   item: district indicators for Gulbarga (and Yadgir, for segment Gurmitkal)
   looked_at:

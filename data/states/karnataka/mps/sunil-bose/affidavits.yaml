@@ -48,6 +48,16 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 35308251
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 43158000
       unit: inr
@@ -68,6 +78,23 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2024'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 909000
+        bank_deposits: 735579
+        jewellery: 4074400
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': investments, vehicles, other. Rows not mapped to a category and not
+        included: (b) LIC or other insurance Policies: 98,18,181; Personal loans/advance given: 1,49,60,000."
   liabilities:
     value: 55678947
     unit: inr
@@ -171,6 +198,6 @@ affidavits:
         locator: 'Details of Criminal Cases: Cases where Pending'
       as_of: '2018-02-07'
       checked: '2026-12-05'
-      note: 'Declared: FIR No. 0181/2017, case no. CC 320/2018; charges framed ''Yes'', date charges framed 07 Feb 2018; appeal
-        filed ''No''. Section description is the wording shown on the MyNeta page for IPC Section-171 (India Code text not
-        retrievable, see gaps.yaml).'
+      note: 'Declared: FIR No. 0181/2017, case no. CC 320/2018; charges framed ''Yes'', date charges framed 07 Feb 2018;
+        appeal filed ''No''. Section description is the wording shown on the MyNeta page for IPC Section-171 (India Code
+        text not retrievable, see gaps.yaml).'

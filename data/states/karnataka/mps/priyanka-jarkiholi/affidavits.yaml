@@ -48,6 +48,18 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 72913956.62
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: Movable (72913956.62) plus immovable (18243668) does not equal the declared total (91157625); each figure is
+        recorded as shown on the page.
     immovable:
       value: 18243668
       unit: inr
@@ -70,6 +82,10 @@ affidavits:
       checked: '2026-12-05'
     breakdown:
       value:
+        cash: 487965
+        bank_deposits: 12901454.48
+        investments: 50000
+        jewellery: 624070
         agricultural_land: 7800000
         non_agricultural_land: 10443668
       unit: inr
@@ -77,11 +93,16 @@ affidavits:
         name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
         url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
         tier: 2
-        locator: 'Details of Immovable Assets: (i) Agricultural Land, (ii) Non Agricultural Land'
+        locator: 'Details of Immovable Assets: (i) Agricultural Land, (ii) Non Agricultural Land; Details of Movable Assets:
+          category totals, ''Rs'' total column'
       as_of: '2024'
       checked: '2026-12-05'
-      note: Immovable categories only (agricultural land Rs 78,00,000; non-agricultural land Rs 1,04,43,668). Commercial,
-        residential and other buildings declared 'Nil'. Movable categories not recorded (see gaps.yaml).
+      note: "Immovable categories only (agricultural land Rs 78,00,000; non-agricultural land Rs 1,04,43,668). Commercial,
+        residential and other buildings declared 'Nil'. Movable categories not recorded (see gaps.yaml). Movable
+        categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits:
+        row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row vii; Other:
+        other assets. Declared 'Nil': vehicles, other. Rows not mapped to a category and not included: Personal
+        loans/advance given: 5,88,50,467.14."
   liabilities:
     value: 15743768
     unit: inr

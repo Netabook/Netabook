@@ -41,20 +41,6 @@ gaps:
   reason: No Assembly or Council contest is shown on any fetched page (MyNeta search shows Lok Sabha 2004, 2009, 2014, 2019,
     2024 for this name); the ECI Assembly reports were not reachable, so absence is not confirmed.
 - section: affidavits
-  item: movable assets total and breakdown, 2014, 2019, 2024
-  looked_at:
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
-  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
-  - https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
-  - https://affidavit.eci.gov.in/
-  reason: MyNeta renders the movable-assets table through an obfuscated script (not in the page HTML); affidavit.eci.gov.in
-    is not reachable. Movable is not recorded; immovable and total are.
-- section: affidavits
-  item: movable assets, 2004
-  looked_at:
-  - https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
-  reason: The 2004 page shows no movable assets table; total and immovable are recorded.
-- section: affidavits
   item: 'education/occupation fields shown on page: 2009 and 2004 occupation, income sources, spouse occupation; 2014 income
     sources'
   looked_at:
@@ -86,10 +72,10 @@ gaps:
   reason: MyNeta shows 'Rs 0'; it is not clear whether declared as zero or left blank, so spouse values for those years are
     not recorded.
 - section: affidavits
-  item: '2014 and 2024: assets by holder (self/spouse/dependents) for movable assets'
+  item: assets split by self / spouse / dependents (by_holder)
   looked_at:
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
-  reason: Movable table not in page HTML; by_holder not recorded.
+  reason: 'MyNeta shows movable assets in separate columns per holder (self, spouse, dependents, and HUF where listed), but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded. by_holder is not recorded.'
 - section: parliament
   item: 14th Lok Sabha (2004-09) counts
   looked_at:
@@ -117,29 +103,41 @@ gaps:
   - https://sansad.in/api_ls/member/positionHeld?mpCode=3982&locale=en
   reason: Only counts are required for earlier terms; other committee entries are not recorded.
 - section: mplads
-  item: whole section (entitlement, year totals, works)
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
   looked_at:
   - https://mplads.mospi.gov.in/
-  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=3982&house=LS
+  - https://mplads.gov.in/
   - https://esakshi.mospi.gov.in/
-  reason: MPLADS dashboard data is served through an encrypted client-side API; the sansad MPLADS fund endpoint returned an
-    empty list; esakshi is not reachable. mplads.yaml not written.
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
 - section: duties
-  item: DISHA meetings and role
+  item: DISHA district committee meetings held (per year, of 4 expected)
   looked_at:
   - https://disha.gov.in/
-  reason: disha.gov.in returns HTTP 401 (login required). duties.yaml not written.
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
 - section: duties
-  item: SAGY villages adopted
+  item: SAGY villages adopted (all phases)
   looked_at:
   - https://saanjhi.gov.in/
-  reason: saanjhi.gov.in is not reachable (connection fails).
+  - https://saanjhi.dord.gov.in/
+  reason: 'saanjhi.gov.in only shows a redirect page to saanjhi.dord.gov.in (fetched 2026-12-05). source not yet approved: saanjhi.dord.gov.in (dord.gov.in).'
 - section: promises
   item: MP's own statements and BJP manifesto items for Dharwad / Karnataka / his ministries
   looked_at:
-  - https://sansad.in/api_ls/member/3982?locale=en
-  reason: No official X or Facebook account URL could be taken from a tier 1/2 page (see basics gap), so tier 3 quotes cannot
-    be used; the party manifesto site is not approved. promises.yaml not written.
+    - https://sansad.in/api_ls/member/3982?locale=en
+  reason: No official X or Facebook account URL could be taken from a tier 1/2 page (see basics gap), so tier 3 quotes
+    cannot be used; promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Dharwad, its district or Karnataka (BJP 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://www.bjp.org/
+    - https://bjp.org/
+    - http://www.bjp.org/
+  reason: bjp.org did not respond on 2026-12-06 (HTTP/2 INTERNAL_ERROR and timeouts at 25-30 s, with a browser User-Agent,
+    www and non-www, HTTP and HTTPS, HTTP/1.1 retry), so no manifesto text could be read. Nothing recorded.
 - section: ministry
   item: commitments with official progress data (budget announcements, stated targets, outcome budgets)
   looked_at:

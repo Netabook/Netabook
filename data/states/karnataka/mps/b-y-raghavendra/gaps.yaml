@@ -43,16 +43,6 @@ gaps:
   reason: ECI's 2019 statistical reports are on old.eci.gov.in, which is refused by the network; results.eci.gov.in does not
     serve 2019 or 2018 bye-election pages. Not recorded.
 - section: affidavits
-  item: movable assets total and breakdown, 2014, 2018, 2019 and 2024 affidavits
-  looked_at:
-  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
-  - https://www.myneta.info/ls2014/candidate.php?candidate_id=10208
-  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7055
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4005
-  - https://affidavit.eci.gov.in/
-  reason: MyNeta's movable-assets table is not in the page HTML (rendered by script); affidavit.eci.gov.in is not reachable.
-    Total assets and immovable assets (as shown by MyNeta) are recorded; movable is not, and is not derived by subtraction.
-- section: affidavits
   item: income sources for the 2014 and 2018 affidavits
   looked_at:
   - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
@@ -93,30 +83,42 @@ gaps:
   reason: Sansad lists committee entries without term, apart from the 18th Lok Sabha ones recorded. Not recorded for the 17th
     term.
 - section: mplads
-  item: whole section (entitlement, year totals, works)
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
   looked_at:
   - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
   - https://esakshi.mospi.gov.in/
-  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=4570&house=LS
-  reason: MPLADS dashboard data is served through an encrypted client-side API; esakshi.mospi.gov.in is not reachable; the
-    Sansad MPLADS fund endpoint returned an empty list. mplads.yaml not written.
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
 - section: duties
-  item: DISHA meetings and role
+  item: DISHA district committee meetings held (per year, of 4 expected)
   looked_at:
   - https://disha.gov.in/
-  reason: disha.gov.in is not reachable from this environment (login required / refused).
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
 - section: duties
-  item: SAGY villages adopted
+  item: SAGY villages adopted (all phases)
   looked_at:
   - https://saanjhi.gov.in/
-  reason: saanjhi.gov.in is not reachable from this environment.
+  - https://saanjhi.dord.gov.in/
+  reason: 'saanjhi.gov.in only shows a redirect page to saanjhi.dord.gov.in (fetched 2026-12-05). source not yet approved: saanjhi.dord.gov.in (dord.gov.in).'
 - section: promises
   item: MP's own statements (official X and Facebook accounts) and BJP manifesto items for Shimoga / Karnataka
   looked_at:
-  - https://www.x.com/byrbjp
-  - https://www.facebook.com/byrbjp
+    - https://www.x.com/byrbjp
+    - https://www.facebook.com/byrbjp
   reason: X returns a script-only page without post text and Facebook redirects to a login page, so no post text could be
-    quoted exactly. The party manifesto site is not on the approved list. promises.yaml not written.
+    quoted exactly. promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Shimoga, its district or Karnataka (BJP 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://www.bjp.org/
+    - https://bjp.org/
+    - http://www.bjp.org/
+  reason: bjp.org did not respond on 2026-12-06 (HTTP/2 INTERNAL_ERROR and timeouts at 25-30 s, with a browser User-Agent,
+    www and non-www, HTTP and HTTPS, HTTP/1.1 retry), so no manifesto text could be read. Nothing recorded.
 - section: archive
   item: web.archive.org copies of sources
   looked_at:

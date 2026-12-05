@@ -36,6 +36,16 @@ affidavits:
     as_of: '2013'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 8222933
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: Govind Makthappa Karjol, Mudhol'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=5
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2013'
+      checked: '2026-12-05'
     immovable:
       value: 9100000
       unit: inr
@@ -56,6 +66,23 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2013'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 200000
+        bank_deposits: 4737933
+        investments: 5000
+        jewellery: 3280000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: Govind Makthappa Karjol, Mudhol'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=5
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2013'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles, other."
   liabilities:
     value: 0
     unit: inr
@@ -147,6 +174,16 @@ affidavits:
     as_of: '2018'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 9435222
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: Govind Makthappa Karjol, Mudhol'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5991
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2018'
+      checked: '2026-12-05'
     immovable:
       value: 11400000
       unit: inr
@@ -167,6 +204,23 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2018'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 700000
+        bank_deposits: 5445221
+        investments: 5000
+        jewellery: 3290000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: Govind Makthappa Karjol, Mudhol'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5991
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles, other."
   liabilities:
     value: 0
     unit: inr
@@ -258,6 +312,16 @@ affidavits:
     as_of: '2023'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 29199697
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: Govind Makthappa Karjol, Mudhol (SC)'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7026
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
     immovable:
       value: 14900000
       unit: inr
@@ -278,6 +342,23 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2023'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 700000
+        bank_deposits: 22988694
+        investments: 5000
+        jewellery: 6006000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: Govind Makthappa Karjol, Mudhol (SC)'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7026
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles, other."
   liabilities:
     value: 0
     unit: inr
@@ -424,6 +505,16 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 20543598
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Govind Makthappa Karjol, Chitradurga (SC)'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1886
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 22700000
       unit: inr
@@ -444,6 +535,23 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2024'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 1150000
+        bank_deposits: 12206596
+        investments: 5000
+        jewellery: 7182000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Govind Makthappa Karjol, Chitradurga (SC)'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1886
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles, other."
   liabilities:
     value: 0
     unit: inr

@@ -30,6 +30,18 @@ affidavits:
     checked: '2026-12-05'
     note: The 2009 MyNeta page shows no profession field (see gaps.yaml).
   assets:
+    movable:
+      value: 35288000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C.Mohan, Bangalore Central'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=742
+        tier: 2
+        locator: 'Details of Movable Assets: Totals (Calculated as Sum of Values)'
+      as_of: '2009'
+      checked: '2026-12-05'
+      note: MyNeta shows no affidavit gross-total row for this table; the figure recorded is MyNeta's 'Totals (Calculated as
+        Sum of Values)'.
     immovable:
       value: 18441000
       unit: inr
@@ -51,6 +63,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2009'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 2879000
+        bank_deposits: 264000
+        investments: 174000
+        vehicles: 3403000
+        jewellery: 600000
+        other: 27968000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C.Mohan, Bangalore Central'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=742
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2009'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies:
+        31,00,000."
   liabilities:
     value: 32887000
     unit: inr
@@ -102,10 +134,10 @@ affidavits:
         locator: 'Details of Criminal Cases: Cases where accused, serial 1'
       as_of: '2009'
       checked: '2026-12-05'
-      note: 'Declared: ''Section 147 & 174(A) Railway Act, CC-10614/2008, Police Station-RPF Bangalore City, District-Bangalore,
-        State-Karnataka, IV Additional Chief Metropolitan Magistrate at Bangalore, Date 06.05.2008''. Whether charges were
-        framed is not stated on the page. The page lists the case under ''Cases where accused''; ''Cases where convicted'':
-        No Cases.'
+      note: 'Declared: ''Section 147 & 174(A) Railway Act, CC-10614/2008, Police Station-RPF Bangalore City,
+        District-Bangalore, State-Karnataka, IV Additional Chief Metropolitan Magistrate at Bangalore, Date
+        06.05.2008''. Whether charges were framed is not stated on the page. The page lists the case under ''Cases where
+        accused''; ''Cases where convicted'': No Cases.'
 - election_year: 2013
   house: assembly
   constituency: Gandhinagar
@@ -145,6 +177,16 @@ affidavits:
     as_of: '2013'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 181581650
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: P.C.Mohan, Gandhinagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=399
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2013'
+      checked: '2026-12-05'
     immovable:
       value: 123102400
       unit: inr
@@ -166,6 +208,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2013'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 289098
+        bank_deposits: 2320914
+        investments: 77029203
+        vehicles: 3358987
+        jewellery: 8779200
+        other: 40352525
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: P.C.Mohan, Gandhinagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=399
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2013'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies:
+        2,56,122; Personal loans/advance given: 4,91,95,601."
   liabilities:
     value: 176936948
     unit: inr
@@ -240,9 +302,9 @@ affidavits:
       as_of: '2009-05-23'
       checked: '2026-12-05'
       note: 'Declared: ''Section 124(A) OF Representational of Peoples Act 1951, Court Taking Cognizance- VII Additional Chief
-        Metropolitan Magistrate(ACMM), CC No 11574/09, Date of Cognizance-23.05.2009, CRL RP 896/12, Before High Court of
-        Karnataka CC No 11574/09 Has Been Stayed.'' (the 2014 affidavit lists this case under Section 127(A)). ''Cases where
-        charges framed'': No Cases. as_of is the cognizance date declared.'
+        Metropolitan Magistrate(ACMM), CC No 11574/09, Date of Cognizance-23.05.2009, CRL RP 896/12, Before High Court
+        of Karnataka CC No 11574/09 Has Been Stayed.'' (the 2014 affidavit lists this case under Section 127(A)).
+        ''Cases where charges framed'': No Cases. as_of is the cognizance date declared.'
     - value:
         case_number: CC 10614/08
         court: IV Additional Chief Metropolitan Magistrate (ACCM), Bangalore
@@ -264,8 +326,8 @@ affidavits:
       as_of: '2008-05-06'
       checked: '2026-12-05'
       note: 'Declared: ''Section 147 and 174 (a) of Railway Act 1989, Court Taking Cognizance-IV Additional Chief Metropolitan
-        Magistrate (ACCM), Bangalore, Date of Cognizance-06-05-2008, CC 10614/08''. ''Cases where charges framed'': No Cases.
-        as_of is the cognizance date declared.'
+        Magistrate (ACCM), Bangalore, Date of Cognizance-06-05-2008, CC 10614/08''. ''Cases where charges framed'': No
+        Cases. as_of is the cognizance date declared.'
 - election_year: 2014
   house: lok_sabha
   constituency: Bangalore Central
@@ -306,6 +368,16 @@ affidavits:
     as_of: '2014'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 264517399
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2014'
+      checked: '2026-12-05'
     immovable:
       value: 211279600
       unit: inr
@@ -327,6 +399,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2014'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 558422
+        bank_deposits: 3518111
+        investments: 148158203
+        vehicles: 7882076
+        jewellery: 8307510
+        other: 43660587
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2014'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies:
+        16,21,735; Personal loans/advance given: 5,08,11,022."
   liabilities:
     value: 261111285
     unit: inr
@@ -410,9 +502,9 @@ affidavits:
         locator: 'Details of Criminal Cases: Cases where Cognizance taken, serial 1'
       as_of: '2009-05-23'
       checked: '2026-12-05'
-      note: 'Declared: ''Await Order Stayed in High Court in CRLPR 896/12 CRL R P 896/12, Before High Court of Karnataka.
-        CC no 11574/09 has been Stayed''. Listed by MyNeta under ''Cases where Cognizance taken''; ''Cases where charges framed'':
-        No Cases. as_of is the cognizance date declared.'
+      note: 'Declared: ''Await Order Stayed in High Court in CRLPR 896/12 CRL R P 896/12, Before High Court of Karnataka. CC
+        no 11574/09 has been Stayed''. Listed by MyNeta under ''Cases where Cognizance taken''; ''Cases where charges
+        framed'': No Cases. as_of is the cognizance date declared.'
     - value:
         case_number: CC No. 10614/8
         court: IV Additional Chief Metropolitan Magistrate (ACMM), Bengaluru
@@ -433,8 +525,8 @@ affidavits:
         locator: 'Details of Criminal Cases: Cases where Cognizance taken, serial 2'
       as_of: '2008-05-06'
       checked: '2026-12-05'
-      note: 'Declared: ''Cognizance Taken Date 06.05.2008 CC 10614/8''. Listed by MyNeta under ''Cases where Cognizance taken'';
-        ''Cases where charges framed'': No Cases. as_of is the cognizance date declared.'
+      note: 'Declared: ''Cognizance Taken Date 06.05.2008 CC 10614/8''. Listed by MyNeta under ''Cases where Cognizance
+        taken''; ''Cases where charges framed'': No Cases. as_of is the cognizance date declared.'
 - election_year: 2019
   house: lok_sabha
   constituency: Bangalore Central
@@ -454,8 +546,8 @@ affidavits:
       locator: Educational Details
     as_of: '2019'
     checked: '2026-12-05'
-    note: 'Declared: ''7th Bal Mandira Gandhiangar Bangalore-560009 1976 / SSLC National High School Basavangudi Bangalore-560004
-      1979 / 2nd PUC Vijaya College Jayanagar Bangalore-560011 1981''. MyNeta category: 12th Pass.'
+    note: 'Declared: ''7th Bal Mandira Gandhiangar Bangalore-560009 1976 / SSLC National High School Basavangudi
+      Bangalore-560004 1979 / 2nd PUC Vijaya College Jayanagar Bangalore-560011 1981''. MyNeta category: 12th Pass.'
   occupation_self:
     value: Business & Social Worker
     source:
@@ -485,6 +577,16 @@ affidavits:
     as_of: '2019'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 254627734
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2019'
+      checked: '2026-12-05'
     immovable:
       value: 500901572
       unit: inr
@@ -506,6 +608,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2019'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 1353876
+        bank_deposits: 702373
+        investments: 104000
+        vehicles: 1500000
+        jewellery: 12500000
+        other: 33123490
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies:
+        19,85,797; Personal loans/advance given: 20,33,58,198."
   liabilities:
     value: 312521957
     unit: inr
@@ -516,7 +638,8 @@ affidavits:
       locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
     as_of: '2019'
     checked: '2026-12-05'
-    note: MyNeta also shows a calculated total of Rs 32,08,66,381 that includes Rs 83,44,424 declared as liabilities in dispute.
+    note: MyNeta also shows a calculated total of Rs 32,08,66,381 that includes Rs 83,44,424 declared as liabilities in
+      dispute.
   government_dues:
     value: 0
     unit: inr
@@ -660,6 +783,16 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 148582506
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 664482701
       unit: inr
@@ -681,6 +814,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2024'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 439590
+        bank_deposits: 1589108
+        investments: 1942268
+        vehicles: 300000
+        jewellery: 6897600
+        other: 2324818
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies:
+        21,98,507; Personal loans/advance given: 13,28,90,615."
   liabilities:
     value: 158634664
     unit: inr
@@ -691,7 +844,8 @@ affidavits:
       locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
     as_of: '2024'
     checked: '2026-12-05'
-    note: MyNeta also shows a calculated total of Rs 16,56,94,024 that includes Rs 70,59,360 declared as liabilities in dispute.
+    note: MyNeta also shows a calculated total of Rs 16,56,94,024 that includes Rs 70,59,360 declared as liabilities in
+      dispute.
   government_dues:
     value: 0
     unit: inr
@@ -817,8 +971,8 @@ affidavits:
       as_of: '2024'
       checked: '2026-12-05'
       note: 'Declared: ''Honorable Karnataka High Court in CRL.P.No. 2771/2024(482) vide Order Dated 22.03.2024 has stayed
-        further investigation and proceedings in FIR in Crime No 50/2024 Pending before 6th Addl. CMM Court, Bengaluru City.''
-        Appeal filed: Yes. Section descriptions are the wording MyNeta prints on the page.'
+        further investigation and proceedings in FIR in Crime No 50/2024 Pending before 6th Addl. CMM Court, Bengaluru
+        City.'' Appeal filed: Yes. Section descriptions are the wording MyNeta prints on the page.'
     - value:
         case_number: PCR No. 46/2019, re-numbered PCR No. 19837/2021 (private complaint; no FIR filed)
         court: Court of the City Civil and Sessions Judge, CCH-82, Bangalore (Special Court); transferred to XLII Addl. Chief
@@ -832,8 +986,8 @@ affidavits:
           description: Furnishing false information
         - act: Indian Penal Code
           section: '181'
-          description: False statement on oath or affirmation to public servant or person authorized to administer an oath
-            or affirmation
+          description: False statement on oath or affirmation to public servant or person authorized to administer an oath or
+            affirmation
         - act: Indian Penal Code
           section: '191'
           description: Giving false evidence
@@ -856,9 +1010,9 @@ affidavits:
       as_of: '2019-09-12'
       checked: '2026-12-05'
       note: 'Declared: ''No FIR Has been filed. Private Complaint in PCR No.46.2019 was filed on 12.09.2019 by one Mr. Ananda
-        T.R.'' Proceedings declared as stayed by the Supreme Court (SLP(CRL) No 1475/2021, interim order dated 01.03.2021).
-        Appeal filed: Yes. as_of is the complaint date in the affidavit. Section descriptions are the wording MyNeta prints
-        on the page.'
+        T.R.'' Proceedings declared as stayed by the Supreme Court (SLP(CRL) No 1475/2021, interim order dated
+        01.03.2021). Appeal filed: Yes. as_of is the complaint date in the affidavit. Section descriptions are the
+        wording MyNeta prints on the page.'
 asset_change:
 - value: 57535901
   derived: true

@@ -39,14 +39,6 @@ gaps:
   reason: No fetched page names the constituency, party or result for these elections; MyNeta search returns no entries before
     2008 for this name.
 - section: affidavits
-  item: movable assets total and breakdown (2009, 2013, 2014, 2018, 2023, 2024)
-  looked_at:
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
-  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
-  - https://affidavit.eci.gov.in/
-  reason: MyNeta renders the movable-assets table through a script that is not in the page HTML for these years; affidavit.eci.gov.in
-    returns 403. Only 2008 shows the movable total.
-- section: affidavits
   item: immovable assets total for 2014
   looked_at:
   - https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
@@ -109,30 +101,42 @@ gaps:
   reason: Sansad's participation endpoint returns a count of 2. Not recorded because PRS MP Track states that ministers' participation
     is not reported; the four 18th Lok Sabha duties are recorded as not applicable.
 - section: mplads
-  item: whole section (entitlement, year totals, works)
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
   looked_at:
   - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
   - https://esakshi.mospi.gov.in/
-  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=3711&house=LS
-  reason: MPLADS dashboard data is served through an encrypted client-side API; esakshi.mospi.gov.in is not reachable; the
-    sansad MPLADS fund endpoint returns an empty list. mplads.yaml not written.
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
 - section: duties
-  item: DISHA role and meetings
+  item: DISHA district committee meetings held (per year, of 4 expected)
   looked_at:
   - https://disha.gov.in/
-  reason: disha.gov.in returns HTTP 401 (login required).
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
 - section: duties
-  item: SAGY villages adopted
+  item: SAGY villages adopted (all phases)
   looked_at:
   - https://saanjhi.gov.in/
-  reason: saanjhi.gov.in is not reachable (connection fails).
+  - https://saanjhi.dord.gov.in/
+  reason: 'saanjhi.gov.in only shows a redirect page to saanjhi.dord.gov.in (fetched 2026-12-05). source not yet approved: saanjhi.dord.gov.in (dord.gov.in).'
 - section: promises
   item: MP own statements and party manifesto items for Mandya / Karnataka
   looked_at:
-  - https://sansad.in/api_ls/member/3711?locale=en
-  - https://x.com/hd_kumaraswamy
-  reason: No official X or Facebook account is named on sansad.in (fields blank), so tier 3 posts cannot be used. The JD(S)
-    manifesto is not on an approved site. promises.yaml not written.
+    - https://sansad.in/api_ls/member/3711?locale=en
+    - https://x.com/hd_kumaraswamy
+  reason: No official X or Facebook account is named on sansad.in (fields blank), so tier 3 posts cannot be used.
+    promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Mandya or Karnataka (JD(S))
+  looked_at:
+    - https://jds.ind.in/
+    - https://jds.ind.in/download.php
+  reason: jds.ind.in has a Kannada 'ಪ್ರಣಾಳಿಕೆ' section that summarises the Pancharatna programme (education, health,
+    farmers, housing, youth and women) with no document, date or constituency-specific item, and no 2024 Lok Sabha
+    manifesto document is on the site. Nothing recorded.
 - section: ministry
   item: commitments for the Ministry of Heavy Industries and Ministry of Steel
   looked_at:

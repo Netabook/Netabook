@@ -18,7 +18,8 @@ affidavits:
       locator: Educational Details
     as_of: '2014'
     checked: '2026-12-05'
-    note: 'Declared: ''B.A Passed in 1974, New Arts College Bijapur,Karnataka University,Dharvad.'' MyNeta category: Graduate.'
+    note: 'Declared: ''B.A Passed in 1974, New Arts College Bijapur,Karnataka University,Dharvad.'' MyNeta category:
+      Graduate.'
   occupation_self:
     value: Own Shethki
     source:
@@ -38,6 +39,16 @@ affidavits:
     as_of: '2014'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 31932828
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2014'
+      checked: '2026-12-05'
     immovable:
       value: 57497000
       unit: inr
@@ -49,8 +60,8 @@ affidavits:
           columns'
       as_of: '2014'
       checked: '2026-12-05'
-      note: 'Declared immovable totals by holder: self Rs 5,09,97,000, spouse Rs 40,00,000, dependent1 Rs 25,00,000; the figure
-        is the all-holder total shown by MyNeta (Rs 5,74,97,000).'
+      note: 'Declared immovable totals by holder: self Rs 5,09,97,000, spouse Rs 40,00,000, dependent1 Rs 25,00,000; the
+        figure is the all-holder total shown by MyNeta (Rs 5,74,97,000).'
     total:
       value: 89429828
       unit: inr
@@ -61,6 +72,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2014'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 35600
+        bank_deposits: 723258
+        investments: 23207937
+        vehicles: 2520526
+        jewellery: 373235
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2014'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: Personal
+        loans/advance given: 51,07,872."
   liabilities:
     value: 5305043
     unit: inr
@@ -199,6 +229,16 @@ affidavits:
     as_of: '2019'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 37578566
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2019'
+      checked: '2026-12-05'
     immovable:
       value: 466544419
       unit: inr
@@ -219,6 +259,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2019'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 52000
+        bank_deposits: 1176000
+        investments: 29569494
+        vehicles: 1300000
+        jewellery: 373200
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: Personal
+        loans/advance given: 51,07,872."
   liabilities:
     value: 1600000
     unit: inr
@@ -335,8 +394,8 @@ affidavits:
       locator: Educational Details
     as_of: '2024'
     checked: '2026-12-05'
-    note: 'Declared: ''B.A Degree Passed in 1974 New Arts College Viajayapur Karnataka University Dharwad''. MyNeta category:
-      Graduate.'
+    note: 'Declared: ''B.A Degree Passed in 1974 New Arts College Viajayapur Karnataka University Dharwad''. MyNeta
+      category: Graduate.'
   occupation_self:
     value: Government Salary/ Rent
     source:
@@ -357,6 +416,16 @@ affidavits:
     checked: '2026-12-05'
     note: Spouse entry is blank on the MyNeta page.
   assets:
+    movable:
+      value: 245813690
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 270502304
       unit: inr
@@ -377,6 +446,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2024'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 90000
+        bank_deposits: 24641346
+        investments: 201617446
+        vehicles: 1300000
+        jewellery: 725235
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Ramesh Jigajinagi, Bijapur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3797
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: Personal
+        loans/advance given: 1,74,39,662."
   liabilities:
     value: 68116765
     unit: inr
