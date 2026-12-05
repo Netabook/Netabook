@@ -1,0 +1,3 @@
+tenures:
+  - { value: { ministry: Ministry of Example, role: cabinet, from: "2024-06-09" }, source: { name: PIB, url: "https://pib.gov.in/y", tier: 1 }, as_of: "2024-06-09", checked: "2026-12-05" }
+commitments: []

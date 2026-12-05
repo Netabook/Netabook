@@ -1,0 +1,5 @@
+entitlement_per_year: { value: 50000000, unit: inr, source: &m { name: MPLADS guidelines 2023, url: "https://mplads.mospi.gov.in/guidelines", tier: 1 }, as_of: "2023-04-01", checked: "2026-12-05" }
+years:
+  - { value: { year: 2024-25, released: 25000000, sanctioned: 20000000, spent: 10000000, unspent: 15000000 }, source: { name: eSAKSHI, url: "https://esakshi.mospi.gov.in/x", tier: 1 }, as_of: "2025-03-31", checked: "2026-12-05" }
+works:
+  - { value: { work_id: W1, description: Borewell, sector: Drinking water, district: Example, sanctioned_amount: 500000, status: completed }, source: { name: eSAKSHI, url: "https://esakshi.mospi.gov.in/w1", tier: 1 }, as_of: "2025-03-31", checked: "2026-12-05" }
