@@ -1,0 +1,78 @@
+pc_id: bangalore-rural
+state: karnataka
+number:
+  value: 23
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '23-Bangalore Rural' (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Bangalore Rural
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '23-Bangalore Rural' (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-23 header 'Bangalore Rural-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 131
+    name: Kunigal
+    district: Tumkur
+  - number: 154
+    name: Rajarajeshwarinagar
+    district: Bangalore
+  - number: 176
+    name: Bangalore South
+    district: Bangalore
+  - number: 177
+    name: Anekal
+    district: Bangalore
+  - number: 182
+    name: Magadi
+    district: Bangalore Rural
+  - number: 183
+    name: Ramanagaram
+    district: Bangalore Rural
+  - number: 184
+    name: Kanakapura
+    district: Bangalore Rural
+  - number: 185
+    name: Channapatna
+    district: Bangalore Rural
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 23 entry (PDF page 208) lists 131, 154, 176, 177, 182, 183, 184, 185; districts from headings ''18 - DISTRICT
+      : TUMKUR'' (131, PDF page 195), ''20 - DISTRICT : BANGALORE'' (154, 176, 177; PDF pages 197-200), ''21 - DISTRICT :
+      BANGALORE RURAL'' (182-185; PDF pages 200-201)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order; 177 is listed as 'Anekal (SC)' (reserved assembly seat). Districts are
+    the 2008 district names.
+districts:
+  value:
+  - Tumkur
+  - Bangalore
+  - Bangalore Rural
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: District headings above for assembly constituencies 131, 154, 176, 177, 182-185
+  as_of: '2008'
+  checked: '2026-12-05'

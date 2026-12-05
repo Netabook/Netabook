@@ -1,0 +1,711 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 80
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 21
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. Sansad debate participation endpoint also reports 21 for the 18th
+      Lok Sabha.
+  questions_count:
+    value: 31
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search returns 29 questions for this member in the
+      18th Lok Sabha; those 29 are listed below.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2024-08-01'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Upper Bhadra Project
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1795_yNNV0X.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2024-08-01'
+    checked: '2026-12-05'
+    note: Question No. 1795.
+  - value:
+      date: '2024-08-05'
+      type: unstarred
+      ministry: Education
+      subject: Delay in Establishment of IIT in Hassan, Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2204_qCNffb.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2024-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2204.
+  - value:
+      date: '2024-08-06'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Procurement of Dry Coconut by NAFED
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2493_ulsBpO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2024-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2493.
+  - value:
+      date: '2024-08-07'
+      type: unstarred
+      ministry: Railways
+      subject: Rail Barricade for Elephant Safety
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2686_129QOS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2024-08-07'
+    checked: '2026-12-05'
+    note: Question No. 2686.
+  - value:
+      date: '2024-11-28'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Irrigation Achievements under PMKSY in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU621_3KzIjD.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2024-11-28'
+    checked: '2026-12-05'
+    note: Question No. 621.
+  - value:
+      date: '2024-11-29'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Salary Structure under National Health Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU854_ivER19.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2024-11-29'
+    checked: '2026-12-05'
+    note: Question No. 854.
+  - value:
+      date: '2024-12-04'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Online Gambling
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1579_hL09t4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2024-12-04'
+    checked: '2026-12-05'
+    note: Question No. 1579.
+  - value:
+      date: '2024-12-06'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Maintenance of Fertilizer Stocks
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2032_8Gzsmy.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2024-12-06'
+    checked: '2026-12-05'
+    note: Question No. 2032.
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Grievances filed by Farmers against Insurance Companies
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2508_gdhK8C.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2024-12-10'
+    checked: '2026-12-05'
+    note: Question No. 2508.
+  - value:
+      date: '2024-12-13'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Malnutrition in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3191_wpYeA1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2024-12-13'
+    checked: '2026-12-05'
+    note: Question No. 3191.
+  - value:
+      date: '2024-12-16'
+      type: unstarred
+      ministry: Tourism
+      subject: Tourism Potential of Madagadha Kere
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3431_7WwXzE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+    note: Question No. 3431.
+  - value:
+      date: '2025-08-08'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Prevalence of Thalassaemia in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3420_V8t5qO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2025-08-08'
+    checked: '2026-12-05'
+    note: Question No. 3420.
+  - value:
+      date: '2025-08-11'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Human-Elephant Conflict
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3669_idrytn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3669.
+  - value:
+      date: '2025-12-17'
+      type: starred
+      ministry: Railways
+      subject: ROBs /FOBs in Hassan District in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS256_T2IWxi.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2025-12-17'
+    checked: '2026-12-05'
+    note: Question No. 256.
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Synthetic Hockey Turf
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU169_bsZm09.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+    note: Question No. 169.
+  - value:
+      date: '2026-07-21'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Narcotics Enforcement for Drug Trafficking
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU421_za39o6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2026-07-21'
+    checked: '2026-12-05'
+    note: Question No. 421.
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: Railways
+      subject: New Railway Line for Arakalagudu in Hassan District
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU651_q3TUsH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+    note: Question No. 651.
+  - value:
+      date: '2026-07-23'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Upgradation of NH-373
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU864_YltMqJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2026-07-23'
+    checked: '2026-12-05'
+    note: Question No. 864.
+  - value:
+      date: '2026-07-24'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: AWCs in Hassan
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1135_2whaY1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2026-07-24'
+    checked: '2026-12-05'
+    note: Question No. 1135.
+  - value:
+      date: '2026-07-27'
+      type: starred
+      ministry: Finance
+      subject: Impact of SARFAESI Proceedings
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS106_bo7Ri5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2026-07-27'
+    checked: '2026-12-05'
+    note: Question No. 106.
+  - value:
+      date: '2026-07-28'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Inclusion of Ginger under PMFBY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1588_KMf1FW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2026-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1588.
+  - value:
+      date: '2026-07-29'
+      type: unstarred
+      ministry: Statistics and Programme Implementation
+      subject: Revision of MPLADS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1744_l2YMUj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2026-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1744, asked jointly with 2 other member(s).
+  - value:
+      date: '2026-07-30'
+      type: starred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Delay in Disbursement of Financial Assistance under PMEGP
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS177_nfvZTN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2026-07-30'
+    checked: '2026-12-05'
+    note: Question No. 177.
+  - value:
+      date: '2026-07-31'
+      type: starred
+      ministry: Health and Family Welfare
+      subject: Functioning of Nutrition Rehabilitation Centres
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS181_RsYHeq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 181.
+  - value:
+      date: '2026-08-03'
+      type: unstarred
+      ministry: Finance
+      subject: Schemes implemented by NABARD in Hassan district of Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2514_zWmt7t.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2026-08-03'
+    checked: '2026-12-05'
+    note: Question No. 2514.
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: GI Tag for Rajamudi Rice
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2755_lCa62D.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2755.
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Development of STs in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3218_QRWorw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+    note: Question No. 3218.
+  - value:
+      date: '2026-08-10'
+      type: unstarred
+      ministry: Culture
+      subject: Financial Assistance for Improving Facilities at the Hasanamba Temple
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3649_4630tq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2026-08-10'
+    checked: '2026-12-05'
+    note: Question No. 3649.
+  - value:
+      date: '2026-08-11'
+      type: starred
+      ministry: Agriculture and Farmers Welfare
+      subject: Inclusion of Coconut under PMFBY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS321_hjr1Gs.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Shreyas M Patel, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+      tier: 1
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+    note: Question No. 321.
+  debates:
+  - value:
+      date: '2026-11-30'
+      title: The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment)
+        Second Bill, 2026 and The Delimitation (Second) Bill, 2026
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2026-11-30'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-04-16'
+      title: The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The
+        Delimitation Bill, 2026.
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2026-04-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-04-02'
+      title: Request for Immediate Crop Compensation and Implementation of a Comprehensive Plant Protection Scheme for Farmers
+        in Hassan Constituency
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-04-01'
+      title: The Jan Vishwas (Amendment of Provisions) Bill, 2026
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-27'
+      title: Demand for MSP or Price Stabilization Mechanism for Tobacco Farmers and Investigation into Market Practices
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-18'
+      title: Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers
+        Welfare
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-17'
+      title: 'The Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin): VB - G RAM G Bill, 2025'
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2025-12-17'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-15'
+      title: Supplementary Demands for Grants - First Batch for 2025-26
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+    note: The PRS page shows an unreadable character in the title; replaced here by a hyphen.
+  - value:
+      date: '2025-12-11'
+      title: Regarding need to enhance honorarium of Anganwadi Workers and Anganwadi Helpers engaged in Mission Saksham Angandwadi
+        and Poshan in Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-11'
+      title: Request for Fair Pricing, Price Deficiency Support, and Policy Intervention for Maize and Sugarcane Farmers in
+        Karnataka
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-03'
+      title: Demand to expedite the approval of revised cost estimate of Hsssan section of NH- 373 project
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2025-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-30'
+      title: Demand to extend CPCRI demonstration programme in Arsikere and Holenarsipura
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2025-07-30'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-03'
+      title: Urgent Renovation Request for Belur Chennakeshava Temple and Shankargouda Gomateshwara Temple
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-27'
+      title: Urgent Request for Completion of NH-69 Stretch from Banavara to Huliyar in Arsikere Taluk
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2025-03-27'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-19'
+      title: Request for Creation of Elephant Corridor and Dedicated Compensation Fund to Mitigate Human-Animal Conflict in
+        Hassan District
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2025-03-19'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-17'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-11'
+      title: Discussion on The Union Budget - 2025-2026
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2025-02-11'
+    checked: '2026-12-05'
+    note: The PRS page shows an unreadable character in the title; replaced here by a hyphen.
+  - value:
+      date: '2024-12-16'
+      title: Expressed concern on the elephant menace in Hassan
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-02'
+      title: Regarding mudslides and landslides due to heavy rains wreaked havoc on NH-75 in Hassan district, Karnataka
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2024-08-02'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-02'
+      title: Discussion on the Demands for Grants Nos. 46 and 47 under the control of the Ministry of Health and Family Welfare
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2024-08-02'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-01'
+      title: Discussion on the Demands for Grants Nos. 25 and 26 under the control of the Ministry of Education
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shreyas M Patel'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+      tier: 2
+      locator: Debates (Participated in 21 Debates)
+    as_of: '2024-08-01'
+    checked: '2026-12-05'
+  bills: []
+  committees:
+  - value:
+      committee: Committee on Commerce
+      role: Member
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5751&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Commerce'', period ''26-Sep-2024 onwards'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'
+    note: Sansad lists no end date for this position.
+  - value:
+      committee: The Select Committee on the Insolvency and Bankruptcy Code (Amendment) Bill, 2025
+      role: Member
+      from: '2025-10-01'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5751&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, The Select Committee on the Insolvency and Bankruptcy Code (Amendment) Bill, 2025'',
+        period ''01-Oct-2025 - '''
+    as_of: '2025-10-01'
+    checked: '2026-12-05'
+    note: Sansad lists no end date for this position.

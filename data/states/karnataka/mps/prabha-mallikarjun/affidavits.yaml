@@ -1,0 +1,169 @@
+affidavits:
+- election_year: 2024
+  house: lok_sabha
+  constituency: Davanagere
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+    tier: 2
+  education:
+    value:
+      qualification: BDS
+      institution: Kuvempu University
+      year: '1998'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''BDS Kuvempu University -1998, PUC PU Board, Karnataka - 1994''. MyNeta category: Graduate.'
+  occupation_self:
+    value: Director. Indian Cane Power ltd Shamanur Agro tech Pvt Ltd
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Chairman Indian Cane power Ltd. Director Shamanur Agro Tech Pvt Ltd . Universal Bottlers Pvt Ltd
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Agriculture Income. Spouse: Business, Salary & Rental Income. Dependent: Salary Income.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 1498652464
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit), Totals Calculated,
+          total column'
+      as_of: '2024'
+      checked: '2026-12-05'
+    total:
+      value: 2412803910
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+  liabilities:
+    value: 247124278
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+      tier: 2
+      locator: 'Details of Liabilities: Totals (Calculated as Sum of Values), total column'
+    as_of: '2024'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil' for self, spouse, HUF and dependents.
+  itr_income:
+  - value:
+      financial_year: 2022-2023
+      spouse: 37542530
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: spouse, 2022 - 2023'
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-2022
+      spouse: 20760610
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: spouse, 2021 - 2022'
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-2021
+      spouse: 29656960
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: spouse, 2020 - 2021'
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-2020
+      spouse: 23735280
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: spouse, 2019 - 2020'
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-2019
+      spouse: 6122540
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: spouse, 2018 - 2019'
+    as_of: '2024'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+        tier: 2
+        locator: Crime-O-Meter / Details of Criminal Cases
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: 'MyNeta: ''No criminal cases''.'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+        tier: 2
+        locator: Crime-O-Meter / Details of Criminal Cases
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: 'MyNeta: ''No criminal cases''.'
+    items: []
