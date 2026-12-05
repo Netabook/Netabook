@@ -89,8 +89,19 @@ gaps:
 - section: promises
   item: MP's own statements and manifesto items for Koppal
   looked_at:
-  - https://sansad.in/api_ls/member/5719?locale=en
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
-  - https://manifesto.inc.in/
-  - https://inc.in/
-  reason: 'No official account is listed in official_accounts (the sansad.in facebook, twitter and instagram fields are blank), so no tier 3 quote can be used. The party manifesto pages (manifesto.inc.in, inc.in) are not on the approved list: source not yet approved: inc.in. Fetched pages did not show text naming Koppal.'
+    - https://sansad.in/api_ls/member/5719?locale=en
+    - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+    - https://manifesto.inc.in/
+    - https://inc.in/
+  reason: No official account is listed in official_accounts (the sansad.in facebook, twitter and instagram fields are
+    blank), so no tier 3 quote can be used. Fetched pages did not show text naming Koppal.
+- section: promises
+  item: party-manifesto items naming Koppal, its district or Karnataka (INC 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://manifesto.inc.in/assets/Congress-Manifesto-English-2024-Dyoxp_4E.pdf
+    - https://manifesto.inc.in/en/archive/
+  reason: The 48-page English Nyay Patra PDF was text-searched for Karnataka, Bengaluru, Mysuru and Koppal; the only
+    Karnataka mention is page 21 (printed p. 20), item 11, 'We will collaborate with the state governments to open
+    Indira Canteens that will offer subsidised meals as has been done in Karnataka and Rajasthan.' It is a national
+    promise that names Karnataka only as an example of an existing state scheme, so it was not recorded. No release date
+    is printed in the PDF text. The 2023 Karnataka Assembly manifesto is not on an approved site.
