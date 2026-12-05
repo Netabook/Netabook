@@ -170,7 +170,7 @@ const desc = `Sourced record of ${name}, Lok Sabha MP for ${B.constituency.name.
     <Section no="7" title="MPLADS funds" note="MP Local Area Development Scheme">
       {S.mplads ? (
         <div class="stack" style="gap:1.25rem">
-          <p>Entitlement per year: <Fact fact={S.mplads.entitlement_per_year} file={f("mplads")} path="entitlement_per_year" as="inr" /></p>
+          <p>Entitlement per year: {S.mplads.entitlement_per_year ? <Fact fact={S.mplads.entitlement_per_year} file={f("mplads")} path="entitlement_per_year" as="inr" /> : <NotResearched />}</p>
           <div class="scroll-x"><table class="ledger">
             <thead><tr><th>Year</th><th>Released</th><th>Sanctioned</th><th>Spent</th><th>Unspent</th></tr></thead>
             <tbody>{S.mplads.years.map((y: any, i: number) => (
@@ -179,7 +179,7 @@ const desc = `Sourced record of ${name}, Lok Sabha MP for ${B.constituency.name.
                 <td class="num">{formatInr(y.value.spent)}</td><td class="num">{formatInr(y.value.unspent)}</td></tr>
             ))}</tbody>
           </table></div>
-          {S.mplads.works.length > 0 && (
+          {(S.mplads.works?.length ?? 0) > 0 && (
             <details><summary class="kicker" style="cursor:pointer">All {S.mplads.works.length} works</summary>
               <div class="scroll-x"><table class="ledger">
                 <thead><tr><th>Work</th><th>Sector</th><th>Place</th><th>Sanctioned</th><th>Status</th></tr></thead>
@@ -199,17 +199,17 @@ const desc = `Sourced record of ${name}, Lok Sabha MP for ${B.constituency.name.
     <Section no="8" title="Duties of the role" note="DISHA committee · Adarsh Gram (SAGY)">
       {S.duties ? (
         <div class="stack" style="gap:1.25rem">
-          {S.duties.disha.map((d: any, i: number) => (
+          {S.duties.disha ? S.duties.disha.map((d: any, i: number) => (
             <div>
               <h3>DISHA, <Fact fact={d.district} file={f("duties")} path={`disha[${i}].district`} /></h3>
               <p>Role: <Fact fact={d.role} file={f("duties")} path={`disha[${i}].role`} /></p>
               <table class="ledger"><thead><tr><th>Year</th><th>Meetings held</th><th>Expected by guidelines</th></tr></thead>
                 <tbody>{d.meetings.map((m: any, j: number) => <tr><td class="num">{m.value.year}<Cite fact={m} file={f("duties")} path={`disha[${i}].meetings[${j}]`} /></td><td class="num">{m.value.held}</td><td class="num">{m.value.expected}</td></tr>)}</tbody></table>
             </div>
-          ))}
+          )) : <div><h3>DISHA committee</h3><NotResearched /></div>}
           <div>
             <h3>Adarsh Gram villages</h3>
-            {S.duties.sagy.villages.length ? (
+            {!S.duties.sagy ? <NotResearched /> : S.duties.sagy.villages.length ? (
               <ul>{S.duties.sagy.villages.map((v: any, i: number) => <li>{v.value.village}, {v.value.district}{v.value.adopted_on && ` — adopted ${v.value.adopted_on}`}{v.value.recorded_progress && `. Recorded progress: ${v.value.recorded_progress}`}<Cite fact={v} file={f("duties")} path={`sagy.villages[${i}]`} /></li>)}</ul>
             ) : <p class="muted">None recorded on the SAGY portal.</p>}
           </div>

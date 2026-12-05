@@ -7,7 +7,9 @@ const v = fact?.value;
 const shown =
   as === "inr" ? formatInr(v) : as === "pct" ? formatPct(v) : as === "count" ? formatCount(v) : String(v);
 ---
-{fact?.not_applicable ? (
+{fact == null ? (
+  <span class="pending">Not yet researched</span>
+) : fact.not_applicable ? (
   <span class="na">Not applicable — {fact.reason}<Cite fact={fact} file={file} path={path} /></span>
 ) : as === "link" ? (
   <span><a href={v} target="_blank" rel="noopener noreferrer">{v}</a><Cite fact={fact} file={file} path={path} /></span>

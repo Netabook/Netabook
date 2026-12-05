@@ -2,10 +2,11 @@
 import { reportUrl } from "../../lib/format.ts";
 interface Props { fact: any; file: string; path: string; }
 const { fact, file, path } = Astro.props;
-const s = fact.source;
+/* A missing fact is shown as "Not yet researched" by its caller; there is no source to cite. */
+const s = fact?.source;
 const id = "c" + Math.random().toString(36).slice(2, 10);
 ---
-<button type="button" class="cite" popovertarget={id} aria-label={`Source: ${s.name}`}>src</button><span id={id} popover class="cite-card">
+{s && <><button type="button" class="cite" popovertarget={id} aria-label={`Source: ${s.name}`}>src</button><span id={id} popover class="cite-card">
   <span class="src">{s.name}</span>{s.locator && <> · {s.locator}</>}<br />
   <a href={s.url} target="_blank" rel="noopener noreferrer">{s.url}</a><br />
   {fact.as_of && <>As of {fact.as_of} · </>}{fact.checked && <>checked {fact.checked}</>}
@@ -13,4 +14,4 @@ const id = "c" + Math.random().toString(36).slice(2, 10);
   {fact.note && <><br />Note: {fact.note}</>}
   <br /><a class="report" href={reportUrl(file, path)} target="_blank" rel="noopener noreferrer">Report an error in this fact</a>
   <button type="button" class="cite-close" popovertarget={id} popovertargetaction="hide">Close</button>
-</span>
+</span></>}
