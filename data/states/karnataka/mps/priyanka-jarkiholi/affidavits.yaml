@@ -1,0 +1,182 @@
+affidavits:
+- election_year: 2024
+  house: lok_sabha
+  constituency: Chikkodi
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+    tier: 2
+  education:
+    value:
+      qualification: Master of Business Administration (MBA)
+      institution: Visvesvaraya Technological University, Belagavi, Karnataka
+      year: '2021'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''Master Of Business Administarion (MBA), Visvesvaraya Technological University, Belagavi, Karnataka,
+      2021''. MyNeta category: Post Graduate.'
+  occupation_self:
+    value: Business, Managing Director In Companies & Partner In Firms Business
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Not Applicable
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Salary & Business Income. Spouse: Not Applicable. Dependent: Not Applicable.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 18243668
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    total:
+      value: 91157625
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        agricultural_land: 7800000
+        non_agricultural_land: 10443668
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+        tier: 2
+        locator: 'Details of Immovable Assets: (i) Agricultural Land, (ii) Non Agricultural Land'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: Immovable categories only (agricultural land Rs 78,00,000; non-agricultural land Rs 1,04,43,668). Commercial,
+        residential and other buildings declared 'Nil'. Movable categories not recorded (see gaps.yaml).
+  liabilities:
+    value: 15743768
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared as hand loans from individuals: Shri. Satish Jarkiholi Rs 1,47,18,768; Smt. S.S. Jarkiholi Rs 10,25,000.'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 16482270
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 8612210
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 4729730
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 6164640
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 3290350
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Satish Jarkiholi, Chikkodi'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
+        tier: 2
+        locator: 'Details of Criminal Cases: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items: []
