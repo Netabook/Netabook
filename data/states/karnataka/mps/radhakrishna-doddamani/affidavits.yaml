@@ -39,8 +39,8 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   income_sources:
-    value: 'Self: Business, House Property & Interest from SB/Fixed Deposits. Spouse: Salary & Interest from SB/FD. Dependent:
-      Nil.'
+    value: 'Self: Business, House Property & Interest from SB/Fixed Deposits. Spouse: Salary & Interest from SB/FD.
+      Dependent: Nil.'
     source:
       name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
       url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
@@ -49,6 +49,16 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 85243768
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 448656192
       unit: inr
@@ -71,6 +81,26 @@ affidavits:
       as_of: '2024'
       checked: '2026-12-05'
       note: Declared 'Rs 53,38,99,960'.
+    breakdown:
+      value:
+        cash: 350000
+        bank_deposits: 27485188
+        investments: 18037238
+        vehicles: 386356
+        jewellery: 8527025
+        other: 1320000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies:
+        4,34,000; Personal loans/advance given: 2,87,03,961."
   liabilities:
     value: 72386247
     unit: inr
@@ -106,8 +136,8 @@ affidavits:
       locator: Details of PAN and status of Income Tax return
     as_of: '2024'
     checked: '2026-12-05'
-    note: 'HUF income declared for the same years: 2022-23 Rs 6,60,940; 2021-22 Rs 4,51,740; 2020-21 Rs 4,55,810; 2019-20
-      Rs 4,52,200; 2018-19 Rs 6,35,730.'
+    note: 'HUF income declared for the same years: 2022-23 Rs 6,60,940; 2021-22 Rs 4,51,740; 2020-21 Rs 4,55,810; 2019-20 Rs
+      4,52,200; 2018-19 Rs 6,35,730.'
   - value:
       financial_year: 2021-22
       self: 6781770
@@ -203,5 +233,5 @@ affidavits:
       as_of: '2024'
       checked: '2026-12-05'
       note: 'Section descriptions use the wording on the MyNeta page (''Brief Details of IPC / BNS''); the India Code text
-        could not be fetched (see gaps.yaml). Declared appeal: Yes; ''Stay Obtained on 19-04-2023 in CRL.P.3043/2022 by the
-        Honble High Court of Karnataka, Bangalore''.'
+        could not be fetched (see gaps.yaml). Declared appeal: Yes; ''Stay Obtained on 19-04-2023 in CRL.P.3043/2022 by
+        the Honble High Court of Karnataka, Bangalore''.'
