@@ -1,0 +1,81 @@
+elections:
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Dharwad
+    party: BJP
+    result: won
+    votes: 716231
+    vote_pct: 52.65
+    margin: 97324
+    position: 1
+    turnout_pct: 74.51
+    electors: 1834015
+    nota_votes: 6147
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-11 (Karnataka, Dharwad): Electors Total, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: Votes (716231) and vote share over total valid votes polled (52.65%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Dharwad / PRALHAD JOSHI. Position 1 = 'Winner' row in Report 32.
+- value:
+    year: 2019
+    house: lok_sabha
+    constituency: Dharwad
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+    url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2019'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI 2019 statistical reports are on old.eci.gov.in,
+    which is refused by the network (see gaps.yaml).'
+- value:
+    year: 2014
+    house: lok_sabha
+    constituency: Dharwad
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+    url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2014'
+  checked: '2026-12-05'
+  note: Detailed results not recorded (ECI 2014 reports unavailable; see gaps.yaml).
+- value:
+    year: 2009
+    house: lok_sabha
+    constituency: Dharwad
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: Pralhad Joshi, Dharwad'
+    url: https://www.myneta.info/ls2009/candidate.php?candidate_id=4597
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2009'
+  checked: '2026-12-05'
+  note: Detailed results not recorded (ECI 2009 reports unavailable; see gaps.yaml).
+- value:
+    year: 2004
+    house: lok_sabha
+    constituency: Dharwad North
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+    url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2004'
+  checked: '2026-12-05'
+  note: MyNeta lists the constituency as 'Dharwad North'. Detailed results not recorded (ECI 2004 reports unavailable; see
+    gaps.yaml).

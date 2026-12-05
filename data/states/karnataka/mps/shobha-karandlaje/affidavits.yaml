@@ -1,0 +1,861 @@
+affidavits:
+- election_year: 2008
+  house: assembly
+  constituency: Yeshvanthapura
+  document:
+    name: 'MyNeta (ADR), Karnataka Assembly 2008 affidavit: Shobha Karandlaje, Yeshvanthapura'
+    url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=75
+    tier: 2
+  education:
+    value:
+      qualification: Not given
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2008 affidavit: Shobha Karandlaje, Yeshvanthapura'
+      url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=75
+      tier: 2
+      locator: Educational Details
+    as_of: '2008'
+    checked: '2026-12-05'
+    note: 'MyNeta shows ''Category: Not Given | Page Missing'' for educational details.'
+  occupation_self:
+    value: Not shown on source page
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2008 affidavit: Shobha Karandlaje, Yeshvanthapura'
+      url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=75
+      tier: 2
+      locator: Self Profession (not shown on page)
+    as_of: '2008'
+    checked: '2026-12-05'
+    note: MyNeta's page for this affidavit shows no profession line.
+  assets:
+    movable:
+      value: 32914627
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2008 affidavit: Shobha Karandlaje, Yeshvanthapura'
+        url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=75
+        tier: 2
+        locator: 'Details of Movable Assets: Totals'
+      as_of: '2008'
+      checked: '2026-12-05'
+    total:
+      value: 32914627
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2008 affidavit: Shobha Karandlaje, Yeshvanthapura'
+        url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=75
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2008'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 85000
+        bank_deposits: 1318627
+        vehicles: 1240000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2008 affidavit: Shobha Karandlaje, Yeshvanthapura'
+        url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=75
+        tier: 2
+        locator: Details of Movable Assets
+      as_of: '2008'
+      checked: '2026-12-05'
+      note: 'Only rows shown as single category totals are recorded: Cash (Rs 85,000), Deposits in Banks etc. (Rs 13,18,627),
+        Motor Vehicles (Rs 12,40,000). Other rows are not recorded.'
+  liabilities:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2008 affidavit: Shobha Karandlaje, Yeshvanthapura'
+      url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=75
+      tier: 2
+      locator: 'Assets & Liabilities: Liabilities'
+    as_of: '2008'
+    checked: '2026-12-05'
+    note: 'MyNeta header shows ''Liabilities: Nil''; its Data Readability Report for Liabilities says ''Page Missing''.'
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2008 affidavit: Shobha Karandlaje, Yeshvanthapura'
+        url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=75
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2008'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2008 affidavit: Shobha Karandlaje, Yeshvanthapura'
+        url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=75
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Convicted'
+      as_of: '2008'
+      checked: '2026-12-05'
+      note: '''No Cases'' under convicted.'
+    items:
+    - value:
+        case_number: C.C. No 718/2004
+        sections:
+        - act: Indian Penal Code
+          section: '143'
+          description: Being member of an unlawful assembly
+        - act: Indian Penal Code
+          section: '147'
+          description: Punishment for Rioting
+        - act: Indian Penal Code
+          section: '148'
+          description: Rioting, armed with deadly weapon
+        - act: Indian Penal Code
+          section: '504'
+          description: 'As stated in the affidavit: ''Intentional insult with intent to provoke breach of the peace'''
+        - act: Indian Penal Code
+          section: '324'
+          description: Voluntarily causing hurt by dangerous weapons or means
+        - act: Indian Penal Code
+          section: '506'
+          description: criminal intimidation
+        - act: Indian Penal Code
+          section: '149'
+          description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+        charges_framed: null
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2008 affidavit: Shobha Karandlaje, Yeshvanthapura'
+        url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=75
+        tier: 2
+        locator: 'Details of Criminal Cases: ''Cases where accused'' (serial 1)'
+      as_of: '2008'
+      checked: '2026-12-05'
+      note: 'Listed by MyNeta under ''Cases where accused''; ''Cases where convicted'': No Cases. Court, police station and
+        charges-framed fields are not shown on the page. Section 504 description is the source page''s brief IPC wording.'
+- election_year: 2013
+  house: assembly
+  constituency: Rajajinagar
+  document:
+    name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Shobha Karandlaje, Rajajinagar'
+    url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=214
+    tier: 2
+  education:
+    value:
+      qualification: Master of social work
+      institution: Rooshni nilaya at mangalore university
+      year: '1996'
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Shobha Karandlaje, Rajajinagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=214
+      tier: 2
+      locator: Educational Details
+    as_of: '2013'
+    checked: '2026-12-05'
+    note: 'Declared: ''Master of social work in Rooshni nilaya at mangalore university 1996''. MyNeta category: Post Graduate.'
+  occupation_self:
+    value: Business and Social worker
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Shobha Karandlaje, Rajajinagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=214
+      tier: 2
+      locator: Self Profession
+    as_of: '2013'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 21000000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Shobha Karandlaje, Rajajinagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=214
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2013'
+      checked: '2026-12-05'
+    total:
+      value: 68440947
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Shobha Karandlaje, Rajajinagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=214
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2013'
+      checked: '2026-12-05'
+  liabilities:
+    value: 38606693
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Shobha Karandlaje, Rajajinagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=214
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2013'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Shobha Karandlaje, Rajajinagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=214
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2013'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2011-12
+      self: 2686950
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Shobha Karandlaje, Rajajinagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=214
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2012'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Shobha Karandlaje, Rajajinagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=214
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2013'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Shobha Karandlaje, Rajajinagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=214
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2013'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2014
+  house: lok_sabha
+  constituency: Udupi Chikmagalur
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+    url: https://www.myneta.info/ls2014/candidate.php?candidate_id=182
+    tier: 2
+  education:
+    value:
+      qualification: M.S.W. (Social Service); M.A. (Social Service)
+      institution: Roshani Nilaya, Mangalore University (1990); Correspondence Open University, Mysore University (1996)
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=182
+      tier: 2
+      locator: Educational Details
+    as_of: '2014'
+    checked: '2026-12-05'
+    note: 'Declared: ''M.S.W.(Social Service) From Roshani Nilaya, Mangalore University 1990, M.A. (Social Service) From Correspondence
+      Open University Mysore University in 1996''. MyNeta category: Post Graduate.'
+  occupation_self:
+    value: Social Service and Business
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=182
+      tier: 2
+      locator: Self Profession
+    as_of: '2014'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 21000000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=182
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2014'
+      checked: '2026-12-05'
+    total:
+      value: 72089452
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=182
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2014'
+      checked: '2026-12-05'
+  liabilities:
+    value: 38119792
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=182
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2014'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=182
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2014'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2012-13
+      self: 1762570
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=182
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2013'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=182
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2014'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=182
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2014'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2019
+  house: lok_sabha
+  constituency: Udupi Chikmagalur
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+    url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+    tier: 2
+  education:
+    value:
+      qualification: Master of Social Work (MSW); Master of Arts in Sociology
+      institution: Roshni Nilaya, Mangalore University (1990); Open University Mysore University (1996)
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+      tier: 2
+      locator: Educational Details
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: 'Declared: ''Master of Social Work (MSW) from Roshni Nilaya, Mangalore University in 1990, Master of Arts in Sociology
+      from Open University Mysore University in 1996''. MyNeta category: Post Graduate.'
+  occupation_self:
+    value: Member of Lok Sabha
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+      tier: 2
+      locator: 'Profession or Occupation: Self'
+    as_of: '2019'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: N.A
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+      tier: 2
+      locator: 'Profession or Occupation: Spouse'
+    as_of: '2019'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Salary from lok sabha and returns on investments. Spouse: N.A. Dependent: N.A.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2019'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 31000000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2019'
+      checked: '2026-12-05'
+    total:
+      value: 104872668
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2019'
+      checked: '2026-12-05'
+  liabilities:
+    value: 49936840
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2019'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2017-18
+      self: 2416090
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2018'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2016-17
+      self: 2311830
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2017'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2015-16
+      self: 8890630
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2016'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2014-15
+      self: 2053730
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2015'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2013-14
+      self: 1565230
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2014'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 3
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2019'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Convicted'
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: '''No Cases'' under convicted.'
+    items:
+    - value:
+        case_number: Crime No. 627/17
+        police_station: Honnavara Police Station, Honnavara, Uttara Kannada
+        court: Principal Civil Judge (Junior Division) and JMFC, Honnavara
+        sections:
+        - act: Indian Penal Code
+          section: 153A
+          description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence,
+            language, etc., and doing acts prejudicial to maintenance of harmony
+        - act: Indian Penal Code
+          section: '153'
+          description: Wantonly giving provocation with intent to cause riot-if rioting be committed-if not committed
+        - act: Indian Penal Code
+          section: 505(2)
+          description: 'As stated in the affidavit: ''Section 505(2)'' (no description given)'
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending (serial 1)'
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: 'Appeal filed: No.'
+    - value:
+        case_number: PCR No. 55750/2016
+        court: Additional Chief Metropolitan Magistrate, Mayo Hall, Bangalore
+        sections:
+        - act: Indian Penal Code
+          section: '449'
+          description: House-trespass in order to commit offence punishable with death
+        - act: Indian Penal Code
+          section: '500'
+          description: Punishment for Defamation
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending (serial 2)'
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: 'Appeal filed: No.'
+    - value:
+        case_number: Spl. CC 124/2014 (complaint of the Deputy Director of Enforcement Directorate, Zonal Office, Bangalore)
+        court: Spl. CC LXXXI, City Civil and Session Judge (CCH 82)
+        sections:
+        - act: Prevention of Money Laundering Act, 2002
+          section: '3'
+          description: 'As stated in the affidavit: ''Sec. 45(1) of PMLA Act R/w Section 200 of CRPC For Offence V/s 3 and
+            4 PMLA Act'' (no description given)'
+        - act: Prevention of Money Laundering Act, 2002
+          section: '4'
+          description: 'As stated in the affidavit: ''Sec. 45(1) of PMLA Act R/w Section 200 of CRPC For Offence V/s 3 and
+            4 PMLA Act'' (no description given)'
+        - act: Prevention of Money Laundering Act, 2002
+          section: 45(1)
+          description: 'As stated in the affidavit: ''Sec. 45(1) of PMLA Act R/w Section 200 of CRPC'' (no description given)'
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Shobha Karandlaje, Udupi Chikmagalur'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=4958
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending (serial 3)'
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: 'Appeal filed: Yes. Declared status: ''WP No. 48543/2014 IS Pending Before The Honble High Court of Karnataka,
+        Appeal Filed by Directorate of Enforcement in MSA No. 112/2018 IS Pending I Have Not Received any Notice''.'
+- election_year: 2024
+  house: lok_sabha
+  constituency: Bangalore North
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+    tier: 2
+  education:
+    value:
+      qualification: Master of Social Services (Social Service); Master of Arts (Social Service)
+      institution: Roshani Nilaya, Magalore University (1990); Correspondence - Open University, Mysore University (1996)
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''Master of Social Services (Social Service) Roshani Nilaya Magalore University 1990. Master of Arts.
+      (Social Service) Correspondence - Open University, Mysore University 1996''. MyNeta category: Post Graduate.'
+  occupation_self:
+    value: Parliamentarian
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+      tier: 2
+      locator: 'Profession or Occupation: Self'
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Not Applicable
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+      tier: 2
+      locator: 'Profession or Occupation: Spouse'
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Salary from Parliament and interest Icome. Spouse: Not Applicable. Dependent: Not Applicable.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 46500000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    total:
+      value: 138866909
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+  liabilities:
+    value: 40600640
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 2490260
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 2616960
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 2937400
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 3189980
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 3083990
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 5
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Convicted'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: '''No Cases'' under convicted.'
+    items:
+    - value:
+        case_number: CR No. 45/2024
+        police_station: Cottenpet Police Station, Bangalore
+        court: Vth Additional CMM, Bengaluru
+        sections:
+        - act: Representation of the People Act, 1951
+          section: 123(3)
+          description: 'As stated in the affidavit: ''Sec. 123(3), 123(3A), 125 of RP Act'' (no description given)'
+        - act: Representation of the People Act, 1951
+          section: 123(3A)
+          description: 'As stated in the affidavit: ''Sec. 123(3), 123(3A), 125 of RP Act'' (no description given)'
+        - act: Representation of the People Act, 1951
+          section: '125'
+          description: 'As stated in the affidavit: ''Sec. 123(3), 123(3A), 125 of RP Act'' (no description given)'
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending (serial 1)'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: 'Appeal filed: Yes. Declared status: ''Quashing petition is filed in Crl Pet. No 2758/2024 before the High Court
+        of Karnataka''.'
+    - value:
+        case_number: CR No. 24/2024
+        police_station: Madhurai City Cyber Crime Police Station
+        sections:
+        - act: Indian Penal Code
+          section: '153'
+          description: Wantonly giving provocation with intent to cause riot-if rioting be committed-if not committed
+        - act: Indian Penal Code
+          section: 153A
+          description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence,
+            language, etc., and doing acts prejudicial to maintenance of harmony
+        - act: Indian Penal Code
+          section: '505'
+          description: Statements conducing to public mischief
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending (serial 2)'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: 'Affidavit lists the sections as ''153, 153A, 505, (1) (B), 505 (2)''; section 505 description from the source
+        page''s brief IPC details. Appeal filed: No.'
+    - value:
+        case_number: CC No. 37087/2021 (private complaint; no FIR number)
+        court: 42nd ACMM Court, Bengaluru
+        sections:
+        - act: Indian Penal Code
+          section: '499'
+          description: Defamation
+        - act: Indian Penal Code
+          section: '500'
+          description: Punishment for Defamation
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending (serial 3)'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: 'Declared: ''The Complainant has filed private complaint before the court hence there is no FIR number''; court
+        as written in the affidavit: ''42 ACMM Court Bengaluru''. Appeal filed: No.'
+    - value:
+        case_number: CR No. 33/2020
+        police_station: Kuttipuram Police Station, Malappuram District, Kerala State
+        court: Judicial First Class Magistrate, Tiruru
+        sections:
+        - act: Indian Penal Code
+          section: 153A
+          description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence,
+            language, etc., and doing acts prejudicial to maintenance of harmony
+        - act: Indian Penal Code
+          section: '34'
+          description: Acts done by several persons in furtherance of common intention
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending (serial 4)'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: 'Court as written in the affidavit: ''The Honble Judicial First Class Magistrate Tiruru''. Appeal filed: No.'
+    - value:
+        case_number: Spl. C. No. 124/2014 (complaint filed by the Enforcement Directorate)
+        court: LXXXI City Civil Court, Bengaluru (CCH 82)
+        sections:
+        - act: Prevention of Money Laundering Act, 2002
+          section: '3'
+          description: 'As stated in the affidavit: ''offence under section 3 and 4 prevention of money laundering act'' (no
+            description given)'
+        - act: Prevention of Money Laundering Act, 2002
+          section: '4'
+          description: 'As stated in the affidavit: ''offence under section 3 and 4 prevention of money laundering act'' (no
+            description given)'
+        - act: Prevention of Money Laundering Act, 2002
+          section: 45(1)
+          description: 'As stated in the affidavit: ''Sec 45 (1) of PMLA Act read with section 200 of Crpc'' (no description
+            given)'
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Shobha Karandlaje, Bangalore North'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2178
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending (serial 5)'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: 'Appeal filed: Yes. Declared status: ''Write Petition is filed in WP no 48543/2014 Challenging initiation of proceedings
+        in SPL.CC No 124 and to quash the order dated 24.03.2014 Passed by the Special Court''.'

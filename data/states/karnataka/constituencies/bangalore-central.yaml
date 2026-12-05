@@ -1,0 +1,74 @@
+pc_id: bangalore-central
+state: karnataka
+number:
+  value: 25
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 25 (PDF page 209)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Bangalore Central
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 25 (PDF page 209)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-25 header 'Bangalore central-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 160
+    name: Sarvagnanagar
+    district: Bangalore
+  - number: 161
+    name: C.V. Raman Nagar
+    district: Bangalore
+  - number: 162
+    name: Shivajinagar
+    district: Bangalore
+  - number: 163
+    name: Shanti Nagar
+    district: Bangalore
+  - number: 164
+    name: Gandhi Nagar
+    district: Bangalore
+  - number: 165
+    name: Rajaji Nagar
+    district: Bangalore
+  - number: 168
+    name: Chamrajpet
+    district: Bangalore
+  - number: 174
+    name: Mahadevapura
+    district: Bangalore
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 25 entry (PDF page 209); assembly constituencies 160-165, 168 and 174 listed under ''20 - DISTRICT : BANGALORE''
+      (PDF pages 197-199)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the PC entry of the Order (PDF page 209).
+districts:
+  value:
+  - Bangalore
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PDF pages 197-199: ''20 - DISTRICT : BANGALORE'''
+  as_of: '2008'
+  checked: '2026-12-05'

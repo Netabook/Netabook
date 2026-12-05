@@ -1,0 +1,201 @@
+mp_id: shobha-karandlaje
+name:
+  value: Shobha Karandlaje
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Karandlaje&page=1&size=10&locale=en
+    tier: 1
+    locator: mpFirstLastName
+  as_of: 2024-06
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Km. Shobha Karandlaje'; MyNeta lists 'Shobha Karandlaje'.
+gender:
+  value: female
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Karandlaje&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1966-10-23'
+  source:
+    name: Sansad, Lok Sabha member biography (Shobha Karandlaje)
+    url: https://sansad.in/api_ls/member/4616?locale=en
+    tier: 1
+    locator: 'Date of birth: 23-Oct-1966'
+  as_of: '1966-10-23'
+  checked: '2026-12-05'
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (Shobha Karandlaje)
+    url: https://sansad.in/api_ls/member/4616?locale=en
+    tier: 1
+    locator: 'Party: Bharatiya Janata Party (BJP)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Bangalore North
+    source:
+      name: Sansad, Lok Sabha member biography (Shobha Karandlaje)
+      url: https://sansad.in/api_ls/member/4616?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 24
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-24 (State code S10 Karnataka, PC 24); header 'Bangalore North-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '24-Bangalore North' in the ECI Delimitation Order, 2008.
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-24 header ''Constituency Name & Code: Bangalore North-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/4616?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/4616?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+earlier_offices:
+- value:
+    office: Member, Karnataka Legislative Council
+    from: '2004'
+    to: '2008'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4616&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Karnataka Legislative Council'', period ''2004 - 2008'''
+  as_of: '2008'
+  checked: '2026-12-05'
+- value:
+    office: Member, Karnataka Legislative Assembly
+    from: '2008'
+    to: '2013'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4616&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Karnataka Legislative Assembly'', period ''2008 - 2013'''
+  as_of: '2013'
+  checked: '2026-12-05'
+- value:
+    office: Minister, Power, Government of Karnataka
+    from: '2010'
+    to: '2013'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4616&locale=en
+    tier: 1
+    locator: 'Positions held: ''Minister, Power, Government of Karnataka'', period ''2010 - 2013'''
+  as_of: '2013'
+  checked: '2026-12-05'
+- value:
+    office: Minister, Food and Civil Supplies, Government of Karnataka
+    from: '2010'
+    to: '2012'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4616&locale=en
+    tier: 1
+    locator: 'Positions held: ''Minister, Food and Civil Supplies, Government of Karnataka'', period ''2010 - 2012'''
+  as_of: '2012'
+  checked: '2026-12-05'
+- value:
+    office: Member of Parliament, 16th Lok Sabha
+    from: 2014-05
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4616&locale=en
+    tier: 1
+    locator: 'Positions held: ''Elected to 16th Lok Sabha'', period ''May 2014'''
+  as_of: 2014-05
+  checked: '2026-12-05'
+  note: Sansad gives the month only and no end date for this term. MyNeta lists the constituency as Udupi Chikmagalur.
+- value:
+    office: Member of Parliament, 17th Lok Sabha (Udupi Chikmagalur)
+    from: '2019-05-23'
+    to: '2024-06-05'
+  source:
+    name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: Shobha Karandlaje'
+    url: https://prsindia.org/mptrack/17-lok-sabha/shobha-karandlaje
+    tier: 2
+    locator: Start of Term / End of Term
+  as_of: '2024-06-05'
+  checked: '2026-12-05'
+- value:
+    office: Union Minister of State, Ministry of Agriculture and Farmers Welfare
+    from: '2021-07-07'
+    to: '2024-06-09'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4616&locale=en
+    tier: 1
+    locator: 'Positions held: ''Union Minister of State, Ministry of Agriculture and Farmers Welfare'', period ''7 July 2021
+      - 9 June 2024'''
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+- value:
+    office: Union Minister of State, Ministry of Food Processing Industries
+    from: '2023-12-07'
+    to: '2024-06-09'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4616&locale=en
+    tier: 1
+    locator: 'Positions held: ''Union Minister of State, Ministry of Food Processing Industries'', period ''7 Dec. 2023 -
+      9 June 2024'''
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+current_roles:
+- value:
+    role: Union Minister of State
+    body: Ministry of Micro, Small and Medium Enterprises; and Ministry of Labour and Employment
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4616&locale=en
+    tier: 1
+    locator: 'Positions held: ''Union Minister of State in the Ministry of Micro, Small and Medium Enterprises; and Minister
+      of State in the Ministry of Labour and Employment'', period ''11-Jun-2024 onwards'''
+  as_of: '2024-06-11'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: karandlaje.shobha@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha members list (18th Lok Sabha)
+      url: https://sansad.in/api_ls/member?loksabha=18&searchText=Karandlaje&page=1&size=10&locale=en
+      tier: 1
+      locator: email field
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+  address:
+    value: 101 Narmada Apartment, M.S. Flats, Dr. B.D. Marg, New Delhi NCT of Delhi, 110001
+    source:
+      name: Sansad, Lok Sabha members list (18th Lok Sabha)
+      url: https://sansad.in/api_ls/member?loksabha=18&searchText=Karandlaje&page=1&size=10&locale=en
+      tier: 1
+      locator: presentFaddr, presentLaddr
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Delhi address as listed by Sansad.
