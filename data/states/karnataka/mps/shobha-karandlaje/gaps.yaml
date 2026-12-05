@@ -142,8 +142,9 @@ gaps:
 - section: ministry
   item: commitments with official progress data (MSME; Labour and Employment; earlier Agriculture and Food Processing)
   looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=4616&locale=en
   - https://pib.gov.in/
-  reason: Not researched in this pass; commitments list left empty.
+  reason: Ministerial commitments not yet researched; no tier 1 commitment record was fetched.
 - section: archive
   item: web.archive.org copies of sources
   looked_at:
