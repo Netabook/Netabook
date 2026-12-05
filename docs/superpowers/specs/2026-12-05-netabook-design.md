@@ -51,6 +51,20 @@ to an official or primary source, removes that barrier.
   UDISE+, PMGSY, Jal Jeevan Mission, NCRB, Karnataka Economic Survey, ministry
   reports / PIB for ministers. News is used only as the source of an MP's *own
   quoted words* (promises), never for allegations.
+- **Credible sources only — enforced by CI.** The repo keeps an approved-source
+  list (`sources/approved.yaml`, by domain). A fact whose `source.url` is not on
+  it fails the check. Adding a domain is a separate change the owner approves.
+  - Tier 1 — official government: ECI, sansad.in / Lok Sabha, MPLADS/eSAKSHI,
+    DISHA, SAGY, Census, NFHS (IIPS), UDISE+, PMGSY, Jal Jeevan Mission, NCRB,
+    PIB, Union ministries, Government of Karnataka, court records.
+  - Tier 2 — established non-partisan research: ADR/MyNeta (affidavit mirror;
+    original ECI affidavit linked where possible), PRS Legislative Research.
+  - Tier 3 — the MP's own words only: their verified official social accounts,
+    official press releases, and a short owner-approved list of established
+    news outlets. Tier 3 may be used only for what the MP said (promises), never
+    for claims about the MP.
+  - Never: blogs, forwards, unverified accounts, partisan sites, Wikipedia.
+  Each fact records its tier.
 - **Allegations from news are parked** — out of scope until the owner revisits.
 - **Promises** count from two places: (a) the MP's own statements, quoted;
   (b) their party's manifesto, **only** items that fall to them — about their
@@ -239,6 +253,13 @@ JD(S): H.D. Kumaraswamy (Mandya), M. Mallesh Babu (Kolar).
 - Pages: home (find your MP — search + Karnataka map), MP profile, constituency
   section within profile, methodology & sources page, about/neutrality policy.
 - Every fact rendered with an inline, tappable source citation.
+- **Safeguards (owner, v1):**
+  - Neutrality & inclusion policy page — what is included/excluded, identical
+    for every MP and party.
+  - "Report an error" on every fact, and a public corrections log.
+  - Share cards per MP and per fact that always carry the source and date
+    inside the image.
+  - Right of reply — an MP's official response, if sent, is linked as-is.
 - Mobile-first, light pages, works on slow connections; shareable per-MP URLs
   with good link previews.
 - Visual design: owner wants it distinctive; detailed UX (especially long
@@ -247,6 +268,7 @@ JD(S): H.D. Kumaraswamy (Mandya), M. Mallesh Babu (Kolar).
 
 ## 9. Quality gates (CI on every pull request)
 - Schema validation of all data files.
+- Every `source.url` is on the approved-source list for its tier.
 - Every displayed fact has `source.url`, `source.name`, `as_of`, `checked`.
 - News/social sources also have `archive_url`.
 - Promise statuses from the allowed set; non-`unclear` status requires ≥1
@@ -275,8 +297,9 @@ JD(S): H.D. Kumaraswamy (Mandya), M. Mallesh Babu (Kolar).
   the official sansad.in profile instead until photo rights are confirmed.
   MyNeta/ADR used as an affidavit mirror: link the original ECI affidavit where
   possible and credit ADR.
-- **Repository (owner):** `importerror/netabook`, public; site at
-  `importerror.github.io/netabook`.
+- **Repository (owner):** public, under a new GitHub organisation owned by
+  `importerror` (name `netabook` if available); site at `<org>.github.io`.
+  Commits still authored by the owner.
 - **Commit identity:** Santosh Kumar,
   `2376909+importerror@users.noreply.github.com` (GitHub account `importerror`).
 
