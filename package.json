@@ -6,7 +6,8 @@
   },
   "scripts": {
     "test": "vitest run",
-    "validate": "tsx scripts/validate.ts"
+    "validate": "tsx scripts/validate.ts",
+    "ingest": "tsx tools/ingest/run.ts"
   },
   "repository": {
     "type": "git",
@@ -26,7 +27,9 @@
     "@types/node": "^26.6.11",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
+    "unpdf": "^2.2.3",
     "vitest": "^5.1.2",
+    "xlsx": "^0.18.5",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
   }
