@@ -24,17 +24,10 @@ gaps:
   reason: 'Only the 2024 Lok Sabha contest was found (PRS: first term; Sansad: 1 term). No page fetched lists other contests,
     so none are recorded; this is not a confirmation that there are none.'
 - section: affidavits
-  item: movable assets total and breakdown (cash, deposits, investments, vehicles, jewellery), 2024
+  item: assets split by self / spouse / dependents (by_holder)
   looked_at:
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
-  - https://affidavit.eci.gov.in/
-  reason: MyNeta renders the movable-assets table through a script not in the page HTML; affidavit.eci.gov.in is not reachable
-    from this environment. Not derived from total minus immovable.
-- section: affidavits
-  item: assets split by holder (self, spouse, dependents)
-  looked_at:
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4024
-  reason: Not shown in the fetched MyNeta page text for movable assets.
+  reason: 'MyNeta shows movable assets in separate columns per holder (self, spouse, dependents, and HUF where listed), but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded. by_holder is not recorded.'
 - section: affidavits
   item: original ECI affidavit link and any affidavit before 2024
   looked_at:
