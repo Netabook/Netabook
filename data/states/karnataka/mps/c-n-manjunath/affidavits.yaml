@@ -40,9 +40,9 @@ affidavits:
     checked: '2026-12-05'
   income_sources:
     value: 'Self: Salary and pension from Jayadeva Institute of Cardiovascular Sciences and Research, Professional Receipts
-      from Medical Profession, Rental Income from properties, Interest income (from banks and others) and agricultural income.
-      Spouse: Rental income from properties, Interest income from banks, annuity pension and share of profit/loss from partnership
-      firms. Dependent: NA.'
+      from Medical Profession, Rental Income from properties, Interest income (from banks and others) and agricultural
+      income. Spouse: Rental income from properties, Interest income from banks, annuity pension and share of
+      profit/loss from partnership firms. Dependent: NA.'
     source:
       name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
       url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
@@ -51,6 +51,16 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 250998168
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 732885648
       unit: inr
@@ -71,6 +81,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets (Rs 98,38,83,816)'
       as_of: '2024'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 985328
+        bank_deposits: 36622588
+        investments: 3735372
+        vehicles: 6853644
+        jewellery: 52551805
+        other: 10120451
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 8,89,680;
+        (b) LIC or other insurance Policies: 10,85,226; Personal loans/advance given: 13,81,54,074."
   liabilities:
     value: 148146673
     unit: inr
@@ -81,8 +111,8 @@ affidavits:
       locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit), total column (Rs 14,81,46,673)'
     as_of: '2024'
     checked: '2026-12-05'
-    note: 'The summary line ''Assets & Liabilities: Liabilities'' on the same MyNeta page shows Rs 14,81,46,643; the liabilities
-      table total shows Rs 14,81,46,673. The table total is recorded (see gaps.yaml).'
+    note: 'The summary line ''Assets & Liabilities: Liabilities'' on the same MyNeta page shows Rs 14,81,46,643; the
+      liabilities table total shows Rs 14,81,46,673. The table total is recorded (see gaps.yaml).'
   government_dues:
     value: 0
     unit: inr

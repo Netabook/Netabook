@@ -26,13 +26,10 @@ gaps:
   reason: Sansad (number of terms 1) and PRS ('First Term') show one Lok Sabha term; the MyNeta name search shows only the
     2024 Lok Sabha affidavit for this person. No other contest is recorded; absence of earlier contests is not asserted.
 - section: affidavits
-  item: movable assets total and breakdown, 2024
+  item: assets split by self / spouse / dependents (by_holder)
   looked_at:
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
-  - https://affidavit.eci.gov.in/
-  reason: MyNeta renders the movable-assets table through a script not present in the page HTML; affidavit.eci.gov.in is unreachable
-    from this environment. Movable total, by-holder split and category breakdown are not recorded (movable is not derived
-    from total minus immovable).
+  reason: 'MyNeta shows movable assets in separate columns per holder (self, spouse, dependents, and HUF where listed), but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded. by_holder is not recorded.'
 - section: affidavits
   item: immovable assets category breakdown and by-holder split, 2024
   looked_at:
