@@ -1,0 +1,77 @@
+pc_id: kolar
+state: karnataka
+number:
+  value: 28
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 28 (PDF page 209)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Kolar
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 28 (PDF page 209)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: SC
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-28 header 'Kolar-SC'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: The 2008 order lists the constituency as '28-Kolar (SC)'.
+assembly_segments:
+  value:
+  - number: 142
+    name: Sidlaghatta
+    district: Kolar
+  - number: 143
+    name: Chintamani
+    district: Kolar
+  - number: 144
+    name: Srinivaspur
+    district: Kolar
+  - number: 145
+    name: Mulbagal
+    district: Kolar
+  - number: 146
+    name: Kolar Gold Field
+    district: Kolar
+  - number: 147
+    name: Bangarapet
+    district: Kolar
+  - number: 148
+    name: Kolar
+    district: Kolar
+  - number: 149
+    name: Malur
+    district: Kolar
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 28 entry (PDF page 209); assembly constituencies 142-149 listed under ''19 - DISTRICT : KOLAR'' (PDF pages
+      196-197)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order ('Mulbagal (SC)', 'Kolar Gold Field (SC)', 'Bangarapet (SC)' are SC-reserved).
+    District is the 2008 district name 'Kolar'.
+districts:
+  value:
+  - Kolar
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 142-149 listed under ''19 - DISTRICT : KOLAR'' (PDF pages 196-197)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: District name as in the 2008 order.

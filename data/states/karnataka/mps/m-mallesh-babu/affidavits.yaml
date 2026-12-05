@@ -1,0 +1,565 @@
+affidavits:
+- election_year: 2018
+  house: assembly
+  constituency: Bangarapet
+  document:
+    name: 'MyNeta (ADR), Karnataka 2018 affidavit: M Mallesh Babu, Bangarapet'
+    url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
+    tier: 2
+  education:
+    value:
+      qualification: MBA
+      institution: Bangalore University
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: M Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
+      tier: 2
+      locator: Educational Details
+    as_of: '2018'
+    checked: '2026-12-05'
+    note: 'Declared: ''MBA BANGLOUR UNIVERSITY''. Institution spelling corrected to the university''s name; MyNeta category:
+      Post Graduate.'
+  occupation_self:
+    value: business retail outlet of IOCL (petrol bank)
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: M Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
+      tier: 2
+      locator: Self Profession
+    as_of: '2018'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: agriculturist
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: M Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2018'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 82000000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: M Mallesh Babu, Bangarapet'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: MyNeta also shows 'Totals Calculated' of Rs 7,50,00,000 for the same table; the affidavit's own total is recorded.
+    total:
+      value: 120951392
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: M Mallesh Babu, Bangarapet'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2018'
+      checked: '2026-12-05'
+  liabilities:
+    value: 26943291
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: M Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2018'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: M Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2018'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2016-17
+      self: 2624735
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: M Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2017'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2013-14
+      spouse: 397800
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: M Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2014'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: M Mallesh Babu, Bangarapet'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2018'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: M Mallesh Babu, Bangarapet'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2018'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2023
+  house: assembly
+  constituency: Bangarapet
+  document:
+    name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+    url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+    tier: 2
+  education:
+    value:
+      qualification: MBA
+      institution: Bangalore University, Central College, Bangalore
+      year: 1997-04
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+      tier: 2
+      locator: Educational Details
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: 'Declared: ''MBA Degree Bangalore University Central College Bangalore in April 1997''. MyNeta category: Post Graduate.'
+  occupation_self:
+    value: Business Retail Outlet of IOCL Trade Name Sri Sai Service Station
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+      tier: 2
+      locator: Self Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Agriculturist
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Business Retail Outlet of IOCL Trade Name Sri Sai Service Station. Spouse: Agriculturist. Dependent: No.'
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2023'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 177360000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
+    total:
+      value: 218769865
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2023'
+      checked: '2026-12-05'
+  liabilities:
+    value: 31827872
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2021-22
+      self: 3393820
+      spouse: 454000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 2334910
+      spouse: 426900
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 2634400
+      spouse: 370000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 3753006
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2017-18
+      self: 3125473
+      spouse: 477600
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2018'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 2
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2023'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+        tier: 2
+        locator: 'Cases where Convicted: No Cases'
+      as_of: '2023'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: FIR 0080/2023; CC No.80/2023
+        police_station: Bangarpeta Police Station
+        court: Principal Civil Judge and JMFC Court Kolar District
+        sections:
+        - act: Indian Penal Code
+          section: 153A
+          description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence,
+            language, etc., and doing acts prejudicial to maintenance of harmony
+        - act: Indian Penal Code
+          section: '504'
+          description: Intentional insult with intent to provoke breach of the peace
+        - act: Indian Penal Code
+          section: '506'
+          description: Punishment for criminal intimidation
+        - act: Indian Penal Code
+          section: '114'
+          description: Abettor present when offence is committed
+        - act: Indian Penal Code
+          section: '34'
+          description: Acts done by several persons in furtherance of common intention
+        charges_framed: true
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending'
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: 'Declared: charges framed 20 Mar 2023; appeal filed: Yes (no details given). FIR date not stated in the affidavit.'
+    - value:
+        case_number: FIR 0221/2018; CC No.0221/2018
+        police_station: Bangarpeta Police Station
+        court: Principal Civil Judge and JMFC Court Kolar District
+        sections:
+        - act: Indian Penal Code
+          section: 171H
+          description: Illegal payments in connection with an election
+        - act: Indian Penal Code
+          section: '149'
+          description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+        - act: Religious Institutions (Prevention of Misuse) Act, 1988
+          section: '3'
+          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act
+            1988 (no description given)'
+        - act: Religious Institutions (Prevention of Misuse) Act, 1988
+          section: '6'
+          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act
+            1988 (no description given)'
+        - act: Religious Institutions (Prevention of Misuse) Act, 1988
+          section: '7'
+          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act
+            1988 (no description given)'
+        charges_framed: true
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: M. Mallesh Babu, Bangarapet'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending'
+      as_of: '2018-05-04'
+      checked: '2026-12-05'
+      note: 'Declared: charges framed 07 Mar 2019; appeal filed: Yes (no details given). FIR date 04.05.2018 as stated in
+        the affidavit. Affidavit lists the other Act as ''Section 3,6,7, Religious Institutions (Prevention of Misuse) Act
+        1988''.'
+- election_year: 2024
+  house: lok_sabha
+  constituency: Kolar
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+    tier: 2
+  education:
+    value:
+      qualification: MBA
+      institution: Bangalore University, Central College, Bangalore
+      year: 1997-04
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''MBA DEGREE, BANGALORE UNIVERSITY,, CENTRAL COLLEGE, BANGALORE YEAR OF PASSING APRIL 1997''. MyNeta
+      category: Post Graduate.'
+  occupation_self:
+    value: Business Retail Outlet of IOCL Petrol Bunk Trade Name Shri Sai Service Station
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Agriculturist
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Business Retail Outlet of IOCL Petrol Bunk Trade Name Shri Sai Service Station. Spouse: Agriculturist. Dependent:
+      Nil.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 177360000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    total:
+      value: 238631536
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+  liabilities:
+    value: 34492248
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 3061760
+      spouse: 489130
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 3393820
+      spouse: 454000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 2334910
+      spouse: 426900
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 2634400
+      spouse: 370000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 3753006
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+        tier: 2
+        locator: 'Cases where Convicted: No Cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: Crime No. 0221/2018; C.C.No.255/19 dated 04-05-2018
+        police_station: Bangarapete Police Station
+        court: Principal Civil Judge (Junior Division) & JMFC Court Bangarapete, Kolar District
+        sections:
+        - act: Indian Penal Code
+          section: 171H
+          description: Illegal payments in connection with an election
+        - act: Indian Penal Code
+          section: '149'
+          description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+        - act: Religious Institutions (Prevention of Misuse) Act, 1988
+          section: '3'
+          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act
+            1988 (no description given)'
+        - act: Religious Institutions (Prevention of Misuse) Act, 1988
+          section: '6'
+          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act
+            1988 (no description given)'
+        - act: Religious Institutions (Prevention of Misuse) Act, 1988
+          section: '7'
+          description: 'As stated in the affidavit: ''Sec. 3,6,7'' of the Religious Institutions (Prevention of Misuse) Act
+            1988 (no description given)'
+        charges_framed: true
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending'
+      as_of: '2018-05-04'
+      checked: '2026-12-05'
+      note: 'Declared: charges framed 07 Mar 2019; appeal filed: Yes (no details given). Affidavit lists the other Act as
+        ''Sec. 3,6,7, of Religious Institutions (Prevention of Misuse) Act1988''.'
