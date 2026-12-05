@@ -79,11 +79,14 @@ gaps:
   - https://prsindia.org/mptrack/18th-lok-sabha/e-tukaram
   reason: PRS reports 0; no bill list was available to cite beyond the count.
 - section: mplads
-  item: MPLADS entitlement, released, sanctioned, spent, unspent per year, and works list
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
   looked_at:
-  - https://mplads.gov.in
-  - https://esakshi.mospi.gov.in
-  reason: 'source not yet approved or not reachable: mplads.gov.in and esakshi.mospi.gov.in did not respond from this environment.'
+  - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
+  - https://esakshi.mospi.gov.in/
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
 - section: duties
   item: DISHA committee role and meetings held per year
   looked_at:
