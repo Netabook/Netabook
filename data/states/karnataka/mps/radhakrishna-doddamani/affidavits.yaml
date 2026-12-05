@@ -1,0 +1,207 @@
+affidavits:
+- election_year: 2024
+  house: lok_sabha
+  constituency: Gulbarga (SC)
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+    tier: 2
+  education:
+    value:
+      qualification: 10th Pass (SSLC, Secondary School Leaving Certificate)
+      institution: St. Aloysius High School, Cox Town, Bangalore
+      year: '1978'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''SSLC(Secondary School Leaving Certificate) From St. Aloysius High School, Cox Town, Bangalore 1978''.
+      MyNeta category: 10th Pass. PRS MP Track lists education as ''Upto Higher Secondary''.'
+  occupation_self:
+    value: Business
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Doctor
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Business, House Property & Interest from SB/Fixed Deposits. Spouse: Salary & Interest from SB/FD. Dependent:
+      Nil.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 448656192
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit), HUF/Total column'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: Declared 'Rs 44,86,56,192'. Self 25,18,86,044; spouse 10,13,41,492; HUF 9,54,28,656.
+    total:
+      value: 533899960
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: Declared 'Rs 53,38,99,960'.
+  liabilities:
+    value: 72386247
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Rs 7,23,86,247' (self 4,18,02,581; spouse 52,83,666; HUF 2,53,00,000).
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil' for all holders.
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 7938480
+      spouse: 4052780
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'HUF income declared for the same years: 2022-23 Rs 6,60,940; 2021-22 Rs 4,51,740; 2020-21 Rs 4,55,810; 2019-20
+      Rs 4,52,200; 2018-19 Rs 6,35,730.'
+  - value:
+      financial_year: 2021-22
+      self: 6781770
+      spouse: 3611950
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 5306340
+      spouse: 2945830
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 4758870
+      spouse: 3104990
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 4535902
+      spouse: 2967824
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Convicted, ''--------- No Cases --------'''
+      as_of: '2024'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: FIR 280/2014, CCB Police Bangalore; CC No 9564/2019
+        police_station: CCB Police Bangalore
+        court: Add. Chief Metropolitan Magistrate Court Bangalore
+        sections:
+        - act: IPC
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: IPC
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: IPC
+          section: '471'
+          description: Using as genuine a forged document or electronic record
+        - act: IPC
+          section: '34'
+          description: Acts done by several persons in furtherance of common intention
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Radhakrishna, Gulbarga (SC)'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3398
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending, Serial No. 1'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: 'Section descriptions use the wording on the MyNeta page (''Brief Details of IPC / BNS''); the India Code text
+        could not be fetched (see gaps.yaml). Declared appeal: Yes; ''Stay Obtained on 19-04-2023 in CRL.P.3043/2022 by the
+        Honble High Court of Karnataka, Bangalore''.'
