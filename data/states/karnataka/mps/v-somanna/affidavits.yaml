@@ -37,6 +37,16 @@ affidavits:
     as_of: '2013'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 56303085
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: V.SOMANNA, Vijayanagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2013'
+      checked: '2026-12-05'
     immovable:
       value: 178872600
       unit: inr
@@ -57,6 +67,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2013'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 2068606
+        bank_deposits: 2472609
+        investments: 249760
+        vehicles: 1914732
+        jewellery: 3600770
+        other: 3718064
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: V.SOMANNA, Vijayanagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2013'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies:
+        2,90,000; Personal loans/advance given: 4,19,88,844."
   liabilities:
     value: 23974818
     unit: inr
@@ -151,6 +181,16 @@ affidavits:
     as_of: '2018'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 126382817
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2018'
+      checked: '2026-12-05'
     immovable:
       value: 402846524
       unit: inr
@@ -171,6 +211,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2018'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 1522562
+        bank_deposits: 21206180
+        investments: 5005000
+        vehicles: 10016685
+        jewellery: 5786237
+        other: 219329
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 2,00,000;
+        (b) LIC or other insurance Policies: 5,84,105; Personal loans/advance given: 8,18,42,719."
   liabilities:
     value: 21725189
     unit: inr
@@ -267,10 +327,10 @@ affidavits:
         locator: Details of Criminal Cases
       as_of: '2018'
       checked: '2026-12-05'
-      note: 'Affidavit text (abridged): Lokayukta Police submitted ''B'' report; Karnataka High Court Criminal Revision Petition
-        No.473/2012 dated 02/01/2017; special court order of 15/02/2017; Lokayukta filed SLP (Crl) Diary No.24947/2017 in
-        the Supreme Court, ''Judgement Pending''. Section descriptions are the wording on the MyNeta page. MyNeta counts this
-        as 1 criminal case.'
+      note: 'Affidavit text (abridged): Lokayukta Police submitted ''B'' report; Karnataka High Court Criminal Revision
+        Petition No.473/2012 dated 02/01/2017; special court order of 15/02/2017; Lokayukta filed SLP (Crl) Diary
+        No.24947/2017 in the Supreme Court, ''Judgement Pending''. Section descriptions are the wording on the MyNeta
+        page. MyNeta counts this as 1 criminal case.'
 - election_year: 2023
   house: assembly
   constituency: Varuna
@@ -292,8 +352,8 @@ affidavits:
     checked: '2026-12-05'
     note: 'Declared: ''B A from V V Puram Evening College Bangalore in 1971-74''. MyNeta category: Graduate.'
   occupation_self:
-    value: Member of Karnataka Vidhan SabhaNo.166 Govindarajanagar Assembly Constituency and Minister of Housing and Infrastructure
-      Development govt of Karnataka
+    value: Member of Karnataka Vidhan SabhaNo.166 Govindarajanagar Assembly Constituency and Minister of Housing and
+      Infrastructure Development govt of Karnataka
     source:
       name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
       url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
@@ -311,8 +371,8 @@ affidavits:
     as_of: '2023'
     checked: '2026-12-05'
   income_sources:
-    value: 'Self: Rental income, Interest on Deposits, Capital gain on Sale of property and Agricultural income. Spouse: Rental
-      income, Interest on Deposits, Capital gain on Sale of property and Agricultural Income. Dependent: No.'
+    value: 'Self: Rental income, Interest on Deposits, Capital gain on Sale of property and Agricultural income. Spouse:
+      Rental income, Interest on Deposits, Capital gain on Sale of property and Agricultural Income. Dependent: No.'
     source:
       name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
       url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
@@ -321,6 +381,16 @@ affidavits:
     as_of: '2023'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 166278620
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
     immovable:
       value: 316100000
       unit: inr
@@ -341,6 +411,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2023'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 1401432
+        bank_deposits: 33687634
+        investments: 5000
+        vehicles: 4434311
+        jewellery: 11199689
+        other: 4641820
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 2,00,000;
+        (b) LIC or other insurance Policies: 6,34,105; Personal loans/advance given: 11,00,74,629."
   liabilities:
     value: 74383907
     unit: inr
@@ -459,8 +549,8 @@ affidavits:
         locator: Details of Criminal Cases
       as_of: '2023'
       checked: '2026-12-05'
-      note: 'Affidavit: complainant Ramakrishna v. accused V. Somanna; High Court of Karnataka Criminal Petition No. 11549
-        of 2022, interim order extended till next date of hearing on order dated 16-12-2022; appeal filed: Yes.'
+      note: 'Affidavit: complainant Ramakrishna v. accused V. Somanna; High Court of Karnataka Criminal Petition No. 11549 of
+        2022, interim order extended till next date of hearing on order dated 16-12-2022; appeal filed: Yes.'
 - election_year: 2023
   house: assembly
   constituency: Chamarajanagar
@@ -480,8 +570,8 @@ affidavits:
       locator: Educational Details
     as_of: '2023'
     checked: '2026-12-05'
-    note: 'Declared: ''B.A. From (VV Puram Evening College Vishveshwarapuram Bangalore) 1971-72 till 1973-74''. MyNeta category:
-      Graduate.'
+    note: 'Declared: ''B.A. From (VV Puram Evening College Vishveshwarapuram Bangalore) 1971-72 till 1973-74''. MyNeta
+      category: Graduate.'
   occupation_self:
     value: Karnataka Vidhana Sabha Sadhasyaru No 166 Govindarajanagar Vidhana Sabha Field House and Mulagala MLA karnataka
       government
@@ -512,6 +602,16 @@ affidavits:
     as_of: '2023'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 166278620
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
     immovable:
       value: 316100000
       unit: inr
@@ -532,6 +632,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2023'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 1401432
+        bank_deposits: 33687634
+        investments: 5000
+        vehicles: 4434311
+        jewellery: 11199689
+        other: 4641820
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies:
+        8,34,105; Personal loans/advance given: 11,00,74,629."
   liabilities:
     value: 74383907
     unit: inr
@@ -650,8 +770,8 @@ affidavits:
         locator: Details of Criminal Cases
       as_of: '2023'
       checked: '2026-12-05'
-      note: 'Affidavit: High Court of Karnataka Criminal Petition No 11549 of 2022, interim order extended till next date
-        of hearing on order date 16/12/2022; appeal filed: Yes.'
+      note: 'Affidavit: High Court of Karnataka Criminal Petition No 11549 of 2022, interim order extended till next date of
+        hearing on order date 16/12/2022; appeal filed: Yes.'
 - election_year: 2024
   house: lok_sabha
   constituency: Tumkur
@@ -692,8 +812,8 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   income_sources:
-    value: 'Self: Rental Income, Interest on deposits, Capital gain on sale of property and Agricultural income. Spouse: Rental
-      Income, Interest on deposits, Capital gain on sale of property and agricultural income. Dependent: Nil.'
+    value: 'Self: Rental Income, Interest on deposits, Capital gain on sale of property and Agricultural income. Spouse:
+      Rental Income, Interest on deposits, Capital gain on sale of property and agricultural income. Dependent: Nil.'
     source:
       name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
       url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
@@ -702,6 +822,16 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 95705215
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 512100000
       unit: inr
@@ -722,6 +852,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2024'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 1112605
+        bank_deposits: 49429408
+        investments: 5000
+        vehicles: 3748037
+        jewellery: 11599689
+        other: 418751
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies:
+        9,84,105; Personal loans/advance given: 2,84,07,619."
   liabilities:
     value: 226300461
     unit: inr
