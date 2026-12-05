@@ -1,0 +1,78 @@
+pc_id: haveri
+state: karnataka
+number:
+  value: 10
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '10-Haveri' (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Haveri
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '10-Haveri' (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-10 header 'Haveri-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 65
+    name: Shirahatti
+    district: Gadag
+  - number: 66
+    name: Gadag
+    district: Gadag
+  - number: 67
+    name: Ron
+    district: Gadag
+  - number: 82
+    name: Hangal
+    district: Haveri
+  - number: 84
+    name: Haveri
+    district: Haveri
+  - number: 85
+    name: Byadgi
+    district: Haveri
+  - number: 86
+    name: Hirekerur
+    district: Haveri
+  - number: 87
+    name: Ranibennur
+    district: Haveri
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 10 entry (PDF page 207): ''65. Shirahatti (SC), 66. Gadag, 67. Ron, 82. Hangal, 84. Haveri (SC), 85. Byadgi,
+      86. Hirekerur and 87. Ranibennur''; districts from headings ''8 – DISTRICT : GADAG'' (PDF page 186) and ''11 – DISTRICT
+      : HAVERI'' (PDF page 188)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: 'Segment names as spelled in the 2008 order, without the reservation suffix: Shirahatti and Haveri are listed there
+    as ''(SC)'' seats.'
+districts:
+  value:
+  - Gadag
+  - Haveri
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 65-67 under ''8 – DISTRICT : GADAG'' (PDF page 186); 82, 84-87 under ''11 – DISTRICT
+      : HAVERI'' (PDF page 188)'
+  as_of: '2008'
+  checked: '2026-12-05'

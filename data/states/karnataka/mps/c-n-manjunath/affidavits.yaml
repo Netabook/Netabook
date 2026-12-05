@@ -1,0 +1,176 @@
+affidavits:
+- election_year: 2024
+  house: lok_sabha
+  constituency: Bangalore Rural
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+    tier: 2
+  education:
+    value:
+      qualification: Doctor of Madicine in Cardiology(DM) (Cardioloy)
+      institution: Kasturba Medical College of Mangalore
+      year: '1988'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''Doctor of Madicine in Cardiology(DM) (Cardioloy) from Kasturba Medical College of Mangalore in the
+      year 1988'' (spelling as on MyNeta). MyNeta category: Post Graduate.'
+  occupation_self:
+    value: Cardiologist
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Home maker and partner in partnership firms
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Salary and pension from Jayadeva Institute of Cardiovascular Sciences and Research, Professional Receipts
+      from Medical Profession, Rental Income from properties, Interest income (from banks and others) and agricultural income.
+      Spouse: Rental income from properties, Interest income from banks, annuity pension and share of profit/loss from partnership
+      firms. Dependent: NA.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 732885648
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit), total column'
+      as_of: '2024'
+      checked: '2026-12-05'
+    total:
+      value: 983883816
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+        tier: 2
+        locator: 'Assets & Liabilities: Assets (Rs 98,38,83,816)'
+      as_of: '2024'
+      checked: '2026-12-05'
+  liabilities:
+    value: 148146673
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit), total column (Rs 14,81,46,673)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'The summary line ''Assets & Liabilities: Liabilities'' on the same MyNeta page shows Rs 14,81,46,643; the liabilities
+      table total shows Rs 14,81,46,673. The table total is recorded (see gaps.yaml).'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 15760987
+      spouse: 15701260
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 7338690
+      spouse: 14283020
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 5529760
+      spouse: 12570460
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 8122708
+      spouse: 15039650
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 8291355
+      spouse: 14387150
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr C N Manjunath, Bangalore Rural'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items: []

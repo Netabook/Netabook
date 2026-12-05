@@ -1,0 +1,3235 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 87
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 19
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. Sansad debate participation endpoint also reports 19 for the 18th
+      Lok Sabha.
+  questions_count:
+    value: 228
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search returns 225 questions for this member in the
+      18th Lok Sabha; those 225 are listed below.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2024-07-25'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Implementation of JJM
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU464_hOzwOp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-07-25'
+    checked: '2026-12-05'
+    note: Question No. 464, asked jointly with 18 other member(s).
+  - value:
+      date: '2024-07-25'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: PMAY-U in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU511_4Wgckp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-07-25'
+    checked: '2026-12-05'
+    note: Question No. 511.
+  - value:
+      date: '2024-07-26'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Sagarmala Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU779_o0dKDC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-07-26'
+    checked: '2026-12-05'
+    note: Question No. 779.
+  - value:
+      date: '2024-07-26'
+      type: unstarred
+      ministry: Ayush
+      subject: NMPB
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU901_6KCGkD.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-07-26'
+    checked: '2026-12-05'
+    note: Question No. 901.
+  - value:
+      date: '2024-07-29'
+      type: unstarred
+      ministry: Culture
+      subject: National Cultural Fund
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1034_v1ODnu.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1034.
+  - value:
+      date: '2024-07-30'
+      type: unstarred
+      ministry: Rural Development
+      subject: e-Marketplace for Marketing of SHG Products
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1246_ho8tjU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1246.
+  - value:
+      date: '2024-07-31'
+      type: unstarred
+      ministry: Railways
+      subject: Railway Projects in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1412_fWCXY3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-07-31'
+    checked: '2026-12-05'
+    note: Question No. 1412.
+  - value:
+      date: '2024-07-31'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: New and Renewable Energy Projects in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1579_H85cNB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-07-31'
+    checked: '2026-12-05'
+    note: Question No. 1579.
+  - value:
+      date: '2024-08-01'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Tunnel Road on NH-66
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1631_UhnSHO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-08-01'
+    checked: '2026-12-05'
+    note: Question No. 1631.
+  - value:
+      date: '2024-08-01'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: PM SVANidhi in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1822_s4mnh2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-08-01'
+    checked: '2026-12-05'
+    note: Question No. 1822.
+  - value:
+      date: '2024-08-02'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Central Drugs Standard Control Organization
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1853_sElOcJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-08-02'
+    checked: '2026-12-05'
+    note: Question No. 1853.
+  - value:
+      date: '2024-08-02'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Nirbhaya Fund Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1997_Us4Mr3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-08-02'
+    checked: '2026-12-05'
+    note: Question No. 1997, asked jointly with 1 other member(s).
+  - value:
+      date: '2024-08-02'
+      type: unstarred
+      ministry: Ayush
+      subject: Ayurswasthya Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2002_GPMq34.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-08-02'
+    checked: '2026-12-05'
+    note: Question No. 2002, asked jointly with 1 other member(s).
+  - value:
+      date: '2024-08-02'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Menstrual Hygiene Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2007_l50sJL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-08-02'
+    checked: '2026-12-05'
+    note: Question No. 2007.
+  - value:
+      date: '2024-08-05'
+      type: unstarred
+      ministry: Tourism
+      subject: Development of Tourism Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2178_0XKc3z.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2178.
+  - value:
+      date: '2024-08-06'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Assistance for Nutri Cereals under NFSM
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2302_uwM2hZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2302.
+  - value:
+      date: '2024-08-07'
+      type: unstarred
+      ministry: Railways
+      subject: Projects falling fully/partially in Karnataka |
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2570_qnROho.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-08-07'
+    checked: '2026-12-05'
+    note: Question No. 2570.
+  - value:
+      date: '2024-08-07'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: e-Commerce Regulations
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2754_MWwLmp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-08-07'
+    checked: '2026-12-05'
+    note: Question No. 2754.
+  - value:
+      date: '2024-08-08'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Four-Laning of Highway
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2822_ZLScX9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-08-08'
+    checked: '2026-12-05'
+    note: Question No. 2822.
+  - value:
+      date: '2024-08-09'
+      type: unstarred
+      ministry: Ayush
+      subject: Misleading AYUSH Advertisements
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3076_NuIfN9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-08-09'
+    checked: '2026-12-05'
+    note: Question No. 3076.
+  - value:
+      date: '2024-08-09'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: National Innovation Foundation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3219_dPhXbI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-08-09'
+    checked: '2026-12-05'
+    note: Question No. 3219.
+  - value:
+      date: '2024-11-25'
+      type: unstarred
+      ministry: Tourism
+      subject: National Strategy for Cruise Tourism
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU40_VqCpLC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-11-25'
+    checked: '2026-12-05'
+    note: Question No. 40.
+  - value:
+      date: '2024-11-25'
+      type: unstarred
+      ministry: Culture
+      subject: National Culture Fund
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU178_QVUWvc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-11-25'
+    checked: '2026-12-05'
+    note: Question No. 178.
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Railways
+      subject: Status of Konkan Railway Merger
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU275_fEo5s6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 275.
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Communication
+      subject: India Post Payments Bank (IPPB)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU457_eYUFAQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 457, asked jointly with 4 other member(s).
+  - value:
+      date: '2024-11-28'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Pradhan Mantri Kisan Sampada Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU516_l7B6ax.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-11-28'
+    checked: '2026-12-05'
+    note: Question No. 516.
+  - value:
+      date: '2024-11-29'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Port Modernization Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU804_3wLAHh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-11-29'
+    checked: '2026-12-05'
+    note: Question No. 804.
+  - value:
+      date: '2024-12-02'
+      type: unstarred
+      ministry: Tourism
+      subject: Funds for Tourism Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1009_1PsHFa.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-02'
+    checked: '2026-12-05'
+    note: Question No. 1009, asked jointly with 1 other member(s).
+  - value:
+      date: '2024-12-02'
+      type: unstarred
+      ministry: Culture
+      subject: 46th Session of the World Heritage Committee of UNESCO
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1040_QXiqVA.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-02'
+    checked: '2026-12-05'
+    note: Question No. 1040.
+  - value:
+      date: '2024-12-03'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Strategy to Boost Seafood Exports
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1272_US3in1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-03'
+    checked: '2026-12-05'
+    note: Question No. 1272, asked jointly with 1 other member(s).
+  - value:
+      date: '2024-12-03'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Road Map of Coffee Board
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1274_g5JBZ9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-03'
+    checked: '2026-12-05'
+    note: Question No. 1274.
+  - value:
+      date: '2024-12-03'
+      type: unstarred
+      ministry: Rural Development
+      subject: Lakhpati Didis & SHGs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1374_ILwJVR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-03'
+    checked: '2026-12-05'
+    note: Question No. 1374, asked jointly with 1 other member(s).
+  - value:
+      date: '2024-12-04'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: FCI Warehouses
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1457_093BLh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-04'
+    checked: '2026-12-05'
+    note: Question No. 1457.
+  - value:
+      date: '2024-12-05'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Expressways in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1707_6xEtfx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-05'
+    checked: '2026-12-05'
+    note: Question No. 1707.
+  - value:
+      date: '2024-12-06'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Sagarmala Scheme in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1888_YeQcbZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-06'
+    checked: '2026-12-05'
+    note: Question No. 1888.
+  - value:
+      date: '2024-12-09'
+      type: unstarred
+      ministry: Tourism
+      subject: Financial Assistance for Shri Guru Dattatreya Baba Budan Swamy Peetha/Dargah
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2111_Pdy6m1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-09'
+    checked: '2026-12-05'
+    note: Question No. 2111.
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Usage of Organic and bio-fertilizer
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2312_w0IZM5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-10'
+    checked: '2026-12-05'
+    note: Question No. 2312, asked jointly with 2 other member(s).
+  - value:
+      date: '2024-12-11'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Expansion of Weather Radars Network under Mission Mausam
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2571_o8FwS5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-11'
+    checked: '2026-12-05'
+    note: Question No. 2571, asked jointly with 4 other member(s).
+  - value:
+      date: '2024-12-11'
+      type: unstarred
+      ministry: Railways
+      subject: Sakaleshpur-Subhramanya Ghat Section
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2645_afVssv.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-11'
+    checked: '2026-12-05'
+    note: Question No. 2645.
+  - value:
+      date: '2024-12-12'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: National Highways in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2878_QfheMy.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-12'
+    checked: '2026-12-05'
+    note: Question No. 2878.
+  - value:
+      date: '2024-12-13'
+      type: unstarred
+      ministry: Ayush
+      subject: Promotion of AYUSH Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3136_kCirMI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-13'
+    checked: '2026-12-05'
+    note: Question No. 3136.
+  - value:
+      date: '2024-12-16'
+      type: unstarred
+      ministry: Education
+      subject: Exams conducted by NTA
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3331_ysFpys.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+    note: Question No. 3331.
+  - value:
+      date: '2024-12-17'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Namo Didi Drone Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3536_OWPdJ0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-17'
+    checked: '2026-12-05'
+    note: Question No. 3536.
+  - value:
+      date: '2024-12-18'
+      type: unstarred
+      ministry: Railways
+      subject: Doubling the Existing Lines in Konkan Railway
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3738_wjyLGZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3738.
+  - value:
+      date: '2024-12-19'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Issues regarding NH-66
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4040_0qVPQ7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-19'
+    checked: '2026-12-05'
+    note: Question No. 4040.
+  - value:
+      date: '2024-12-20'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Development of Infrastructure for Ship Building
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4158_J0d5Dp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-20'
+    checked: '2026-12-05'
+    note: Question No. 4158, asked jointly with 9 other member(s).
+  - value:
+      date: '2024-12-20'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Scheme for Adolescent Girls
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4178_XMWxyi.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-20'
+    checked: '2026-12-05'
+    note: Question No. 4178.
+  - value:
+      date: '2024-12-20'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Widow Remarriage Assistance Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4349_c6M8EX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2024-12-20'
+    checked: '2026-12-05'
+    note: Question No. 4349, asked jointly with 3 other member(s).
+  - value:
+      date: '2025-02-03'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: MoU between IEPFA and ACCA
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU38_2z0Stu.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-02-03'
+    checked: '2026-12-05'
+    note: Question No. 38, asked jointly with 19 other member(s).
+  - value:
+      date: '2025-02-03'
+      type: unstarred
+      ministry: Culture
+      subject: National Mission on Cultural Mapping
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU126_aIBTSr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-02-03'
+    checked: '2026-12-05'
+    note: Question No. 126.
+  - value:
+      date: '2025-02-04'
+      type: unstarred
+      ministry: Home Affairs
+      subject: BHARATPOL Portal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU252_biacG1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+    note: Question No. 252, asked jointly with 17 other member(s).
+  - value:
+      date: '2025-02-04'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Manufacturing of Hybrid and Electric Vehicles
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU347_zKBYbZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+    note: Question No. 347.
+  - value:
+      date: '2025-02-04'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Initiative to Encourage Farmers to Adopt Bio-pesticides
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU371_zJS6fu.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+    note: Question No. 371, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-02-04'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Benefited from SVAMITVA Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU414_0CEza4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+    note: Question No. 414, asked jointly with 11 other member(s).
+  - value:
+      date: '2025-02-06'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Shortage of CNG in Udupi, Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU558_mgPLr5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-02-06'
+    checked: '2026-12-05'
+    note: Question No. 558.
+  - value:
+      date: '2025-02-07'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Programme for Mental Health Care
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU700_BFRO6L.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-02-07'
+    checked: '2026-12-05'
+    note: Question No. 700.
+  - value:
+      date: '2025-02-07'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Funds to Karnataka for Fertilizer Schemes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU915_iZ5zTm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-02-07'
+    checked: '2026-12-05'
+    note: Question No. 915.
+  - value:
+      date: '2025-02-10'
+      type: unstarred
+      ministry: Education
+      subject: Smart Classrooms in KVs and JNVs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU968_cNxW7D.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-02-10'
+    checked: '2026-12-05'
+    note: Question No. 968, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-02-11'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Inland Fish Production
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1254_aIvoyt.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1254.
+  - value:
+      date: '2025-03-10'
+      type: unstarred
+      ministry: Finance
+      subject: Launch of Mutual Credit Guarantee Scheme for MSMEs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1612_Utahwd.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-10'
+    checked: '2026-12-05'
+    note: Question No. 1612, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-03-10'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Diversion of Forest Land
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1695_8zvReb.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-10'
+    checked: '2026-12-05'
+    note: Question No. 1695.
+  - value:
+      date: '2025-03-11'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Support to Groundnut Farmers in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1914_LN1KiD.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-11'
+    checked: '2026-12-05'
+    note: Question No. 1914.
+  - value:
+      date: '2025-03-12'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Challenges posed by AI
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2236_K6xzZC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+    note: Question No. 2236.
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Skill Development and Workforce Training in Aerospace Manufacturing
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2325_6lpCBU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-13'
+    checked: '2026-12-05'
+    note: Question No. 2325, asked jointly with 13 other member(s).
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Flights from Hubli Airport
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2361_k3sHm2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-13'
+    checked: '2026-12-05'
+    note: Question No. 2361.
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: E-Adjudication and E-Consultation Platform
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2554_NZf0Gv.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+    note: Question No. 2554, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Finance
+      subject: MOOWR Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2565_cL6gO5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+    note: Question No. 2565, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Culture
+      subject: Preservation and Promotion of various Dance Forms of Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2607_s3GcwT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+    note: Question No. 2607.
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Cooperation
+      subject: Uniform Software for Primary Agricultural Credit Societies
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2772_JnoESO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+    note: Question No. 2772, asked jointly with 11 other member(s).
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: New Industrial Corridor
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2894_XuXMXl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+    note: Question No. 2894.
+  - value:
+      date: '2025-03-19'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Income of FPS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3008_47ATMr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-19'
+    checked: '2026-12-05'
+    note: Question No. 3008.
+  - value:
+      date: '2025-03-20'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Modernization of Air Navigation Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3354_Ccrl7g.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-20'
+    checked: '2026-12-05'
+    note: Question No. 3354.
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: Ayush
+      subject: Desh Ka Prakriti Parikshan Abhiyaan
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3473_8309ta.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3473, asked jointly with 31 other member(s).
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: External Affairs
+      subject: Women Peacekeepers at UN Missions
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3481_yYLa2l.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3481, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Establishment of NCD Clinics
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3534_gvT6B5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3534.
+  - value:
+      date: '2025-03-24'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Employment Growth in Global Capability Centres
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3757_c0eyVp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-24'
+    checked: '2026-12-05'
+    note: Question No. 3757, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-03-24'
+      type: unstarred
+      ministry: Culture
+      subject: Utilization of CSR fund through NCF
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3833_7FffJT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-24'
+    checked: '2026-12-05'
+    note: Question No. 3833.
+  - value:
+      date: '2025-03-25'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: New Agricultural Technologies and Seed Varieties
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3942_INDz2s.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-25'
+    checked: '2026-12-05'
+    note: Question No. 3942.
+  - value:
+      date: '2025-03-26'
+      type: unstarred
+      ministry: Coal
+      subject: Treatment of Mine Water
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4158_c9i7ho.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-26'
+    checked: '2026-12-05'
+    note: Question No. 4158, asked jointly with 5 other member(s).
+  - value:
+      date: '2025-03-27'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: PMAAGY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4402_UQRHF0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-27'
+    checked: '2026-12-05'
+    note: Question No. 4402, asked jointly with 5 other member(s).
+  - value:
+      date: '2025-03-28'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: One Nation One Port
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4615_C1TUMU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-28'
+    checked: '2026-12-05'
+    note: Question No. 4615, asked jointly with 17 other member(s).
+  - value:
+      date: '2025-03-28'
+      type: unstarred
+      ministry: External Affairs
+      subject: Videsh Sampark Programmes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4747_C7Qo8C.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-03-28'
+    checked: '2026-12-05'
+    note: Question No. 4747.
+  - value:
+      date: '2025-04-01'
+      type: unstarred
+      ministry: Rural Development
+      subject: Implementation of PMGSY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4869_104zjr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-04-01'
+    checked: '2026-12-05'
+    note: Question No. 4869.
+  - value:
+      date: '2025-04-01'
+      type: unstarred
+      ministry: Cooperation
+      subject: New Cooperative Policy
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5059_0ikvPN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-04-01'
+    checked: '2026-12-05'
+    note: Question No. 5059.
+  - value:
+      date: '2025-04-02'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Implementation of National Bio-energy Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5119_VMmheR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-04-02'
+    checked: '2026-12-05'
+    note: Question No. 5119, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-04-02'
+      type: unstarred
+      ministry: Railways
+      subject: Electrification of Sakaleshpur and Subramanya Road Ghat Section
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5154_Nnv9gm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-04-02'
+    checked: '2026-12-05'
+    note: Question No. 5154.
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Status of Loans under PM-SVANidhi Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5330_HBNCZ3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+    note: Question No. 5330.
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Projects Sanctioned under PMKSY in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5471_XrhuBw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+    note: Question No. 5471.
+  - value:
+      date: '2025-04-04'
+      type: unstarred
+      ministry: Ayush
+      subject: AYUSH Medicine and Therapies in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5569_vRo9Ft.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-04-04'
+    checked: '2026-12-05'
+    note: Question No. 5569.
+  - value:
+      date: '2025-04-04'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Cargo Transportation in Inland Waterways
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5731_91LDMl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-04-04'
+    checked: '2026-12-05'
+    note: Question No. 5731, asked jointly with 3 other member(s).
+  - value:
+      date: '2025-07-21'
+      type: unstarred
+      ministry: Culture
+      subject: Conservation and Development of Heritage Sites
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU25_z28Z5Q.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-21'
+    checked: '2026-12-05'
+    note: Question No. 25, asked jointly with 14 other member(s).
+  - value:
+      date: '2025-07-21'
+      type: unstarred
+      ministry: Tourism
+      subject: Promotion of Cruise Tourism
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU219_QAurHD.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-21'
+    checked: '2026-12-05'
+    note: Question No. 219, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Cooperation
+      subject: Primary Agriculture Cooperative Credit Societies Expansion
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU233_Cn3nZL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+    note: Question No. 233, asked jointly with 27 other member(s).
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Cooperation
+      subject: Meri Samiti Mera Patal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU426_i8UeYX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+    note: Question No. 426, asked jointly with 18 other member(s).
+  - value:
+      date: '2025-07-23'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Finanacial Assistance under PM-KUSUM
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU623_YUoayL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-23'
+    checked: '2026-12-05'
+    note: Question No. 623, asked jointly with 3 other member(s).
+  - value:
+      date: '2025-07-24'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Declining Groundwater Level in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU761_u8K4ns.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-24'
+    checked: '2026-12-05'
+    note: Question No. 761.
+  - value:
+      date: '2025-07-25'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: CGHS Wellness Centres in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU931_CLbbsV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-25'
+    checked: '2026-12-05'
+    note: Question No. 931.
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Education
+      subject: Literacy under ULLAS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1241_57vjU2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1241, asked jointly with 4 other member(s).
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Culture
+      subject: Promotion of different forms of Arts, Culture and Heritage
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1262_yBEEMo.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1262.
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Rashtriya Gram Swaraj Abhiyan
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1402_T2xep3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1402, asked jointly with 17 other member(s).
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Remission of Duties and Taxes on Exported Products
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1454_FSeVNj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1454, asked jointly with 3 other member(s).
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Import of Arecanut
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1508_Aprek6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1508.
+  - value:
+      date: '2025-07-30'
+      type: unstarred
+      ministry: Coal
+      subject: C-CARES 2.0 Portal of CMPFO
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1627_pSxZ7G.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1627, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-07-30'
+      type: unstarred
+      ministry: Railways
+      subject: Upgradation of Arebetta Railway Station
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1631_gsBMUF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1631.
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Modernisation of Command Area Development and Water Management
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1851_a4zn2C.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 1851, asked jointly with 32 other member(s).
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: NHAI Projects in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1921_FvJOyV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 1921.
+  - value:
+      date: '2025-08-01'
+      type: unstarred
+      ministry: Ayush
+      subject: Promotion of AYUSH System under the Central Sector Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2152_NmijVt.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-08-01'
+    checked: '2026-12-05'
+    note: Question No. 2152.
+  - value:
+      date: '2025-08-04'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Impact of National Clean Air Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2320_BDAsjr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2320, asked jointly with 13 other member(s).
+  - value:
+      date: '2025-08-04'
+      type: unstarred
+      ministry: Tourism
+      subject: Projects under SDS, SDS 2.0 and SASCI Schemes in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2448_gd7kZr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2448.
+  - value:
+      date: '2025-08-05'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Promoted Schemes for Farmers in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2716_Pnq5zB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2716.
+  - value:
+      date: '2025-08-06'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Storage Capacity FCI
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2925_wt7OY2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2925.
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Airports under RCS-UDAN
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3071_oOIudT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3071, asked jointly with 4 other member(s).
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Power
+      subject: Electricity Connections to Unelectrified Households
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3147_0WaaGW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3147.
+  - value:
+      date: '2025-08-08'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Beti Bachao Beti Padhao
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3238_xXprlw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-08-08'
+    checked: '2026-12-05'
+    note: Question No. 3238, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-08-11'
+      type: unstarred
+      ministry: Culture
+      subject: Seva Bhoj Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3553_ARcEPo.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3553.
+  - value:
+      date: '2025-08-12'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Improvement in Fisheries Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3734_1oiOu4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-08-12'
+    checked: '2026-12-05'
+    note: Question No. 3734.
+  - value:
+      date: '2025-08-18'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Construction of Barrage in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3915_z2MmFx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-08-18'
+    checked: '2026-12-05'
+    note: Question No. 3915.
+  - value:
+      date: '2025-08-18'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Impact of IBC on Ease of Doing Business
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4138_A8ayRq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-08-18'
+    checked: '2026-12-05'
+    note: Question No. 4138, asked jointly with 6 other member(s).
+  - value:
+      date: '2025-08-19'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Selection of Villages under CRCFVs in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4225_ZlMv9t.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-08-19'
+    checked: '2026-12-05'
+    note: Question No. 4225.
+  - value:
+      date: '2025-08-20'
+      type: unstarred
+      ministry: Railways
+      subject: Operational Restriction at Sakaleshpur-Subramanya Road Ghat
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4486_44alNc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-08-20'
+    checked: '2026-12-05'
+    note: Question No. 4486.
+  - value:
+      date: '2025-08-21'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Drone Corridors for Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4759_AfPswP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-08-21'
+    checked: '2026-12-05'
+    note: Question No. 4759.
+  - value:
+      date: '2025-12-01'
+      type: unstarred
+      ministry: Education
+      subject: Increasing of Kendriya Vidyalayas
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU81_38n861.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-12-01'
+    checked: '2026-12-05'
+    note: Question No. 81.
+  - value:
+      date: '2025-12-02'
+      type: unstarred
+      ministry: Rural Development
+      subject: Sanctioning Rural Connectivity in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU310_td3NZF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-12-02'
+    checked: '2026-12-05'
+    note: Question No. 310.
+  - value:
+      date: '2025-12-03'
+      type: unstarred
+      ministry: Communications
+      subject: BSNL Towers vis-a-vis Private Telecom Operators
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU501_OXKIFL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-12-03'
+    checked: '2026-12-05'
+    note: Question No. 501.
+  - value:
+      date: '2025-12-04'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: CNG Distribution
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU745_ukLuSl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+    note: Question No. 745.
+  - value:
+      date: '2025-12-05'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Construction of Ports in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU953_sdlRl6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-12-05'
+    checked: '2026-12-05'
+    note: Question No. 953.
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Finance
+      subject: SARFAESI Act
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1152_3omYGd.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-12-08'
+    checked: '2026-12-05'
+    note: Question No. 1152.
+  - value:
+      date: '2025-12-09'
+      type: unstarred
+      ministry: Cooperation
+      subject: Number of Cooperative Societies
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1500_Wwh3dT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-12-09'
+    checked: '2026-12-05'
+    note: Question No. 1500.
+  - value:
+      date: '2025-12-10'
+      type: unstarred
+      ministry: Coal
+      subject: Features of CLAMP Portal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1642_FD12eQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-12-10'
+    checked: '2026-12-05'
+    note: Question No. 1642, asked jointly with 14 other member(s).
+  - value:
+      date: '2025-12-10'
+      type: unstarred
+      ministry: Railways
+      subject: Konkan Railway Corporation Limited
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1769_soYFqX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-12-10'
+    checked: '2026-12-05'
+    note: Question No. 1769.
+  - value:
+      date: '2025-12-11'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Financial and Functional Sustainability of Integrated Command Centres in Smart Cities
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1848_XoRCSH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+    note: Question No. 1848, asked jointly with 24 other member(s).
+  - value:
+      date: '2025-12-12'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Inland Water Transpsort
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2244_bEpUag.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-12-12'
+    checked: '2026-12-05'
+    note: Question No. 2244.
+  - value:
+      date: '2025-12-15'
+      type: unstarred
+      ministry: Finance
+      subject: NABARD Funds in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2371_zcfD1S.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+    note: Question No. 2371.
+  - value:
+      date: '2025-12-17'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Evaluation of DCID Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2785_OyTrg4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-12-17'
+    checked: '2026-12-05'
+    note: Question No. 2785, asked jointly with 16 other member(s).
+  - value:
+      date: '2025-12-17'
+      type: unstarred
+      ministry: Railways
+      subject: Merging of Konkan Railway with Indian Railways
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2833_XOK3oV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-12-17'
+    checked: '2026-12-05'
+    note: Question No. 2833.
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: PLI Scheme in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3156_kK2BxE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3156.
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Atomic Energy
+      subject: Nuclear Power Generation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU841_piGEUW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+    note: Question No. 841, asked jointly with 7 other member(s).
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Setting up of New FM Radio Stations in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU860_aokGnO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+    note: Question No. 860.
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Deep Ocean Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU919_DZMXfL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+    note: Question No. 919, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Assessments Regarding Depleting Groundwater Levels
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU928_xVGRIE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+    note: Question No. 928, asked jointly with 22 other member(s).
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Debt Position of NHAI
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU963_8iM1pC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+    note: Question No. 963, asked jointly with 7 other member(s).
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Ganga Expressway
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1088_kwgaO3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+    note: Question No. 1088, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: Ayush
+      subject: AYUSH Nivesh Saarthi
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1167_lTXfl4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+    note: Question No. 1167, asked jointly with 28 other member(s).
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: External Affairs
+      subject: Consular and Diaspora Digital Services
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1189_C4fb1Q.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+    note: Question No. 1189, asked jointly with 6 other member(s).
+  - value:
+      date: '2026-02-09'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: National Career Service (NCS) Platform and Employment Facilitation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1400_O4OpE5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-09'
+    checked: '2026-12-05'
+    note: Question No. 1400, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-02-09'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Nationally Determined Contributions
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1443_YAQpiu.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-09'
+    checked: '2026-12-05'
+    note: Question No. 1443, asked jointly with 12 other member(s).
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: PLI-ACC Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1624_2oSB4G.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1624, asked jointly with 4 other member(s).
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: 'AI-Powered Governance: SabhaSaar'
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1626_NVB9E8.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1626, asked jointly with 16 other member(s).
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: National Livestock Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1629_je321u.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1629, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-02-11'
+      type: unstarred
+      ministry: Coal
+      subject: RECLAIM Framework
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1880_YdbUbj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1880, asked jointly with 11 other member(s).
+  - value:
+      date: '2026-02-11'
+      type: unstarred
+      ministry: Minority Affairs
+      subject: Assessment, Performance and Strengthening of the UMEED Portal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1896_1Um3cr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1896, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-02-11'
+      type: unstarred
+      ministry: Atomic Energy
+      subject: Use of Radiation-based Agricultural Technologies
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2034_r7ZYjP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-11'
+    checked: '2026-12-05'
+    note: Question No. 2034, asked jointly with 11 other member(s).
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Power
+      subject: Objectives of National Smart Grid Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2090_H4Nsbl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 2090, asked jointly with 22 other member(s).
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Construction of NHs in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2126_0H3KCV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 2126.
+  - value:
+      date: '2026-02-13'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Cargo Shipments under the Jalvahak Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2317_qivL0Z.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-02-13'
+    checked: '2026-12-05'
+    note: Question No. 2317, asked jointly with 5 other member(s).
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Deregulation of Offences under the Companies Act, 2013
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2546_7kcNvU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+    note: Question No. 2546, asked jointly with 12 other member(s).
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: SOAR (Skilling for AI Readiness) Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2566_WKj49X.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+    note: Question No. 2566, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Cooperation
+      subject: Computerisation of Registrar of Cooperative Societies Offices
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2791_FNKxsS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-10'
+    checked: '2026-12-05'
+    note: Question No. 2791, asked jointly with 18 other member(s).
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Rural Development
+      subject: Rural Road Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2826_u797yR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-10'
+    checked: '2026-12-05'
+    note: Question No. 2826.
+  - value:
+      date: '2026-03-11'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Indian Institute of Creative Technologies
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3034_owAVyo.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-11'
+    checked: '2026-12-05'
+    note: Question No. 3034, asked jointly with 4 other member(s).
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Performance Outcomes and Impact of MSME Champions Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3249_JEUcP7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+    note: Question No. 3249, asked jointly with 17 other member(s).
+  - value:
+      date: '2026-03-13'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Digitisation of Anganwadi Centres
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3481_gacqo1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-13'
+    checked: '2026-12-05'
+    note: Question No. 3481, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-03-13'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Shipbuilding Financial Assistance Policy
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3490_o5BCKh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-13'
+    checked: '2026-12-05'
+    note: Question No. 3490, asked jointly with 6 other member(s).
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Education
+      subject: Digital Learning Initiatives through DIKSHA
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3693_x0u5TN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+    note: Question No. 3693, asked jointly with 16 other member(s).
+  - value:
+      date: '2026-03-18'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: PB-SHABD News Sharing Service
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4152_bHXaJ2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+    note: Question No. 4152, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-03-18'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Food Security and Pradhan Mantri Garib Kalyan Anna Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4328_DOulP7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+    note: Question No. 4328, asked jointly with 13 other member(s).
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Electric Highways
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4383_kFJhcz.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+    note: Question No. 4383, asked jointly with 5 other member(s).
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Implementation Outcomes of the PM Vishwakarma Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4404_gU7avC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+    note: Question No. 4404, asked jointly with 24 other member(s).
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Power
+      subject: Financial Health of DISCOMs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4410_ffcIsh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+    note: Question No. 4410, asked jointly with 4 other member(s).
+  - value:
+      date: '2026-03-20'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Jal Marg Vikas Project
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4629_XSUhKR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-20'
+    checked: '2026-12-05'
+    note: Question No. 4629, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-03-20'
+      type: unstarred
+      ministry: Ayush
+      subject: Identification of Primary Research Centres under Ayurgyan Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4636_ulBi9L.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-20'
+    checked: '2026-12-05'
+    note: Question No. 4636, asked jointly with 20 other member(s).
+  - value:
+      date: '2026-03-23'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Investor Education and Protection Fund Authority
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4859_UROThe.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-23'
+    checked: '2026-12-05'
+    note: Question No. 4859, asked jointly with 11 other member(s).
+  - value:
+      date: '2026-03-23'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Implementation of the National Sports Governance Act, 2025 and Institutional Oversight Mechanisms
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4885_BCi8pF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-23'
+    checked: '2026-12-05'
+    note: Question No. 4885, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Rural Development
+      subject: Saansad Adarsh Gram Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5074_tmp1fl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5074, asked jointly with 36 other member(s).
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Gram Panchayats in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5105_3EfGc1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5105.
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: One Nation One Ration Card
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5319_NKdbZn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5319, asked jointly with 25 other member(s).
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Communications
+      subject: Sanchar Sathi Portal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5345_ZQcI2i.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5345, asked jointly with 19 other member(s).
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Pilot Projects for Offshore Wind Energy
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5353_zCpSIs.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5353, asked jointly with 6 other member(s).
+  - value:
+      date: '2026-03-27'
+      type: unstarred
+      ministry: External Affairs
+      subject: UN Convention on the Law of the Sea
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5623_KotdFz.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+    note: Question No. 5623, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-03-30'
+      type: unstarred
+      ministry: Finance
+      subject: Integration of CBDC Tokens into Public Distribution System (PDS)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5758_ZJXHTe.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-30'
+    checked: '2026-12-05'
+    note: Question No. 5758, asked jointly with 23 other member(s).
+  - value:
+      date: '2026-03-30'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Skill India Portal Integration
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5777_1xaS5p.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-30'
+    checked: '2026-12-05'
+    note: Question No. 5777, asked jointly with 29 other member(s).
+  - value:
+      date: '2026-03-30'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: ELI Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5778_tg2Dgp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-03-30'
+    checked: '2026-12-05'
+    note: Question No. 5778, asked jointly with 22 other member(s).
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Coal
+      subject: Renewable Energy Initiatives by Coal PSUs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6001_rDdd30.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+    note: Question No. 6001, asked jointly with 7 other member(s).
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Monitoring of Marine Living Resources
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6189_b4M61x.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+    note: Question No. 6189, asked jointly with 6 other member(s).
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: MSME Exports and Technology Upgradation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6244_gHdM7R.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6244, asked jointly with 6 other member(s).
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Implementation of Van Dhan Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6309_d3TgUu.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6309, asked jointly with 6 other member(s).
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Affordable Regional Air Connectivity under UDAN Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6436_wh8uYF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6436, asked jointly with 24 other member(s).
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Review of Implementation of Jal Jeevan Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6437_7yqJny.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6437, asked jointly with 21 other member(s).
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Implementation of e-Transport Mission Mode Project
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6440_FO33FL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6440, asked jointly with 11 other member(s).
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Coastal Regulation Zone
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU200_KyOuP0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+    note: Question No. 200.
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Strengthening Skill Development Ecosystem
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU228_PpCP2E.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+    note: Question No. 228, asked jointly with 41 other member(s).
+  - value:
+      date: '2026-07-21'
+      type: unstarred
+      ministry: Rural Development
+      subject: Phase-wise Construction of Rural Roads under PMGSY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU244_aq6qmK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-21'
+    checked: '2026-12-05'
+    note: Question No. 244, asked jointly with 36 other member(s).
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Implementation of Mission Mausam
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU466_mVV00d.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+    note: Question No. 466, asked jointly with 9 other member(s).
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: Atomic Energy
+      subject: Nuclear Energy Mission for Viksit Bharat
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU528_j0xhTB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+    note: Question No. 528, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Setting up of 10 KW FM Stations
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU601_hlKau4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+    note: Question No. 601.
+  - value:
+      date: '2026-07-23'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Shortage of Aviation Fuel
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU737_lxyCn6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-23'
+    checked: '2026-12-05'
+    note: Question No. 737.
+  - value:
+      date: '2026-07-24'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Sagarmala Scheme in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU921_wNSGfs.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-24'
+    checked: '2026-12-05'
+    note: Question No. 921.
+  - value:
+      date: '2026-07-24'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: One Nation One Fertilizer Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU944_vor0Tn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-24'
+    checked: '2026-12-05'
+    note: Question No. 944, asked jointly with 30 other member(s).
+  - value:
+      date: '2026-07-27'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: MCA21 V3 Filing Architecture & Global Tax Disclosures
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1182_IP0UF2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-27'
+    checked: '2026-12-05'
+    note: Question No. 1182, asked jointly with 5 other member(s).
+  - value:
+      date: '2026-07-27'
+      type: unstarred
+      ministry: Culture
+      subject: Gyan Bharatam Mission and Manuscript Digitisation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1225_DBNE7n.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-27'
+    checked: '2026-12-05'
+    note: Question No. 1225, asked jointly with 5 other member(s).
+  - value:
+      date: '2026-07-28'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Post-Matric and Pre-Matric Scholarship Schemes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1398_LwMUnr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1398, asked jointly with 17 other member(s).
+  - value:
+      date: '2026-07-29'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Progress under BIND Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1629_o0mpQn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1629, asked jointly with 9 other member(s).
+  - value:
+      date: '2026-07-29'
+      type: unstarred
+      ministry: Science and Technology
+      subject: Promote Industry-academia
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1737_MnWICM.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1737.
+  - value:
+      date: '2026-07-30'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Uninterrupted and Adequate availability of Petroleum Fuels
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1863_MSyn5e.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1863, asked jointly with 23 other member(s).
+  - value:
+      date: '2026-07-30'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Impact of Shortage of Fuel on Flight Operations
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2009_Who2xF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-30'
+    checked: '2026-12-05'
+    note: Question No. 2009.
+  - value:
+      date: '2026-07-31'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Beti Bachao Beti Padhao Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2086_0EfUqE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2086, asked jointly with 45 other member(s).
+  - value:
+      date: '2026-07-31'
+      type: unstarred
+      ministry: External Affairs
+      subject: Operation Amistad
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2096_rlzWSS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2096, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-07-31'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Shipbuilding Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2137_m8Njyp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2137, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-07-31'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Alang-Sosiya Ship Recycling Yard
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2212_xmEu9W.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2212, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-08-03'
+      type: unstarred
+      ministry: Finance
+      subject: SWAMIH Fund
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2322_1sq2xE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-03'
+    checked: '2026-12-05'
+    note: Question No. 2322, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Atal Bihari Vajpayee National Institute for Sports Training of Divyangjans
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2563_JSrk1j.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2563, asked jointly with 7 other member(s).
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Panchayat Empowerment & Accountability Incentive Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2564_mGei5q.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2564, asked jointly with 20 other member(s).
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Cooperation
+      subject: Fisheries Cooperatives
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2598_wx05z4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2598, asked jointly with 14 other member(s).
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Parliamentary Affairs
+      subject: Onboarding of Legislatures onto the NeVA
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2769_2b0M6y.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2769, asked jointly with 13 other member(s).
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Statistics and Programme Implementation
+      subject: MPLADS Funds
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2887_YqZH4s.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2887, asked jointly with 6 other member(s).
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Expansion of National Gas Grid and CGD Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3002_WgvZci.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+    note: Question No. 3002, asked jointly with 19 other member(s).
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Multimodal Logistics Parks under Bharatmala Pariyojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3005_Jocowh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+    note: Question No. 3005, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: DPR for Service Road on NH-66
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3176_vPUy88.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+    note: Question No. 3176.
+  - value:
+      date: '2026-08-07'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Central Adoption Resource Authority
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3279_zhtmCq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3279, asked jointly with 11 other member(s).
+  - value:
+      date: '2026-08-10'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Scientific and Technology-based Systems for Wildlife Conservation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3508_LRNAsy.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-10'
+    checked: '2026-12-05'
+    note: Question No. 3508, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-08-11'
+      type: unstarred
+      ministry: Steel
+      subject: Steel Research and Technology Mission of India
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3722_KMwB5b.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3722, asked jointly with 2 other member(s).
+  - value:
+      date: '2026-08-11'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Fish Promotion
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3756_1z9Q5g.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3756, asked jointly with 4 other member(s).
+  - value:
+      date: '2026-08-11'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Import of Areca Nut
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3901_w5SC4P.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3901.
+  - value:
+      date: '2026-08-12'
+      type: unstarred
+      ministry: Atomic Energy
+      subject: Application of Radiation Technologies for Agriculture and Food Security
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3919_jfNIAh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+    note: Question No. 3919, asked jointly with 7 other member(s).
+  - value:
+      date: '2026-08-12'
+      type: unstarred
+      ministry: Railways
+      subject: Merger of Konkan Railway Corporation Limited
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4104_4mPpAV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Kota Srinivasa Poojary, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+      tier: 1
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+    note: Question No. 4104.
+  debates:
+  - value:
+      date: '2026-08-11'
+      title: Regarding need to increase the ceiling of wage under Employees' State Insurance Scheme to Rs. 35000/-
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-04'
+      title: Regarding need to address problems of areca nut growers in costal and Malnad regions of Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-21'
+      title: Regarding need to extend proposed Bengaluru-Coastal Karnataka Vande Bharat Express upto Kundapura, Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2026-07-21'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-25'
+      title: Regarding need to expedite land acquisition process for construction and development of various National Highways
+        in Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-17'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-12'
+      title: Regarding need for establishment of an Airport in Udupi district, Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-18'
+      title: Regarding need to enhance allocation of funds for completion of elevated express on NH-66 and other road projects
+        in Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-11'
+      title: Demand to disburse the amount of crop insurance to the farmers of Karnataka
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-09'
+      title: Regarding need to ensure completion of the doubling of the Konkan Railway route project
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2025-12-09'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-01'
+      title: Regarding need to establish a National Environmental Management and Research Centre in Kudremukh township, Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2025-08-01'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-03'
+      title: Regarding need to expedite laying of CNG pipeline work and supply of CNG to petrol pumps in Udupi district in
+        Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-25'
+      title: Regarding need to amend the provision under Employees State Insurance Act to provide ESI facilities to the organizations
+        having minimum of 5 employees
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2025-03-25'
+    checked: '2026-12-05'
+    note: PRS page shows an unreadable character in this title; omitted.
+  - value:
+      date: '2025-03-19'
+      title: Regarding need to impress upon the State Government of Karnataka to extend affordable healthcare facilities to
+        the patients of the state through health card scheme
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2025-03-19'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-18'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-10'
+      title: Regarding need to include Tulu language in the Eighth Schedule to the Constitution
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2025-03-10'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-11'
+      title: Discussion on The Union Budget 2025-2026
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2025-02-11'
+    checked: '2026-12-05'
+    note: PRS page shows an unreadable character in this title; omitted.
+  - value:
+      date: '2025-02-04'
+      title: Motion of Thanks on the President's Address
+      type: Motion of Thanks on the President's Address
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-30'
+      title: (i) General Discussion on the Budget2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu
+        and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+    note: PRS page shows an unreadable character in this title; omitted.
+  - value:
+      date: '2024-07-02'
+      title: Motion of Thanks on the President's Address
+      type: Motion of Thanks on the President's Address
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Kota Srinivasa Poojary'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+      tier: 2
+      locator: Debates (Participated in 19 Debates)
+    as_of: '2024-07-02'
+    checked: '2026-12-05'
+  committees:
+  - value:
+      committee: Committee on Rural Development and Panchayati Raj
+      role: Member
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5711&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Rural Development and Panchayati Raj'', period ''26-Sep-2024 onwards'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
+  - value:
+      committee: Committee on Welfare of Other Backward Classes
+      role: Member
+      from: '2024-08-16'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5711&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member of the Committee on Welfare of Other Backward Classes'', period ''16 Aug. 2024  onwards'''
+    as_of: '2024-08-16'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
