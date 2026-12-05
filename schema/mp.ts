@@ -11,6 +11,10 @@ const obj = <T extends z.ZodRawShape>(shape: T) => z.object(shape).strict();
 export const inrFact = <T extends z.ZodType>(v: T) => fact(v).extend({ unit: z.literal("inr") });
 /** Integer rupees with unit "inr". */
 export const money = inrFact(count);
+/** Rupees exactly as declared in an affidavit: non-negative, at most two decimal places (paise). */
+const rupees = z.number().nonnegative().refine((v) => Math.abs(v * 100 - Math.round(v * 100)) < 1e-6, "at most two decimal places (paise)");
+/** Affidavit amount in rupees with unit "inr"; paise allowed because affidavits declare them. */
+export const declaredMoney = inrFact(rupees);
 
 export const Basics = obj({
   mp_id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
@@ -70,19 +74,19 @@ export const Affidavits = obj({
       constituency: s,
       document: Source,
       education: fact(obj({ qualification: s, institution: s.optional(), year: PartialDate.optional() })),
-      occupation_self: fact(s),
+      occupation_self: fact(s).optional(),
       occupation_spouse: fact(s).optional(),
       income_sources: fact(s).optional(),
       assets: obj({
-        movable: money.optional(),
-        immovable: money.optional(),
-        total: money,
-        by_holder: inrFact(obj({ self: count, spouse: count.optional(), dependents: count.optional() })).optional(),
-        breakdown: inrFact(z.partialRecord(z.enum(ASSET_CATEGORIES), count)).optional(),
+        movable: declaredMoney.optional(),
+        immovable: declaredMoney.optional(),
+        total: declaredMoney,
+        by_holder: inrFact(obj({ self: rupees, spouse: rupees.optional(), dependents: rupees.optional() })).optional(),
+        breakdown: inrFact(z.partialRecord(z.enum(ASSET_CATEGORIES), rupees)).optional(),
       }),
-      liabilities: money,
-      government_dues: money.optional(),
-      itr_income: z.array(inrFact(obj({ financial_year: s, self: count.optional(), spouse: count.optional() }))).optional(),
+      liabilities: declaredMoney,
+      government_dues: declaredMoney.optional(),
+      itr_income: z.array(inrFact(obj({ financial_year: s, self: rupees.optional(), spouse: rupees.optional() }))).optional(),
       cases: obj({ pending_count: fact(count), convicted_count: fact(count), items: z.array(fact(Case)) }),
     }),
   ),
