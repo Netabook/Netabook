@@ -76,6 +76,16 @@ official_profile:
     tier: 1
   as_of: 2024-06
   checked: '2026-12-05'
+photo:
+  value: photos/mps/m-mallesh-babu.jpg
+  source:
+    name: Sansad, Lok Sabha member record
+    url: https://sansad.in/api_ls/member/5655?locale=en
+    tier: 1
+    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/225aa8fe-1f32-4ce6-9358-a04e111ebf42?source=dsp2'
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 earlier_offices: []
 current_roles:
 - value:

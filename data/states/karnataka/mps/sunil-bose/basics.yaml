@@ -75,6 +75,16 @@ official_profile:
     tier: 1
   as_of: '2024-06'
   checked: '2026-12-05'
+photo:
+  value: photos/mps/sunil-bose.jpg
+  source:
+    name: Sansad, Lok Sabha member record
+    url: https://sansad.in/api_ls/member/5758?locale=en
+    tier: 1
+    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/452d9190-907f-49bf-b3b3-3a01bb575a71?source=dsp2'
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 earlier_offices: []
 current_roles:
 - value:
