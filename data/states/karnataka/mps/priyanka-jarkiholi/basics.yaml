@@ -1,0 +1,144 @@
+mp_id: priyanka-jarkiholi
+name:
+  value: Priyanka Satish Jarkiholi
+  source:
+    name: Sansad, Lok Sabha member biography (Priyanka Satish Jarkiholi)
+    url: https://sansad.in/api_ls/member/5831?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Km. Priyanka Satish Jarkiholi'.
+gender:
+  value: female
+  source:
+    name: Sansad, Lok Sabha member biography (Priyanka Satish Jarkiholi)
+    url: https://sansad.in/api_ls/member/5831?locale=en
+    tier: 1
+    locator: 'Gender: Female (members list gender field)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1997-04-16'
+  source:
+    name: Sansad, Lok Sabha member biography (Priyanka Satish Jarkiholi)
+    url: https://sansad.in/api_ls/member/5831?locale=en
+    tier: 1
+    locator: 'Date of birth: 16-April-1997'
+  as_of: '1997-04-16'
+  checked: '2026-12-05'
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Priyanka Satish Jarkiholi)
+    url: https://sansad.in/api_ls/member/5831?locale=en
+    tier: 1
+    locator: 'Party: Indian National Congress (INC)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Chikkodi
+    source:
+      name: Sansad, Lok Sabha member biography (Priyanka Satish Jarkiholi)
+      url: https://sansad.in/api_ls/member/5831?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 1
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-1 (State code S10 Karnataka, PC 1); header 'Chikkodi-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '1-Chikkodi' in the ECI Delimitation Order, 2008, Table B.
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-1 header ''Constituency Name & Code: Chikkodi-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: ECI Report 33 lists the member's own category as ST; the constituency is unreserved (GEN).
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5831?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5831?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+official_accounts:
+- value: https://facebook.com/privanka.iarkiholi
+  source:
+    name: Sansad, Lok Sabha member biography (Priyanka Satish Jarkiholi)
+    url: https://sansad.in/api_ls/member/5831?locale=en
+    tier: 1
+    locator: facebook field
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+  note: URL exactly as printed in the Sansad facebook field. Sansad also lists an Instagram account and no X/Twitter account
+    (field blank).
+earlier_offices: []
+current_roles:
+- value:
+    role: Member
+    body: India-New Zealand Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5831&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India-New Zealand Parliamentary Friendship Group'', period ''25 Feb 2026 Onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: Committee on the Empowerment of Women
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5831&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on the Empowerment of Women'', period ''21-Apr-2025 -'''
+  as_of: '2025-04-21'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: Committee on Social Justice and Empowerment
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5831&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Social Justice and Empowerment'', period ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: priyanka.satish@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Priyanka Satish Jarkiholi)
+      url: https://sansad.in/api_ls/member/5831?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Sansad also lists priyankajarkiholi2024@gmail.com.
+  address:
+    value: 502, Hooghly Apartment, B.K.S. Marg, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (Priyanka Satish Jarkiholi)
+      url: https://sansad.in/api_ls/member/5831?locale=en
+      tier: 1
+      locator: Present address
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
