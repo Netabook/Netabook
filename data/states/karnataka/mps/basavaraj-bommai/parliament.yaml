@@ -1,0 +1,1893 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 80
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Basavaraj Bommai'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/basavaraj-bommai
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Basavaraj Bommai'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/basavaraj-bommai
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Basavaraj Bommai'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/basavaraj-bommai
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 3
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Basavaraj Bommai'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/basavaraj-bommai
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. Sansad member dashboard (https://sansad.in/api_ls/debate/participation?mpsno=5561&loksabha=18&house=LS)
+      reports debate participation 8 for the 18th Lok Sabha.
+  questions_count:
+    value: 136
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Basavaraj Bommai'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/basavaraj-bommai
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search returns 135 questions for this member in the
+      18th Lok Sabha; those 135 are listed below.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Basavaraj Bommai'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/basavaraj-bommai
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2024-07-26'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Ayushman Bharat Digital Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU719_bAVs8u.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-07-26'
+    checked: '2026-12-05'
+    note: Question No. 719, asked jointly with 24 other member(s).
+  - value:
+      date: '2024-07-26'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: One Stop Centres
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU722_6C88OY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-07-26'
+    checked: '2026-12-05'
+    note: Question No. 722, asked jointly with 9 other member(s).
+  - value:
+      date: '2024-07-26'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: PM-PRANAM
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU852_9c7k5s.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-07-26'
+    checked: '2026-12-05'
+    note: Question No. 852, asked jointly with 28 other member(s).
+  - value:
+      date: '2024-07-30'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Training for Panchayati Raj Representatives
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1332_xkywjc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1332, asked jointly with 23 other member(s).
+  - value:
+      date: '2024-07-30'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Implementation of SHRESHTA Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1360_GewiNj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1360, asked jointly with 11 other member(s).
+  - value:
+      date: '2024-08-01'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Pathways to Amrit Kaal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1617_C0Uyr1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-08-01'
+    checked: '2026-12-05'
+    note: Question No. 1617, asked jointly with 5 other member(s).
+  - value:
+      date: '2024-08-02'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Promotion of Mission Vatsalya
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1863_QmgytP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-08-02'
+    checked: '2026-12-05'
+    note: Question No. 1863, asked jointly with 11 other member(s).
+  - value:
+      date: '2024-08-07'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Purchase of Foodgrains
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2551_G8f5Nm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-08-07'
+    checked: '2026-12-05'
+    note: Question No. 2551, asked jointly with 6 other member(s).
+  - value:
+      date: '2024-08-07'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Grievance Redressal by Social Media Intermediaries
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2605_HxUpOn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-08-07'
+    checked: '2026-12-05'
+    note: Question No. 2605, asked jointly with 1 other member(s).
+  - value:
+      date: '2024-08-07'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Digital Advertisement Policy, 2023
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2674_QAZxsJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-08-07'
+    checked: '2026-12-05'
+    note: Question No. 2674, asked jointly with 4 other member(s).
+  - value:
+      date: '2024-08-08'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Raising and Accelerating MSME Performance
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2816_vGSdNs.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-08-08'
+    checked: '2026-12-05'
+    note: Question No. 2816, asked jointly with 2 other member(s).
+  - value:
+      date: '2024-08-08'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Adoption Rate of Ethanol Blended Fuel
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2832_aKas3t.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-08-08'
+    checked: '2026-12-05'
+    note: Question No. 2832, asked jointly with 3 other member(s).
+  - value:
+      date: '2024-08-09'
+      type: unstarred
+      ministry: AYUSH
+      subject: Promotion of International Day of Yoga
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2999_xUugUq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-08-09'
+    checked: '2026-12-05'
+    note: Question No. 2999, asked jointly with 5 other member(s).
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Coal
+      subject: Sustainable Production of Coal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU241_sBP7DG.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 241, asked jointly with 16 other member(s).
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Planning
+      subject: Workshop to Strengthen Senior Citizen Care
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU266_ctprmA.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 266, asked jointly with 10 other member(s).
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Minority Affairs
+      subject: Encroachment and Illegal Transfer of Wakf Properties
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU283_Aw3rVi.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 283.
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Weather Radars under Mission Mausam
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU452_vKpZvL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 452, asked jointly with 3 other member(s).
+  - value:
+      date: '2024-11-28'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Eklavya Model Residential Schools (EMRS) Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU462_Oh4Qes.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-11-28'
+    checked: '2026-12-05'
+    note: Question No. 462, asked jointly with 17 other member(s).
+  - value:
+      date: '2024-11-28'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Regional Connectivity Scheme (RCS) - UDAN
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU477_pfWorl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-11-28'
+    checked: '2026-12-05'
+    note: Question No. 477, asked jointly with 28 other member(s).
+  - value:
+      date: '2024-11-28'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Implementation of Krishi Udan Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU484_mVMlyU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-11-28'
+    checked: '2026-12-05'
+    note: Question No. 484, asked jointly with 11 other member(s).
+  - value:
+      date: '2024-11-28'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Water Projects in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU575_kSWgj5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-11-28'
+    checked: '2026-12-05'
+    note: Question No. 575.
+  - value:
+      date: '2024-11-29'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: India Chem, 2024
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU898_L0hWCX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-11-29'
+    checked: '2026-12-05'
+    note: Question No. 898, asked jointly with 16 other member(s).
+  - value:
+      date: '2024-12-02'
+      type: unstarred
+      ministry: Education
+      subject: Students Enrolled in Kendriya  Vidyalayas
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU976_viQc08.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-02'
+    checked: '2026-12-05'
+    note: Question No. 976.
+  - value:
+      date: '2024-12-03'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Assessment of Damages and Rehabilitation of Flood Affected Areas
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1235_RU5Yuc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-03'
+    checked: '2026-12-05'
+    note: Question No. 1235.
+  - value:
+      date: '2024-12-04'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: PDS in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1518_bGDw0v.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-04'
+    checked: '2026-12-05'
+    note: Question No. 1518.
+  - value:
+      date: '2024-12-05'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Jal Hi AMRIT Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1611_v5oMD3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-05'
+    checked: '2026-12-05'
+    note: Question No. 1611, asked jointly with 41 other member(s).
+  - value:
+      date: '2024-12-05'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Water Supply and Sewerage Board
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1712_RzwRoA.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-05'
+    checked: '2026-12-05'
+    note: Question No. 1712.
+  - value:
+      date: '2024-12-06'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Palna Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1875_JCXO4z.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-06'
+    checked: '2026-12-05'
+    note: Question No. 1875.
+  - value:
+      date: '2024-12-06'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Pradhan Mantri National Dialysis Programme (PMNDP)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2070_jpjU16.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-06'
+    checked: '2026-12-05'
+    note: Question No. 2070.
+  - value:
+      date: '2024-12-09'
+      type: unstarred
+      ministry: Tourism
+      subject: Projects under PRASHAD and SDS 2.0
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2153_Msen0Q.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-09'
+    checked: '2026-12-05'
+    note: Question No. 2153, asked jointly with 1 other member(s).
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Integrating AI to improve Agriculture
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2349_P9sthh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-10'
+    checked: '2026-12-05'
+    note: Question No. 2349.
+  - value:
+      date: '2024-12-11'
+      type: unstarred
+      ministry: Communication
+      subject: BharatNet and USOF
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2572_jhwV6Y.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-11'
+    checked: '2026-12-05'
+    note: Question No. 2572.
+  - value:
+      date: '2024-12-12'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Pradhan Mantri Ujjwala Yojana in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2763_qblwPO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-12'
+    checked: '2026-12-05'
+    note: Question No. 2763.
+  - value:
+      date: '2024-12-13'
+      type: unstarred
+      ministry: Law and Justice
+      subject: Improvement of Legal Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3041_7Wvr1b.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-13'
+    checked: '2026-12-05'
+    note: Question No. 3041, asked jointly with 4 other member(s).
+  - value:
+      date: '2024-12-13'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Medical Device Manufacturing Industry
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3121_dzZw0B.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-13'
+    checked: '2026-12-05'
+    note: Question No. 3121.
+  - value:
+      date: '2024-12-16'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Organisations Working in Social Sector through CSR Initiatives in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3279_CXjE9d.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+    note: Question No. 3279.
+  - value:
+      date: '2024-12-17'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Conservation of Endangered Fish Species
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3469_dJoofv.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-17'
+    checked: '2026-12-05'
+    note: Question No. 3469.
+  - value:
+      date: '2024-12-18'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: ISA Framework Agreement
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3686_tRCocU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3686, asked jointly with 3 other member(s).
+  - value:
+      date: '2024-12-19'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Pradhan Mantri Adi Adarsh Gram Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3989_7FWmQj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2024-12-19'
+    checked: '2026-12-05'
+    note: Question No. 3989, asked jointly with 4 other member(s).
+  - value:
+      date: '2025-02-03'
+      type: unstarred
+      ministry: Education
+      subject: FLNAT under ULLAS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU82_5dw5eB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-02-03'
+    checked: '2026-12-05'
+    note: Question No. 82.
+  - value:
+      date: '2025-02-06'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: UDAN Scheme for Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU553_wmWe1N.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-02-06'
+    checked: '2026-12-05'
+    note: Question No. 553.
+  - value:
+      date: '2025-02-07'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Cruise Tourism
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU713_qgaKHF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-02-07'
+    checked: '2026-12-05'
+    note: Question No. 713, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-02-07'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: AWWs/AWHs  Covered under AB-PMJAY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU772_2xWWYH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-02-07'
+    checked: '2026-12-05'
+    note: Question No. 772, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-02-07'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Medical Colleges
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU847_lVl2i3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-02-07'
+    checked: '2026-12-05'
+    note: Question No. 847.
+  - value:
+      date: '2025-03-12'
+      type: unstarred
+      ministry: Minority Affairs
+      subject: PM New 15-Point Programme for Welfare of Minorities
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2202_Fvs35J.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+    note: Question No. 2202, asked jointly with 2 other member(s).
+  - value:
+      date: '2025-03-12'
+      type: unstarred
+      ministry: Mines
+      subject: India and Sri Lanka Collaboration on Mineral Exploration
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2225_i4ye7T.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+    note: Question No. 2225, asked jointly with 2 other member(s).
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Skill Development and Workforce Training in Aerospace Manufacturing
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2325_6lpCBU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-13'
+    checked: '2026-12-05'
+    note: Question No. 2325, asked jointly with 13 other member(s).
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Green Metro System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2326_vlNF1Y.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-13'
+    checked: '2026-12-05'
+    note: Question No. 2326, asked jointly with 16 other member(s).
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Integrated Water Resources Management
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2328_VqrSIH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-13'
+    checked: '2026-12-05'
+    note: Question No. 2328, asked jointly with 7 other member(s).
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Finance
+      subject: NLMC Supporting CPSEs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2644_Lr6ENa.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+    note: Question No. 2644.
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Encouraging Farmers to participate in e-NAM Platform
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2823_TJVbn3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+    note: Question No. 2823, asked jointly with 2 other member(s).
+  - value:
+      date: '2025-03-20'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Growth of MSMEs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3362_IkHOzJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-20'
+    checked: '2026-12-05'
+    note: Question No. 3362.
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: AYUSH
+      subject: Desh Ka Prakriti Parikshan Abhiyaan
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3473_8309ta.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3473, asked jointly with 31 other member(s).
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: External Affairs
+      subject: Women Peacekeepers at UN Missions
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3481_yYLa2l.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3481, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Adolescent Girls Club
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3484_a3jTIZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3484, asked jointly with 16 other member(s).
+  - value:
+      date: '2025-03-24'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Criteria to Evaluate Success of PMIS and PMIS Cells
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3701_HIow4C.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-24'
+    checked: '2026-12-05'
+    note: Question No. 3701, asked jointly with 34 other member(s).
+  - value:
+      date: '2025-03-24'
+      type: unstarred
+      ministry: Tourism
+      subject: Wedding Tourism
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3726_SZkdnm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-24'
+    checked: '2026-12-05'
+    note: Question No. 3726, asked jointly with 6 other member(s).
+  - value:
+      date: '2025-03-24'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Organisation of PM Internship Mela
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3735_Dhdx63.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-24'
+    checked: '2026-12-05'
+    note: Question No. 3735, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-03-27'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Impact Assessment of Electronic Personnel License
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4457_IXgPP7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-27'
+    checked: '2026-12-05'
+    note: Question No. 4457, asked jointly with 4 other member(s).
+  - value:
+      date: '2025-03-27'
+      type: unstarred
+      ministry: Power
+      subject: National Conference on Sustainable Cooling and Energy Efficiency
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4548_YYpTq3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-27'
+    checked: '2026-12-05'
+    note: Question No. 4548.
+  - value:
+      date: '2025-03-28'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: One Nation One Port
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4615_C1TUMU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-28'
+    checked: '2026-12-05'
+    note: Question No. 4615, asked jointly with 17 other member(s).
+  - value:
+      date: '2025-03-28'
+      type: unstarred
+      ministry: Law and Justice
+      subject: New Notary portal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4618_moOyym.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-03-28'
+    checked: '2026-12-05'
+    note: Question No. 4618, asked jointly with 11 other member(s).
+  - value:
+      date: '2025-04-02'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Implementation of National Bio-energy Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5119_VMmheR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-04-02'
+    checked: '2026-12-05'
+    note: Question No. 5119, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-04-02'
+      type: unstarred
+      ministry: Planning
+      subject: Fiscal Health Index
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5286_7JIvqM.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-04-02'
+    checked: '2026-12-05'
+    note: Question No. 5286, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Multi Model Logistic Parks
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5376_Mi67mg.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+    note: Question No. 5376, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-07-21'
+      type: unstarred
+      ministry: Finance
+      subject: Lending Norms for Small Finance Banks (SFBs)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU17_XYtRq6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-07-21'
+    checked: '2026-12-05'
+    note: Question No. 17.
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Cooperation
+      subject: World's Largest Grain Storage Plan in Cooperative
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU237_vWAmLp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+    note: Question No. 237.
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Functioning of Gram Panchayats
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU430_Td4PMg.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+    note: Question No. 430.
+  - value:
+      date: '2025-07-23'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Community Radio Content Challenge
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU604_rrTjv9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-07-23'
+    checked: '2026-12-05'
+    note: Question No. 604.
+  - value:
+      date: '2025-07-24'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Gas Connections released under PMUY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU774_jNOh7Q.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-07-24'
+    checked: '2026-12-05'
+    note: Question No. 774.
+  - value:
+      date: '2025-07-25'
+      type: unstarred
+      ministry: External Affairs
+      subject: Visit by Foreign Dignitaries
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU927_iyJZsM.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-07-25'
+    checked: '2026-12-05'
+    note: Question No. 927.
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Tourism
+      subject: Promotion of MICE Tourism
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1249_JGmTyE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1249, asked jointly with 4 other member(s).
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Culture
+      subject: Retrieval of Indian Antiques and Artifacts
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1327_FbK9Yw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1327.
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Population Census-2027
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1382_9XF8h8.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1382, asked jointly with 23 other member(s).
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Fisheries Infrastructure under PMMSY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1413_DS01Ap.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1413, asked jointly with 2 other member(s).
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Sustainable Management of Water Resources
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1841_upWMzX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 1841, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Satellite-based Tolling System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1865_Rb7VwW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 1865, asked jointly with 19 other member(s).
+  - value:
+      date: '2025-08-04'
+      type: unstarred
+      ministry: Culture
+      subject: 10th BRICS Culture Ministers Meeting
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2307_R2zVqt.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2307, asked jointly with 5 other member(s).
+  - value:
+      date: '2025-08-05'
+      type: unstarred
+      ministry: Rural Development
+      subject: Expansion of NAKSHA Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2664_yGdSkY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2664.
+  - value:
+      date: '2025-08-06'
+      type: unstarred
+      ministry: Statistics and Programme Implementation
+      subject: e-SAKSHI Portal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2790_08RcEN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2790, asked jointly with 7 other member(s).
+  - value:
+      date: '2025-08-06'
+      type: unstarred
+      ministry: Minority Affairs
+      subject: National Minorities Development and Finance Corporation (NMDFC)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2840_2gkC4E.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2840, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Seaplane Service under UDAN
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3008_dFzPiX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3008, asked jointly with 11 other member(s).
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Reservation for Persons with Disabilities in Housing
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3024_lP4PXl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3024, asked jointly with 20 other member(s).
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Symposium on Start-up Ecosystem
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3048_4BDQP6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3048, asked jointly with 12 other member(s).
+  - value:
+      date: '2025-08-08'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: AAMs in Rural and Urban Areas
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3263_lvm8Nv.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-08'
+    checked: '2026-12-05'
+    note: Question No. 3263, asked jointly with 17 other member(s).
+  - value:
+      date: '2025-08-08'
+      type: unstarred
+      ministry: AYUSH
+      subject: Set up of AAM-AYUSH
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3301_xwDFYE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-08'
+    checked: '2026-12-05'
+    note: Question No. 3301.
+  - value:
+      date: '2025-08-11'
+      type: starred
+      ministry: Corporate Affairs
+      subject: Role of C-PACE
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS314_j9SeKc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+    note: Question No. 314, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-08-11'
+      type: unstarred
+      ministry: Finance
+      subject: Operation Deep Manifest
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3500_yKJyP2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3500, asked jointly with 7 other member(s).
+  - value:
+      date: '2025-08-11'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Status of Project Elephant
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3508_2q5nrh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3508, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-08-11'
+      type: unstarred
+      ministry: Education
+      subject: Pirated NCERT Textbooks
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3580_UdsftF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3580, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-08-12'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Modified Interest Subvention Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3857_Sk64qF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-12'
+    checked: '2026-12-05'
+    note: Question No. 3857.
+  - value:
+      date: '2025-08-18'
+      type: unstarred
+      ministry: Education
+      subject: Tobacco Free Educational Institutions
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4054_mGvlX1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-18'
+    checked: '2026-12-05'
+    note: Question No. 4054, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-08-19'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Clean Plant Programme under MIDH
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4297_9IHAKd.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-19'
+    checked: '2026-12-05'
+    note: Question No. 4297.
+  - value:
+      date: '2025-08-20'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Anna Mitra and Anna Sahayata Digital Platforms
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4409_Xfjt0g.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-20'
+    checked: '2026-12-05'
+    note: Question No. 4409.
+  - value:
+      date: '2025-08-21'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Krishna Water Disputes Tribunal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4827_RHXMsK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-08-21'
+    checked: '2026-12-05'
+    note: Question No. 4827.
+  - value:
+      date: '2025-12-01'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Revised Greenbelt and Plantation Norms for Sustainable Industrial Growth
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2_cvrXi2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-12-01'
+    checked: '2026-12-05'
+    note: Question No. 2, asked jointly with 13 other member(s).
+  - value:
+      date: '2025-12-01'
+      type: unstarred
+      ministry: Education
+      subject: Establishment of Malaviya Mission Teacher Training Centres(MMTTCs)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU22_sUgT0d.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-12-01'
+    checked: '2026-12-05'
+    note: Question No. 22, asked jointly with 26 other member(s).
+  - value:
+      date: '2025-12-03'
+      type: unstarred
+      ministry: Science and Technology
+      subject: National Research Foundation (NRF)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU529_IsKkfB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-12-03'
+    checked: '2026-12-05'
+    note: Question No. 529.
+  - value:
+      date: '2025-12-04'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Ethanol Blended Petrol Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU722_cWUX5b.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+    note: Question No. 722, asked jointly with 20 other member(s).
+  - value:
+      date: '2025-12-04'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Rajmarg Yatra an NHAI-One Mobile Application
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU731_Bgclcd.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+    note: Question No. 731, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-12-05'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Tele-Mental Health Programme (Tele-MANAS)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU952_rsc19O.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-12-05'
+    checked: '2026-12-05'
+    note: Question No. 952, asked jointly with 16 other member(s).
+  - value:
+      date: '2025-12-10'
+      type: unstarred
+      ministry: Coal
+      subject: Features of CLAMP Portal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1642_FD12eQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-12-10'
+    checked: '2026-12-05'
+    note: Question No. 1642, asked jointly with 14 other member(s).
+  - value:
+      date: '2025-12-11'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Rural Households with FHTCs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1889_TT5mbL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+    note: Question No. 1889, asked jointly with 11 other member(s).
+  - value:
+      date: '2025-12-11'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Performance under UDAN
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1893_VKb27v.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+    note: Question No. 1893, asked jointly with 7 other member(s).
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Review of the Progress of PMFBY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2582_mUayeg.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+    note: Question No. 2582.
+  - value:
+      date: '2025-12-17'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Financial Assistance for Bio-Energy Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2809_kRLUTM.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-12-17'
+    checked: '2026-12-05'
+    note: Question No. 2809.
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Urban Mobility and Metro Rail Expansion
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3144_vThrGt.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3144, asked jointly with 2 other member(s).
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Expansion of City Gas Distribution Network in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3178_Vngd8q.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3178.
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Mines
+      subject: e-Bill System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU724_VwbGRu.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+    note: Question No. 724.
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Usage of Electronic Personnel License
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU962_SCHPMN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+    note: Question No. 962.
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: AYUSH
+      subject: Expansion of National Dhanwantari Ayurveda Awards
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1309_gUomBT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+    note: Question No. 1309.
+  - value:
+      date: '2026-02-09'
+      type: unstarred
+      ministry: Education
+      subject: Quality and Accessibility of Government Schools in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1462_yTNb6X.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-02-09'
+    checked: '2026-12-05'
+    note: Question No. 1462.
+  - value:
+      date: '2026-02-11'
+      type: unstarred
+      ministry: Coal
+      subject: Utilisation of Treated Coal Mine Water
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1886_zAWyAd.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1886.
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Airports, Heliports and Water Aerodromes under UDAN
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2241_u2ciRi.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 2241.
+  - value:
+      date: '2026-02-13'
+      type: unstarred
+      ministry: Law and Justice
+      subject: Justice Delivery System through Digitization
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2327_Cj1HwC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-02-13'
+    checked: '2026-12-05'
+    note: Question No. 2327.
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Finance
+      subject: RuPay Kisan Credit Cards (KCCs)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2537_MiDu32.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+    note: Question No. 2537, asked jointly with 12 other member(s).
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Environmental Degradation in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2567_LA27aV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+    note: Question No. 2567.
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Performance of PMFBY in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2899_3JIeit.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-03-10'
+    checked: '2026-12-05'
+    note: Question No. 2899.
+  - value:
+      date: '2026-03-11'
+      type: unstarred
+      ministry: Planning
+      subject: State Public Universities
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3069_NiOw3j.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-03-11'
+    checked: '2026-12-05'
+    note: Question No. 3069.
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Power
+      subject: Fraudulent Carbon Credit Transactions
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3373_eW9XSp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+    note: Question No. 3373.
+  - value:
+      date: '2026-03-17'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: RoDTEP Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3971_tt9Jj1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+    note: Question No. 3971, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-03-18'
+      type: unstarred
+      ministry: Planning
+      subject: Promotion of India's Leadereship in Renewable Energy
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4226_Qrs3GG.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+    note: Question No. 4226.
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Science and Technology
+      subject: Scheme for Encouraging Science to Girl Students
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5418_JYBuuf.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5418.
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Innovate2Educate Challenge
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6113_tP9bYs.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+    note: Question No. 6113.
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Jal Shakti Abhiyan in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6276_0Tmggq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6276.
+  - value:
+      date: '2026-07-23'
+      type: unstarred
+      ministry: Power
+      subject: Fraudulent Carbon Credit Transactions
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU821_nonUAa.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-07-23'
+    checked: '2026-12-05'
+    note: Question No. 821.
+  - value:
+      date: '2026-07-24'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Digital Upgradation of AWCs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU954_WFGcOW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-07-24'
+    checked: '2026-12-05'
+    note: Question No. 954.
+  - value:
+      date: '2026-07-28'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: PM-eBus Sewa-PSM Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1512_PjxWd6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1512.
+  - value:
+      date: '2026-07-29'
+      type: unstarred
+      ministry: Railways
+      subject: Recruitment, Vacancies and Training in Railways
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1684_d8LUPA.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1684.
+  - value:
+      date: '2026-07-30'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Digitisation among MSMEs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1904_rKCWvq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1904.
+  - value:
+      date: '2026-07-31'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Progress of AB-PMJAY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2111_GmDWoT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2111, asked jointly with 7 other member(s).
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Mines
+      subject: Mining Sector Reforms and Mineral Exploration
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2854_1M4TT5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2854, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Beneficiaries approved under the PLISFPI
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3184_LcqVfB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+    note: Question No. 3184.
+  - value:
+      date: '2026-08-11'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Fast-Charging infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3759_XVx4B7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3759.
+  - value:
+      date: '2026-08-12'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Deep Ocean Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4032_7NqMzY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Basavaraj Bommai, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5561
+      tier: 1
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+    note: Question No. 4032, asked jointly with 1 other member(s).
+  debates:
+  - value:
+      date: '2024-08-06'
+      title: The Finance (No.2) Bill, 2024
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Basavaraj Bommai'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/basavaraj-bommai
+      tier: 2
+      locator: Debates (Participated in 3 Debates)
+    as_of: '2024-08-06'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-19'
+      title: Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Basavaraj Bommai'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/basavaraj-bommai
+      tier: 2
+      locator: Debates (Participated in 3 Debates)
+    as_of: '2025-03-19'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-23'
+      title: The Finance Bill, 2026
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Basavaraj Bommai'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/basavaraj-bommai
+      tier: 2
+      locator: Debates (Participated in 3 Debates)
+    as_of: '2026-03-23'
+    checked: '2026-12-05'
+  bills: []
+  committees:
+  - value:
+      committee: Committee on Defence
+      role: Member
+      from: '2026-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5561&locale=en
+      tier: 1
+      locator: '''Member, Committee on Defence'', period ''26 Sep 2026 onwards'''
+    as_of: '2026-09-26'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
+  - value:
+      committee: India-Israel Parliamentary Friendship Group
+      role: Member
+      from: '2026-02-25'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5561&locale=en
+      tier: 1
+      locator: '''Member, India-Israel Parliamentary Friendship Group'', period ''25 Feb 2026 onwards'''
+    as_of: '2026-02-25'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
+  - value:
+      committee: Committee on Labour, Textiles and Skill Development
+      role: Chairperson
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5561&locale=en
+      tier: 1
+      locator: '''Chairperson of  Committee on Labour, Textiles and Skill Development'', period ''26-Sep-2024 onwards'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
