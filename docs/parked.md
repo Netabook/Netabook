@@ -16,7 +16,7 @@ excluded" once the owner rules it out for good.
 
 | # | Item | Parked on | Why | Revisit when |
 |---|------|-----------|-----|--------------|
-| 4 | BJP manifesto items (16 BJP MPs + Tejasvi Surya) | 2026-12-06 | bjp.org times out / HTTP2 errors from this machine. | bjp.org reachable, or owner supplies the official PDF from bjp.org. |
+| 4 | BJP manifesto items (16 BJP MPs + Tejasvi Surya) | 2026-12-06 | bjp.org times out from this machine. The Wayback copy of the BJP 2024 Sankalp Patra (English, 76 pp.) was searched: no mention of Karnataka, Bengaluru/Bangalore or Kannada, so there is nothing constituency- or state-specific to record; national items are out of scope. | Only if a Karnataka-specific BJP document on bjp.org is found. |
 | 5 | MPLADS per-year figures (released/sanctioned/spent/unspent), entitlement per year, village/taluk per work, spent for ongoing works | 2026-12-06 | mplads.mospi.gov.in gives term-to-date totals and works only; mplads.gov.in and esakshi.mospi.gov.in unreachable. | Those portals reachable. |
 | 6 | 2019 Lok Sabha results detail (votes, vote %, margin, turnout, NOTA) | 2026-12-05 | old.eci.gov.in resets the connection; results.eci.gov.in no longer serves 2019. | ECI 2019 statistical reports reachable. |
 | 7 | Assets split by holder (self / spouse / dependents) | 2026-12-06 | MyNeta shows per-column values; a holder total would need summing, which the brief forbids. | An official per-holder total is found (e.g. the affidavit PDF). |
