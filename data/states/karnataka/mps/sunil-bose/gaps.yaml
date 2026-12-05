@@ -1,0 +1,99 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5758?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/5758?locale=en
+  reason: Sansad's twitter and facebook fields are blank and no other tier 1/2 page fetched names an account, so official_accounts is not written.
+- section: basics
+  item: earlier offices held
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/sunil-bose
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5758&locale=en
+  reason: PRS lists the 18th Lok Sabha as first term and Sansad lists no earlier office; none is recorded.
+- section: elections
+  item: Assembly, Council and earlier Lok Sabha contests before 2024
+  looked_at:
+  - https://www.myneta.info/search_myneta.php?q=Sunil+Bose
+  - https://prsindia.org/mptrack/18th-lok-sabha/sunil-bose
+  reason: The MyNeta name search returned only the 2024 Lok Sabha entry for this name and PRS lists the term as the first; no other election was found on an approved source. Absence of an entry is not confirmation that none was contested.
+- section: affidavits
+  item: movable assets total and breakdown (cash, deposits, investments, vehicles, jewellery), 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta renders the movable-assets table through a script (not in the page HTML); affidavit.eci.gov.in is not reachable. Movable is not recorded; total and immovable are. Movable is not derived by subtraction.
+- section: affidavits
+  item: asset by holder (self/spouse/dependents), 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+  reason: Movable-asset columns by holder are not in the fetched page HTML, so by-holder totals cannot be read.
+- section: affidavits
+  item: ITR income for 2019-20 and earlier years (2024 affidavit)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+  reason: MyNeta shows 'Rs 0' for rows with no financial year; it is not clear whether any year was declared as zero or left blank. Only the four years with a stated financial year are recorded.
+- section: affidavits
+  item: legal description of Indian Penal Code section 171
+  looked_at:
+  - https://www.indiacode.nic.in/
+  - https://indiacode.gov.in/
+  reason: "www.indiacode.nic.in only shows a notice that India Code moved to indiacode.gov.in; indiacode.gov.in is refused by the network and is not on the approved list (source not yet approved: indiacode.gov.in). The description uses the MyNeta page's own wording."
+- section: affidavits
+  item: original ECI affidavit link (2024)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta page does not link to the ECI affidavit; affidavit.eci.gov.in is not reachable.
+- section: parliament
+  item: 17th Lok Sabha and earlier terms
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/sunil-bose
+  reason: PRS lists the 18th Lok Sabha as this member's first term; there are no earlier terms to record.
+- section: parliament
+  item: question 'Recruitment and Promotion Regulations in NHAI' (13.08.2026)
+  looked_at:
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5758
+  reason: PRS lists it (46 questions) but the Sansad questions search returns 45, without it; it is not in the listed questions.
+- section: parliament
+  item: list of debates from sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=5758&loksabha=18&house=LS
+  reason: Sansad reports 2 debate participations but gives no per-debate list; the 2 debates listed come from PRS MP Track.
+- section: parliament
+  item: private member bills list, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/sunil-bose
+  reason: PRS shows 0 private member's bills; bills list left empty accordingly.
+- section: mplads
+  item: whole section (entitlement, year totals, works)
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://esakshi.mospi.gov.in/
+  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5758&house=LS
+  reason: MPLADS dashboard data is served through a client-side API not readable from the fetched page; esakshi.mospi.gov.in is not reachable; the Sansad MPLADS fund endpoint returned an empty list.
+- section: duties
+  item: DISHA meetings and role
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in returns HTTP 401 (login required).
+- section: duties
+  item: SAGY villages adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in does not respond.
+- section: promises
+  item: MP's own statements and INC manifesto items for Chamarajanagar / Karnataka
+  looked_at:
+  - https://sansad.in/api_ls/member/5758?locale=en
+  reason: No official X or Facebook account is named on an approved page, so no tier 3 source can be used, and no party manifesto site is on the approved list. promises.yaml not written.
+- section: archive
+  item: web.archive.org copies of sources
+  looked_at:
+  - https://web.archive.org/save/
+  reason: No tier 3 sources were used, so no archive copy was needed.
