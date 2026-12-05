@@ -1,0 +1,614 @@
+affidavits:
+- election_year: 2004
+  house: lok_sabha
+  constituency: Bagalkot
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: P.C. Gaddigoudar, Bagalkot'
+    url: https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+    tier: 2
+  education:
+    value:
+      qualification: B.A., LL.B.
+      institution: R.L. Law College, Belgaum; Karnataka University, Dharwar
+      year: '1974'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+      tier: 2
+      locator: Educational Details
+    as_of: '2004'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.A From R.L. Law College, Belgaum. and LL.B From Karnataka University Dharwar, in the year 1974''.
+      MyNeta category: Graduate Professional.'
+  occupation_self:
+    value: Not shown on MyNeta page
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+      tier: 2
+      locator: Profession fields
+    as_of: '2004'
+    checked: '2026-12-05'
+    note: The MyNeta page for this affidavit shows no self-profession entry.
+  assets:
+    immovable:
+      value: 5000000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+        tier: 2
+        locator: 'Details of Immovable Assets: Totals'
+      as_of: '2004'
+      checked: '2026-12-05'
+    total:
+      value: 5375000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2004'
+      checked: '2026-12-05'
+  liabilities:
+    value: 1000000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+      tier: 2
+      locator: 'Assets & Liabilities: Liabilities'
+    as_of: '2004'
+    checked: '2026-12-05'
+    note: 'Header total; Details of Liabilities: Totals also Rs 10,00,000.'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2004'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2004'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2009
+  house: lok_sabha
+  constituency: Bagalkot
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C. Gaddigoudar, Bagalkot'
+    url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+    tier: 2
+  education:
+    value:
+      qualification: B.A., LL.B.
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+      tier: 2
+      locator: Educational Details
+    as_of: '2009'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.A.LL.B''. MyNeta category: Graduate Professional.'
+  occupation_self:
+    value: Not shown on MyNeta page
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+      tier: 2
+      locator: Profession fields
+    as_of: '2009'
+    checked: '2026-12-05'
+    note: The MyNeta page for this affidavit shows no self-profession entry.
+  assets:
+    movable:
+      value: 1450000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+        tier: 2
+        locator: 'Details of Movable Assets: Totals (all holders)'
+      as_of: '2009'
+      checked: '2026-12-05'
+    immovable:
+      value: 15312000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+        tier: 2
+        locator: 'Details of Immovable Assets: Totals (all holders)'
+      as_of: '2009'
+      checked: '2026-12-05'
+    total:
+      value: 16762000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2009'
+      checked: '2026-12-05'
+  liabilities:
+    value: 6674134
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+      tier: 2
+      locator: 'Details of Liabilities: Totals'
+    as_of: '2009'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2009'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2009'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2014
+  house: lok_sabha
+  constituency: Bagalkot
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Gaddigoudar, Bagalkot'
+    url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+    tier: 2
+  education:
+    value:
+      qualification: LLB
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+      tier: 2
+      locator: Educational Details
+    as_of: '2014'
+    checked: '2026-12-05'
+    note: 'Declared: ''LLB''. MyNeta category: Graduate Professional.'
+  occupation_self:
+    value: farmer
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+      tier: 2
+      locator: Self Profession
+    as_of: '2014'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: housewife
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2014'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 31700000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit), all holders'
+      as_of: '2014'
+      checked: '2026-12-05'
+    total:
+      value: 36362500
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2014'
+      checked: '2026-12-05'
+  liabilities:
+    value: 9589199
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit), all holders'
+    as_of: '2014'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2014'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2013-2014
+      self: 1251375
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: self'
+    as_of: '2014'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2014'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2014'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2019
+  house: lok_sabha
+  constituency: Bagalkot
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+    url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+    tier: 2
+  education:
+    value:
+      qualification: B.A & L.L.B
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+      tier: 2
+      locator: Educational Details
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.A & L.L.B''. MyNeta category: Graduate Professional.'
+  occupation_self:
+    value: Agriculture & Loyer
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+      tier: 2
+      locator: Self Profession
+    as_of: '2019'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: House Wife
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2019'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Fomer. Spouse: Fomer. Dependent: Fomer.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: Text as shown on MyNeta (spelling as shown).
+  assets:
+    immovable:
+      value: 35500000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit), all holders'
+      as_of: '2019'
+      checked: '2026-12-05'
+    total:
+      value: 43980663
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2019'
+      checked: '2026-12-05'
+  liabilities:
+    value: 7987991
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit), all holders'
+    as_of: '2019'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2018-2019
+      self: 393670
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: self'
+    as_of: '2019'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2017-2018
+      self: 415830
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: self'
+    as_of: '2019'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2016-2017
+      self: 298670
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: self'
+    as_of: '2019'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2015-2016
+      self: 242280
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: self'
+    as_of: '2019'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2014-2015
+      self: 290130
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: self'
+    as_of: '2019'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2019'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2019'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2024
+  house: lok_sabha
+  constituency: Bagalkot
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+    tier: 2
+  education:
+    value:
+      qualification: BA, LLB
+      institution: Basaveshwara Kala Mahavidyalaya, Bagalkot (KVV Dharwad); Raja Lakkammagowda Law College, Belgaum (KVV Dharwad)
+      year: '1975'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''BA year 1972 Basaveshwara Kala Mahavidyalaya Bagalot(KVV Dharwad). LLb year 1975 Raja Lakkammagowda
+      Law college Balgaum(KVV Dharwada)''. Year recorded is that of the LLB. MyNeta category: Graduate Professional.'
+  occupation_self:
+    value: Farmer and lawyer
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: House Wife
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Reliance and salary of Lok Sobha Members, Lawyer. Spouse: Not Applicable. Dependent: Okkalathana.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Text as shown on MyNeta (spelling as shown).
+  assets:
+    immovable:
+      value: 61800000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit), all holders'
+      as_of: '2024'
+      checked: '2026-12-05'
+    total:
+      value: 75855750
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+  liabilities:
+    value: 24446219
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit), all holders'
+    as_of: '2024'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2022-2023
+      self: 804900
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: self'
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-2022
+      self: 4902300
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: self'
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-2021
+      self: 467600
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: self'
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-2020
+      self: 1000000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: self'
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-2019
+      self: 939450
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+      tier: 2
+      locator: 'Details of PAN and status of Income Tax return: self'
+    as_of: '2024'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items: []
