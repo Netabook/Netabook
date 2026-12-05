@@ -113,6 +113,8 @@ export function validateRepo(root: string, today: string): { errors: Issue[]; wa
   }
 
   const rosterIds = new Map<string, Set<string>>(); // state -> mp ids
+  const officialAccounts = new Map<string, string[]>(); // mp folder -> account urls
+  const tier3Quotes = new Map<string, { file: string; path: string; url: string }[]>();
   const mpFolders: { state: string; mp: string; file: string }[] = [];
 
   for (const abs of files.sort()) {
@@ -138,8 +140,33 @@ export function validateRepo(root: string, today: string): { errors: Issue[]; wa
     const state = file.split(sep)[2];
     if (k.kind === "roster" && r.success)
       rosterIds.set(state, new Set((r.data as { mps: { mp_id: string }[] }).mps.map((m) => m.mp_id)));
-    if (k.mpFolder) mpFolders.push({ state, mp: k.mpFolder, file });
+    if (k.mpFolder) {
+      mpFolders.push({ state, mp: k.mpFolder, file });
+      const key = `${state}/${k.mpFolder}`;
+      if (k.kind === "basics" && isObj(doc) && Array.isArray(doc.official_accounts))
+        officialAccounts.set(key, doc.official_accounts.map((a: any) => String(a?.value ?? "")).filter(Boolean));
+      walk(doc, "", (n, path) => {
+        if (isSource(n) && n.tier === 3 && /(^|\.)quote\.source$/.test(path)) {
+          const list = tier3Quotes.get(key) ?? [];
+          list.push({ file, path, url: String(n.url) });
+          tier3Quotes.set(key, list);
+        }
+      });
+    }
     checkSourcesAndDates(doc, file, approved, today, errors, warnings);
+  }
+
+  // Tier 3 quotes must come from the MP's own declared official accounts.
+  for (const [folder, quotes] of tier3Quotes) {
+    const accounts = officialAccounts.get(folder) ?? [];
+    for (const q of quotes) {
+      const ok = accounts.some((a) => {
+        const base = a.replace(/\/+$/, "").toLowerCase();
+        const u = q.url.toLowerCase();
+        return u === base || u.startsWith(base + "/") || u.startsWith(base + "?");
+      });
+      if (!ok) errors.push({ file: q.file, path: q.path, message: `tier 3 quote must link to one of the MP's official accounts declared in basics.yaml (official_accounts): ${q.url}` });
+    }
   }
 
   const reported = new Set<string>();

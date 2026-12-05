@@ -19,10 +19,12 @@ export const Basics = obj({
   gender: fact(z.enum(["male", "female", "other"])),
   date_of_birth: fact(PartialDate).optional(),
   party: fact(s),
-  constituency: obj({ name: fact(s), number: fact(int), reservation: fact(z.enum(["GEN", "SC", "ST"])) }),
+  constituency: obj({ name: fact(s), number: fact(int).optional(), reservation: fact(z.enum(["GEN", "SC", "ST"])) }),
   house: z.literal("lok_sabha"),
   lok_sabha: int,
   official_profile: fact(httpUrl),
+  /** The MP's official social accounts (e.g. https://x.com/handle), each sourced from an official page. Tier 3 quotes must come from these. */
+  official_accounts: z.array(fact(httpUrl)).optional(),
   earlier_offices: z.array(fact(obj({ office: s, from: PartialDate, to: PartialDate.optional() }))),
   current_roles: z.array(fact(obj({ role: s, body: s }))),
   contact: obj({ email: fact(z.email()).optional(), address: fact(s).optional() }).optional(),
@@ -72,8 +74,8 @@ export const Affidavits = obj({
       occupation_spouse: fact(s).optional(),
       income_sources: fact(s).optional(),
       assets: obj({
-        movable: money,
-        immovable: money,
+        movable: money.optional(),
+        immovable: money.optional(),
         total: money,
         by_holder: inrFact(obj({ self: count, spouse: count.optional(), dependents: count.optional() })).optional(),
         breakdown: inrFact(z.partialRecord(z.enum(ASSET_CATEGORIES), count)).optional(),
@@ -99,7 +101,7 @@ export const Parliament = obj({
       debates_count: metric,
       questions_count: metric,
       private_bills_count: metric,
-      questions: z.array(fact(obj({ date: FullDate, type: z.enum(["starred", "unstarred"]), ministry: s, subject: s, url: httpUrl }))).optional(),
+      questions: z.array(fact(obj({ date: FullDate, type: z.enum(["starred", "unstarred"]), ministry: s, subject: s, url: httpUrl.optional() }))).optional(),
       debates: z.array(fact(obj({ date: FullDate, title: s, type: s }))).optional(),
       bills: z.array(fact(obj({ title: s, introduced: PartialDate, status: s }))).optional(),
       committees: z.array(fact(obj({ committee: s, role: s, from: PartialDate, to: PartialDate.optional() }))).optional(),
@@ -108,7 +110,7 @@ export const Parliament = obj({
 });
 
 export const Mplads = obj({
-  entitlement_per_year: money,
+  entitlement_per_year: money.optional(),
   years: z.array(
     inrFact(obj({ year: z.string().regex(/^\d{4}-\d{2}$/), released: count, sanctioned: count, spent: count, unspent: count })),
   ),
@@ -121,7 +123,7 @@ export const Mplads = obj({
         status: z.enum(["completed", "ongoing", "sanctioned", "not_started", "cancelled"]),
       }),
     ),
-  ),
+  ).optional(),
   notes: z.array(fact(s)).optional(),
 });
 
@@ -132,12 +134,12 @@ export const Duties = obj({
       role: fact(z.enum(["chair", "co_chair", "member"])),
       meetings: z.array(fact(obj({ year: int, held: count, expected: z.literal(4) }))),
     }),
-  ),
+  ).optional(),
   sagy: obj({
     villages: z.array(
       fact(obj({ village: s, gram_panchayat: s.optional(), district: s, adopted_on: PartialDate.optional(), phase: s.optional(), recorded_progress: s.optional() })),
     ),
-  }),
+  }).optional(),
 });
 
 export const STATUSES = ["done", "partly_done", "not_done", "unclear"] as const;
