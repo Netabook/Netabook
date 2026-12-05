@@ -129,10 +129,18 @@ gaps:
 - section: promises
   item: MP own statements and party manifesto items for Mandya / Karnataka
   looked_at:
-  - https://sansad.in/api_ls/member/3711?locale=en
-  - https://x.com/hd_kumaraswamy
-  reason: No official X or Facebook account is named on sansad.in (fields blank), so tier 3 posts cannot be used. The JD(S)
-    manifesto is not on an approved site. promises.yaml not written.
+    - https://sansad.in/api_ls/member/3711?locale=en
+    - https://x.com/hd_kumaraswamy
+  reason: No official X or Facebook account is named on sansad.in (fields blank), so tier 3 posts cannot be used.
+    promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Mandya or Karnataka (JD(S))
+  looked_at:
+    - https://jds.ind.in/
+    - https://jds.ind.in/download.php
+  reason: jds.ind.in has a Kannada 'ಪ್ರಣಾಳಿಕೆ' section that summarises the Pancharatna programme (education, health,
+    farmers, housing, youth and women) with no document, date or constituency-specific item, and no 2024 Lok Sabha
+    manifesto document is on the site. Nothing recorded.
 - section: ministry
   item: commitments for the Ministry of Heavy Industries and Ministry of Steel
   looked_at:
