@@ -78,15 +78,12 @@ official_profile:
   as_of: 2024-06
   checked: '2026-12-05'
 photo:
-  value: photos/mps/ramesh-jigajinagi.jpg
-  source:
-    name: Sansad, Lok Sabha member record
-    url: https://sansad.in/api_ls/member/170?locale=en
-    tier: 1
-    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/59932c98-f945-4e0a-8832-64b1887d1694?source=dsp2'
-  as_of: '2026-12-05'
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ramesh_Chandappa_Jigajinagi_taking_charge_in_his_office%2C_in_the_presence_of_the_Union_Minister_for_Chemicals_%26_Fertilizers_and_Parliamentary_Affairs%2C_Shri_Ananth_Kumar%2C_in_New_Delhi_%28cropped%29.jpg/500px-thumbnail.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:Ramesh_Chandappa_Jigajinagi_taking_charge_in_his_office,_in_the_presence_of_the_Union_Minister_for_Chemicals_%26_Fertilizers_and_Parliamentary_Affairs,_Shri_Ananth_Kumar,_in_New_Delhi_(cropped).jpg
+  license: GODL-India
+  license_url: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
+  author: 'Ministry of Drinking Water and Sanitation'
   checked: '2026-12-05'
-  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 earlier_offices:
 - value:
     office: Member of Parliament, 17th Lok Sabha (Bijapur)

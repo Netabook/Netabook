@@ -76,15 +76,12 @@ official_profile:
   as_of: 2024-06
   checked: '2026-12-05'
 photo:
-  value: photos/mps/pralhad-joshi.jpg
-  source:
-    name: Sansad, Lok Sabha member record
-    url: https://sansad.in/api_ls/member/3982?locale=en
-    tier: 1
-    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/0cd4d7fe-e308-464e-8dab-d866716318fd?source=dsp2'
-  as_of: '2026-12-05'
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/The_Union_Minister_for_Parliamentary_Affairs%2C_Coal_and_Mines%2C_Shri_Pralhad_Joshi.jpg/500px-The_Union_Minister_for_Parliamentary_Affairs%2C_Coal_and_Mines%2C_Shri_Pralhad_Joshi.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:The_Union_Minister_for_Parliamentary_Affairs,_Coal_and_Mines,_Shri_Pralhad_Joshi.jpg
+  license: GODL-India
+  license_url: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
+  author: 'Ministry of Parliamentary Affairs'
   checked: '2026-12-05'
-  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 earlier_offices:
 - value:
     office: Member of Parliament, 17th Lok Sabha (Dharwad)

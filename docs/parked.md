@@ -28,7 +28,7 @@ excluded" once the owner rules it out for good.
 | # | Item | Parked on | Why | Revisit when |
 |---|------|-----------|-----|--------------|
 | 9 | Remove `/design/` sample pages, `src/styles/ds.css` and their old fonts | 2026-12-06 | Fictional sample data must not ship. | Site PR to main. |
-| 10 | MP photos: Sansad copies stored in `public/photos/mps/` | 2026-12-06 | sansad.in terms allow non-commercial research/review with attribution but its website policy asks for permission. Owner chose to hotlink freely licensed Wikimedia Commons images instead and not store photos. | Wikimedia photo PR replaces them. |
+| 10 | MP photos for 16 MPs | 2026-12-06 | Photos are hotlinked from Wikimedia Commons (not stored), free licences only, identity checked by Wikidata date of birth = Sansad date of birth. 12 MPs have one. No usable image for: Priyanka Jarkiholi, Radhakrishna Doddamani, Shreyas Patel, V. Somanna, C.N. Manjunath, K. Sudhakar, M. Mallesh Babu (Wikidata identity mismatch or missing date of birth); Gaddigoudar, Hitnal, Tukaram, Raghavendra, Kota Srinivas Poojary, Brijesh Chowta, Govind Karjol (no free image); Yaduveer Wadiyar, Sunil Bose (only non-portrait images). Initials shown instead. | A free portrait is uploaded to Commons, or Wikidata is corrected. |
 | 11 | Profile page weight (~660 KB raw for long question lists) | 2026-12-06 | Fine now; grows with data. | Pages get slow on mobile; load long lists as JSON. |
 
 ## Decided — excluded

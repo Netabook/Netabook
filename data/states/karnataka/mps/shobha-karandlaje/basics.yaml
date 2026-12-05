@@ -76,15 +76,12 @@ official_profile:
   as_of: 2024-06
   checked: '2026-12-05'
 photo:
-  value: photos/mps/shobha-karandlaje.jpg
-  source:
-    name: Sansad, Lok Sabha member record
-    url: https://sansad.in/api_ls/member/4616?locale=en
-    tier: 1
-    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/8cf05d38-67f5-4abd-ab11-7cba3582baf4?source=dsp2'
-  as_of: '2026-12-05'
+  image_url: https://upload.wikimedia.org/wikipedia/commons/7/76/Shobha_karandlaje_2014-05-17_07-02.jpeg
+  file_page: https://commons.wikimedia.org/wiki/File:Shobha_karandlaje_2014-05-17_07-02.jpeg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  author: 'User:Divyabandodkar'
   checked: '2026-12-05'
-  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 earlier_offices:
 - value:
     office: Member, Karnataka Legislative Council

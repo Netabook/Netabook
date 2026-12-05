@@ -77,15 +77,12 @@ official_profile:
   as_of: 2024-06
   checked: '2026-12-05'
 photo:
-  value: photos/mps/h-d-kumaraswamy.jpg
-  source:
-    name: Sansad, Lok Sabha member record
-    url: https://sansad.in/api_ls/member/3711?locale=en
-    tier: 1
-    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/e790c5a9-01f4-4a83-9dfd-04490743c201?source=dsp2'
-  as_of: '2026-12-05'
+  image_url: https://upload.wikimedia.org/wikipedia/commons/9/9e/H._D._Kumaraswamy.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:H._D._Kumaraswamy.jpg
+  license: GODL-India
+  license_url: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
+  author: 'Prime Minister''s Office'
   checked: '2026-12-05'
-  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 earlier_offices:
 - value:
     office: Elected to 11th Lok Sabha

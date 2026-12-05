@@ -1,4 +1,4 @@
-import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 import { parse } from "yaml";
 import { SCHEMAS, MP_FILE_KINDS } from "../schema/index.ts";
@@ -64,8 +64,10 @@ function checkSourcesAndDates(doc: unknown, file: string, approved: ApprovedSour
   walk(doc, "", (n, path) => {
     const here = (k: string) => (path ? `${path}.${k}` : k);
     // Links inside values (e.g. official_profile, question urls) must also be on approved domains.
+    // basics.photo links (Wikimedia image, file page, licence) are credits, not sources; the schema pins their hosts.
+    const isPhoto = path === "photo";
     for (const [k, v] of Object.entries(n)) {
-      if (typeof v !== "string" || isSource(n) || !/^[a-z][a-z0-9+.-]*:\S/i.test(v) || /^\d/.test(v)) continue;
+      if (typeof v !== "string" || isSource(n) || isPhoto || !/^[a-z][a-z0-9+.-]*:\S/i.test(v) || /^\d/.test(v)) continue;
       if (!/^https?:\/\//i.test(v)) { errors.push({ file, path: here(k), message: `link must be http(s): ${v}` }); continue; }
       const host = hostOf(v);
       if (!host || !approved.some((a) => onDomain(host, a.domain)))
@@ -147,11 +149,6 @@ export function validateRepo(root: string, today: string): { errors: Issue[]; wa
         officialAccounts.set(key, doc.official_accounts.map((a: any) => String(a?.value ?? "")).filter(Boolean));
       if (k.kind === "basics" && isObj(doc) && isObj(doc.party) && typeof doc.party.value === "string")
         mpParty.set(key, doc.party.value);
-      if (k.kind === "basics" && isObj(doc) && isObj(doc.photo) && typeof doc.photo.value === "string") {
-        const v = doc.photo.value;
-        if (v !== `photos/mps/${k.mpFolder}.jpg` || !existsSync(join(root, "public", v)))
-          errors.push({ file, path: "photo.value", message: `photo file must exist at public/photos/mps/${k.mpFolder}.jpg` });
-      }
       walk(doc, "", (n, path) => {
         const q = isObj(n.quote) ? n.quote : null;
         const src = q && isObj(q.source) ? q.source : null;
