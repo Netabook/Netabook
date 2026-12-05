@@ -1,0 +1,220 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 91
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Ramesh Chandappa Jigajinagi'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/ramesh-chandappa-jigajinagi
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Ramesh Chandappa Jigajinagi'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/ramesh-chandappa-jigajinagi
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Ramesh Chandappa Jigajinagi'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/ramesh-chandappa-jigajinagi
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 1
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Ramesh Chandappa Jigajinagi'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/ramesh-chandappa-jigajinagi
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. Sansad debate participation endpoint also reports 1 for the 18th
+      Lok Sabha.
+  questions_count:
+    value: 5
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Ramesh Chandappa Jigajinagi'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/ramesh-chandappa-jigajinagi
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search returns the same 5 questions for this member
+      in the 18th Lok Sabha.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Ramesh Chandappa Jigajinagi'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/ramesh-chandappa-jigajinagi
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2024-12-13'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Healthcare Infrastructure in Vijayapura
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3007_NuqBt9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Ramesh Chandappa Jigajinagi, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=170
+      tier: 1
+    as_of: '2024-12-13'
+    checked: '2026-12-05'
+    note: Question No. 3007.
+  - value:
+      date: '2024-12-16'
+      type: unstarred
+      ministry: Education
+      subject: Improve Quality Education in Vijayapura
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3229_N5jemD.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Ramesh Chandappa Jigajinagi, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=170
+      tier: 1
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+    note: Question No. 3229.
+  - value:
+      date: '2024-12-17'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Schemes for Farmer Welfare
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3552_k2lPjx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Ramesh Chandappa Jigajinagi, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=170
+      tier: 1
+    as_of: '2024-12-17'
+    checked: '2026-12-05'
+    note: Question No. 3552.
+  - value:
+      date: '2024-12-19'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Development of Vijayapura Airport
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4017_YwXb7Y.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Ramesh Chandappa Jigajinagi, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=170
+      tier: 1
+    as_of: '2024-12-19'
+    checked: '2026-12-05'
+    note: Question No. 4017.
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Development of Greenfield Airport in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6307_2S3uoa.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Ramesh Chandappa Jigajinagi, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=170
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6307.
+  debates:
+  - value:
+      date: '2024-12-04'
+      title: Regarding problems faced by LIC agents
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Ramesh Chandappa Jigajinagi'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/ramesh-chandappa-jigajinagi
+      tier: 2
+      locator: Debates (Participated in 1 Debates)
+    as_of: '2024-12-04'
+    checked: '2026-12-05'
+  bills: []
+  committees:
+  - value:
+      committee: Committee on Social Justice and Empowerment
+      role: Member
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=170&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Social Justice and Empowerment'', period ''26-Sep-2024 onwards'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'
+    note: Sansad lists no end date for this position.
+- lok_sabha: 17
+  attendance_pct:
+    value: 74
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: Ramesh Chandappa Jigajinagi'
+      url: https://prsindia.org/mptrack/17-lok-sabha/ramesh-chandappa-jigajinagi
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 01-06-2019 to 10-02-2024.'
+  attendance_state_avg:
+    value: 71
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: Ramesh Chandappa Jigajinagi'
+      url: https://prsindia.org/mptrack/17-lok-sabha/ramesh-chandappa-jigajinagi
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 79
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: Ramesh Chandappa Jigajinagi'
+      url: https://prsindia.org/mptrack/17-lok-sabha/ramesh-chandappa-jigajinagi
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+  debates_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: Ramesh Chandappa Jigajinagi'
+      url: https://prsindia.org/mptrack/17-lok-sabha/ramesh-chandappa-jigajinagi
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS state average 15.8, national average 46.7.
+  questions_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: Ramesh Chandappa Jigajinagi'
+      url: https://prsindia.org/mptrack/17-lok-sabha/ramesh-chandappa-jigajinagi
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS state average 210, national average 210. Sansad questions search lists 1 question for this member in the 17th
+      Lok Sabha (No. 1642, 13.02.2023, Skill Development and Entrepreneurship).
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: Ramesh Chandappa Jigajinagi'
+      url: https://prsindia.org/mptrack/17-lok-sabha/ramesh-chandappa-jigajinagi
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS national average 1.5; state average shown as N/A.

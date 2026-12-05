@@ -1,0 +1,77 @@
+pc_id: chitradurga
+state: karnataka
+number:
+  value: 18
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Table B, Karnataka parliamentary constituencies, entry 18 (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Chitradurga
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Table B, Karnataka parliamentary constituencies, entry 18 (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: SC
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-18 header 'Chitradurga-SC'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 97
+    name: Molakalmuru
+    district: Chitradurga
+  - number: 98
+    name: Challakere
+    district: Chitradurga
+  - number: 99
+    name: Chitradurga
+    district: Chitradurga
+  - number: 100
+    name: Hiriyur
+    district: Chitradurga
+  - number: 101
+    name: Hosadurga
+    district: Chitradurga
+  - number: 102
+    name: Holalkere
+    district: Chitradurga
+  - number: 136
+    name: Sira
+    district: Tumkur
+  - number: 137
+    name: Pavagada
+    district: Tumkur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 18 entry (PDF page 208); assembly constituencies 97-102 under ''13 – DISTRICT : CHITRADURGA'' (PDF pages
+      190-191) and 136-137 under ''18 – DISTRICT : TUMKUR'' (PDF page 195)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: 'Segment names as spelled in the 2008 order, without the (SC)/(ST) suffix; 2008 district names. Order lists 18-Chitradurga
+    (SC) as: 97. Molakalmuru (ST), 98. Challakere (ST), 99. Chitradurga, 100. Hiriyur, 101. Hosadurga, 102. Holalkere (SC),
+    136. Sira and 137. Pavagada (SC).'
+districts:
+  value:
+  - Chitradurga
+  - Tumkur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 97-102 under ''13 – DISTRICT : CHITRADURGA'' and 136-137 under ''18 – DISTRICT : TUMKUR'''
+  as_of: '2008'
+  checked: '2026-12-05'
