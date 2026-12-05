@@ -1,0 +1,76 @@
+pc_id: dharwad
+state: karnataka
+number:
+  value: 11
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 11 (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Dharwad
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 11 (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-11 header 'Dharwad-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 69
+    name: Navalgund
+    district: Dharwad
+  - number: 70
+    name: Kundgol
+    district: Dharwad
+  - number: 71
+    name: Dharwad
+    district: Dharwad
+  - number: 72
+    name: Hubli-Dharwad-East (SC)
+    district: Dharwad
+  - number: 73
+    name: Hubli-Dharwad-Central
+    district: Dharwad
+  - number: 74
+    name: Hubli-Dharwad-West
+    district: Dharwad
+  - number: 75
+    name: Kalghatgi
+    district: Dharwad
+  - number: 83
+    name: Shiggaon
+    district: Haveri
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 11 entry (PDF page 207); assembly constituencies 69-75 listed under ''9 - DISTRICT : DHARWAD'' (PDF pages
+      187); 83 under ''11 - DISTRICT : HAVERI'' (PDF page 188)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. Districts are the 2008 district names under which each segment is listed.
+districts:
+  value:
+  - Dharwad
+  - Haveri
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 69-75 under ''9 - DISTRICT : DHARWAD''; 83 under ''11 - DISTRICT : HAVERI'' (PDF pages
+      187-188)'
+  as_of: '2008'
+  checked: '2026-12-05'
