@@ -1,0 +1,361 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 83
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Sagar Eshwar Khandre'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/sagar-eshwar-khandre
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Sagar Eshwar Khandre'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/sagar-eshwar-khandre
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Sagar Eshwar Khandre'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/sagar-eshwar-khandre
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 7
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Sagar Eshwar Khandre'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/sagar-eshwar-khandre
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. Sansad debate participation endpoint also reports 7.
+  questions_count:
+    value: 15
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Sagar Eshwar Khandre'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/sagar-eshwar-khandre
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search returns 15 questions for this member in the
+      18th Lok Sabha; those 15 are listed below.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Sagar Eshwar Khandre'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/sagar-eshwar-khandre
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Accidents in Aviation Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6410_wK2LI4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Sagar Eshwar Khandre, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5791
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6410.
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Railways
+      subject: Railway Electrification
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6152_h5ZCp3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Sagar Eshwar Khandre, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5791
+      tier: 1
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+    note: Question No. 6152.
+  - value:
+      date: '2026-03-27'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Low Utilisation of AB-PMJAY in Bidar
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5707_fWEYxO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Sagar Eshwar Khandre, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5791
+      tier: 1
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+    note: Question No. 5707.
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Cereals Distribution in PDS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5513_MvHWIC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Sagar Eshwar Khandre, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5791
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5513.
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: MSP in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5274_bL8xSK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Sagar Eshwar Khandre, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5791
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5274.
+  - value:
+      date: '2026-03-17'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Non-beneficiary Oriented Schemes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4107_OSCvxc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Sagar Eshwar Khandre, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5791
+      tier: 1
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+    note: Question No. 4107.
+  - value:
+      date: '2026-03-11'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Establishment of Tier-3 Edge Data Centre
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3189_FOmHWu.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Sagar Eshwar Khandre, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5791
+      tier: 1
+    as_of: '2026-03-11'
+    checked: '2026-12-05'
+    note: Question No. 3189.
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: India-New Zealand FTA
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2837_jqrv0i.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Sagar Eshwar Khandre, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5791
+      tier: 1
+    as_of: '2026-03-10'
+    checked: '2026-12-05'
+    note: Question No. 2837.
+  - value:
+      date: '2026-02-13'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Malnourished Children
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2479_icOvMn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Sagar Eshwar Khandre, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5791
+      tier: 1
+    as_of: '2026-02-13'
+    checked: '2026-12-05'
+    note: Question No. 2479.
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Toll Charges on Local Transporters
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2280_74ihv5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Sagar Eshwar Khandre, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5791
+      tier: 1
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 2280.
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: PM-eBus Sewa Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2077_rl9B5C.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Sagar Eshwar Khandre, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5791
+      tier: 1
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 2077, asked jointly with 12 other member(s).
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Rashtriya Gokul Mission and Kamdhenu Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2737_Zmswwv.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Sagar Eshwar Khandre, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5791
+      tier: 1
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+    note: Question No. 2737.
+  - value:
+      date: '2025-12-15'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Implementation of KIS in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2520_TMpyMe.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Sagar Eshwar Khandre, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5791
+      tier: 1
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+    note: Question No. 2520.
+  - value:
+      date: '2025-04-02'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: AI based Startups in Tier-2 and Tier-3 Cities
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5227_kqRzs6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Sagar Eshwar Khandre, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5791
+      tier: 1
+    as_of: '2025-04-02'
+    checked: '2026-12-05'
+    note: Question No. 5227.
+  - value:
+      date: '2025-04-01'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Scholarship for SCs, STs and OBCs in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4920_luXUSk.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Sagar Eshwar Khandre, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5791
+      tier: 1
+    as_of: '2025-04-01'
+    checked: '2026-12-05'
+    note: Question No. 4920.
+  debates:
+  - value:
+      date: '2026-03-27'
+      title: Request for Approval of Multi-Village Drinking Water Scheme from Basava Sagar Reservoir.
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Sagar Eshwar Khandre'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/sagar-eshwar-khandre
+      tier: 2
+      locator: Debates (Participated in 7 Debates)
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-24'
+      title: The Finance Bill, 2026
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Sagar Eshwar Khandre'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/sagar-eshwar-khandre
+      tier: 2
+      locator: Debates (Participated in 7 Debates)
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-05'
+      title: Enhancement of Compensation and Timely Crop Insurance Payout for Farmers Affected by Heavy Rains and Floods
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Sagar Eshwar Khandre'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/sagar-eshwar-khandre
+      tier: 2
+      locator: Debates (Participated in 7 Debates)
+    as_of: '2025-12-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-03'
+      title: Request for Extension of PMAY-G Deadline and Additional Housing Allocation for Bidar Constituency
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Sagar Eshwar Khandre'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/sagar-eshwar-khandre
+      tier: 2
+      locator: Debates (Participated in 7 Debates)
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-28'
+      title: The Carriage of Goods by Sea Bill, 2024
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Sagar Eshwar Khandre'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/sagar-eshwar-khandre
+      tier: 2
+      locator: Debates (Participated in 7 Debates)
+    as_of: '2025-03-28'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-17'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Sagar Eshwar Khandre'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/sagar-eshwar-khandre
+      tier: 2
+      locator: Debates (Participated in 7 Debates)
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-12'
+      title: Request for Unrestricted Procurement of Soybean at MSP and Extension of Purchase Period
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Sagar Eshwar Khandre'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/sagar-eshwar-khandre
+      tier: 2
+      locator: Debates (Participated in 7 Debates)
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+  bills: []
+  committees:
+  - value:
+      committee: Committee on Water Resources
+      role: Member
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5791&locale=en
+      tier: 1
+      locator: '''Member, Committee on Water Resources'', period ''26-Sep-2024 onwards'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
+  - value:
+      committee: India– Tanzania Parliamentary Friendship Group
+      role: Member
+      from: '2026-02-25'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5791&locale=en
+      tier: 1
+      locator: '''Member, India– Tanzania Parliamentary Friendship Group'', period ''25 Feb 2026 Onwards'''
+    as_of: '2026-02-25'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.

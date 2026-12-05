@@ -1,0 +1,124 @@
+elections:
+- value:
+    year: 2008
+    house: assembly
+    constituency: Ramanagaram
+    party: JD(S)
+    result: won
+  source:
+    name: 'MyNeta (ADR), Karnataka 2008 affidavit: H D Kumara Swamy, Ramanagaram'
+    url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=1526
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout and electors not recorded: the ECI 2008 Karnataka reports were not fetched (see
+    gaps.yaml).'
+- value:
+    year: 2009
+    house: lok_sabha
+    constituency: Bangalore Rural
+    party: JD(S)
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+    url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2009'
+  checked: '2026-12-05'
+  note: Votes, vote share, margin, turnout and electors not recorded (see gaps.yaml).
+- value:
+    year: 2013
+    house: assembly
+    constituency: Ramanagaram
+    party: JD(S)
+    result: won
+  source:
+    name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+    url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2013'
+  checked: '2026-12-05'
+  note: Votes, vote share, margin, turnout and electors not recorded (see gaps.yaml).
+- value:
+    year: 2014
+    house: lok_sabha
+    constituency: Chikkballapur
+    party: JD(S)
+    result: lost
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2014: list of candidates, Chikkballapur'
+    url: https://www.myneta.info/ls2014/index.php?action=show_candidates&constituency_id=140
+    tier: 2
+    locator: 'List of Candidates in CHIKKBALLAPUR: M Veerappa Moily (INC) marked Winner; H D Kumara Swamy (JD(S)) not marked'
+  as_of: '2014'
+  checked: '2026-12-05'
+  note: Votes, vote share, margin, position, turnout and electors not recorded (see gaps.yaml).
+- value:
+    year: 2018
+    house: assembly
+    constituency: Channapatna
+    party: JD(S)
+    result: won
+  source:
+    name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+    url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2018'
+  checked: '2026-12-05'
+  note: He also contested and won Ramanagaram in the same general election (separate entry). Votes, vote share, margin, turnout
+    and electors not recorded (see gaps.yaml).
+- value:
+    year: 2018
+    house: assembly
+    constituency: Ramanagaram
+    party: JD(S)
+    result: won
+  source:
+    name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+    url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2018'
+  checked: '2026-12-05'
+  note: He also contested and won Channapatna in the same general election (separate entry). Votes, vote share, margin, turnout
+    and electors not recorded (see gaps.yaml).
+- value:
+    year: 2023
+    house: assembly
+    constituency: Channapatna
+    party: JD(S)
+    result: won
+  source:
+    name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+    url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2023'
+  checked: '2026-12-05'
+  note: Votes, vote share, margin, turnout and electors not recorded (see gaps.yaml).
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Mandya
+    party: JD(S)
+    result: won
+    votes: 851881
+    vote_pct: 58.65
+    margin: 284620
+    position: 1
+    turnout_pct: 82.05
+    electors: 1780149
+    nota_votes: 7736
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-20 (Karnataka, Mandya): Total Electors, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: Votes (851881) and vote share over total valid votes (58.65%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Mandya / H.D. KUMARASWAMY. Position 1 = 'Winner' row in Report 32.

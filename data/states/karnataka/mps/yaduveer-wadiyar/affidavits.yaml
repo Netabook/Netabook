@@ -1,0 +1,170 @@
+affidavits:
+- election_year: 2024
+  house: lok_sabha
+  constituency: Mysore
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+    tier: 2
+  education:
+    value:
+      qualification: B.A. (Double Major in Economics & English)
+      institution: University of Amherst Massachusetts, USA
+      year: '2015'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.A. From (Double Major in Economics & English) from University of Amherst Massachusetts, USA In 2015''.
+      MyNeta category: Graduate.'
+  occupation_self:
+    value: Company Director
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Company Director/House Wife
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Directors Remuneration, Dividend, Interest Income. Spouse: Nil. Dependent: Mutual Funds.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 0
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: Declared 'Nil'.
+    total:
+      value: 94688187
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: MyNeta displays 'Rs 9,46,88,187'.
+  liabilities:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 2842970
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 851340
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 168330
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 6200
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 4000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items: []

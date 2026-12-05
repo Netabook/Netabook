@@ -1,0 +1,233 @@
+mp_id: v-somanna
+name:
+  value: V. Somanna
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+    tier: 2
+    locator: Candidate name
+  as_of: '2024'
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri V Somanna'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Somanna&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1951-07-20'
+  source:
+    name: Sansad, Lok Sabha member biography (V. Somanna)
+    url: https://sansad.in/api_ls/member/5625?locale=en
+    tier: 1
+    locator: 'Date of birth: 20-Jul-1951'
+  as_of: '1951-07-20'
+  checked: '2026-12-05'
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (V. Somanna)
+    url: https://sansad.in/api_ls/member/5625?locale=en
+    tier: 1
+    locator: 'Party: Bharatiya Janata Party (BJP)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Tumkur
+    source:
+      name: Sansad, Lok Sabha member biography (V. Somanna)
+      url: https://sansad.in/api_ls/member/5625?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+    note: Sansad's biography text spells it 'Tumukuru'.
+  number:
+    value: 19
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-19 (State code S10 Karnataka, PC 19); header 'Tumkur-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-19 header ''Constituency Name & Code: Tumkur-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5625?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5625?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+earlier_offices:
+- value:
+    office: 'Member of Karnataka Legislative Assembly (as listed by Sansad: MLA)'
+    from: '1994-12-26'
+    to: '1999-07-22'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+    tier: 1
+    locator: '''MLA'', period ''26-Dec-1994 - 22.07.1999'''
+  as_of: '1999-07-22'
+  checked: '2026-12-05'
+  note: Sansad gives no constituency for this entry.
+- value:
+    office: State Government Minister, Karnataka (as listed by Sansad)
+    from: '1996-06-06'
+    to: '1999-08-17'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+    tier: 1
+    locator: '''State Government Minister'', period ''06-Jun-1996 - 17.08.1999'''
+  as_of: '1999-08-17'
+  checked: '2026-12-05'
+- value:
+    office: Member of Karnataka Legislative Assembly, Binnipet, Bangalore
+    from: '1999-10-25'
+    to: '2004-02-23'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+    tier: 1
+    locator: '''MLA, Binnipet, Bangalore'', period ''25-Oct-1999 - 23.02.2004'''
+  as_of: '2004-02-23'
+  checked: '2026-12-05'
+- value:
+    office: Member of Karnataka Legislative Assembly, Binnipet, Bangalore
+    from: '2004-06-09'
+    to: '2007-11-28'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+    tier: 1
+    locator: '''MLA, Binnipet, Bangalore'', period ''09-Jun-2004 - 28.11.2007'''
+  as_of: '2007-11-28'
+  checked: '2026-12-05'
+- value:
+    office: Member of Karnataka Legislative Assembly, Govindarajanagar
+    from: '2008-06-04'
+    to: '2009-04-04'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+    tier: 1
+    locator: '''MLA, Govindarajanagar'', period ''04-Jun-2008 - 04.04.2009'''
+  as_of: '2009-04-04'
+  checked: '2026-12-05'
+- value:
+    office: Member of Karnataka Legislative Council
+    from: '2010-06-15'
+    to: '2016-06-14'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+    tier: 1
+    locator: '''MLC'', period ''15-Jun-2010 - 14.06.2016'''
+  as_of: '2016-06-14'
+  checked: '2026-12-05'
+- value:
+    office: Member of Karnataka Legislative Council
+    from: '2016-06-15'
+    to: '2018-05-16'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+    tier: 1
+    locator: '''MLC'', period ''15-Jun-2016 - 16.05.2018'''
+  as_of: '2018-05-16'
+  checked: '2026-12-05'
+- value:
+    office: Member of Karnataka Legislative Assembly, Govindarajanagar
+    from: '2018-05-19'
+    to: '2023-05-20'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+    tier: 1
+    locator: '''MLA, Govindarajanagar'', period ''19-May-2018 - 20.05.2023'''
+  as_of: '2023-05-20'
+  checked: '2026-12-05'
+- value:
+    office: Cabinet Minister, Government of Karnataka
+    from: '2019-09-27'
+    to: '2023-05-19'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+    tier: 1
+    locator: '''Cabinet Minister, Government of Karnataka'', period ''27-Sep-2019 - 19.05.2023'''
+  as_of: '2023-05-19'
+  checked: '2026-12-05'
+current_roles:
+- value:
+    role: Member of Parliament, 18th Lok Sabha (Tumkur)
+    body: Lok Sabha
+  source:
+    name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: V Somanna'
+    url: https://prsindia.org/mptrack/18th-lok-sabha/v-somanna
+    tier: 2
+    locator: 'Start of Term: 09-06-2024; End of Term: In Office'
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+- value:
+    role: Union Minister of State
+    body: Ministry of Jal Shakti
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+    tier: 1
+    locator: '''Union Minister of State in the Ministry of Jal Shakti; and Minister of State in the Ministry of Railways'',
+      period ''09-Jun-2024 -'''
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+  note: Sansad lists no end date.
+- value:
+    role: Minister of State
+    body: Ministry of Railways
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+    tier: 1
+    locator: '''Union Minister of State in the Ministry of Jal Shakti; and Minister of State in the Ministry of Railways'',
+      period ''09-Jun-2024 -'''
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+  note: Sansad lists no end date.
+contact:
+  email:
+    value: vsomannakarnataka@gmail.com
+    source:
+      name: Sansad, Lok Sabha member biography (V. Somanna)
+      url: https://sansad.in/api_ls/member/5625?locale=en
+      tier: 1
+      locator: email field
+    as_of: '2026-10-01'
+    checked: '2026-12-05'
+  address:
+    value: 7, Safdarjung Road, New Delhi 110011
+    source:
+      name: Sansad, Lok Sabha member biography (V. Somanna)
+      url: https://sansad.in/api_ls/member/5625?locale=en
+      tier: 1
+      locator: presentFaddr / presentLaddr
+    as_of: '2026-10-01'
+    checked: '2026-12-05'
+    note: Present address as listed by Sansad.

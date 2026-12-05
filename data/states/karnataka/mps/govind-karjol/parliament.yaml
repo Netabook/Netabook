@@ -1,0 +1,1258 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 74
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Govind Makthappa Karjol'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/govind-makthappa-karjol
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Govind Makthappa Karjol'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/govind-makthappa-karjol
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Govind Makthappa Karjol'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/govind-makthappa-karjol
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 3
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Govind Makthappa Karjol'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/govind-makthappa-karjol
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. Sansad debate participation endpoint reports 2 for the 18th Lok Sabha.
+  questions_count:
+    value: 87
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Govind Makthappa Karjol'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/govind-makthappa-karjol
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search returns 86 questions for this member in the
+      18th Lok Sabha; PRS lists 87 (one is not returned by Sansad search).
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Govind Makthappa Karjol'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/govind-makthappa-karjol
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2024-07-22'
+      type: starred
+      ministry: Education
+      subject: New Kendriya Vidyalayas in Rajasthan and Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS1_JZaDKa.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-07-22'
+    checked: '2026-12-05'
+    note: Question No. 1. Asked jointly with 1 other member(s).
+  - value:
+      date: '2024-07-22'
+      type: unstarred
+      ministry: Finance
+      subject: GST Compensation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU175_MrDoWX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-07-22'
+    checked: '2026-12-05'
+    note: Question No. 175.
+  - value:
+      date: '2024-07-24'
+      type: unstarred
+      ministry: Science and Technology
+      subject: Centrally Sponsored Schemes and Central Sector Schemes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU455_u65EuI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-07-24'
+    checked: '2026-12-05'
+    note: Question No. 455.
+  - value:
+      date: '2024-07-24'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Allocation of Food Grains under PDS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU385_7USObs.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-07-24'
+    checked: '2026-12-05'
+    note: Question No. 385.
+  - value:
+      date: '2024-07-24'
+      type: unstarred
+      ministry: Mines
+      subject: Social Upliftment under CSR
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU276_7WFFeg.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-07-24'
+    checked: '2026-12-05'
+    note: Question No. 276.
+  - value:
+      date: '2024-07-25'
+      type: starred
+      ministry: Tribal Affairs
+      subject: Inclusion of Kadugolla/Hattigolla/Adavigolla Community into Central List of Scheduled Tribes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS55_jXqV4Q.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-07-25'
+    checked: '2026-12-05'
+    note: Question No. 55.
+  - value:
+      date: '2024-07-25'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Schemes for MSMEs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU668_z2Ce7A.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-07-25'
+    checked: '2026-12-05'
+    note: Question No. 668.
+  - value:
+      date: '2024-07-26'
+      type: unstarred
+      ministry: Law and Justice
+      subject: Appointment of Notary Public
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU840_pdkNrY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-07-26'
+    checked: '2026-12-05'
+    note: Question No. 840.
+  - value:
+      date: '2024-07-26'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Janaushadhi Kendras in Rural Areas
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU698_TV5qZG.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-07-26'
+    checked: '2026-12-05'
+    note: Question No. 698.
+  - value:
+      date: '2024-07-29'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Funds Spent under CSR
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU996_62LOUI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-07-29'
+    checked: '2026-12-05'
+    note: Question No. 996.
+  - value:
+      date: '2024-07-30'
+      type: unstarred
+      ministry: Rural Development
+      subject: Survey under PMAY-G in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1238_6SpCiu.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1238.
+  - value:
+      date: '2024-08-05'
+      type: unstarred
+      ministry: Finance
+      subject: Release of Funds to Upper Badra Project
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2238_thbDDh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2238.
+  - value:
+      date: '2024-08-07'
+      type: unstarred
+      ministry: Railways
+      subject: New Rail Line between Davangere and Tumkuru
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2729_JRr20s.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-08-07'
+    checked: '2026-12-05'
+    note: Question No. 2729. Asked jointly with 1 other member(s).
+  - value:
+      date: '2024-08-08'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: PM-Adi Adarsh Gram Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2913_ZdJnZB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-08-08'
+    checked: '2026-12-05'
+    note: Question No. 2913.
+  - value:
+      date: '2024-11-27'
+      type: starred
+      ministry: Railways
+      subject: Stoppage of Trains at Hosadurga Railway Station (Chitradurga)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS36_DDp6nH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 36.
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Coal
+      subject: Sustainable Production of Coal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU241_sBP7DG.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 241. Asked jointly with 16 other member(s).
+  - value:
+      date: '2024-12-05'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Road Projects in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1658_TVHmTQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-12-05'
+    checked: '2026-12-05'
+    note: Question No. 1658.
+  - value:
+      date: '2024-12-06'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Implementation of NHM in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1924_MoHfUP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-12-06'
+    checked: '2026-12-05'
+    note: Question No. 1924.
+  - value:
+      date: '2024-12-09'
+      type: unstarred
+      ministry: Culture
+      subject: Development of Chitradurga Fort
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2274_7fttk5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-12-09'
+    checked: '2026-12-05'
+    note: Question No. 2274.
+  - value:
+      date: '2024-12-11'
+      type: unstarred
+      ministry: Railways
+      subject: Implementation of Railway Projects in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2709_HcYd6L.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-12-11'
+    checked: '2026-12-05'
+    note: Question No. 2709.
+  - value:
+      date: '2024-12-17'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Free Coaching for SC, OBC and EWS Students
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3522_IN7Hxk.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2024-12-17'
+    checked: '2026-12-05'
+    note: Question No. 3522.
+  - value:
+      date: '2025-02-03'
+      type: unstarred
+      ministry: Culture
+      subject: Promotion of Art and Culture in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU155_ErIpqp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-02-03'
+    checked: '2026-12-05'
+    note: Question No. 155.
+  - value:
+      date: '2025-02-04'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Implementation of Farmers Welfare Schemes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU397_nAb3cZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+    note: Question No. 397.
+  - value:
+      date: '2025-02-07'
+      type: unstarred
+      ministry: Law and Justice
+      subject: Vacancies in Judiciary
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU723_6VKDvH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-02-07'
+    checked: '2026-12-05'
+    note: Question No. 723. Asked jointly with 2 other member(s).
+  - value:
+      date: '2025-02-13'
+      type: starred
+      ministry: Tribal Affairs
+      subject: Establishment of new EMRS in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS124_JeNtO7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-02-13'
+    checked: '2026-12-05'
+    note: Question No. 124.
+  - value:
+      date: '2025-03-10'
+      type: unstarred
+      ministry: Education
+      subject: Funds for PM-SHRI Schools in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1718_zPrfCZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-03-10'
+    checked: '2026-12-05'
+    note: Question No. 1718.
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Khelo India Centres established under KIS in Chitradurga Parliamentary Constituency
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2547_c1gWwv.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+    note: Question No. 2547.
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Insurance Companies under PMFBY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2773_q0XqTX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+    note: Question No. 2773.
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Deaths of Pregnant Women
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3648_UqXeHl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3648.
+  - value:
+      date: '2025-04-02'
+      type: starred
+      ministry: Science and Technology
+      subject: Western Ghats Project
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS445_SUbW9W.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-04-02'
+    checked: '2026-12-05'
+    note: Question No. 445.
+  - value:
+      date: '2025-04-02'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Newspapers enrolled in RNI Office
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5284_AghDvb.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-04-02'
+    checked: '2026-12-05'
+    note: Question No. 5284.
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: NH Projects in Chitradurg
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5451_Q3Ql86.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+    note: Question No. 5451.
+  - value:
+      date: '2025-07-21'
+      type: unstarred
+      ministry: Finance
+      subject: Stand-up India Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU18_4CPqcj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-07-21'
+    checked: '2026-12-05'
+    note: Question No. 18. Asked jointly with 32 other member(s).
+  - value:
+      date: '2025-07-24'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Bomb Threats to the Airlines
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU702_3RwPt7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-07-24'
+    checked: '2026-12-05'
+    note: Question No. 702.
+  - value:
+      date: '2025-07-25'
+      type: unstarred
+      ministry: AYUSH
+      subject: State Annual Action Plan for Karnataka under NAM
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU987_He1uWF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-07-25'
+    checked: '2026-12-05'
+    note: Question No. 987.
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Employment in EPFO
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1186_HYJFaz.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1186. Asked jointly with 7 other member(s).
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Schemes to boost Farmers' Income
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1544_qOtuDn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1544. Asked jointly with 2 other member(s).
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Cooperation
+      subject: Bharat-Banker Program
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1428_Q75bQ6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1428. Asked jointly with 15 other member(s).
+  - value:
+      date: '2025-07-30'
+      type: unstarred
+      ministry: Coal
+      subject: Vacant Posts in Ministry and PSUs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1726_eKU4xf.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1726.
+  - value:
+      date: '2025-07-30'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Strengthening of Cooperative Sugar Mills
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1716_vmgifw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1716. Asked jointly with 9 other member(s).
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Mega Food Parks in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1952_Qcu3yp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 1952.
+  - value:
+      date: '2025-08-01'
+      type: unstarred
+      ministry: Law and Justice
+      subject: Filling up of Vacant Posts
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2081_GENDoU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-08-01'
+    checked: '2026-12-05'
+    note: Question No. 2081.
+  - value:
+      date: '2025-08-05'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Promotion of Organic Farming
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2713_MlhBxL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2713.
+  - value:
+      date: '2025-08-05'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Cruelty to Animals
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2641_kOIdLn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2641. Asked jointly with 2 other member(s).
+  - value:
+      date: '2025-08-06'
+      type: unstarred
+      ministry: Communication
+      subject: Budget sanctioned and allocated to Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2926_CGmRBX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2926.
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Filling of Vacant Posts in PSUs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3148_Sbqy5k.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3148.
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: CSR Funds spent by Oil and Gas Companies
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3057_5IS3Fr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3057. Asked jointly with 1 other member(s).
+  - value:
+      date: '2025-08-08'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Supply of Fertilizers to Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3308_C49rVa.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-08-08'
+    checked: '2026-12-05'
+    note: Question No. 3308.
+  - value:
+      date: '2025-08-11'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Funds for Development of Stadiums
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3633_xuFebY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3633.
+  - value:
+      date: '2025-12-01'
+      type: unstarred
+      ministry: Culture
+      subject: Funds for Development of Cultural Places in Chitradurga
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU101_KVgp2Z.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-12-01'
+    checked: '2026-12-05'
+    note: Question No. 101.
+  - value:
+      date: '2025-12-02'
+      type: unstarred
+      ministry: Rural Development
+      subject: Beneficiaries under PMAY-G in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU288_XQrSsc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-12-02'
+    checked: '2026-12-05'
+    note: Question No. 288.
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Coaching Centres for SC/ST
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1264_crT1yW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-12-08'
+    checked: '2026-12-05'
+    note: Question No. 1264.
+  - value:
+      date: '2025-12-09'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Soil Health and Fertility Schemes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1581_ywjTYO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-12-09'
+    checked: '2026-12-05'
+    note: Question No. 1581.
+  - value:
+      date: '2025-12-12'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Survey on Fake Doctors
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2268_iqWgAN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-12-12'
+    checked: '2026-12-05'
+    note: Question No. 2268.
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Complaints from Farmers of Karnataka regarding Crop Insurance
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2588_ax5Nix.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+    note: Question No. 2588.
+  - value:
+      date: '2026-01-29'
+      type: starred
+      ministry: Jal Shakti
+      subject: Status of Jal Jeevan Mission in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS5_YVVM7r.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-01-29'
+    checked: '2026-12-05'
+    note: Question No. 5.
+  - value:
+      date: '2026-02-02'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Implementation of Skill Development Schemes in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU360_VfG0b6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-02-02'
+    checked: '2026-12-05'
+    note: Question No. 360.
+  - value:
+      date: '2026-02-03'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Progress achieved under Agricultural Schemes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU664_C1nbjC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-02-03'
+    checked: '2026-12-05'
+    note: Question No. 664.
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Strengthening Weather Forecasting System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU696_dVN9OP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+    note: Question No. 696. Asked jointly with 10 other member(s).
+  - value:
+      date: '2026-02-05'
+      type: starred
+      ministry: Jal Shakti
+      subject: Interlinking of Rivers and Major Irrigation Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS92_0A5yVl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+    note: Question No. 92. Asked jointly with 1 other member(s).
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Incidence of Cancer Cases
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1359_mkXtoI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+    note: Question No. 1359.
+  - value:
+      date: '2026-02-11'
+      type: unstarred
+      ministry: Railways
+      subject: Status of Ongoing/Sanctioned Railway Projects Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2070_ovHT63.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-02-11'
+    checked: '2026-12-05'
+    note: Question No. 2070.
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Increase in Domestic Airfare
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2127_whdYfO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 2127.
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: PRAGATI Irrigation Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2081_2Pbbpn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 2081. Asked jointly with 24 other member(s).
+  - value:
+      date: '2026-03-11'
+      type: unstarred
+      ministry: Communications
+      subject: BharatNet Scheme in Chitradurga District
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3181_GUPaYf.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-03-11'
+    checked: '2026-12-05'
+    note: Question No. 3181.
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: CSR Funds spent by PSUs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3265_T4R6yI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+    note: Question No. 3265.
+  - value:
+      date: '2026-03-13'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Implementation of NHM in Chitradurga
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3633_QDEbg9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-03-13'
+    checked: '2026-12-05'
+    note: Question No. 3633.
+  - value:
+      date: '2026-03-16'
+      type: starred
+      ministry: Culture
+      subject: National Mission on Libraries Scheme in Chitradurga
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS334_taS0bJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+    note: Question No. 334.
+  - value:
+      date: '2026-03-17'
+      type: starred
+      ministry: Agriculture And Farmers Welfare
+      subject: PM-KISAN in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS359_d4Qwdg.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+    note: Question No. 359.
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Subsidy Schemes for Farmers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4429_igwnHj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+    note: Question No. 4429.
+  - value:
+      date: '2026-03-20'
+      type: unstarred
+      ministry: AYUSH
+      subject: Implementation of National AYUSH Mission in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4822_OZHJth.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-03-20'
+    checked: '2026-12-05'
+    note: Question No. 4822.
+  - value:
+      date: '2026-03-23'
+      type: unstarred
+      ministry: Culture
+      subject: NMMA Scheme in Chitradurga, Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5054_Inr3M8.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-03-23'
+    checked: '2026-12-05'
+    note: Question No. 5054.
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Rashtriya Gram Swaraj Abhiyan
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5290_WFEau2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5290.
+  - value:
+      date: '2026-03-27'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Impact on Health due to Air Pollution
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5746_4Y6bSN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+    note: Question No. 5746.
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Education
+      subject: Out-of-School Children Enrolled in NIOS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU103_A1RmR2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+    note: Question No. 103.
+  - value:
+      date: '2026-07-21'
+      type: unstarred
+      ministry: Rural Development
+      subject: Houses Sanctioned under PMAY-G
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU341_tOKC6r.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-07-21'
+    checked: '2026-12-05'
+    note: Question No. 341.
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: Railways
+      subject: Fund Allocation for Railway Project in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU630_vmqMj6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+    note: Question No. 630.
+  - value:
+      date: '2026-07-23'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Pradhan Mantri Awas Yojana–Urban 2.0 in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU729_THFOOL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-07-23'
+    checked: '2026-12-05'
+    note: Question No. 729.
+  - value:
+      date: '2026-07-24'
+      type: unstarred
+      ministry: AYUSH
+      subject: Promotion of AYUSH Systems in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1062_X884ky.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-07-24'
+    checked: '2026-12-05'
+    note: Question No. 1062.
+  - value:
+      date: '2026-07-29'
+      type: unstarred
+      ministry: Communications
+      subject: Implementation of Cell Broadcast System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1838_Wd4AG2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1838.
+  - value:
+      date: '2026-07-30'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Implementation of AMRUT in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2060_F7NSaO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-07-30'
+    checked: '2026-12-05'
+    note: Question No. 2060.
+  - value:
+      date: '2026-07-31'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Requirement of Fertilizers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2071_FtG8Xt.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2071. Asked jointly with 1 other member(s).
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Rural Development
+      subject: Socio-Economic Upliftment of Rural Women
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2734_bsaqX0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2734.
+  - value:
+      date: '2026-08-07'
+      type: unstarred
+      ministry: Law and Justice
+      subject: Funds for Judicial Infrastructure in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3231_3qtZlZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3231.
+  - value:
+      date: '2026-08-10'
+      type: unstarred
+      ministry: Culture
+      subject: Support for Artists
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3527_6ZqDis.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-08-10'
+    checked: '2026-12-05'
+    note: Question No. 3527.
+  - value:
+      date: '2026-08-11'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Financial Assistance to the Families of Deceased Farmers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3804_OBbSTT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Govind Makthappa Karjol, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+      tier: 1
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3804.
+  - value:
+      date: '2026-08-13'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Implementation of PMFME Scheme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Govind Makthappa Karjol'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/govind-makthappa-karjol
+      tier: 2
+      locator: Questions details of Govind Makthappa Karjol (87 questions asked)
+    as_of: '2026-08-13'
+    checked: '2026-12-05'
+    note: Listed on PRS MP Track; not returned by the Sansad questions search.
+  debates:
+  - value:
+      date: '2024-12-03'
+      title: Urge to govt to take immediate and decisive action to address the ongoing negligence in the healthcare system,
+        particularly in Karnataka, where the tragic deaths of 28 new mothers have occurred due to unsafe medical practices
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Govind Makthappa Karjol'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/govind-makthappa-karjol
+      tier: 2
+      locator: Debates (Participated in 3 Debates)
+    as_of: '2024-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-19'
+      title: Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Govind Makthappa Karjol'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/govind-makthappa-karjol
+      tier: 2
+      locator: Debates (Participated in 3 Debates)
+    as_of: '2025-03-19'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-11-30'
+      title: The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment)
+        Second Bill, 2026 and The Delimitation (Second) Bill, 2026
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Govind Makthappa Karjol'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/govind-makthappa-karjol
+      tier: 2
+      locator: Debates (Participated in 3 Debates)
+    as_of: '2026-11-30'
+    checked: '2026-12-05'
+  committees:
+  - value:
+      committee: Committee on the Welfare of Scheduled Castes and Scheduled Tribes
+      role: Member
+      from: '2024-08-14'
+      to: '2025-04-30'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on the Welfare of Scheduled Castes and Scheduled Tribes'', period ''14-Aug-2024
+        - 30 Apr 2025'''
+    as_of: '2025-04-30'
+    checked: '2026-12-05'
+  - value:
+      committee: Committee on Coal, Mines and Steel
+      role: Member
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Coal, Mines and Steel'', period ''26-Sep-2024 onwards'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'
+    note: Sansad lists no end date for this position.

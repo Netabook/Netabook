@@ -1,0 +1,24 @@
+elections:
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Davanagere
+    party: INC
+    result: won
+    votes: 633059
+    vote_pct: 48.06
+    margin: 26094
+    position: 1
+    turnout_pct: 77.27
+    electors: 1709809
+    nota_votes: 3176
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-13 (Karnataka, Davanagere): Electors Total, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: 'Votes (633059) and vote share over total valid votes (48.06%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Davanagere / DR. PRABHA MALLIKARJUN. Position 1 = ''Winner'' row in Report 32. Runner-up in Report 32:
+    Gayithri Siddeshwara (BJP), 606965 votes.'
