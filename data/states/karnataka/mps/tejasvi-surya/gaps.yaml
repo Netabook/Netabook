@@ -1,23 +1,15 @@
 gaps:
 - section: basics
-  item: whole file (basics.yaml not written)
-  looked_at:
-  - https://sansad.in/api_ls/member/5182?locale=en
-  - https://sansad.in/api_ls/member?loksabha=18&searchText=Tejasvi&page=1&size=10&locale=en
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
-  - https://prsindia.org/mptrack/18th-lok-sabha/tejasvi-surya
-  - https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
-  reason: 'The schema requires the constituency number. No fetched page states that Bangalore South is PC 26 (sansad.in, MyNeta
-    and PRS do not show the number; www.eci.gov.in is refused by the network). Sourced values ready for basics once the number
-    is sourced: name, gender male, date of birth 1990-11-16, party BJP, reservation GEN (sansad categoryCode blank), official
-    profile https://sansad.in/ls/members/biography/5182?from=members, 17th Lok Sabha term 2019-05-23 to 2024-06-05 (PRS),
-    committee roles (sansad positions held), e-mail tejasvi.surya@mpls.sansad.in, Delhi address No. 34, Lodhi Estate.'
-- section: basics
   item: name in Kannada
   looked_at:
   - https://sansad.in/api_ls/member/5182?locale=en
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
   reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter account
+  looked_at:
+  - https://sansad.in/api_ls/member/5182?locale=en
+  reason: Sansad's twitter field is blank and no other tier 1/2 page fetched names an X account, so it is not listed in official_accounts.
 - section: basics
   item: Consultative Committee, Ministry of Finance membership
   looked_at:
@@ -25,39 +17,46 @@ gaps:
   reason: Sansad lists 'Member, Consultative Committee, Ministry of Finance' with no period, so the Lok Sabha term and dates
     are unknown.
 - section: elections
-  item: votes, vote %, margin, position, turnout, electors, NOTA for 2019 and 2024
+  item: votes, vote %, margin, turnout, electors, NOTA for 2019
   looked_at:
-  - https://results.eci.gov.in/PcResultGenJune2024/ConstituencywiseS1026.htm
+  - https://old.eci.gov.in/files/category/1551-general-election-2019-including-vellore-pc/
+  - https://www.eci.gov.in/eci-backend/public/api/general-election-2019
   - https://results.eci.gov.in/
-  - https://www.eci.gov.in/statistical-reports
-  - https://prsindia.org/general-election-2024
-  reason: results.eci.gov.in 2024 constituency page returns 404 (site now redirects to a 2026 bye-election); www.eci.gov.in
-    refused by the network proxy (HTTP 403).
+  reason: ECI's statistical-reports index links the 2019 reports to old.eci.gov.in, which the network proxy refuses (HTTP
+    403); results.eci.gov.in no longer serves 2019 pages.
 - section: affidavits
-  item: movable assets breakdown (cash, deposits, investments, vehicles, jewellery) and split by holder, 2019 and 2024
+  item: 'whole file held back (affidavits.yaml not written): movable assets 2019 and 2024'
   looked_at:
   - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629&print=true
-  reason: MyNeta renders the movable-assets table through an obfuscated script; the table is not in the page HTML. affidavit.eci.gov.in
-    blocks automated access. Movable total recorded as declared total with immovable Nil (see note in affidavits.yaml).
+  - https://www.myneta.info/compare_profile.php?group_id=anvDE7GxJZZ6aJ66GjGn
+  - https://affidavit.eci.gov.in/CandidateCustomFilter
+  - https://ceo.karnataka.gov.in/
+  reason: The schema requires a movable-assets figure for every affidavit. MyNeta renders the movable-assets table through
+    an obfuscated script (not in the page HTML) and the compare page shows totals only; affidavit.eci.gov.in returns 403;
+    ceo.karnataka.gov.in resets the connection. The rest of both affidavits (education, occupation, income sources, totals
+    Rs 13,46,593 and Rs 4,10,30,489, immovable Nil, liabilities Nil, ITR, 3 pending cases in 2024) is sourced and ready once
+    movable can be read or the field is made optional.
+- section: affidavits
+  item: legal description of Representation of the People Act, 1951 section 123(3A)
+  looked_at:
+  - https://indiacode.nic.in/
+  - https://www.indiacode.nic.in/simple-search?query=Representation+of+the+People+Act%2C+1951
+  reason: indiacode.nic.in redirects to www.indiacode.nic.in, which the network proxy refuses (HTTP 403). The affidavit gives
+    no description; only its own wording would be used.
 - section: affidavits
   item: original ECI affidavit links (2019, 2024)
   looked_at:
   - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
-  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in returns 403 to automated access.
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in returns 403.
 - section: affidavits
   item: ITR income 2013-14 to 2016-17 (2019 affidavit)
   looked_at:
   - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
-  reason: MyNeta shows 'Rs 0' for these years; it is not clear whether these were declared as zero or left blank, so they
-    are not recorded.
-- section: affidavits
-  item: affidavit filed before 2019
-  looked_at:
-  - https://www.myneta.info/search_myneta.php?q=Tejasvi+Surya
-  reason: MyNeta search shows only Lok Sabha 2019 and 2024 for this candidate; no earlier affidavit found.
+  reason: MyNeta shows 'Rs 0' for these years; it is not clear whether these were declared as zero or left blank.
 - section: parliament
   item: list of debates for the 18th Lok Sabha from sansad.in
   looked_at:
@@ -76,30 +75,25 @@ gaps:
   - https://mplads.mospi.gov.in/digigov/dashboard.html
   - https://esakshi.mospi.gov.in/
   - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5182&house=LS
-  reason: MPLADS dashboard data is served through an encrypted client-side API; esakshi.mospi.gov.in did not connect; the
-    sansad MPLADS fund endpoint returned an empty list.
+  reason: MPLADS dashboard data is served through an encrypted client-side API; esakshi.mospi.gov.in fails (proxy 502); the
+    sansad MPLADS fund endpoint returned an empty list. Retried 2026-12-05.
 - section: duties
   item: DISHA meetings and role
   looked_at:
   - https://disha.gov.in/
-  reason: disha.gov.in refused by the network proxy (HTTP 403).
+  reason: disha.gov.in still refused by the network proxy (HTTP 403) on retry.
 - section: duties
   item: SAGY villages adopted
   looked_at:
   - https://saanjhi.gov.in/
-  reason: saanjhi.gov.in connection closed by the network proxy before any response.
+  reason: saanjhi.gov.in resets the connection (retried).
 - section: promises
-  item: MP's own statements and BJP manifesto items for Bangalore South / Karnataka
+  item: MP's own statements (official Facebook page) and BJP manifesto items for Bangalore South / Karnataka
   looked_at:
-  - sources/approved.yaml
-  reason: No tier-3 sources (MP's official accounts, press releases, news outlets) are on the approved list yet, and the party
-    manifesto site is not approved. promises.yaml not written.
-- section: constituency
-  item: bangalore-south.yaml (assembly segments, districts)
-  looked_at:
-  - https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
-  - https://ceo.karnataka.gov.in/
-  reason: ECI delimitation order on www.eci.gov.in and ceo.karnataka.gov.in are both refused by the network proxy (HTTP 403).
+  - https://www.facebook.com/surya.tejasvi.ls/
+  - https://x.com/Tejasvi_Surya
+  reason: The official Facebook page (listed on sansad.in) redirects to the Facebook login page without an account. No X account
+    is named on a tier 1/2 page, so X cannot be used. Party manifesto site is not approved. promises.yaml not written.
 - section: archive
   item: web.archive.org copies of sources
   looked_at:
