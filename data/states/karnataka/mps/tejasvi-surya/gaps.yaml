@@ -22,10 +22,10 @@ gaps:
   - https://old.eci.gov.in/files/category/1551-general-election-2019-including-vellore-pc/
   - https://www.eci.gov.in/eci-backend/public/api/general-election-2019
   - https://results.eci.gov.in/
-  reason: ECI's statistical-reports index links the 2019 reports to old.eci.gov.in, which the network proxy refuses (HTTP
-    403); results.eci.gov.in no longer serves 2019 pages.
+  reason: ECI's statistical-reports index links the 2019 reports to old.eci.gov.in, which resets the connection (retried 2026-12-05
+    after the host was allowed); results.eci.gov.in no longer serves 2019 pages.
 - section: affidavits
-  item: 'whole file held back (affidavits.yaml not written): movable assets 2019 and 2024'
+  item: movable assets total and breakdown (cash, deposits, investments, vehicles, jewellery), 2019 and 2024
   looked_at:
   - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
@@ -33,18 +33,18 @@ gaps:
   - https://www.myneta.info/compare_profile.php?group_id=anvDE7GxJZZ6aJ66GjGn
   - https://affidavit.eci.gov.in/CandidateCustomFilter
   - https://ceo.karnataka.gov.in/
-  reason: The schema requires a movable-assets figure for every affidavit. MyNeta renders the movable-assets table through
-    an obfuscated script (not in the page HTML) and the compare page shows totals only; affidavit.eci.gov.in returns 403;
-    ceo.karnataka.gov.in resets the connection. The rest of both affidavits (education, occupation, income sources, totals
-    Rs 13,46,593 and Rs 4,10,30,489, immovable Nil, liabilities Nil, ITR, 3 pending cases in 2024) is sourced and ready once
-    movable can be read or the field is made optional.
+  reason: MyNeta renders the movable-assets table through an obfuscated script (not in the page HTML) and the compare page
+    shows totals only; affidavit.eci.gov.in returns 403; ceo.karnataka.gov.in resets the connection. Movable is not recorded;
+    total and immovable (declared Nil) are.
 - section: affidavits
   item: legal description of Representation of the People Act, 1951 section 123(3A)
   looked_at:
-  - https://indiacode.nic.in/
-  - https://www.indiacode.nic.in/simple-search?query=Representation+of+the+People+Act%2C+1951
-  reason: indiacode.nic.in redirects to www.indiacode.nic.in, which the network proxy refuses (HTTP 403). The affidavit gives
-    no description; only its own wording would be used.
+  - https://www.indiacode.nic.in/
+  - https://www.indiacode.nic.in/simple-search?query=Representation+of+the+People+Act
+  - https://indiacode.gov.in/
+  reason: 'www.indiacode.nic.in now only shows a notice that India Code moved to indiacode.gov.in (search returned 504); indiacode.gov.in
+    is not reachable from this environment and is not on the approved list (source not yet approved: indiacode.gov.in). The
+    description uses the affidavit''s own wording.'
 - section: affidavits
   item: original ECI affidavit links (2019, 2024)
   looked_at:
@@ -81,7 +81,7 @@ gaps:
   item: DISHA meetings and role
   looked_at:
   - https://disha.gov.in/
-  reason: disha.gov.in still refused by the network proxy (HTTP 403) on retry.
+  reason: disha.gov.in returns HTTP 401 (login required) on retry, 2026-12-05.
 - section: duties
   item: SAGY villages adopted
   looked_at:
