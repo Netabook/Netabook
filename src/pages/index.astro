@@ -25,16 +25,18 @@ const mps = [...state.mps].sort((a, b) => a.entry.pc_number - b.entry.pc_number)
           // Unreviewed MPs show only the constituency: names and parties appear once sourced and reviewed.
           const inner = (
             <>
-              <span class="num" style="font-size:0.85rem; color:var(--ink-3); padding-top:0.2rem">{String(m.entry.pc_number).padStart(2, "0")}</span>
+              {B?.photo
+                ? <img src={`${base}/${B.photo.value}`} width="372" height="480" alt="" loading="lazy" decoding="async" style="width:2.6rem;height:auto;aspect-ratio:372/480;border-radius:8px;object-fit:cover;background:var(--surface-2)" />
+                : <span aria-hidden="true" style="width:2.6rem;aspect-ratio:372/480;border-radius:8px;display:grid;place-items:center;background:var(--surface-2);color:var(--ink-3);font:700 0.8rem/1 var(--sans)">{String(m.entry.pc_number).padStart(2, "0")}</span>}
               <span>
-                <span style="display:block; font:400 1.45rem/1.15 var(--display)">{m.entry.constituency}</span>
+                <span style="display:block; font:650 1.2rem/1.15 var(--sans); letter-spacing:-0.02em"><span class="num" style="color:var(--ink-3); font-weight:500; font-size:0.85rem; margin-right:0.35rem">{String(m.entry.pc_number).padStart(2, "0")}</span>{m.entry.constituency}</span>
                 {B && <span style="display:block">{B.name.value} · {B.party.value}</span>}
                 <span class="kicker" style="display:block; margin-top:0.3rem">{B ? `${done} of ${SECTIONS.length} sections researched` : "Not yet researched"}</span>
               </span>
             </>
           );
           const search = `${m.entry.constituency} ${m.entry.pc_number} ${B ? `${B.name.value} ${B.party.value}` : ""}`.toLowerCase();
-          const row = "display:grid; grid-template-columns:2.4rem 1fr; gap:0.75rem; padding:0.9rem 0; text-decoration:none";
+          const row = "display:grid; grid-template-columns:2.6rem 1fr; gap:0.85rem; align-items:center; padding:0.8rem 0; text-decoration:none";
           return (
             <li data-search={search} style="border-bottom:1px solid var(--rule)">
               {B ? <a href={`${base}/karnataka/${m.entry.mp_id}/`} style={row}>{inner}</a> : <div style={row}>{inner}</div>}
@@ -42,6 +44,7 @@ const mps = [...state.mps].sort((a, b) => a.entry.pc_number - b.entry.pc_number)
           );
         })}
       </ol>
+      <p class="muted" style="font-size:0.78rem; margin-top:0.75rem">Photos: sansad.in (Lok Sabha Secretariat), the official photograph on each member's Sansad record. Each profile page links the exact record.</p>
       <p id="none" class="muted" hidden>No MP matches that search.</p>
     </section>
   </div>
