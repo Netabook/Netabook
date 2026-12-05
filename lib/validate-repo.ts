@@ -113,7 +113,8 @@ export function validateRepo(root: string, today: string): { errors: Issue[]; wa
 
   const rosterIds = new Map<string, Set<string>>(); // state -> mp ids
   const officialAccounts = new Map<string, string[]>(); // mp folder -> account urls
-  const tier3Quotes = new Map<string, { file: string; path: string; url: string }[]>();
+  const tier3Quotes = new Map<string, { file: string; path: string; url: string; origin: string }[]>();
+  const mpParty = new Map<string, string>(); // mp folder -> party (basics)
   const mpFolders: { state: string; mp: string; file: string }[] = [];
 
   for (const abs of files.sort()) {
@@ -144,10 +145,14 @@ export function validateRepo(root: string, today: string): { errors: Issue[]; wa
       const key = `${state}/${k.mpFolder}`;
       if (k.kind === "basics" && isObj(doc) && Array.isArray(doc.official_accounts))
         officialAccounts.set(key, doc.official_accounts.map((a: any) => String(a?.value ?? "")).filter(Boolean));
+      if (k.kind === "basics" && isObj(doc) && isObj(doc.party) && typeof doc.party.value === "string")
+        mpParty.set(key, doc.party.value);
       walk(doc, "", (n, path) => {
-        if (isSource(n) && n.tier === 3 && /(^|\.)quote\.source$/.test(path)) {
+        const q = isObj(n.quote) ? n.quote : null;
+        const src = q && isObj(q.source) ? q.source : null;
+        if (src && isSource(src) && src.tier === 3) {
           const list = tier3Quotes.get(key) ?? [];
-          list.push({ file, path, url: String(n.url) });
+          list.push({ file, path: path ? `${path}.quote.source` : "quote.source", url: String(src.url), origin: String(n.origin ?? "own") });
           tier3Quotes.set(key, list);
         }
       });
@@ -155,10 +160,21 @@ export function validateRepo(root: string, today: string): { errors: Issue[]; wa
     checkSourcesAndDates(doc, file, approved, today, errors, warnings);
   }
 
-  // Tier 3 quotes must come from the MP's own declared official accounts.
+  // Tier 3 quotes: the MP's own words come from their declared official accounts;
+  // party-manifesto items come from the site of the MP's own party.
+  const norm = (s: string) => s.trim().toLowerCase();
   for (const [folder, quotes] of tier3Quotes) {
     const accounts = officialAccounts.get(folder) ?? [];
     for (const q of quotes) {
+      const host = hostOf(q.url);
+      const site = host ? approved.find((a) => a.party && onDomain(host, a.domain)) : undefined;
+      if (q.origin === "party_manifesto") {
+        const party = mpParty.get(folder);
+        if (!site) errors.push({ file: q.file, path: q.path, message: `party manifesto item must come from a party's own site listed in sources/approved.yaml: ${q.url}` });
+        else if (!party || norm(site.party!) !== norm(party))
+          errors.push({ file: q.file, path: q.path, message: `party manifesto item must come from the MP's own party (${party ?? "party not recorded"}), not ${site.party}: ${q.url}` });
+        continue;
+      }
       const ok = accounts.some((a) => {
         const base = a.replace(/\/+$/, "").toLowerCase();
         const u = q.url.toLowerCase();

@@ -8,6 +8,8 @@ export const ApprovedSource = z
     domain: z.string().regex(/^[a-z0-9.-]+$/),
     tier: z.union([z.literal(1), z.literal(2), z.literal(3)]),
     name: z.string().min(1),
+    /** Set on a party's own site: tier 3, usable only for that party's manifesto items. */
+    party: z.string().min(1).optional(),
   })
   .strict();
 export type ApprovedSource = z.infer<typeof ApprovedSource>;
