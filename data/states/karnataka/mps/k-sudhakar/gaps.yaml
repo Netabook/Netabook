@@ -34,16 +34,11 @@ gaps:
     (06-Jun-2018 - 2019), 'Honoray Consul for Sri Lanka' (03-Jul-2008 - 2010) and 'Member Karnataka State Legal Services Authority'
     (06-Jun-2008 - 2011) with year-only end dates; not entered as earlier_offices because the end months are not given.
 - section: affidavits
-  item: movable assets total, by-holder split and movable breakdown (cash, deposits, investments, vehicles, jewellery) for
-    2013, 2018, 2019, 2023, 2024
+  item: assets split by self / spouse / dependents (by_holder)
   looked_at:
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
   - https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
-  - https://affidavit.eci.gov.in/CandidateCustomFilter
-  - https://ceo.karnataka.gov.in/
-  reason: MyNeta renders the movable-assets table through a script (not in the page HTML); affidavit.eci.gov.in and ceo.karnataka.gov.in
-    are not reachable. Subtracting immovable from total would be arithmetic between declared values, so movable is not recorded.
-    Total, immovable, liabilities are recorded.
+  reason: 'MyNeta shows movable assets in separate columns per holder (self, spouse, dependents, and HUF where listed), but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded. by_holder is not recorded.'
 - section: affidavits
   item: original ECI affidavit links (2013, 2018, 2019, 2023, 2024)
   looked_at:
