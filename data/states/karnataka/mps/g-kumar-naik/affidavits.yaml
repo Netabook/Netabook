@@ -69,17 +69,6 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2024'
       checked: '2026-12-05'
-  liabilities:
-    value: 50402455
-    unit: inr
-    source:
-      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
-      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
-      tier: 2
-      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
-    as_of: '2024'
-    checked: '2026-12-05'
-    note: MyNeta shows 'Rs 5,04,02,455.94'. The schema takes whole rupees, so the 94 paise are not included in this value.
   government_dues:
     value: 0
     unit: inr
