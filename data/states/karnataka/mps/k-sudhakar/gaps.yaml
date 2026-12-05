@@ -1,0 +1,133 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5602?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/5602?locale=en
+  reason: Sansad's facebook and twitter fields are blank and no other tier 1/2 page fetched names an account, so official_accounts
+    is not listed.
+- section: elections
+  item: votes, vote %, margin, turnout, electors, NOTA for 2013, 2018, 2019 bye-election and 2023 Karnataka Assembly elections
+  looked_at:
+  - https://www.myneta.info/karnataka2023/index.php?action=show_winners&sort=default
+  - https://ceo.karnataka.gov.in/
+  - https://old.eci.gov.in/
+  reason: ECI Assembly statistical reports were not reached; MyNeta pages fetched show winner marks and affidavits only. ceo.karnataka.gov.in
+    and old.eci.gov.in are not reachable from this environment.
+- section: elections
+  item: 2008 Karnataka Assembly election and any earlier election
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5602&locale=en
+  - https://www.myneta.info/compare_profile.php?group_id=qveUdXza79SCBzQiWP2e
+  reason: MyNeta lists affidavits for 2013, 2018, 2018 bye-election (2019), 2023 and Lok Sabha 2024 only; no fetched page
+    states whether any earlier election was contested.
+- section: basics
+  item: Sansad positions held without a period or office detail
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5602&locale=en
+  reason: Sansad lists 'Member, Committee on Subordinate Legislation' (06-Jun-2013 - 2018), 'Member, Public Accounts Committee'
+    (06-Jun-2018 - 2019), 'Honoray Consul for Sri Lanka' (03-Jul-2008 - 2010) and 'Member Karnataka State Legal Services Authority'
+    (06-Jun-2008 - 2011) with year-only end dates; not entered as earlier_offices because the end months are not given.
+- section: affidavits
+  item: movable assets total, by-holder split and movable breakdown (cash, deposits, investments, vehicles, jewellery) for
+    2013, 2018, 2019, 2023, 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+  - https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+  - https://affidavit.eci.gov.in/CandidateCustomFilter
+  - https://ceo.karnataka.gov.in/
+  reason: MyNeta renders the movable-assets table through a script (not in the page HTML); affidavit.eci.gov.in and ceo.karnataka.gov.in
+    are not reachable. Subtracting immovable from total would be arithmetic between declared values, so movable is not recorded.
+    Total, immovable, liabilities are recorded.
+- section: affidavits
+  item: original ECI affidavit links (2013, 2018, 2019, 2023, 2024)
+  looked_at:
+  - https://affidavit.eci.gov.in/CandidateCustomFilter
+  reason: affidavit.eci.gov.in is not reachable from this environment; MyNeta mirror pages are linked as the document.
+- section: affidavits
+  item: occupation of self, 2019 bye-election affidavit
+  looked_at:
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=8701
+  reason: MyNeta's Self Profession and Spouse Profession fields are blank; recorded as 'Not stated'.
+- section: affidavits
+  item: sources of income, 2013, 2018 and 2019 affidavits
+  looked_at:
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=306
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6377
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=8701
+  reason: No Sources Of Income section on the MyNeta pages for these affidavits.
+- section: affidavits
+  item: government dues grand total, 2023 and 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+  - https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+  reason: MyNeta shows 'Grand Total of all Govt Dues' as Nil while listing GST dues of Rs 72,000 under item ii; the 72,000
+    is recorded with this note.
+- section: affidavits
+  item: legal descriptions of IPC sections 499, 500, 501 and 34 from India Code
+  looked_at:
+  - https://indiacode.nic.in/
+  reason: indiacode.nic.in is not reachable from this environment; descriptions are the wording shown on the MyNeta affidavit
+    page (Brief Details of IPC / BNS), not India Code.
+- section: affidavits
+  item: 'case details: FIR number, police station, cognizance date, charge-framing date'
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+  - https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+  reason: MyNeta shows only PCR/CC number, court, sections, charges framed (No) and appeal petition number; no FIR number
+    or police station is shown.
+- section: affidavits
+  item: ADR serious-case classification
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+  reason: MyNeta page does not state a serious/not serious classification for the declared case in the fetched HTML.
+- section: parliament
+  item: attendance and counts for earlier Lok Sabha terms
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+  reason: PRS lists the 18th Lok Sabha as First Term; no earlier Lok Sabha term to record.
+- section: parliament
+  item: question links (url) and sansad.in cross-check of the questions list
+  looked_at:
+  - https://sansad.in/ls/questions/questions-and-answers
+  reason: The list is from PRS MP Track (224 questions as counted by PRS); sansad.in question search was not cross-checked.
+- section: parliament
+  item: committee memberships beyond those on the Sansad profile
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5602&locale=en
+  reason: Only Committee on Finance (Member) is listed for the 18th Lok Sabha on the Sansad profile.
+- section: mplads
+  item: whole section (entitlement, year totals, works)
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://esakshi.mospi.gov.in/
+  - https://mplads.gov.in/
+  reason: The MPLADS dashboard at mplads.mospi.gov.in loads data through scripted interactive requests not available as pages;
+    esakshi.mospi.gov.in and mplads.gov.in are not reachable.
+- section: duties
+  item: DISHA meetings and role (Chikkaballapur, Bangalore Rural, Kolar, Bangalore districts)
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in returns 401 from this environment.
+- section: duties
+  item: SAGY villages adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in is not reachable from this environment.
+- section: promises
+  item: MP own statements and BJP manifesto items for Chikkballapur / Karnataka
+  looked_at:
+  - https://sansad.in/api_ls/member/5602?locale=en
+  reason: No official X or Facebook account is listed on a tier 1/2 page, so no tier 3 quote can be recorded; the BJP manifesto
+    is not on the approved source list.
+- section: affidavits
+  item: Liabilities 2023 and Lok Sabha 2024, calculated-sum figure differs from Grand Total of Liabilities (as per affidavit)
+  looked_at:
+  - https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+  reason: 'MyNeta shows two figures on each page. 2023 - Liabilities header (calculated sum) Rs 20,67,78,283; Grand Total of Liabilities (as per affidavit) Rs 20,67,06,283. 2024 - header Rs 20,35,20,949; Grand Total (as per affidavit) Rs 20,34,48,949. The as-per-affidavit figure is recorded; the difference is not explained on the pages.'

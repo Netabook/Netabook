@@ -1,0 +1,3210 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 92
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 37
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026. PRS state average 11.8, national average 21.7.'
+  questions_count:
+    value: 224
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026. PRS state average 96, national average 120.'
+  private_bills_count:
+    value: 2
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026. PRS state average 0.1, national average 0.4.'
+  questions:
+  - value:
+      date: '2026-08-13'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Air Connectivity under RCS-UDAN
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-12'
+      type: starred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Implementation of National Food Security Act
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-11'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Startup India Initiative in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-10'
+      type: unstarred
+      ministry: Finance
+      subject: Role of PFMS in Strengthening Direct Benefit Transfer
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-07'
+      type: starred
+      ministry: Health and Family Welfare
+      subject: Allocation of Funds under PM-ABHIM
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Multimodal Logistics Parks under Bharatmala Pariyojana
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: DBT in Implementation of Scholarship Schemes for Tribals
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Potable Water Supply under AMRUT 2 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Parliamentary Affairs
+      subject: Onboarding of Legislatures onto the NeVA
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Implementation of e-Jagriti Platform
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Prime Minister
+      subject: Mission Karmayogi & iGOT Digital Capacity Building
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Prime Minister
+      subject: Gaganyaan Mission and Bharatiya Antariksh Station
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Panchayat Empowerment & Accountability Incentive Scheme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-03'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Establishment of New KICs in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-31'
+      type: starred
+      ministry: Health and Family Welfare
+      subject: Services at AAMs in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-30'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Status of SCM in Bengaluru, Mangaluru and Tumakuru
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-29'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Green Energy Corridor in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-29'
+      type: unstarred
+      ministry: Parliamentary Affairs
+      subject: Capacity-building Programmes
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-29'
+      type: unstarred
+      ministry: Science and Technology
+      subject: Women in Science and Engineering-KIRAN (WISE-KIRAN) Programme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-28'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Composite Medical Health for Transgender Persons
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-27'
+      type: unstarred
+      ministry: Education
+      subject: Expansion of Digital Learning, Research and Creative Technology Initiatives
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-27'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Craftsmen Training Scheme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-24'
+      type: starred
+      ministry: Law and Justice
+      subject: Judicial Infrastructure in Subordinate Courts
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-23'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Air Cargo Infrastructure
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: Coal
+      subject: Operationalisation of Auctioned Coal Blocks
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Skilled Manpower for Semiconductor Manufacturing Projects
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-21'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Scholarship Scheme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-20'
+      type: starred
+      ministry: Education
+      subject: Comprehensive Implementation Report Card for NEP 2020
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Expansion of Eligibility under PMIS
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Expansion of Airport Infrastructure
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Review of Implementation of Jal Jeevan Mission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Fortified Rice
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Science and Technology
+      subject: Participation of Women in STEM Fields
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Railways
+      subject: Bengaluru Suburban Rail Project
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-30'
+      type: unstarred
+      ministry: Finance
+      subject: Integration of CBDC Tokens into Public Distribution System (PDS)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-30'
+      type: unstarred
+      ministry: Finance
+      subject: Growing Fiscal Deficit of State Governments
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-30'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Plantation Activities under Green India Mission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Prime Minister
+      subject: Uranium Supply Contract
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Impact of Renewable Energy Penetration on Grid Stability
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Rural Development
+      subject: Status of Lakhpati Didi
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Cumulative Capacity under ACC-PLI
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: District Export Hubs
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-23'
+      type: unstarred
+      ministry: Finance
+      subject: Borrowings and Fiscal Management of Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-20'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Status of NMR and U5MR
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-20'
+      type: unstarred
+      ministry: AYUSH
+      subject: Expansion and Cultivation of Medicinal Plants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Green Hydrogen Mission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-17'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Vaccination Coverage under LHDCP
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-17'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Modernisation of Fire Services
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-17'
+      type: unstarred
+      ministry: Agriculture And Farmers Welfare
+      subject: Paramparagat Krishi Vikas Yojana in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Finance
+      subject: Pradhan Mantri Mudra Yojana (PMMY)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Education
+      subject: Digital Learning Initiatives through DIKSHA
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-13'
+      type: starred
+      ministry: Health and Family Welfare
+      subject: Status of Ayushman Bharat Digital Mission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: PM-RAHAT Scheme for Road Accident Victims
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Expansion of PM SVANidhi Scheme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Status of Inter-linking of River Basins related to Krishna River
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-11'
+      type: unstarred
+      ministry: Prime Minister
+      subject: Nuclear Energy Mission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-11'
+      type: unstarred
+      ministry: Science and Technology
+      subject: High-impact Research Areas
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Rural Development
+      subject: Transitioning from MGNREGS to VB-G RAM G
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Promoting Parametric Form of Insurance under PMFBY
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Khelo Bharat Niti and National Sports Policy, 2025
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Companies moving out of Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-13'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Adulteration in Diary Products
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Cancellation of Driving License and e-Challan System
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-11'
+      type: unstarred
+      ministry: Prime Minister
+      subject: Deployment of ANEEL
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Narcotics Coordination Mechanism
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-09'
+      type: unstarred
+      ministry: Education
+      subject: Audit of RUSA Funds in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: AYUSH
+      subject: AYUSH Nivesh Saarthi
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Ayushman Vay Vandana Card
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: AYUSH
+      subject: National Policy for Promotion of
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Assessments Regarding Depleting Groundwater Levels
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Safety Audits by DGCA
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Debt Position of NHAI
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Rationalisation of Aviation Turbine Fuel
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Implementation of Schemes in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Implementation of National Green Hydrogen Mission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-03'
+      type: unstarred
+      ministry: Rural Development
+      subject: Pradhan Mantri Awas Yojana - Gramin (PMAY-G)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-03'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Urban Flood Risk Management Programme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-03'
+      type: unstarred
+      ministry: Rural Development
+      subject: Old Age Pension Scheme under NSAP
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-02'
+      type: unstarred
+      ministry: Education
+      subject: Autonomous Status for CESCK
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-01-29'
+      type: starred
+      ministry: Jal Shakti
+      subject: Projects under PMKSY in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-01-29'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: PLI Scheme for Food Processing Industries
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-01-29'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Status of Project Completion under Smart Cities Mission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-19'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Funds under ICDS
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Status of Yettinahole Project
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Foreign Trade Agreements and Rupee Trade
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Criteria for selection of Aspirational Districts under PMDDKY
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-15'
+      type: unstarred
+      ministry: Tourism
+      subject: Development of Tourist Sites at Chikkaballapur
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-12'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Issue of Ayushman Vay Vandana Yojana Cards
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-11'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Impact of Jal Jeevan Mission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-11'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Surge Pricing by App- based Cabs
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-10'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Nutritional Diversification Under PMGKAY
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-09'
+      type: unstarred
+      ministry: Rural Development
+      subject: National Social Assistance Program
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Finance
+      subject: Success of Unified Payments Interface
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Education
+      subject: Quality of Mid-Day Meal
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-05'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Affordable Healthcare and Medical Value Tourism
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-05'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Ensuring the Quality of Nutraceuticals
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-04'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Drone Manufacturing Sector
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-03'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Common Service Centres in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-01'
+      type: unstarred
+      ministry: Finance
+      subject: Inflation Level in Country
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-21'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Integrated Cold Chain And Value Addition Infrastructure Scheme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-21'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Food Fortification Project
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-21'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Share Of India In Global Energy Consumption
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-21'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Modernisation Of Framework Governing Oil And Gas Exploration
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-20'
+      type: unstarred
+      ministry: Mines
+      subject: Implementation Of Critical Mineral Mission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-19'
+      type: unstarred
+      ministry: Rural Development
+      subject: Gram Sadak Survey App under PMGSY
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-18'
+      type: unstarred
+      ministry: Finance
+      subject: National Bank for Infrastructure Development
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-12'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: RGM and AHIDF in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-11'
+      type: starred
+      ministry: Finance
+      subject: GST Notices to Small Traders/Street Vendors
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-11'
+      type: unstarred
+      ministry: Finance
+      subject: Data on Cross-Border UPI Transaction
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-08'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Delay in Fund Disbursement in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Inter-departmental Coordination for JJM
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-06'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Advantages of Deep Ocean Mission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-05'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Funds Allocation to Agriculture Sector
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-04'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Sports Infrastructure in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Satellite-based
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: HN Valley and KC Valley Projects
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-30'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: PM-KUSUM in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Population Census-2027
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-28'
+      type: starred
+      ministry: Youth Affairs and Sports
+      subject: Khelo Bharat Niti
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-25'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Zero Dose Vaccination
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-25'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Reform in Pharmaceutical Sector
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-24'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Rest Hours for Pilots
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-23'
+      type: unstarred
+      ministry: Prime Minister
+      subject: India's Space Technology Collaborations
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Cooperation
+      subject: Primary Agriculture Cooperative Credit Societies Expansion
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Boosting Services Exports
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Agricultural Imports
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-21'
+      type: unstarred
+      ministry: Education
+      subject: Implementation of PM-SHRI Scheme in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-04'
+      type: unstarred
+      ministry: External Affairs
+      subject: India's Diplomatic Presence in Africa
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-04'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Poshan Abhiyaan
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Waste to Energy Projects
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Targets under Swachh Bharat Mission - Urban
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Food Processing Sector in Global Market
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Expansion of EMRS
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-02'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Complaints regarding Pornographic Content on OTT Platforms
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-01'
+      type: starred
+      ministry: Textiles
+      subject: Silk Production
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-01'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Production Linked Incentive (PLI) Scheme for Automobile and Auto Components Industry
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-01'
+      type: unstarred
+      ministry: Cooperation
+      subject: Computerization of Records of Registrar of Cooperative Societies
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-28'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Upgradation of Anganwadi Centres
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-27'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Domestic Passenger Data
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-27'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Credit Guarantee Scheme for MSMEs
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-27'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Training under PM Vishwakarma Yojana
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-27'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Seed Capital Assistance to SHGs
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-26'
+      type: unstarred
+      ministry: Prime Minister
+      subject: Pending Public Grievances
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-26'
+      type: unstarred
+      ministry: Prime Minister
+      subject: Nuclear Mission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-25'
+      type: unstarred
+      ministry: Rural Development
+      subject: Timely Completion of Roads under PMGSY
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-25'
+      type: unstarred
+      ministry: Rural Development
+      subject: Social Audit of MGNREGS
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Cases of Non-alcoholic Fatty Liver Diseases
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Multi-Drug Resistant Tuberculosis
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-20'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Increasing of Ethanol Blending beyond 20%
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-20'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Water available at various Reservoirs in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-19'
+      type: unstarred
+      ministry: Planning
+      subject: Atal Innovation Mission
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Cooperation
+      subject: Uniform Software for Primary Agricultural Credit Societies
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Cooperation
+      subject: Yuva Sahakar Yojana
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Benefits from Trade Deals
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Waste Recycling and Climate Change 2025 Conclave
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Culture
+      subject: Repatriation of Artefacts through Cultural Property Agreement
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Finance
+      subject: India's Rating in FATF
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Reduction of India's Dependence on Crude Oil Imports
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Skill Development and Workforce Training in Aerospace Manufacturing
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-12'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Grid Stability with Increasing Renewable Energy Share
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-12'
+      type: unstarred
+      ministry: Railways
+      subject: Railways Boost Recruitment
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-11'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Performance of PMFBY in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-10'
+      type: starred
+      ministry: Finance
+      subject: Increase in Deposit Insurance Limits
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-10'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Restructuring Skill India Programme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-10'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Conservation and Restoration of Wetlands
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-13'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Exempting Farmers on NH Tolls
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-11'
+      type: starred
+      ministry: Agriculture and Farmers Welfare
+      subject: Setting up of Organic Compost and Bio-gas Plants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-11'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Report on Impact of Climate Change on Agriculture
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-10'
+      type: starred
+      ministry: Finance
+      subject: Welfare of Banking Correspondents
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-07'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Affordable Medicines for Rare Diseases
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-06'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Schemes for Rainwater Harvesting
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-06'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Pradhan Mantri Krishi Sinchayee Yojana in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-04'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Data Regarding Foreign Direct Investment
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-03'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Skill Development of Marginalized Communities
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-03'
+      type: unstarred
+      ministry: Education
+      subject: Entrance Coaching Institutes
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-20'
+      type: unstarred
+      ministry: AYUSH
+      subject: Shortage of Raw Material for
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-20'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Violence against Medical Professionals
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-19'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Kerosene Allocation for Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-18'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Produce Procurement by FCI
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-17'
+      type: starred
+      ministry: Commerce and Industry
+      subject: Halal Certifications
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-16'
+      type: starred
+      ministry: Labour and Employment
+      subject: Complaints Lodged on the SAMADHAN Portal
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-13'
+      type: starred
+      ministry: Chemicals and Fertilizers
+      subject: New Jan Aushadhi Kendras
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-12'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Development of the Food Processing Industry
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-12'
+      type: unstarred
+      ministry: Power
+      subject: LED Bulbs under UJALA
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-11'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Green Energy Corridors
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Cases of Cyber Crimes
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Schemes for Senior Citizens
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Export Targets for 2029-30
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-09'
+      type: unstarred
+      ministry: Education
+      subject: Women Enrollment in Higher Educational Institutions
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-06'
+      type: starred
+      ministry: Law and Justice
+      subject: Setting up of Fast Track Special Courts
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-06'
+      type: unstarred
+      ministry: External Affairs
+      subject: South-South Cooperation
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-05'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Food Parks under PMKSY
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-05'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Extraction of Ground Water for Commercial and Industrial Purposes
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-04'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: PLI Scheme for Solar PV Module
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-04'
+      type: unstarred
+      ministry: Railways
+      subject: Railway Electrification
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-04'
+      type: unstarred
+      ministry: Prime Minister
+      subject: Disposal Ratio of Public Grievances
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-03'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Crop Insurance Schemes
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-11-29'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Adequate Medical Services in Chikkaballapur
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-11-28'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Hike in Air Ticket Price
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Railways
+      subject: Expedition of Chikkaballapur-Sri Satya Sai Prashanti Nilayam Line
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-11-25'
+      type: starred
+      ministry: Education
+      subject: Promotion of Kannada Language in Schools
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-11-25'
+      type: unstarred
+      ministry: Tourism
+      subject: Swadesh Darshan Scheme 2 0 in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-09'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Mental Health Care
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-09'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Accessibility of Medical Seat
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-08'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Usage of Treated Sewage Water
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-07'
+      type: unstarred
+      ministry: Railways
+      subject: Old and Dirty Railway Coaches
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-06'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Production of Chikkaballapur Blue Grapes
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-05'
+      type: unstarred
+      ministry: Tourism
+      subject: Agri Tourism
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-05'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Skill Training Programme at Chikkaballapur, Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-02'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: U-WIN Platform
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-02'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Attacks against Women and Children
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-01'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Houses sanctioned under PMAY-U in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-01'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: PM Vishwakarma Yojana
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-31'
+      type: unstarred
+      ministry: Coal
+      subject: Accidents in Coal Mines
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-30'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Climate Change Induced Drought
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-30'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Promotion of GI Tag
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-29'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Data of Enrollment in EPF Schemes
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-26'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Cases of Dengue in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-26'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Fertilizer Subsidy to Farmers
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-25'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Indigenous Petroleum Reserves
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-24'
+      type: unstarred
+      ministry: Railways
+      subject: Amrit Bharat Station Scheme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-24'
+      type: unstarred
+      ministry: Railways
+      subject: New Railway Lines for Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-22'
+      type: unstarred
+      ministry: Education
+      subject: Utilization of Central Fund in Government Schools/Newly Sanctioned KVs
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-22'
+      type: unstarred
+      ministry: Finance
+      subject: Data on Credit Flow from Banks to Agriculture Sector
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Questions details table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates:
+  - value:
+      date: '2026-08-12'
+      title: Regarding need for a comprehensive and coordinated approach to combat cyber fraud across the country
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-08-07'
+      title: Regarding need to adopt a uniform National Framework to declare Cancer as a notifiable disease
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-27'
+      title: Regarding need to include Chikkaballapur district in Karnataka under Integrated Development of Horticulture (MIDH)
+        Mission
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-22'
+      title: Regarding need for financial and technical support to expedite completion of Bengaluru Suburban Railway Project
+        in Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-27'
+      title: Concern Regarding Irrigation and Drinking Water Scarcity in Bayaluseeme Region of Karnataka.
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-24'
+      title: The Finance Bill, 2026
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-23'
+      title: Regarding need to ensure district level contingency planning to address likely adverse impact of El Nino on monsoonal
+        rainfall and agrarian activity in the country
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-17'
+      title: Regarding need to put restriction on selling of cocktails containing high alcohol spirits in retail outlets adjacent
+        to educational institutions in the country
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-10'
+      title: Regarding need for expeditious implementation of the Krishna river interlinking project to address water crisis
+        in different parts of Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-03'
+      title: Regarding need to take comprehensive measures to control drug addiction cases in Karnataka and other parts of
+        country
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-12'
+      title: Regarding need to develop Chikkaballapur in Karnataka as a tourist destination under PRASHAD and Swadesh Darshan
+        2.0 Schemes
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-04'
+      title: Demand for Fair Wages and Social Security for Anganwadi and Midday-Meal Workers in Karnataka
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-04'
+      title: Regarding need to impress upon the State Government of Karnataka to expedite completion of Bangalore Suburban
+        Railway Transport System
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-18'
+      title: Regarding need to ensure efficient functionality of Nandi Medical College and Research Institute at Chikkaballapur
+        in Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-05'
+      title: Regarding need to expedite the process of land acquisition for Bengaluru Suburban Railway project in Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-01'
+      title: Regarding shortage of fertilizers in Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-30'
+      title: Demand for the proper distribution of Urea and DAP
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-23'
+      title: Regarding need to comply with crowd management regulations strictly during religious or cultural gatherings/festivals
+        to control stampedes in the country
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-02'
+      title: Regarding delay in distribution of assistive devices to Divyangjans and Senior Citizens in Chikkaballapur Parliamentay
+        Constituency under ADIP and RVY Schemes
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-24'
+      title: Regarding need to establish a Cooperative Bank in Chikkaballapur district, Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-21'
+      title: Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-21'
+      title: Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers
+        Welfare
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-10'
+      title: Regarding need to extend Namma Metro (Bengaluru Metro) to Chikkaballapur
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-11'
+      title: Discussion on The Union Budget � 2025-2026
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-04'
+      title: Motion of Thanks on the President's Address
+      type: Motion of Thanks on the President's Address
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-03'
+      title: Regarding need to establish Regulatory Authority for private Coaching Institutes
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-16'
+      title: Supplementary Demands for Grants - First Batch for 2024-25
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-14'
+      title: Discussion on the glorious journey of 75 years of the Constitution of India
+      type: LS - Short Duration Discussions (Rule-193)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-13'
+      title: Regarding adverse impact of Social media on children of the country
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-11-29'
+      title: Regarding need to convert Pradhan Mantri Fasal Bima Yojana and Pradhan Mantri Kisan Samman Nidhi as umbrella
+        schemes and extend the scheme to other agricultutral activities
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-06'
+      title: Regarding need to provide relief package to farmers of Karnataka affected by drought
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-02'
+      title: Discussion on the Demands for Grants Nos. 46 and 47 under the control of the Ministry of Health and Family Welfare
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-01'
+      title: Discussion on the Demands for Grants Nos. 25 and 26 under the control of the Ministry of Education
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-30'
+      title: (i) General Discussion on the Budget�2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu
+        and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-22'
+      title: Regarding problem of Drought and Depleting ground water level in Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-02'
+      title: Motion of Thanks on the President's Address
+      type: Motion of Thanks on the President's Address
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-01'
+      title: Regarding establishment of flower board in Chikkaballapur
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Debates table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  bills:
+  - value:
+      title: The National Floriculture Board Bill, 2024
+      introduced: '2025-12-05'
+      status: Pending
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Private Member Bills table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  - value:
+      title: The Dairy Farmers (Welfare) Bill, 2024
+      introduced: '2025-12-05'
+      status: Pending
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Sudhakar'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-sudhakar
+      tier: 2
+      locator: Private Member Bills table
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  committees:
+  - value:
+      committee: Committee on Finance
+      role: Member
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5602&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Finance'', period ''26-Sep-2024 onwards'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'
+    note: Sansad lists no end date for this position.

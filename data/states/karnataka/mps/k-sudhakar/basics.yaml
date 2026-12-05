@@ -1,0 +1,159 @@
+mp_id: k-sudhakar
+name:
+  value: Dr. K Sudhakar
+  source:
+    name: Sansad, Lok Sabha member biography (Dr. K Sudhakar)
+    url: https://sansad.in/api_ls/member/5602?locale=en
+    tier: 1
+    locator: fullName
+  as_of: 2024-06
+  checked: '2026-12-05'
+  note: MyNeta spells the 2024 affidavit name 'Dr.K.Sudhakar'; PRS lists 'K Sudhakar'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Sudhakar&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field, mpsno 5602
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1973-06-06'
+  source:
+    name: Sansad, Lok Sabha member biography (Dr. K Sudhakar)
+    url: https://sansad.in/api_ls/member/5602?locale=en
+    tier: 1
+    locator: 'Date of birth: 06-Jun-1973'
+  as_of: '1973-06-06'
+  checked: '2026-12-05'
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (Dr. K Sudhakar)
+    url: https://sansad.in/api_ls/member/5602?locale=en
+    tier: 1
+    locator: 'Party: Bharatiya Janata Party (BJP)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Chikkballapur
+    source:
+      name: Sansad, Lok Sabha member biography (Dr. K Sudhakar)
+      url: https://sansad.in/api_ls/member/5602?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+    note: Sansad and ECI spell the name 'Chikkballapur'.
+  number:
+    value: 27
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-27 (State code S10 Karnataka, PC 27); header 'Chikkballapur-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '27- Chikkballapur' in the ECI Delimitation Order, 2008 (PDF page 209).
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-27 header ''Constituency Name & Code: Chikkballapur-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5602?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5602?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+earlier_offices:
+- value:
+    office: MLA (3 Times)
+    from: '2013-05-12'
+    to: '2023-05-12'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5602&locale=en
+    tier: 1
+    locator: 'Positions held: ''MLA (3 Times)'', period ''12-May-2013 - 12, May 2023'''
+  as_of: '2023-05-12'
+  checked: '2026-12-05'
+  note: Sansad gives the entry as 'MLA (3 Times)' without naming the constituency; MyNeta lists Karnataka Assembly affidavits
+    for Chikkaballapur in 2013, 2018 and the 2019 bye-election.
+- value:
+    office: Cabinet Minister (Twice)
+    from: '2020-01-06'
+    to: '2023-05-13'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5602&locale=en
+    tier: 1
+    locator: 'Positions held: ''Cabinet Minister (Twice)'', period ''06-Jan-2020 - 13 May 2023'''
+  as_of: '2023-05-13'
+  checked: '2026-12-05'
+  note: Sansad gives the entry as 'Cabinet Minister (Twice)' without naming the ministry.
+- value:
+    office: Chairman, Karnataka Pollution Control Board
+    from: '2018-11-09'
+    to: '2019-07-19'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5602&locale=en
+    tier: 1
+    locator: 'Positions held: ''Chairman, Karnataka Pollution Control Board'', period ''09-Nov-2018 - 19 July 2019'''
+  as_of: '2019-07-19'
+  checked: '2026-12-05'
+current_roles:
+- value:
+    role: President
+    body: India-Fiji Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5602&locale=en
+    tier: 1
+    locator: 'Positions held: ''President, India-Fiji Parliamentary Friendship Group'', period ''25 Feb 2026 onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: Committee on Finance
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5602&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Finance'', period ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: keshava.sudhakar@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Dr. K Sudhakar)
+      url: https://sansad.in/api_ls/member/5602?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Sansad also lists drsudhakarofficial@gmail.com.
+  address:
+    value: 347, Peresandra Chikkaballapur Chikkaballapur Karnataka 562104
+    source:
+      name: Sansad, Lok Sabha member biography (Dr. K Sudhakar)
+      url: https://sansad.in/api_ls/member/5602?locale=en
+      tier: 1
+      locator: Permanent address
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Sansad lists no present (Delhi) address for this member.

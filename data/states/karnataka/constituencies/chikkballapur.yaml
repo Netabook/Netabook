@@ -1,0 +1,78 @@
+pc_id: chikkballapur
+state: karnataka
+number:
+  value: 27
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 27 (PDF page 209)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Chikkballapur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 27 (PDF page 209)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-27 header 'Chikkballapur-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 139
+    name: Gauribidanur
+    district: Kolar
+  - number: 140
+    name: Bagepalli
+    district: Kolar
+  - number: 141
+    name: Chikkballapur
+    district: Kolar
+  - number: 150
+    name: Yelahanka
+    district: Bangalore
+  - number: 178
+    name: Hosakote
+    district: Bangalore Rural
+  - number: 179
+    name: Devanahalli (SC)
+    district: Bangalore Rural
+  - number: 180
+    name: Doddaballapur
+    district: Bangalore Rural
+  - number: 181
+    name: Nelamangala (SC)
+    district: Bangalore Rural
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 27 entry (PDF page 209); assembly constituencies listed under ''19 - DISTRICT : KOLAR'' (139-141, PDF page
+      196), ''20 - DISTRICT : BANGALORE'' (150, PDF page 197) and ''21 - DISTRICT : BANGALORE RURAL'' (178-181, PDF pages
+      200-201)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order; district names are the 2008 district names (Chikkaballapur and Ramanagara
+    districts were created later and are not used here).
+districts:
+  value:
+  - Kolar
+  - Bangalore
+  - Bangalore Rural
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Assembly constituencies 139-141 under Kolar, 150 under Bangalore, 178-181 under Bangalore Rural (PDF pages 196-201)
+  as_of: '2008'
+  checked: '2026-12-05'

@@ -1,0 +1,113 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    not_applicable: true
+    reason: 'PRS Legislative Research, MP Track: ''This MP is a minister. Ministers represent the government in debates, so
+      we do not report their participation. They do not sign the attendance register, ask questions, or introduce private
+      member bills.'''
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shobha Karandlaje'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shobha-karandlaje
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    not_applicable: true
+    reason: 'PRS Legislative Research, MP Track: ''This MP is a minister. Ministers represent the government in debates, so
+      we do not report their participation. They do not sign the attendance register, ask questions, or introduce private
+      member bills.'''
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shobha Karandlaje'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shobha-karandlaje
+      tier: 2
+      locator: 'Parliamentary Activity: No. of Debates'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  questions_count:
+    not_applicable: true
+    reason: 'PRS Legislative Research, MP Track: ''This MP is a minister. Ministers represent the government in debates, so
+      we do not report their participation. They do not sign the attendance register, ask questions, or introduce private
+      member bills.'''
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shobha Karandlaje'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shobha-karandlaje
+      tier: 2
+      locator: 'Parliamentary Activity: No. of Questions'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  private_bills_count:
+    not_applicable: true
+    reason: 'PRS Legislative Research, MP Track: ''This MP is a minister. Ministers represent the government in debates, so
+      we do not report their participation. They do not sign the attendance register, ask questions, or introduce private
+      member bills.'''
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Shobha Karandlaje'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/shobha-karandlaje
+      tier: 2
+      locator: 'Parliamentary Activity: Private Member''s Bills'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+- lok_sabha: 17
+  attendance_pct:
+    value: 89
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: Shobha Karandlaje'
+      url: https://prsindia.org/mptrack/17-lok-sabha/shobha-karandlaje
+      tier: 2
+      locator: Attendance, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS data period 01-06-2019 to 10-02-2024; PRS notes on this page that the MP is a minister and that ministers do
+      not sign the attendance register, ask questions or introduce private member bills.
+  attendance_state_avg:
+    value: 71
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: Shobha Karandlaje'
+      url: https://prsindia.org/mptrack/17-lok-sabha/shobha-karandlaje
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 79
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: Shobha Karandlaje'
+      url: https://prsindia.org/mptrack/17-lok-sabha/shobha-karandlaje
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+  debates_count:
+    value: 20
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: Shobha Karandlaje'
+      url: https://prsindia.org/mptrack/17-lok-sabha/shobha-karandlaje
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS state average 10.8, national average 24.4.
+  questions_count:
+    value: 131
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: Shobha Karandlaje'
+      url: https://prsindia.org/mptrack/17-lok-sabha/shobha-karandlaje
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS state average 83, national average 77.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: Shobha Karandlaje'
+      url: https://prsindia.org/mptrack/17-lok-sabha/shobha-karandlaje
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS state average N/A, national average 0.3.

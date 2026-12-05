@@ -1,0 +1,868 @@
+affidavits:
+- election_year: 2009
+  house: lok_sabha
+  constituency: Bangalore Central
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C.Mohan, Bangalore Central'
+    url: https://www.myneta.info/ls2009/candidate.php?candidate_id=742
+    tier: 2
+  education:
+    value:
+      qualification: 2nd PUC
+      institution: Vijaya College, Jayanagar, Bangalore
+      year: '1981'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C.Mohan, Bangalore Central'
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=742
+      tier: 2
+      locator: Educational Details
+    as_of: '2009'
+    checked: '2026-12-05'
+    note: 'Declared: ''2nd PUC VIJAYA COLLEGE JAYANAGAR BANGALORE 1981''. MyNeta category: 12th Pass.'
+  occupation_self:
+    value: Not shown on the MyNeta page
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C.Mohan, Bangalore Central'
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=742
+      tier: 2
+      locator: 'Self Profession: field not shown on this page'
+    as_of: '2009'
+    checked: '2026-12-05'
+    note: The 2009 MyNeta page shows no profession field (see gaps.yaml).
+  assets:
+    immovable:
+      value: 18441000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C.Mohan, Bangalore Central'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=742
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit), total column'
+      as_of: '2009'
+      checked: '2026-12-05'
+      note: Movable assets are not recorded (see gaps.yaml).
+    total:
+      value: 53729000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C.Mohan, Bangalore Central'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=742
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2009'
+      checked: '2026-12-05'
+  liabilities:
+    value: 32887000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C.Mohan, Bangalore Central'
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=742
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2009'
+    checked: '2026-12-05'
+    note: Value is the 'Totals' row of the liabilities table; this page has no 'Grand Total (as per affidavit)' row.
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C.Mohan, Bangalore Central'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=742
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases: 1; Details of Criminal Cases: Cases where accused'
+      as_of: '2009'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C.Mohan, Bangalore Central'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=742
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where convicted: No Cases'
+      as_of: '2009'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: CC-10614/2008
+        police_station: RPF Bangalore City, Bangalore
+        court: IV Additional Chief Metropolitan Magistrate, Bangalore
+        sections:
+        - act: Railway Act, 1989
+          section: '147'
+          description: Description not given on the source page (see gaps.yaml)
+        - act: Railway Act, 1989
+          section: 174(A)
+          description: Description not given on the source page (see gaps.yaml)
+        charges_framed: null
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C.Mohan, Bangalore Central'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=742
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where accused, serial 1'
+      as_of: '2009'
+      checked: '2026-12-05'
+      note: 'Declared: ''Section 147 & 174(A) Railway Act, CC-10614/2008, Police Station-RPF Bangalore City, District-Bangalore,
+        State-Karnataka, IV Additional Chief Metropolitan Magistrate at Bangalore, Date 06.05.2008''. Whether charges were
+        framed is not stated on the page. The page lists the case under ''Cases where accused''; ''Cases where convicted'':
+        No Cases.'
+- election_year: 2013
+  house: assembly
+  constituency: Gandhinagar
+  document:
+    name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: P.C.Mohan, Gandhinagar'
+    url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=399
+    tier: 2
+  education:
+    value:
+      qualification: IInd PUC
+      institution: Vijaya College Jayanagar Bangalore
+      year: '1981'
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: P.C.Mohan, Gandhinagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=399
+      tier: 2
+      locator: Educational Details
+    as_of: '2013'
+    checked: '2026-12-05'
+    note: 'Declared: ''IInd PUC, Vijaya College Jayanagar Bangalore from 1981''. MyNeta category: 12th Pass.'
+  occupation_self:
+    value: Business and Social Worker
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: P.C.Mohan, Gandhinagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=399
+      tier: 2
+      locator: Self Profession
+    as_of: '2013'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Business and Social Worker
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: P.C.Mohan, Gandhinagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=399
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2013'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 123102400
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: P.C.Mohan, Gandhinagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=399
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit), total column'
+      as_of: '2013'
+      checked: '2026-12-05'
+      note: Movable assets are not recorded (see gaps.yaml).
+    total:
+      value: 304684050
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: P.C.Mohan, Gandhinagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=399
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2013'
+      checked: '2026-12-05'
+  liabilities:
+    value: 176936948
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: P.C.Mohan, Gandhinagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=399
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2013'
+    checked: '2026-12-05'
+  itr_income:
+  - value:
+      financial_year: 2011-12
+      self: 11222693
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: P.C.Mohan, Gandhinagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=399
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2012'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2010-11
+      spouse: 21110
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: P.C.Mohan, Gandhinagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=399
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2011'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 2
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: P.C.Mohan, Gandhinagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=399
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases: 2; Details of Criminal Cases: Cases where Cognizance taken'
+      as_of: '2013'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: P.C.Mohan, Gandhinagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=399
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where convicted: No Cases'
+      as_of: '2013'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: CC No. 11574/09
+        court: VII Additional Chief Metropolitan Magistrate (ACMM), Bengaluru
+        sections:
+        - act: Indian Penal Code
+          section: 171(C)
+          description: Undue influence at elections
+        - act: Representation of the People Act, 1951
+          section: 124(A)
+          description: Description not given on the source page (see gaps.yaml)
+        charges_framed: false
+        cognizance_date: '2009-05-23'
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: P.C.Mohan, Gandhinagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=399
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Cognizance taken, serial 1'
+      as_of: '2009-05-23'
+      checked: '2026-12-05'
+      note: 'Declared: ''Section 124(A) OF Representational of Peoples Act 1951, Court Taking Cognizance- VII Additional Chief
+        Metropolitan Magistrate(ACMM), CC No 11574/09, Date of Cognizance-23.05.2009, CRL RP 896/12, Before High Court of
+        Karnataka CC No 11574/09 Has Been Stayed.'' (the 2014 affidavit lists this case under Section 127(A)). ''Cases where
+        charges framed'': No Cases. as_of is the cognizance date declared.'
+    - value:
+        case_number: CC 10614/08
+        court: IV Additional Chief Metropolitan Magistrate (ACCM), Bangalore
+        sections:
+        - act: Railway Act, 1989
+          section: '147'
+          description: Description not given on the source page (see gaps.yaml)
+        - act: Railway Act, 1989
+          section: 174(a)
+          description: Description not given on the source page (see gaps.yaml)
+        charges_framed: false
+        cognizance_date: '2008-05-06'
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: P.C.Mohan, Gandhinagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=399
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Cognizance taken, serial 2'
+      as_of: '2008-05-06'
+      checked: '2026-12-05'
+      note: 'Declared: ''Section 147 and 174 (a) of Railway Act 1989, Court Taking Cognizance-IV Additional Chief Metropolitan
+        Magistrate (ACCM), Bangalore, Date of Cognizance-06-05-2008, CC 10614/08''. ''Cases where charges framed'': No Cases.
+        as_of is the cognizance date declared.'
+- election_year: 2014
+  house: lok_sabha
+  constituency: Bangalore Central
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+    url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+    tier: 2
+  education:
+    value:
+      qualification: 12th Pass
+      institution: Vijaya College, Bangalore
+      year: '1981'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+      tier: 2
+      locator: Educational Details
+    as_of: '2014'
+    checked: '2026-12-05'
+    note: 'Declared: ''vijaya college bangalore (1981)''; the declared text does not name a qualification. MyNeta category:
+      12th Pass.'
+  occupation_self:
+    value: Business and Social Work
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+      tier: 2
+      locator: Self Profession
+    as_of: '2014'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Business and Social Work
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2014'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 211279600
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit), total column'
+      as_of: '2014'
+      checked: '2026-12-05'
+      note: Movable assets are not recorded (see gaps.yaml).
+    total:
+      value: 475796999
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2014'
+      checked: '2026-12-05'
+  liabilities:
+    value: 261111285
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2014'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2014'
+    checked: '2026-12-05'
+  itr_income:
+  - value:
+      financial_year: 2012-13
+      self: 7488120
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2013'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2011-12
+      spouse: 33480
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2012'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 2
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases: 2; Details of Criminal Cases: Cases where Cognizance taken'
+      as_of: '2014'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where convicted: No Cases'
+      as_of: '2014'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: CC No. 11574/09
+        court: VII Additional Chief Metropolitan Magistrate (ACMM), Bengaluru
+        sections:
+        - act: Indian Penal Code
+          section: 171C
+          description: Undue influence at elections
+        - act: Representation of the People Act, 1951
+          section: 127(A)
+          description: Description not given on the source page (see gaps.yaml)
+        charges_framed: false
+        cognizance_date: '2009-05-23'
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Cognizance taken, serial 1'
+      as_of: '2009-05-23'
+      checked: '2026-12-05'
+      note: 'Declared: ''Await Order Stayed in High Court in CRLPR 896/12 CRL R P 896/12, Before High Court of Karnataka.
+        CC no 11574/09 has been Stayed''. Listed by MyNeta under ''Cases where Cognizance taken''; ''Cases where charges framed'':
+        No Cases. as_of is the cognizance date declared.'
+    - value:
+        case_number: CC No. 10614/8
+        court: IV Additional Chief Metropolitan Magistrate (ACMM), Bengaluru
+        sections:
+        - act: Railway Act, 1989
+          section: '147'
+          description: Description not given on the source page (see gaps.yaml)
+        - act: Railway Act, 1989
+          section: 174(a)
+          description: Description not given on the source page (see gaps.yaml)
+        charges_framed: false
+        cognizance_date: '2008-05-06'
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Cognizance taken, serial 2'
+      as_of: '2008-05-06'
+      checked: '2026-12-05'
+      note: 'Declared: ''Cognizance Taken Date 06.05.2008 CC 10614/8''. Listed by MyNeta under ''Cases where Cognizance taken'';
+        ''Cases where charges framed'': No Cases. as_of is the cognizance date declared.'
+- election_year: 2019
+  house: lok_sabha
+  constituency: Bangalore Central
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+    url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+    tier: 2
+  education:
+    value:
+      qualification: 2nd PUC
+      institution: Vijaya College Jayanagar Bangalore-560011
+      year: '1981'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+      tier: 2
+      locator: Educational Details
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: 'Declared: ''7th Bal Mandira Gandhiangar Bangalore-560009 1976 / SSLC National High School Basavangudi Bangalore-560004
+      1979 / 2nd PUC Vijaya College Jayanagar Bangalore-560011 1981''. MyNeta category: 12th Pass.'
+  occupation_self:
+    value: Business & Social Worker
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+      tier: 2
+      locator: Self Profession
+    as_of: '2019'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Business
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2019'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Business Income and Rental Income. Spouse: Business Income and Rental Income. Dependent: Dependent-1 P C
+      Mohan HUF :Interest Income.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2019'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 500901572
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit), total column'
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: Movable assets are not recorded (see gaps.yaml).
+    total:
+      value: 755529306
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2019'
+      checked: '2026-12-05'
+  liabilities:
+    value: 312521957
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: MyNeta also shows a calculated total of Rs 32,08,66,381 that includes Rs 83,44,424 declared as liabilities in dispute.
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2017-18
+      self: 5923790
+      spouse: 7358730
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2018'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2016-17
+      self: 6448420
+      spouse: 5893110
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2017'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2015-16
+      self: 7806720
+      spouse: 6433780
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2016'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2014-15
+      self: 4933020
+      spouse: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2015'
+    checked: '2026-12-05'
+    note: Spouse figure shown as Rs 0; MyNeta does not say whether this was declared as zero or left blank.
+  - value:
+      financial_year: 2013-14
+      self: 2176730
+      spouse: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2014'
+    checked: '2026-12-05'
+    note: Spouse figure shown as Rs 0; MyNeta does not say whether this was declared as zero or left blank.
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2019'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Convicted: none listed'
+      as_of: '2019'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2024
+  house: lok_sabha
+  constituency: Bangalore Central
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+    tier: 2
+  education:
+    value:
+      qualification: 2nd PUC
+      institution: Vijaya College, Jayanagar, Bengaluru 560011
+      year: '1981'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''2nd PUC, Vijaya College, Jayanagar, Bengaluru 560011, 1981''. MyNeta category: 12th Pass.'
+  occupation_self:
+    value: Business and Social Worker
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Business
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Salary as a member of Parliament, Business Income and Rental Income. Spouse: Business Income and Rental
+      Income. Dependent: HUF- Interest Income.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 664482701
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit), total column'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: Movable assets are not recorded (see gaps.yaml).
+    total:
+      value: 813065207
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+  liabilities:
+    value: 158634664
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: MyNeta also shows a calculated total of Rs 16,56,94,024 that includes Rs 70,59,360 declared as liabilities in dispute.
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 4906590
+      spouse: 24450880
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 970000
+      spouse: 7704160
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 1084020
+      spouse: 8463930
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 3604860
+      spouse: 7617300
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 1160000
+      spouse: 15125400
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 2
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases: 2; Details of Criminal Cases: Cases where Pending'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Convicted: No Cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: Crime No. 50/2024
+        police_station: Halasuru Gate Police Station, Bengaluru
+        court: 6th Addl. CMM Court, Bengaluru City
+        sections:
+        - act: Indian Penal Code
+          section: '143'
+          description: Punishment for Being member of an unlawful assembly
+        - act: Indian Penal Code
+          section: '149'
+          description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+        - act: Indian Penal Code
+          section: '188'
+          description: Disobedience to order duly promulgated by public servant
+        - act: Indian Penal Code
+          section: '283'
+          description: Danger or obstruction in public way or line of navigation
+        - act: Indian Penal Code
+          section: '290'
+          description: Punishment for public nuisance in cases not otherwise provided for
+        - act: Indian Penal Code
+          section: '268'
+          description: Public nuisance
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending, serial 1'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: 'Declared: ''Honorable Karnataka High Court in CRL.P.No. 2771/2024(482) vide Order Dated 22.03.2024 has stayed
+        further investigation and proceedings in FIR in Crime No 50/2024 Pending before 6th Addl. CMM Court, Bengaluru City.''
+        Appeal filed: Yes. Section descriptions are the wording MyNeta prints on the page.'
+    - value:
+        case_number: PCR No. 46/2019, re-numbered PCR No. 19837/2021 (private complaint; no FIR filed)
+        court: Court of the City Civil and Sessions Judge, CCH-82, Bangalore (Special Court); transferred to XLII Addl. Chief
+          Metropolitan Magistrate (42nd ACMM), Bengaluru
+        sections:
+        - act: Indian Penal Code
+          section: 171G
+          description: False statement in connection with an election
+        - act: Indian Penal Code
+          section: '177'
+          description: Furnishing false information
+        - act: Indian Penal Code
+          section: '181'
+          description: False statement on oath or affirmation to public servant or person authorized to administer an oath
+            or affirmation
+        - act: Indian Penal Code
+          section: '191'
+          description: Giving false evidence
+        - act: Indian Penal Code
+          section: '193'
+          description: Punishment for false evidence
+        - act: Indian Penal Code
+          section: '199'
+          description: False statement made in declaration which is by law receivable as evidence
+        - act: Indian Penal Code
+          section: '200'
+          description: Using as true such declaration knowing it to be false
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending, serial 2'
+      as_of: '2019-09-12'
+      checked: '2026-12-05'
+      note: 'Declared: ''No FIR Has been filed. Private Complaint in PCR No.46.2019 was filed on 12.09.2019 by one Mr. Ananda
+        T.R.'' Proceedings declared as stayed by the Supreme Court (SLP(CRL) No 1475/2021, interim order dated 01.03.2021).
+        Appeal filed: Yes. as_of is the complaint date in the affidavit. Section descriptions are the wording MyNeta prints
+        on the page.'
+asset_change:
+- value: 57535901
+  derived: true
+  formula: affidavits[4].assets.total - affidavits[3].assets.total (rupees, 2024 minus 2019)
+  inputs:
+  - affidavits[4].assets.total
+  - affidavits[3].assets.total
