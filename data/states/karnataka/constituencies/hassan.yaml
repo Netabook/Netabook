@@ -1,0 +1,76 @@
+pc_id: hassan
+state: karnataka
+number:
+  value: 16
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '16-Hassan' (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Hassan
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '16-Hassan' (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-16 header 'Hassan-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 127
+    name: Kadur
+    district: Chickmagalur
+  - number: 193
+    name: Shravanabelagola
+    district: Hassan
+  - number: 194
+    name: Arsikere
+    district: Hassan
+  - number: 195
+    name: Belur
+    district: Hassan
+  - number: 196
+    name: Hassan
+    district: Hassan
+  - number: 197
+    name: Holenarasipur
+    district: Hassan
+  - number: 198
+    name: Arkalgud
+    district: Hassan
+  - number: 199
+    name: Sakleshpur
+    district: Hassan
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC entry ''16-Hassan'' (PDF page 208); 127. Kadur under ''17 - DISTRICT : CHICKMAGALUR'' (PDF page 194); 193-199
+      under ''23 - DISTRICT : HASSAN'' (PDF page 202)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order; 199 Sakleshpur is listed there as '(SC)'. District names are the 2008
+    spellings.
+districts:
+  value:
+  - Chickmagalur
+  - Hassan
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Assembly constituencies 127 (PDF page 194) and 193-199 (PDF page 202)
+  as_of: '2008'
+  checked: '2026-12-05'
