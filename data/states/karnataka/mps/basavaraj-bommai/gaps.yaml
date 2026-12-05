@@ -1,0 +1,114 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5561?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3579
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/5561?locale=en
+  reason: Sansad's twitter and facebook fields are blank and no other tier 1/2 page fetched names an account, so official_accounts
+    is not listed.
+- section: elections
+  item: Assembly elections before 2008 (Hubli Rural / Shiggaon, 1998 and 2004) and any Legislative Council elections
+  looked_at:
+  - https://sansad.in/api_ls/member/5561?locale=en
+  - https://www.myneta.info/compare_profile.php?group_id=PMF7fSR2o7CzdeMbtigo
+  reason: Sansad biography and MyNeta comparison page list no earlier election; results for those years are not on a fetched
+    approved page.
+- section: elections
+  item: votes, vote %, margin, turnout, electors, NOTA for Karnataka Assembly elections 2008, 2013, 2018, 2023 (Shiggaon)
+  looked_at:
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7053
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6204
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=544
+  - https://www.myneta.info/karnatka2008/candidate.php?candidate_id=931
+  - https://ceo.karnataka.gov.in/
+  reason: MyNeta candidate pages show only the winner flag; ceo.karnataka.gov.in resets the connection from this environment.
+- section: affidavits
+  item: Karnataka 2008 Assembly affidavit (Shiggaon)
+  looked_at:
+  - https://www.myneta.info/karnatka2008/candidate.php?candidate_id=931
+  reason: MyNeta shows assets Rs 7,05,43,899, liabilities Rs 80,93,069, no criminal cases, and education 'B.E. ( MECHANICAL)
+    FROM BVB ENGINEERING COLLEGE HUBLI', but no self profession; the schema requires occupation_self, so the entry is not
+    written.
+- section: affidavits
+  item: affidavits for 1998 and 2004 elections (assembly / council)
+  looked_at:
+  - https://www.myneta.info/compare_profile.php?group_id=PMF7fSR2o7CzdeMbtigo
+  - https://affidavit.eci.gov.in/
+  reason: No earlier affidavit is listed on MyNeta for this candidate; affidavit.eci.gov.in is not reachable.
+- section: affidavits
+  item: movable assets total and breakdown, all affidavits
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3579
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7053
+  - https://affidavit.eci.gov.in/CandidateCustomFilter
+  reason: MyNeta renders the movable-assets table through a script not in the page HTML; affidavit.eci.gov.in returns 403.
+    Movable is not recorded; total (and immovable where the page shows it) is.
+- section: affidavits
+  item: immovable assets total, Karnataka 2013 and 2018
+  looked_at:
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=544
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6204
+  reason: The Total Current Market Value rows on these pages are blank or inconsistent with the Totals Calculated row, so
+    no single declared value is read.
+- section: affidavits
+  item: ITR income, all affidavits
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3579
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7053
+  reason: MyNeta labels the same self-income amounts with different financial years in the 2023 and 2024 pages (for example
+    Rs 41,09,604 under 2021-22 in 2023 and under 2019-20 in 2024), so the year of each amount is not clear.
+- section: affidavits
+  item: occupation of spouse, income sources for Karnataka 2013 and 2018
+  looked_at:
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=544
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6204
+  reason: Sources of income section not present on the fetched page text.
+- section: affidavits
+  item: original ECI affidavit links
+  looked_at:
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in returns 403.
+- section: parliament
+  item: list of debates for the 18th Lok Sabha from sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=5561&loksabha=18&house=LS
+  reason: Sansad reports 8 debate participations but no per-debate list endpoint was found; the 3 debates listed come from
+    PRS MP Track.
+- section: parliament
+  item: private member bills list, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/basavaraj-bommai
+  reason: PRS shows 0 private member bills; bills list left empty accordingly.
+- section: parliament
+  item: earlier Lok Sabha terms
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/basavaraj-bommai
+  reason: Sansad shows noOfTerms 1; no earlier Lok Sabha term to record.
+- section: mplads
+  item: year totals and works list
+  looked_at:
+  - https://mplads.gov.in/
+  - https://mplads.mospi.gov.in/
+  - https://esakshi.mospi.gov.in/
+  reason: Portals are not reachable from this environment (mplads.gov.in, mplads.mospi.gov.in, esakshi.mospi.gov.in; unreachable).
+- section: duties
+  item: DISHA committee roles and meetings (Gadag, Haveri)
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in is not reachable from this environment.
+- section: duties
+  item: SAGY adopted village
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in is not reachable from this environment.
+- section: promises
+  item: MP statements and manifesto items for Haveri / Karnataka
+  looked_at:
+  - https://sansad.in/api_ls/member/5561?locale=en
+  reason: No official account is listed, so tier 3 quotes are not available; party manifesto is not on an approved domain.
+    No promises recorded.
