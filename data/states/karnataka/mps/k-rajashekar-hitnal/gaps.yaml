@@ -29,23 +29,16 @@ gaps:
   - https://www.myneta.info/compare_profile.php?group_id=V5MyZDRucWMMnEU8ARTm
   reason: MyNeta's compare page lists only Lok Sabha 2019 and 2024 for this candidate (its Delhi 2020 and MCD 2012 rows carry other names, ages and parties). No other contested election found on fetched pages.
 - section: affidavits
-  item: movable assets total and breakdown, 2019 and 2024
-  looked_at:
-  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
-  - https://affidavit.eci.gov.in/
-  reason: MyNeta's movable-assets table is not in the page HTML; affidavit.eci.gov.in is not reachable. Movable is not recorded.
-- section: affidavits
   item: immovable assets total, 2024
   looked_at:
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
   reason: The declared total is Rs 13,50,34,399.30 (paise); the schema takes integer rupees and values are not rounded, so it is not recorded. Total assets (integer rupees on the compare page and MyNeta header) is recorded.
 - section: affidavits
-  item: split of assets by self/spouse/dependents and breakdown by category
+  item: assets split by self / spouse / dependents (by_holder)
   looked_at:
   - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
-  reason: Depends on the movable-assets table, which is not readable (see above).
+  reason: 'MyNeta shows movable assets in separate columns per holder (self, spouse, dependents, and HUF where listed), but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded. by_holder is not recorded.'
 - section: affidavits
   item: legal description of the Mines and Minerals (Development and Regulation) Act and IPC 171E sections
   looked_at:

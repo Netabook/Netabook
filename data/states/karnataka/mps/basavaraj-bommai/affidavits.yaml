@@ -36,6 +36,16 @@ affidavits:
     as_of: '2013'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 49921902
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 Assembly affidavit: Basavaraj Bommai'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=544
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2013'
+      checked: '2026-12-05'
     total:
       value: 106930735
       unit: inr
@@ -46,6 +56,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2013'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 115000
+        bank_deposits: 4691043
+        investments: 4889681
+        vehicles: 698365
+        jewellery: 8692920
+        other: 27574893
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 Assembly affidavit: Basavaraj Bommai'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=544
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2013'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc:
+        32,60,000."
   liabilities:
     value: 26568421
     unit: inr
@@ -127,6 +157,18 @@ affidavits:
     as_of: '2018'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 36524670
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 Assembly affidavit: Basavaraj Bommai'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6204
+        tier: 2
+        locator: 'Details of Movable Assets: Totals (Calculated as Sum of Values)'
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: The 'Gross Total Value (as per Affidavit)' row shows 'Nil'; the figure recorded is MyNeta's 'Totals (Calculated as
+        Sum of Values)'.
     total:
       value: 89222462
       unit: inr
@@ -137,6 +179,26 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2018'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 220000
+        bank_deposits: 8559961
+        investments: 2296853
+        vehicles: 698365
+        jewellery: 9614427
+        other: 7131034
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 Assembly affidavit: Basavaraj Bommai'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6204
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 10,000;
+        (b) LIC or other insurance Policies: 11,74,300; Personal loans/advance given: 68,19,730."
   liabilities:
     value: 49923550
     unit: inr
@@ -196,7 +258,8 @@ affidavits:
       locator: Educational Details
     as_of: '2023'
     checked: '2026-12-05'
-    note: 'Declared: ''BE in Mechanical BVB Engineering college, Hubli-580031 in 1977-1982''. MyNeta category: Graduate Professional.'
+    note: 'Declared: ''BE in Mechanical BVB Engineering college, Hubli-580031 in 1977-1982''. MyNeta category: Graduate
+      Professional.'
   occupation_self:
     value: Public Servant & Business
     source:
@@ -216,8 +279,8 @@ affidavits:
     as_of: '2023'
     checked: '2026-12-05'
   income_sources:
-    value: 'Self: Salary Income, Business Income, rental income & income from fixed deposits. Spouse: Business income & income
-      from fixed deposits. Dependent: Business income & income from fixed deposits.'
+    value: 'Self: Salary Income, Business Income, rental income & income from fixed deposits. Spouse: Business income &
+      income from fixed deposits. Dependent: Business income & income from fixed deposits.'
     source:
       name: 'MyNeta (ADR), Karnataka 2023 Assembly affidavit: Basavaraj Bommai'
       url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7053
@@ -226,6 +289,16 @@ affidavits:
     as_of: '2023'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 99753613
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 Assembly affidavit: Basavaraj Bommai'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7053
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
     immovable:
       value: 421603250
       unit: inr
@@ -248,6 +321,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2023'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 375000
+        bank_deposits: 11945917
+        investments: 34291961
+        jewellery: 29709458
+        other: 7381815
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 Assembly affidavit: Basavaraj Bommai'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7053
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: (b) LIC or
+        other insurance Policies: 1,06,176; Personal loans/advance given: 1,59,43,286."
   liabilities:
     value: 59420772
     unit: inr
@@ -339,6 +431,16 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 104899552
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Basavaraj Bommai'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3579
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 434605000
       unit: inr
@@ -361,6 +463,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2024'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 375000
+        bank_deposits: 16448537
+        investments: 36036368
+        jewellery: 31435918
+        other: 6601000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Basavaraj Bommai'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3579
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: (b) LIC or
+        other insurance Policies: 1,06,176; Personal loans/advance given: 1,44,73,310."
   liabilities:
     value: 54634074
     unit: inr

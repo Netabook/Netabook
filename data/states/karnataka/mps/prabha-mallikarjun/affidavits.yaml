@@ -47,6 +47,16 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 914151446
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 1498652464
       unit: inr
@@ -68,6 +78,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2024'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 1222664
+        bank_deposits: 28514443
+        investments: 571308053
+        jewellery: 175820979
+        other: 1829014
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr. Prabha Mallikarjun, Davanagere'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: (b) LIC or
+        other insurance Policies: 4,78,57,069; Personal loans/advance given: 8,75,99,220."
   liabilities:
     value: 247124278
     unit: inr

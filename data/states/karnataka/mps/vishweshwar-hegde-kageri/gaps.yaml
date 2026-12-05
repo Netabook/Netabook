@@ -40,21 +40,11 @@ gaps:
   - https://affidavit.eci.gov.in/
   reason: No MyNeta affidavit page for any election before 2008 was found; affidavit.eci.gov.in is unreachable.
 - section: affidavits
-  item: movable assets total and breakdown, 2013, 2018, 2023, 2024
-  looked_at:
-  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=16
-  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5839
-  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
-  reason: MyNeta renders the movable-assets table through an obfuscated script that is not in the page HTML. Movable is not
-    recorded; total and immovable are.
-- section: affidavits
-  item: split of assets by self/spouse/dependents
+  item: assets split by self / spouse / dependents (by_holder)
   looked_at:
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
   - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
-  reason: MyNeta lists HUF as a separate holder column; the schema has no HUF field and the movable split is unreadable, so
-    by_holder is not recorded.
+  reason: 'MyNeta shows movable assets in separate columns per holder (self, spouse, dependents, and HUF where listed), but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded. by_holder is not recorded.'
 - section: affidavits
   item: ITR income of spouse and dependents
   looked_at:

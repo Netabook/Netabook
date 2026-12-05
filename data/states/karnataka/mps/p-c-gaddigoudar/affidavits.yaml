@@ -21,6 +21,18 @@ affidavits:
     note: 'Declared: ''B.A From R.L. Law College, Belgaum. and LL.B From Karnataka University Dharwar, in the year 1974''.
       MyNeta category: Graduate Professional.'
   assets:
+    movable:
+      value: 375000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+        tier: 2
+        locator: 'Details of Movable Assets: Totals (Calculated as Sum of Values)'
+      as_of: '2004'
+      checked: '2026-12-05'
+      note: MyNeta shows no affidavit gross-total row for this table; the figure recorded is MyNeta's 'Totals (Calculated as
+        Sum of Values)'.
     immovable:
       value: 5000000
       unit: inr
@@ -41,6 +53,22 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2004'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 100000
+        bank_deposits: 150000
+        jewellery: 125000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2004'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': investments, vehicles, other."
   liabilities:
     value: 1000000
     unit: inr
@@ -121,6 +149,21 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2009'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 100000
+        jewellery: 1350000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2009'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': bank_deposits, investments, vehicles, other."
   liabilities:
     value: 6674134
     unit: inr
@@ -188,6 +231,16 @@ affidavits:
     as_of: '2014'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 4662500
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2014'
+      checked: '2026-12-05'
     immovable:
       value: 31700000
       unit: inr
@@ -208,6 +261,24 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2014'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 150000
+        investments: 107500
+        vehicles: 1415000
+        jewellery: 2590000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2014'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': bank_deposits, other. Rows not mapped to a category and not included:
+        (b) LIC or other insurance Policies: 4,00,000."
   liabilities:
     value: 9589199
     unit: inr
@@ -308,6 +379,16 @@ affidavits:
     checked: '2026-12-05'
     note: Text as shown on MyNeta (spelling as shown).
   assets:
+    movable:
+      value: 8480663
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2019'
+      checked: '2026-12-05'
     immovable:
       value: 35500000
       unit: inr
@@ -328,6 +409,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2019'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 625000
+        bank_deposits: 254740
+        investments: 237923
+        vehicles: 3008000
+        jewellery: 2295000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (b) LIC or
+        other insurance Policies: 20,60,000."
   liabilities:
     value: 7987991
     unit: inr
@@ -475,6 +575,16 @@ affidavits:
     checked: '2026-12-05'
     note: Text as shown on MyNeta (spelling as shown).
   assets:
+    movable:
+      value: 14055750
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     immovable:
       value: 61800000
       unit: inr
@@ -495,6 +605,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2024'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 625000
+        bank_deposits: 5037055
+        investments: 510000
+        vehicles: 3208000
+        jewellery: 3310000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P.C. Gaddigoudar, Bagalkot'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (b) LIC or
+        other insurance Policies: 13,64,695."
   liabilities:
     value: 24446219
     unit: inr

@@ -47,15 +47,6 @@ gaps:
   - https://www.myneta.info/
   reason: No record of Lok Sabha candidacy before 2024 found on Sansad or MyNeta.
 - section: affidavits
-  item: movable assets total and breakdown (cash, deposits, investments, vehicles, jewellery), 2013, 2018, 2023, 2024
-  looked_at:
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1886
-  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7026
-  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5991
-  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=5
-  reason: MyNeta renders the movable-assets table through a script not present in the page HTML; affidavit.eci.gov.in returns
-    403. Movable is not recorded; total and immovable are.
-- section: affidavits
   item: spouse ITR income
   looked_at:
   - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1886

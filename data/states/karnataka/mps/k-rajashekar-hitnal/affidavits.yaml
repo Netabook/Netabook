@@ -17,8 +17,8 @@ affidavits:
       locator: Educational Details
     as_of: '2019'
     checked: '2026-12-05'
-    note: 'Declared: ''PUC-Science JSS College,Dharwad 1997-98''. MyNeta category: 12th Pass. Year of completion is given
-      as a range, so not recorded as a single year.'
+    note: 'Declared: ''PUC-Science JSS College,Dharwad 1997-98''. MyNeta category: 12th Pass. Year of completion is given as
+      a range, so not recorded as a single year.'
   occupation_self:
     value: Business And Agriculture
     source:
@@ -38,8 +38,8 @@ affidavits:
     as_of: '2019'
     checked: '2026-12-05'
   income_sources:
-    value: 'Self: (1) Business Income (2) Agriculture Income (3)Interest (4 )ZP salary. Spouse: Business And House Wife. Dependent:
-      (blank).'
+    value: 'Self: (1) Business Income (2) Agriculture Income (3)Interest (4 )ZP salary. Spouse: Business And House Wife.
+      Dependent: (blank).'
     source:
       name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
       url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
@@ -48,6 +48,18 @@ affidavits:
     as_of: '2019'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 34240163.74
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: Movable (34240163.74) plus immovable (50682000) does not equal the declared total (84922164); each figure is
+        recorded as shown on the page.
     immovable:
       value: 50682000
       unit: inr
@@ -69,6 +81,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2019'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 162274
+        bank_deposits: 537521
+        vehicles: 4692252.47
+        jewellery: 1073400
+        other: 1798062.37
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: K.Rajashekar Basavaraj Hitnal, Koppal'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7262
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': investments. Rows not mapped to a category and not included: (a) NSS,
+        Postal Savings etc: 10,32,000; Personal loans/advance given: 2,49,44,653.37."
   liabilities:
     value: 38412374.04
     unit: inr
@@ -189,8 +220,8 @@ affidavits:
       locator: Educational Details
     as_of: '2024'
     checked: '2026-12-05'
-    note: 'Declared: ''PUC-Science JSS College,Dharwad,1997-98''. MyNeta category: 12th Pass. Year of completion is given
-      as a range, so not recorded as a single year.'
+    note: 'Declared: ''PUC-Science JSS College,Dharwad,1997-98''. MyNeta category: 12th Pass. Year of completion is given as
+      a range, so not recorded as a single year.'
   occupation_self:
     value: Business
     source:
@@ -219,6 +250,16 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 155395180.04
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
     total:
       value: 290429579
       unit: inr
@@ -229,6 +270,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2024'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 200000
+        bank_deposits: 4523314.52
+        investments: 48597790.14
+        vehicles: 51106678.28
+        jewellery: 2653642.5
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. Rajashekar Basavaraj Hitnal, Koppal'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3400
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: Personal
+        loans/advance given: 4,83,13,254.60."
   liabilities:
     value: 126252711.74
     unit: inr
@@ -340,8 +400,8 @@ affidavits:
         - act: Mines and Minerals (Development and Regulation) Act
           section: 4(1), 4(1A), 21(1), 21(2), 44(1), 44(2), 44(3) (as stated in the affidavit)
           description: 'As stated in the affidavit: ''Under Sec.4(1) (1- A) 22 R/W CRPC and Rule 3(1) 42(1)Mines and minerals
-            development and Regulation Act of MMRD and Sec.21(1) and 21(2) and 44(1), 44(2) and 44(3) of MMRD Act'' (no description
-            given)'
+            development and Regulation Act of MMRD and Sec.21(1) and 21(2) and 44(1), 44(2) and 44(3) of MMRD Act'' (no
+            description given)'
         charges_framed: true
         status: pending
       source:
@@ -352,16 +412,16 @@ affidavits:
       as_of: '2022-11-21'
       checked: '2026-12-05'
       note: 'Declared: charges framed 21 Nov 2022; appeal filed: ''An appeal has been filed against the submission of the
-        charge-sheet in Karnataka High Court Dharwada Bench, Writ Petition No. 100501/2023''. Case number as printed: ''PCR
-        424/2022CC3891/2022, .Spl C.4/2024)''. Date is the declared date charges were framed.'
+        charge-sheet in Karnataka High Court Dharwada Bench, Writ Petition No. 100501/2023''. Case number as printed:
+        ''PCR 424/2022CC3891/2022, .Spl C.4/2024)''. Date is the declared date charges were framed.'
     - value:
         case_number: PCR 425/2022 CC 3305/2022
         sections:
         - act: Mines and Minerals (Development and Regulation) Act
           section: 4(1), 4(1A), 21(1), 21(2), 44(1), 44(2), 44(3) (as stated in the affidavit)
           description: 'As stated in the affidavit: ''Under Sec.4(1) (1- A) 22 R/W CRPC and Rule 3(1) 42(1)Mines and minerals
-            development and Regulation Act of MMRD and Sec.21(1) and 21(2) and 44(1), 44(2) and 44(3) of MMRD Act'' (no description
-            given)'
+            development and Regulation Act of MMRD and Sec.21(1) and 21(2) and 44(1), 44(2) and 44(3) of MMRD Act'' (no
+            description given)'
         charges_framed: true
         status: pending
       source:
@@ -372,8 +432,8 @@ affidavits:
       as_of: '2022-10-14'
       checked: '2026-12-05'
       note: 'Declared: charges framed 14 Oct 2022; appeal filed: ''An appeal has been filed against the submission of the
-        charge-sheet in Karnataka High Court Darawada Bench, Writ Petition No. 103272/2023''. Court not stated in the affidavit.
-        Date is the declared date charges were framed.'
+        charge-sheet in Karnataka High Court Darawada Bench, Writ Petition No. 103272/2023''. Court not stated in the
+        affidavit. Date is the declared date charges were framed.'
     - value:
         case_number: FIR 77/2024
         sections:
@@ -391,8 +451,8 @@ affidavits:
       as_of: '2024'
       checked: '2026-12-05'
       note: 'Declared: FIR ''77/2024, Karatagi police station,Karatagi Taluk,Koppal District''; charges framed: No; appeal
-        filed: No. Description as printed on the MyNeta page (''Punishment for bribery (IPC Section-171E)''). FIR date and
-        court not stated in the affidavit as shown.'
+        filed: No. Description as printed on the MyNeta page (''Punishment for bribery (IPC Section-171E)''). FIR date
+        and court not stated in the affidavit as shown.'
 asset_change:
 - value: 205507415
   derived: true

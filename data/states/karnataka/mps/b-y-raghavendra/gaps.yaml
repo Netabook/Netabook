@@ -43,16 +43,6 @@ gaps:
   reason: ECI's 2019 statistical reports are on old.eci.gov.in, which is refused by the network; results.eci.gov.in does not
     serve 2019 or 2018 bye-election pages. Not recorded.
 - section: affidavits
-  item: movable assets total and breakdown, 2014, 2018, 2019 and 2024 affidavits
-  looked_at:
-  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
-  - https://www.myneta.info/ls2014/candidate.php?candidate_id=10208
-  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7055
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4005
-  - https://affidavit.eci.gov.in/
-  reason: MyNeta's movable-assets table is not in the page HTML (rendered by script); affidavit.eci.gov.in is not reachable.
-    Total assets and immovable assets (as shown by MyNeta) are recorded; movable is not, and is not derived by subtraction.
-- section: affidavits
   item: income sources for the 2014 and 2018 affidavits
   looked_at:
   - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
