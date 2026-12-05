@@ -77,6 +77,16 @@ official_profile:
     tier: 1
   as_of: 2024-06
   checked: '2026-12-05'
+photo:
+  value: photos/mps/sagar-khandre.jpg
+  source:
+    name: Sansad, Lok Sabha member record
+    url: https://sansad.in/api_ls/member/5791?locale=en
+    tier: 1
+    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/88ce1259-10ab-4e11-8489-ddf038b2cf6b?source=dsp2'
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 earlier_offices: []
 current_roles:
 - value:

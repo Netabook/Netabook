@@ -76,6 +76,16 @@ official_profile:
     tier: 1
   as_of: 2024-06
   checked: '2026-12-05'
+photo:
+  value: photos/mps/tejasvi-surya.jpg
+  source:
+    name: Sansad, Lok Sabha member record
+    url: https://sansad.in/api_ls/member/5182?locale=en
+    tier: 1
+    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/7ba71f0a-aa4b-48cb-9487-170ba3937a6c?source=dsp2'
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 official_accounts:
 - value: https://www.facebook.com/surya.tejasvi.ls/
   source:

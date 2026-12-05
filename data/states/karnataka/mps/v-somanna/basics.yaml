@@ -75,6 +75,16 @@ official_profile:
     tier: 1
   as_of: 2024-06
   checked: '2026-12-05'
+photo:
+  value: photos/mps/v-somanna.jpg
+  source:
+    name: Sansad, Lok Sabha member record
+    url: https://sansad.in/api_ls/member/5625?locale=en
+    tier: 1
+    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/eb6de82d-ad3f-49ac-b353-307eac664aed?source=dsp2'
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 earlier_offices:
 - value:
     office: 'Member of Karnataka Legislative Assembly (as listed by Sansad: MLA)'

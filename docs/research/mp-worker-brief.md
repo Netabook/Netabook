@@ -57,7 +57,10 @@ Work only inside your worktree. Commits must be authored as the owner:
    6. `duties.yaml` — §6.8 (DISHA, SAGY).
    7. `promises.yaml` — §6.9. The MP's own statements, plus party-manifesto
       items about this constituency, Karnataka, or a ministry they run.
-      Not national party promises. Quote exactly. Set `proposed_status` only —
+      Not national party promises. Quote exactly. Manifesto items are tier 3,
+      `origin: party_manifesto`, `venue: manifesto`, sourced to the MP's own party
+      site in `sources/approved.yaml` (exact PDF/page URL + page number in
+      `locator`, plus `archive_url`). Never use another party's manifesto. Set `proposed_status` only —
       **never `status`** (the owner sets it). No evidence ⇒ `unclear`.
    8. `ministry.yaml` — §6.10, only if `union_minister: true`.
 3. **Constituency file** `data/states/karnataka/constituencies/<pc_id>.yaml`
