@@ -68,12 +68,14 @@ gaps:
   - https://prsindia.org/mptrack/18th-lok-sabha/captain-brijesh-chowta
   reason: PRS shows 0 private member's bills; bills list left empty accordingly.
 - section: mplads
-  item: whole section (entitlement, year totals, works)
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
   looked_at:
   - https://mplads.mospi.gov.in/
-  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5627&house=LS
+  - https://mplads.gov.in/
   - https://esakshi.mospi.gov.in/
-  reason: The MPLADS site data is served through a client-side API not present in the page HTML; the sansad MPLADS fund endpoint returned an empty list; esakshi is not reachable from this environment.
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
 - section: duties
   item: DISHA meetings and role
   looked_at:
