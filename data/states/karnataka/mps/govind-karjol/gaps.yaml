@@ -1,0 +1,122 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5559?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1886
+  reason: Not shown on any fetched page.
+- section: basics
+  item: 'earlier offices: Sansad lists end dates such as 01-01-2023 for several positions'
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+  reason: Dates recorded exactly as Sansad lists them; precise start and end dates for each position were not found on another
+    approved page.
+- section: basics
+  item: Member of Legislative Assembly 1999-2004 (if any)
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+  reason: Sansad lists MLA terms for 1994-1999, 2004-2008, 2008-2013, 2013-2018 and 2018-2023 only; no source seen for 1999-2004.
+- section: elections
+  item: 1994, 1999 and 2004 Assembly elections (constituency, party, result)
+  looked_at:
+  - https://www.myneta.info/karnataka2004/
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5559&locale=en
+  reason: MyNeta Karnataka 2004 has no candidate data; Sansad lists MLA terms from 1994 and 2004 but names no constituency,
+    party or election; no ECI result page for these years was reachable.
+- section: elections
+  item: votes, vote %, margin, position, turnout, electors, NOTA for the 2008, 2013, 2018 and 2023 Mudhol Assembly elections
+  looked_at:
+  - https://old.eci.gov.in/
+  - https://www.eci.gov.in/
+  reason: ECI assembly statistical reports for these years are on old.eci.gov.in, which is unreachable from this environment;
+    MyNeta lists winner only in its candidate summary.
+- section: affidavits
+  item: 2008 Assembly affidavit (Mudhol)
+  looked_at:
+  - https://www.myneta.info/karnatka2008/candidate.php?candidate_id=29
+  reason: MyNeta 2008 page shows total assets Rs 99,93,112, liabilities Nil, no criminal cases and education (S.S.L.C.), but
+    no declared occupation, so the required self-occupation field cannot be filled; no immovable total shown. Not recorded.
+- section: affidavits
+  item: 2004 and earlier Assembly affidavits
+  looked_at:
+  - https://www.myneta.info/karnataka2004/
+  reason: MyNeta Karnataka 2004 contains no candidate data; affidavit.eci.gov.in is not reachable.
+- section: affidavits
+  item: 2009 and 2014 Lok Sabha affidavits
+  looked_at:
+  - https://www.myneta.info/
+  reason: No record of Lok Sabha candidacy before 2024 found on Sansad or MyNeta.
+- section: affidavits
+  item: movable assets total and breakdown (cash, deposits, investments, vehicles, jewellery), 2013, 2018, 2023, 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1886
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7026
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5991
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=5
+  reason: MyNeta renders the movable-assets table through a script not present in the page HTML; affidavit.eci.gov.in returns
+    403. Movable is not recorded; total and immovable are.
+- section: affidavits
+  item: spouse ITR income
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1886
+  reason: 'MyNeta shows ''Rs 0'' with financial year ''None'' for spouse (PAN given: Y); it is unclear whether zero was declared
+    or the field was blank. Not recorded.'
+- section: affidavits
+  item: income sources 2013, 2018, 2023
+  looked_at:
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7026
+  reason: MyNeta Sources Of Income section does not give a clear self/spouse/dependent statement on these pages; only the
+    2024 entry is recorded.
+- section: affidavits
+  item: original ECI affidavit links
+  looked_at:
+  - https://affidavit.eci.gov.in/
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1886
+  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in returns 403.
+- section: parliament
+  item: attendance, debates, questions and bills for earlier Lok Sabha terms
+  looked_at:
+  - https://sansad.in/api_ls/member/5559?locale=en
+  reason: Sansad lists this as the first term (noOfTerms 1); no earlier Lok Sabha term exists.
+- section: parliament
+  item: one question listed by PRS but not returned by Sansad search (13.08.2026, Implementation of PMFME Scheme)
+  looked_at:
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5559
+  - https://prsindia.org/mptrack/18th-lok-sabha/govind-makthappa-karjol
+  reason: PRS entry has no question link; recorded from PRS without a document URL.
+- section: parliament
+  item: debates list from sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=5559&loksabha=18&house=LS
+  reason: Sansad reports 2 debate participations and no per-debate list endpoint was found; the 3 debates listed come from
+    PRS MP Track.
+- section: parliament
+  item: private member bills list, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/govind-makthappa-karjol
+  reason: PRS shows 0 private member bills; bills list left empty accordingly.
+- section: mplads
+  item: whole section (entitlement, year totals, works)
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://esakshi.mospi.gov.in/
+  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5559&house=LS
+  reason: MPLADS dashboard data is served through an encrypted client-side API; esakshi is not reachable; the Sansad MPLADS
+    fund endpoint returned an empty list (2026-12-05).
+- section: duties
+  item: DISHA meetings and role
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in returns HTTP 401 (login required).
+- section: duties
+  item: SAGY villages adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in is not reachable (connection fails).
+- section: promises
+  item: whole section (own statements and party-manifesto items)
+  looked_at:
+  - https://x.com/govind_karjol
+  - https://web.archive.org/
+  reason: Post text of the official X account could not be read without a signed-in browser, so no exact quote could be sourced;
+    no manifesto text for Chitradurga or Karnataka was fetched. No promise recorded.

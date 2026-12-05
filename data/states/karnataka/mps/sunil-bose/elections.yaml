@@ -1,0 +1,23 @@
+elections:
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Chamarajanagar
+    party: INC
+    result: won
+    votes: 751671
+    vote_pct: 55.2
+    margin: 188706
+    position: 1
+    turnout_pct: 77.04
+    electors: 1778667
+    nota_votes: 8143
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-22 (Karnataka, Chamarajanagar-SC): Electors Total, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: Votes (751671) and vote share over total valid votes (55.2%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Chamarajanagar / SUNIL BOSE. Position 1 = 'Winner' row in Report 32.
