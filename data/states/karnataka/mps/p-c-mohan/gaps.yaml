@@ -148,3 +148,9 @@ gaps:
   looked_at:
   - https://www.eci.gov.in/
   reason: Out of scope for this MP worker; the constituency file holds only segments and districts from the Delimitation Order.
+- section: parliament
+  item: questions (18th Lok Sabha) counted by PRS but not in the Sansad list
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+  reason: PRS counts 228; the Sansad questions list returned 225.
