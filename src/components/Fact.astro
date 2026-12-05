@@ -1,16 +1,18 @@
 ---
 import Cite from "./Cite.astro";
-import { formatInr, formatPct, formatCount } from "../../lib/format.ts";
-interface Props { fact: any; file: string; path: string; as?: "inr" | "pct" | "count" | "text" | "link"; }
-const { fact, file, path, as = "text" } = Astro.props;
+import { formatInr, formatInrExact, formatPct, formatCount, formatDate } from "../../lib/format.ts";
+interface Props { fact: any; file: string; path: string; as?: "inr" | "inr-exact" | "pct" | "count" | "text" | "link" | "date"; label?: string }
+const { fact, file, path, as = "text", label } = Astro.props;
 const v = fact?.value;
 const shown =
-  as === "inr" ? formatInr(v) : as === "pct" ? formatPct(v) : as === "count" ? formatCount(v) : String(v);
+  as === "inr" ? formatInr(v) : as === "inr-exact" ? formatInrExact(v) : as === "pct" ? formatPct(v) : as === "count" ? formatCount(v)
+  : as === "date" ? formatDate(String(v)) : String(v);
+const exact = as === "inr" || as === "inr-exact" ? formatInrExact(v) : undefined;
 ---
 {fact?.not_applicable ? (
-  <span class="na">Not applicable — {fact.reason}<Cite fact={fact} file={file} path={path} /></span>
+  <span class="na">Not applicable — {fact.reason}<Cite fact={fact} file={file} path={path} label={label} /></span>
 ) : as === "link" ? (
-  <span><a href={v} target="_blank" rel="noopener noreferrer">{v}</a><Cite fact={fact} file={file} path={path} /></span>
+  <span><a href={v} target="_blank" rel="noopener noreferrer">{v}</a><Cite fact={fact} file={file} path={path} label={label} value={String(v)} /></span>
 ) : (
-  <span class={as === "text" ? "" : "num"}>{shown}<Cite fact={fact} file={file} path={path} /></span>
+  <span class={as === "text" ? "" : "num"}>{shown}<Cite fact={fact} file={file} path={path} label={label} value={shown} exact={exact} /></span>
 )}

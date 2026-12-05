@@ -1,16 +1,27 @@
 ---
-import { reportUrl } from "../../lib/format.ts";
-interface Props { fact: any; file: string; path: string; }
-const { fact, file, path } = Astro.props;
+/** Source mark. A native popover sheet (works without JS) with the fact, its exact value,
+ *  the source and tier, as-of and checked dates, locator, archive, note and an error report link. */
+import { reportUrl, formatDate } from "../../lib/format.ts";
+interface Props { fact: any; file: string; path: string; label?: string; value?: string; exact?: string }
+const { fact, file, path, label, value, exact } = Astro.props;
 const s = fact.source;
 const id = "c" + Math.random().toString(36).slice(2, 10);
+const shown = exact ?? value;
 ---
-<button type="button" class="cite" popovertarget={id} aria-label={`Source: ${s.name}`}>src</button><span id={id} popover class="cite-card">
-  <span class="src">{s.name}</span>{s.locator && <> · {s.locator}</>}<br />
-  <a href={s.url} target="_blank" rel="noopener noreferrer">{s.url}</a><br />
-  {fact.as_of && <>As of {fact.as_of} · </>}{fact.checked && <>checked {fact.checked}</>}
-  {s.archive_url && <><br /><a href={s.archive_url} target="_blank" rel="noopener noreferrer">Archived copy</a></>}
-  {fact.note && <><br />Note: {fact.note}</>}
-  <br /><a class="report" href={reportUrl(file, path)} target="_blank" rel="noopener noreferrer">Report an error in this fact</a>
+<button type="button" class="cite" popovertarget={id} aria-label={`Source${label ? ` for ${label}` : ""}: ${s.name}`}>i</button><span id={id} popover class="cite-card" role="dialog" aria-label={`Source${label ? ` for ${label}` : ""}`}>
+  {label && <span class="cc-k">{label}</span>}
+  {shown && <span class="cc-v">{shown}{exact && value && exact !== value && <small>Shown rounded as {value}</small>}</span>}
+  {fact.not_applicable && <><span class="cc-k">Not applicable — official reason</span><span>{fact.reason}</span></>}
+  <span class="cc-k">Source</span>
+  <span><span class="src">{s.name}</span><span class="tier">Tier {s.tier}</span></span>
+  {s.locator && <span style="display:block">Where: {s.locator}</span>}
+  <a href={s.url} target="_blank" rel="noopener noreferrer">{s.url}</a>
+  <span class="cc-row">
+    {fact.as_of && <span><span class="cc-k">As of</span>{formatDate(String(fact.as_of))}</span>}
+    {fact.checked && <span><span class="cc-k">Checked</span>{formatDate(String(fact.checked))}</span>}
+  </span>
+  {s.archive_url && <a href={s.archive_url} target="_blank" rel="noopener noreferrer" style="display:block;margin-top:0.6rem">Archived copy</a>}
+  {fact.note && <><span class="cc-k">Note</span><span>{fact.note}</span></>}
+  <a class="report" href={reportUrl(file, path)} target="_blank" rel="noopener noreferrer">Report an error in this fact</a>
   <button type="button" class="cite-close" popovertarget={id} popovertargetaction="hide">Close</button>
 </span>

@@ -1,0 +1,5 @@
+---
+interface Props { inline?: boolean }
+const { inline = false } = Astro.props;
+---
+{inline ? <span class="nyr-chip">Not yet researched</span> : <p class="pending">Not yet researched</p>}

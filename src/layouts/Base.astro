@@ -20,7 +20,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta name="twitter:card" content="summary" />
-    <meta name="theme-color" content="#f4f1ea" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#16161a" media="(prefers-color-scheme: dark)" />
+    <script is:inline>try { const t = localStorage.getItem("nb-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}</script>
   </head>
   <body>
     <header class="masthead">
@@ -30,6 +32,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
           <a href={`${base}/`}>MPs</a>
           <a href={`${base}/methodology/`}>Method &amp; sources</a>
           <a href={`${base}/corrections/`}>Corrections</a>
+          <button type="button" class="theme-toggle" id="theme-toggle" hidden aria-label="Switch light or dark theme">Theme</button>
         </nav>
       </div>
     </header>
@@ -40,5 +43,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         <p>Data: CC BY 4.0 · Code: MIT · <a href="https://github.com/Netabook/Netabook">Source on GitHub</a></p>
       </div>
     </footer>
+    <script is:inline>
+      {
+        const b = document.getElementById("theme-toggle"), r = document.documentElement;
+        const cur = () => r.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        const label = () => { b.textContent = cur() === "dark" ? "Light mode" : "Dark mode"; };
+        b.hidden = false; label();
+        b.addEventListener("click", () => { const t = cur() === "dark" ? "light" : "dark"; r.dataset.theme = t; try { localStorage.setItem("nb-theme", t); } catch {} label(); });
+      }
+    </script>
   </body>
 </html>
