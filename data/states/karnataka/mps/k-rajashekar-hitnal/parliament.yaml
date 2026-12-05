@@ -1,0 +1,92 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 66
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Rajashekar Basavaraj Hitnal'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-rajashekar-basavaraj-hitnal
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Rajashekar Basavaraj Hitnal'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-rajashekar-basavaraj-hitnal
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Rajashekar Basavaraj Hitnal'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-rajashekar-basavaraj-hitnal
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 1
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Rajashekar Basavaraj Hitnal'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-rajashekar-basavaraj-hitnal
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. Sansad debate participation endpoint also reports 1 for the 18th
+      Lok Sabha.
+  questions_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Rajashekar Basavaraj Hitnal'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-rajashekar-basavaraj-hitnal
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search returns no questions for this member in the
+      18th Lok Sabha.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Rajashekar Basavaraj Hitnal'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-rajashekar-basavaraj-hitnal
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions: []
+  debates:
+  - value:
+      date: '2024-08-01'
+      title: Discussion on the Demands for Grants Nos. 25 and 26 under the control of the Ministry of Education
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: K Rajashekar Basavaraj Hitnal'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/k-rajashekar-basavaraj-hitnal
+      tier: 2
+      locator: 'Detailed Information: Debates (Participated in 1 Debates)'
+    as_of: '2024-08-01'
+    checked: '2026-12-05'
+  bills: []
+  committees:
+  - value:
+      committee: Committee on Commerce
+      role: Member
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5719&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Commerce'', period ''26-Sep-2024 onwards'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'
+    note: Sansad lists no end date for this position.

@@ -1,0 +1,76 @@
+pc_id: koppal
+state: karnataka
+number:
+  value: 8
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 8 (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Koppal
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 8 (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-8 header 'Koppal-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 58
+    name: Sindhanur
+    district: Raichur
+  - number: 59
+    name: Maski (ST)
+    district: Raichur
+  - number: 60
+    name: Kushtagi
+    district: Koppal
+  - number: 61
+    name: Kanakagiri (SC)
+    district: Koppal
+  - number: 62
+    name: Gangawati
+    district: Koppal
+  - number: 63
+    name: Yelburga
+    district: Koppal
+  - number: 64
+    name: Koppal
+    district: Koppal
+  - number: 92
+    name: Siruguppa (ST)
+    district: Bellary
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 8 entry (PDF page 207); assembly constituencies 58-59 under ''6 - DISTRICT : RAICHUR'' (PDF pages 184-185),
+      60-64 under ''7 - DISTRICT : KOPPAL'' (PDF page 185), 92 under ''12 - DISTRICT : BELLARY'' (PDF page 190)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. District names are the 2008 district names.
+districts:
+  value:
+  - Raichur
+  - Koppal
+  - Bellary
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Assembly constituencies 58-59 (Raichur), 60-64 (Koppal), 92 (Bellary)
+  as_of: '2008'
+  checked: '2026-12-05'
