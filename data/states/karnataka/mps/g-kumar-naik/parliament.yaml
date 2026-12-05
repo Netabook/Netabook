@@ -1,0 +1,1115 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 87
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 14
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. Sansad debate participation endpoint reports 15 for the 18th Lok
+      Sabha; the 14 PRS debates are listed below.
+  questions_count:
+    value: 88
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search returns 86 questions for this member in the
+      18th Lok Sabha; those 86 are listed below.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Planning
+      subject: Aspirational Districts
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU397_a9dlmJ.pdf?source=lsapps
+    source: &id001
+      name: 'Sansad, Lok Sabha questions search (member: G Kumar Naik, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5737
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 397.
+  - value:
+      date: '2024-11-28'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: CGTMSE
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU626_8cB9WR.pdf?source=lsapps
+    source: *id001
+    as_of: '2024-11-28'
+    checked: '2026-12-05'
+    note: Question No. 626.
+  - value:
+      date: '2024-11-29'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Safe Work Place for Women
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU890_uKZqTU.pdf?source=lsapps
+    source: *id001
+    as_of: '2024-11-29'
+    checked: '2026-12-05'
+    note: Question No. 890.
+  - value:
+      date: '2024-12-02'
+      type: unstarred
+      ministry: Education
+      subject: Promotion of Kannada as Classical Language
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1124_PLoflI.pdf?source=lsapps
+    source: *id001
+    as_of: '2024-12-02'
+    checked: '2026-12-05'
+    note: Question No. 1124.
+  - value:
+      date: '2024-12-03'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Funds for SCCP
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1379_rTQxXG.pdf?source=lsapps
+    source: *id001
+    as_of: '2024-12-03'
+    checked: '2026-12-05'
+    note: Question No. 1379.
+  - value:
+      date: '2024-12-04'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Fortified Rice
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1555_27Em2n.pdf?source=lsapps
+    source: *id001
+    as_of: '2024-12-04'
+    checked: '2026-12-05'
+    note: Question No. 1555.
+  - value:
+      date: '2024-12-09'
+      type: unstarred
+      ministry: Education
+      subject: Eligibility Criteria for PM-Vidyalaxmi Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2292_nLEkI9.pdf?source=lsapps
+    source: *id001
+    as_of: '2024-12-09'
+    checked: '2026-12-05'
+    note: Question No. 2292.
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Rural Development
+      subject: Aadhaar-based Payment System under MGNREGS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2518_A1nTYY.pdf?source=lsapps
+    source: *id001
+    as_of: '2024-12-10'
+    checked: '2026-12-05'
+    note: Question No. 2518.
+  - value:
+      date: '2024-12-11'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Hosting of WAVES Summit in 2025
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2546_UGDod3.pdf?source=lsapps
+    source: *id001
+    as_of: '2024-12-11'
+    checked: '2026-12-05'
+    note: Question No. 2546, asked jointly with 2 other member(s).
+  - value:
+      date: '2024-12-16'
+      type: starred
+      ministry: Finance
+      subject: Short-term Refinance Loans Sanctioned by NABARD in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS289_Sf6NMr.pdf?source=lsapps
+    source: *id001
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+    note: Question No. 289.
+  - value:
+      date: '2024-12-17'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: NCRB Data on Farmer Suicide Rates
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3635_FS109k.pdf?source=lsapps
+    source: *id001
+    as_of: '2024-12-17'
+    checked: '2026-12-05'
+    note: Question No. 3635.
+  - value:
+      date: '2025-02-07'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Remuneration of ASHA Workers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU902_hA8S4p.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-02-07'
+    checked: '2026-12-05'
+    note: Question No. 902.
+  - value:
+      date: '2025-02-10'
+      type: unstarred
+      ministry: Education
+      subject: PM SHRI  Schools in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1121_3nqjSD.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1121.
+  - value:
+      date: '2025-02-11'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Assistance to Arecanut Crop
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1351_ZAN8FY.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1351.
+  - value:
+      date: '2025-02-13'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Tap Water Connections under JJM in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1559_4Gavbz.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-02-13'
+    checked: '2026-12-05'
+    note: Question No. 1559.
+  - value:
+      date: '2025-03-10'
+      type: unstarred
+      ministry: Finance
+      subject: Lack of Banking Facilities in Rural Areas
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1638_wNjduI.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-03-10'
+    checked: '2026-12-05'
+    note: Question No. 1638, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-03-10'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Social Security of Gig and Platform Workers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1826_r0k1Dn.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-03-10'
+    checked: '2026-12-05'
+    note: Question No. 1826.
+  - value:
+      date: '2025-03-11'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: National Policy for Recognising Landless Farmers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2051_PQt1bQ.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-03-11'
+    checked: '2026-12-05'
+    note: Question No. 2051.
+  - value:
+      date: '2025-03-12'
+      type: unstarred
+      ministry: Railways
+      subject: Environment Sustainability of Railways
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2143_1BBsZ8.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+    note: Question No. 2143, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Financial Assistance to ST Entrepreneurs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2505_8tb2WA.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-03-13'
+    checked: '2026-12-05'
+    note: Question No. 2505.
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Plastic Ban and Implementation of the Global Plastics Treaty
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2733_nJcSRq.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+    note: Question No. 2733, asked jointly with 4 other member(s).
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Textiles
+      subject: Job Creation in Textile Industry
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2985_9bRuSn.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+    note: Question No. 2985.
+  - value:
+      date: '2025-03-20'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: DAPST/STCP
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3400_HscdDo.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-03-20'
+    checked: '2026-12-05'
+    note: Question No. 3400.
+  - value:
+      date: '2025-03-24'
+      type: unstarred
+      ministry: Finance
+      subject: Banning Unlawful Lenders
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3856_qCn1J6.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-03-24'
+    checked: '2026-12-05'
+    note: Question No. 3856.
+  - value:
+      date: '2025-03-25'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: E-Commerce Platforms
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4137_CjbaxS.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-03-25'
+    checked: '2026-12-05'
+    note: Question No. 4137.
+  - value:
+      date: '2025-03-26'
+      type: starred
+      ministry: Information and Broadcasting
+      subject: PIB Fact Check Unit
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS377_PjsqSz.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-03-26'
+    checked: '2026-12-05'
+    note: Question No. 377.
+  - value:
+      date: '2025-03-28'
+      type: unstarred
+      ministry: External Affairs
+      subject: Construction of Dam in Tibet
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4784_3HFRyA.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-03-28'
+    checked: '2026-12-05'
+    note: Question No. 4784.
+  - value:
+      date: '2025-04-01'
+      type: unstarred
+      ministry: Rural Development
+      subject: Barefoot Technicians
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5005_DuxIWY.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-04-01'
+    checked: '2026-12-05'
+    note: Question No. 5005.
+  - value:
+      date: '2025-04-04'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Legal Framework for Medical Negligence Cases
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5659_obPVrp.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-04-04'
+    checked: '2026-12-05'
+    note: Question No. 5659.
+  - value:
+      date: '2025-07-23'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Jobs created by Semiconductor Manufacturing Units
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU647_Nv0DUP.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-07-23'
+    checked: '2026-12-05'
+    note: Question No. 647.
+  - value:
+      date: '2025-07-24'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Desilting of Water Bodies
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU909_1V6Is2.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-07-24'
+    checked: '2026-12-05'
+    note: Question No. 909.
+  - value:
+      date: '2025-07-25'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Medical Treatments Covered under Ayushman Bharat
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1010_xngq7y.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-07-25'
+    checked: '2026-12-05'
+    note: Question No. 1010.
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Education
+      subject: Institutes of Eminence Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1353_DTUty4.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1353.
+  - value:
+      date: '2025-07-30'
+      type: unstarred
+      ministry: Railways
+      subject: Railway Zones in the Country
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1834_VYjUih.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1834.
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Criteria for Smart Cities Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2056_knbqJl.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2056.
+  - value:
+      date: '2025-08-01'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Establishment of AIIMS in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2124_Ep21GO.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-08-01'
+    checked: '2026-12-05'
+    note: Question No. 2124, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-08-01'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Elimination of Tuberculosis
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2194_Arz3eq.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-08-01'
+    checked: '2026-12-05'
+    note: Question No. 2194.
+  - value:
+      date: '2025-08-04'
+      type: unstarred
+      ministry: Tourism
+      subject: Adoption of CAG Report in SDS 2.0
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2509_7LLII1.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2509.
+  - value:
+      date: '2025-08-05'
+      type: unstarred
+      ministry: Cooperation
+      subject: MPACS in States
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2751_tgkT5o.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2751.
+  - value:
+      date: '2025-08-08'
+      type: starred
+      ministry: Law and Justice
+      subject: Strengthening Cyber-crime Laws
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS291_FwvOJq.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-08-08'
+    checked: '2026-12-05'
+    note: Question No. 291.
+  - value:
+      date: '2025-08-11'
+      type: unstarred
+      ministry: Finance
+      subject: Introduction and Utilisation of Cess
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3645_BtaRDp.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3645.
+  - value:
+      date: '2025-08-12'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Labour Shortage in Agriculture
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3868_vKvktz.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-08-12'
+    checked: '2026-12-05'
+    note: Question No. 3868.
+  - value:
+      date: '2025-08-18'
+      type: unstarred
+      ministry: Education
+      subject: GER/GCR for Higher Education
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4114_YeEvpI.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-08-18'
+    checked: '2026-12-05'
+    note: Question No. 4114.
+  - value:
+      date: '2025-08-19'
+      type: unstarred
+      ministry: Textiles
+      subject: Target Job Creation in Textiles
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4226_NXOLBg.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-08-19'
+    checked: '2026-12-05'
+    note: Question No. 4226.
+  - value:
+      date: '2025-08-20'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Role of BCCC in adressing Content Complaints
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4589_CmCVpX.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-08-20'
+    checked: '2026-12-05'
+    note: Question No. 4589.
+  - value:
+      date: '2025-08-21'
+      type: unstarred
+      ministry: Power
+      subject: Adoption of EV to reduce Carbon Emissions
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4769_mQAQHM.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-08-21'
+    checked: '2026-12-05'
+    note: Question No. 4769.
+  - value:
+      date: '2025-12-02'
+      type: starred
+      ministry: Commerce and Industry
+      subject: e-Commerce Quick Delivery Platforms
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS32_h2vYTU.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-12-02'
+    checked: '2026-12-05'
+    note: Question No. 32.
+  - value:
+      date: '2025-12-03'
+      type: starred
+      ministry: Minority Affairs
+      subject: National Minorities Development and Finance Corporation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS58_DYMmYa.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-12-03'
+    checked: '2026-12-05'
+    note: Question No. 58.
+  - value:
+      date: '2025-12-04'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Toll Plazas in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU897_u3cpc2.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+    note: Question No. 897.
+  - value:
+      date: '2025-12-10'
+      type: unstarred
+      ministry: Minority Affairs
+      subject: PMJVK Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1664_JWvrsb.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-12-10'
+    checked: '2026-12-05'
+    note: Question No. 1664, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-12-10'
+      type: unstarred
+      ministry: Railways
+      subject: Number of Railway Zones in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1737_rqkQds.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-12-10'
+    checked: '2026-12-05'
+    note: Question No. 1737.
+  - value:
+      date: '2025-12-11'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: MoU with Patanjali Foods Limited
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1967_HMxxsx.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+    note: Question No. 1967, asked jointly with 2 other member(s).
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Coffee Promotion and Development Bill
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2743_2AUAH1.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+    note: Question No. 2743.
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Belgaum-Hungund-Raichur Section of NH-748A
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3212_zLGISP.pdf?source=lsapps
+    source: *id001
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3212.
+  - value:
+      date: '2026-01-29'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Compensation to Victims of Flight Crash
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU155_BEAKRY.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-01-29'
+    checked: '2026-12-05'
+    note: Question No. 155.
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Misuse of the Term "ORS" on Non-Medical Beverage
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1352_cQDp4x.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+    note: Question No. 1352.
+  - value:
+      date: '2026-02-10'
+      type: starred
+      ministry: Textiles
+      subject: Cotton Imports
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS160_MVL9ER.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+    note: Question No. 160.
+  - value:
+      date: '2026-02-12'
+      type: starred
+      ministry: Jal Shakti
+      subject: Testing of Drinking Water Samples in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS184_6MtvYI.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 184.
+  - value:
+      date: '2026-02-13'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Public Health and Nutrition Experts
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2476_sXoPuN.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-02-13'
+    checked: '2026-12-05'
+    note: Question No. 2476.
+  - value:
+      date: '2026-02-13'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Reduction in Budgetary Allocations
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2492_p0lCoU.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-02-13'
+    checked: '2026-12-05'
+    note: Question No. 2492, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Finance
+      subject: GST on Ultra Processed Foods
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2702_nGDK3d.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+    note: Question No. 2702.
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Startup Closures in India
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2975_iQCXC7.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-03-10'
+    checked: '2026-12-05'
+    note: Question No. 2975.
+  - value:
+      date: '2026-03-11'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: National Film Development Corporation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3182_CGVWC0.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-03-11'
+    checked: '2026-12-05'
+    note: Question No. 3182.
+  - value:
+      date: '2026-03-13'
+      type: unstarred
+      ministry: Law and Justice
+      subject: Pending Public Interest Litigations
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3660_UGV3NH.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-03-13'
+    checked: '2026-12-05'
+    note: Question No. 3660.
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Notification of Designated National Authority
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3909_xnP1UF.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+    note: Question No. 3909.
+  - value:
+      date: '2026-03-17'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Impact of Reduction in Agricultural Land
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4135_HbAJJx.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+    note: Question No. 4135, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-03-18'
+      type: starred
+      ministry: New and Renewable Energy
+      subject: Funds for PLI Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS368_BC8yvX.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+    note: Question No. 368.
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Domestic Crude Oil Production and Import Dependence
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4563_PQuxZl.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+    note: Question No. 4563.
+  - value:
+      date: '2026-03-20'
+      type: starred
+      ministry: Health and Family Welfare
+      subject: Public Private Partnerships for Upgradation of Medical Colleges
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS411_F7WVFj.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-03-20'
+    checked: '2026-12-05'
+    note: Question No. 411, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-03-23'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Cheetah Reintroduction Project
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5044_45tazn.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-03-23'
+    checked: '2026-12-05'
+    note: Question No. 5044.
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Census 2027 Safeguards
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5278_OuFPFj.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5278.
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Railways
+      subject: High Density Network of Railways
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5501_dLn46Z.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5501.
+  - value:
+      date: '2026-03-27'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Operational National Waterways
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5708_ZuRBAV.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+    note: Question No. 5708.
+  - value:
+      date: '2026-03-30'
+      type: unstarred
+      ministry: Education
+      subject: Issuance of  APAAR ID for Board Examination
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5971_N2qH1w.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-03-30'
+    checked: '2026-12-05'
+    note: Question No. 5971.
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Railways
+      subject: Data of Wagon Turnaround Time
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6179_ovITcI.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+    note: Question No. 6179.
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Fund Utilisation under PMAY-U
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6417_fTm20t.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6417.
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Market Study by Competition Commission of India
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU222_BMOSC9.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+    note: Question No. 222.
+  - value:
+      date: '2026-07-21'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Selection Methodology under PM-DDKY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU404_ByrXHv.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-07-21'
+    checked: '2026-12-05'
+    note: Question No. 404.
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: Minority Affairs
+      subject: 'Minority concentrated Area Development in Raichur :'
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU636_YQ0qTx.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+    note: Question No. 636.
+  - value:
+      date: '2026-07-23'
+      type: unstarred
+      ministry: Power
+      subject: Coal Allocation for Thermal Power Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU919_MdsAWm.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-07-23'
+    checked: '2026-12-05'
+    note: Question No. 919.
+  - value:
+      date: '2026-07-27'
+      type: unstarred
+      ministry: Culture
+      subject: Proposals/Applications received by RRRLF
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1339_q5lsH6.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-07-27'
+    checked: '2026-12-05'
+    note: Question No. 1339.
+  - value:
+      date: '2026-07-28'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Compensation to Chilli Growers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1589_l3yTrh.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1589.
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Textiles
+      subject: Mission for Cotton Productivity
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2741_VpasF2.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2741.
+  - value:
+      date: '2026-08-07'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Fund Utilisation under ICDS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3408_jxXB5u.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3408.
+  - value:
+      date: '2026-08-11'
+      type: unstarred
+      ministry: Steel
+      subject: Development of Single-location Integrated Steel Plants
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3900_o3ChkU.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3900.
+  - value:
+      date: '2026-08-12'
+      type: unstarred
+      ministry: Mines
+      subject: Mining Surveillance System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3946_anflWB.pdf?source=lsapps
+    source: *id001
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+    note: Question No. 3946.
+  debates:
+  - value:
+      date: '2024-07-29'
+      title: (i) General Discussion on the Budget-2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu
+        and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Debates (Participated in 14 Debates)
+    as_of: '2024-07-29'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-08-01'
+      title: Discussion on the Demands for Grants Nos. 25 and 26 under the control of the Ministry of Education
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Debates (Participated in 14 Debates)
+    as_of: '2024-08-01'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-04'
+      title: Motion of Thanks on the President's Address
+      type: Motion of Thanks on the President's Address
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Debates (Participated in 14 Debates)
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-10'
+      title: Discussion on The Union Budget – 2025-2026
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Debates (Participated in 14 Debates)
+    as_of: '2025-02-10'
+    checked: '2026-12-05'
+    note: PRS page shows an unreadable character between 'Union Budget' and '2025-2026'; an en dash is used here.
+  - value:
+      date: '2025-08-07'
+      title: Regarding need for establishment of AIIMS in Raichur district, Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Debates (Participated in 14 Debates)
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-11'
+      title: Regarding need to facilitate States to participate and contribute in the process of development of National Quantum
+        Mission
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Debates (Participated in 14 Debates)
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-03'
+      title: Regarding need for rail connectivity between KalyanKarnataka and Northern States
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Debates (Participated in 14 Debates)
+    as_of: '2025-12-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-11'
+      title: Request for Policy Measures to Support Maize, Paddy, and Sugarcane Farmers in Karnataka
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Debates (Participated in 14 Debates)
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-16'
+      title: The Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Bill, 2025
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Debates (Participated in 14 Debates)
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-10'
+      title: Regarding need for increasing allocation and spending on agricultural research and development
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Debates (Participated in 14 Debates)
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-12'
+      title: Regarding need to include the Karnataka Scheduled Castes and Scheduled Tribes (Reservation of Seats in Educational
+        Institutions and of Appointments or Posts in the Services under the State) Act, 2022 in the 9th Schedule to the Constitution
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Debates (Participated in 14 Debates)
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-17'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Debates (Participated in 14 Debates)
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-04-02'
+      title: Regarding need to relax the criteria for establishment of Eklavya Model Residential Schools (EMRS) and sanction
+        setting up of more number of EMRS in Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Debates (Participated in 14 Debates)
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-04-02'
+      title: Request for inclusion of the Karnataka SC and ST Act, 2022, in the Ninth Schedule of the Constitution.
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: G Kumar Naik'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+      tier: 2
+      locator: Debates (Participated in 14 Debates)
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+  bills: []
+  committees:
+  - value:
+      committee: Committee on Communications and Information Technology
+      role: Member
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5737&locale=en
+      tier: 1
+      locator: '''Member, Committee on Communications and Information Technology'', period ''26-Sep-2024 onwards'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
+  - value:
+      committee: India-Kuwait Parliamentary Friendship Group
+      role: Member
+      from: '2026-02-25'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5737&locale=en
+      tier: 1
+      locator: '''Member, India– Kuwait Parliamentary Friendship Group'', period ''25 Feb 2026 Onwards'''
+    as_of: '2026-02-25'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.

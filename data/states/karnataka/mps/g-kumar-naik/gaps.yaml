@@ -1,0 +1,83 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5737?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/5737?locale=en
+  reason: Sansad's facebook and twitter fields are blank and no other tier 1/2 page fetched names an account, so official_accounts is not listed.
+- section: basics
+  item: earlier offices (IAS service posts)
+  looked_at:
+  - https://sansad.in/api_ls/member/5737?locale=en
+  reason: Sansad's biography describes earlier civil-service posts in free text without dates for each post; no MLA, MLC, Rajya Sabha or ministerial office is named, so earlier_offices is empty.
+- section: elections
+  item: earlier elections contested
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+  - https://sansad.in/api_ls/member/5737?locale=en
+  reason: Sansad shows 1 term (18th Lok Sabha); no earlier election was found on the pages fetched. Only the 2024 election is recorded.
+- section: affidavits
+  item: movable assets total and breakdown (cash, deposits, investments, vehicles, jewellery), self/spouse split of assets, 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta renders the movable-assets table through an obfuscated script that is not in the page HTML, and it was not executed; affidavit.eci.gov.in is unreachable from this environment. Movable is not recorded; total and immovable are.
+- section: affidavits
+  item: original ECI affidavit link (2024)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta page does not link to the ECI affidavit; affidavit.eci.gov.in is unreachable from this environment.
+- section: affidavits
+  item: affidavits before 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+  reason: No earlier election was found (see elections), so no earlier affidavit was looked up.
+- section: parliament
+  item: question count difference
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5737
+  reason: PRS reports 88 questions and the Sansad search returns 86; the 86 listed come from Sansad. The two lists were not reconciled.
+- section: parliament
+  item: list of debates from sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=5737&loksabha=18&house=LS
+  reason: Sansad reports 15 debate participations but no per-debate list endpoint was found; the 14 debates listed come from PRS MP Track.
+- section: parliament
+  item: private member bills list, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/g-kumar-naik
+  reason: PRS shows 0 private member's bills; bills list left empty accordingly.
+- section: mplads
+  item: whole section (entitlement, year totals, works)
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://esakshi.mospi.gov.in/
+  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5737&house=LS
+  reason: mplads.mospi.gov.in answered HTTP 200 on its front page but no MP fund data was found there (dashboard not examined further); esakshi.mospi.gov.in fails (proxy 502); mplads.gov.in is refused by the proxy; the Sansad MPLADS fund endpoint returned an empty list.
+- section: duties
+  item: DISHA meetings and role
+  looked_at:
+  - https://disha.gov.in/
+  reason: Listed as unreachable from this environment; not retried.
+- section: duties
+  item: SAGY villages adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: Listed as unreachable from this environment; not retried.
+- section: promises
+  item: MP's own statements and Congress manifesto items for Raichur / Karnataka
+  looked_at:
+  - https://sansad.in/api_ls/member/5737?locale=en
+  reason: No official X or Facebook account is named on a tier 1/2 page, so tier 3 quotes cannot be used; the party manifesto site is not on the approved list. promises.yaml not written.
+- section: archive
+  item: web.archive.org copies of sources
+  looked_at:
+  - https://web.archive.org/save/
+  reason: No tier 3 sources were used, so no archive copies were needed.
