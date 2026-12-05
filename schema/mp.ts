@@ -27,8 +27,15 @@ export const Basics = obj({
   house: z.literal("lok_sabha"),
   lok_sabha: int,
   official_profile: fact(httpUrl),
-  /** Official portrait stored with the site at public/<value>, e.g. photos/mps/<mp-id>.jpg; source is the record it came from. */
-  photo: fact(z.string().regex(/^photos\/mps\/[a-z0-9-]+\.jpg$/)).optional(),
+  /** Portrait hotlinked from Wikimedia Commons (not stored); free licences only, credited on the page. */
+  photo: obj({
+    image_url: httpUrl.refine((u) => ["upload.wikimedia.org", "thumb.wikimedia.org"].includes(new URL(u).hostname), "image must be on upload.wikimedia.org or thumb.wikimedia.org"),
+    file_page: httpUrl.refine((u) => /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(u), "must be a Wikimedia Commons File: page"),
+    license: z.string().regex(/^(CC0( 1\.0)?|Public domain|CC BY(-SA)? \d\.\d|GODL-India)$/, "free licence only (CC0, Public domain, CC BY, CC BY-SA, GODL-India)"),
+    license_url: httpUrl.refine((u) => /(^|\.)(creativecommons\.org|data\.gov\.in|wikimedia\.org|wikipedia\.org)$/.test(new URL(u).hostname), "licence link must be on creativecommons.org, data.gov.in or Wikimedia").optional(),
+    author: s,
+    checked: FullDate,
+  }).optional(),
   /** The MP's official social accounts (e.g. https://x.com/handle), each sourced from an official page. Tier 3 quotes must come from these. */
   official_accounts: z.array(fact(httpUrl)).optional(),
   earlier_offices: z.array(fact(obj({ office: s, from: PartialDate, to: PartialDate.optional() }))),

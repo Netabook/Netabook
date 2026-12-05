@@ -1,0 +1,22 @@
+disha:
+  - district:
+      value: Bengaluru Urban
+      source:
+        name: 'DISHA, Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level'
+        url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+        tier: 1
+        locator: "PDF page 9, Karnataka, row 5 BENGALURU URBAN: 'Shri Tejasvi Surya Co-Chairperson Bangalore South'"
+      as_of: '2026-12-05'
+      checked: '2026-12-05'
+      note: The file is undated; the server lists it as last modified on 3 December 2026.
+    role:
+      value: co_chair
+      source:
+        name: 'DISHA, Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level'
+        url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+        tier: 1
+        locator: "PDF page 9, Karnataka, row 5 BENGALURU URBAN: 'Shri Tejasvi Surya Co-Chairperson Bangalore South'"
+      as_of: '2026-12-05'
+      checked: '2026-12-05'
+      note: The list gives the designation 'Co-Chairperson' for this member in the Bengaluru Urban district committee.
+    meetings: []

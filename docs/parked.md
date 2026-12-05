@@ -16,18 +16,19 @@ excluded" once the owner rules it out for good.
 
 | # | Item | Parked on | Why | Revisit when |
 |---|------|-----------|-----|--------------|
-| 4 | BJP manifesto items (16 BJP MPs + Tejasvi Surya) | 2026-12-06 | bjp.org times out / HTTP2 errors from this machine. | bjp.org reachable, or owner supplies the official PDF from bjp.org. |
+| 4 | BJP manifesto items (16 BJP MPs + Tejasvi Surya) | 2026-12-06 | bjp.org times out from this machine. The Wayback copy of the BJP 2024 Sankalp Patra (English, 76 pp.) was searched: no mention of Karnataka, Bengaluru/Bangalore or Kannada, so there is nothing constituency- or state-specific to record; national items are out of scope. | Only if a Karnataka-specific BJP document on bjp.org is found. |
 | 5 | MPLADS per-year figures (released/sanctioned/spent/unspent), entitlement per year, village/taluk per work, spent for ongoing works | 2026-12-06 | mplads.mospi.gov.in gives term-to-date totals and works only; mplads.gov.in and esakshi.mospi.gov.in unreachable. | Those portals reachable. |
 | 6 | 2019 Lok Sabha results detail (votes, vote %, margin, turnout, NOTA) | 2026-12-05 | old.eci.gov.in resets the connection; results.eci.gov.in no longer serves 2019. | ECI 2019 statistical reports reachable. |
 | 7 | Assets split by holder (self / spouse / dependents) | 2026-12-06 | MyNeta shows per-column values; a holder total would need summing, which the brief forbids. | An official per-holder total is found (e.g. the affidavit PDF). |
 | 8 | MP's own-words promises | 2026-12-05 | Tier 3 quotes need an official account listed on an official page; many MPs have none on sansad.in. | Official accounts are sourced for the MP. |
+| 13 | SAGY adopted villages per MP | 2026-12-06 | saanjhi.dord.gov.in public reports list gram panchayats by district/block/phase but never the adopting MP; phases stop at VIII (2023, before the 18th Lok Sabha); site says last updated 14/12/2022. MP-wise data only behind Dashboard/MIS logins. | A public MP-wise SAGY report appears. |
 
 ## Before go-live
 
 | # | Item | Parked on | Why | Revisit when |
 |---|------|-----------|-----|--------------|
 | 9 | Remove `/design/` sample pages, `src/styles/ds.css` and their old fonts | 2026-12-06 | Fictional sample data must not ship. | Site PR to main. |
-| 10 | MP photos: Sansad copies stored in `public/photos/mps/` | 2026-12-06 | sansad.in terms allow non-commercial research/review with attribution but its website policy asks for permission. Owner chose to hotlink freely licensed Wikimedia Commons images instead and not store photos. | Wikimedia photo PR replaces them. |
+| 10 | MP photos for 16 MPs | 2026-12-06 | Photos are hotlinked from Wikimedia Commons (not stored), free licences only, identity checked by Wikidata date of birth = Sansad date of birth. 12 MPs have one. No usable image for: Priyanka Jarkiholi, Radhakrishna Doddamani, Shreyas Patel, V. Somanna, C.N. Manjunath, K. Sudhakar, M. Mallesh Babu (Wikidata identity mismatch or missing date of birth); Gaddigoudar, Hitnal, Tukaram, Raghavendra, Kota Srinivas Poojary, Brijesh Chowta, Govind Karjol (no free image); Yaduveer Wadiyar, Sunil Bose (only non-portrait images). Initials shown instead. | A free portrait is uploaded to Commons, or Wikidata is corrected. |
 | 11 | Profile page weight (~660 KB raw for long question lists) | 2026-12-06 | Fine now; grows with data. | Pages get slow on mobile; load long lists as JSON. |
 
 ## Decided — excluded

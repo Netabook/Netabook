@@ -1,101 +1,119 @@
 gaps:
-- section: basics
-  item: name in Kannada
-  looked_at:
-  - https://sansad.in/api_ls/member/5182?locale=en
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
-  reason: Not shown on any fetched page.
-- section: basics
-  item: official X/Twitter account
-  looked_at:
-  - https://sansad.in/api_ls/member/5182?locale=en
-  reason: Sansad's twitter field is blank and no other tier 1/2 page fetched names an X account, so it is not listed in official_accounts.
-- section: basics
-  item: Consultative Committee, Ministry of Finance membership
-  looked_at:
-  - https://sansad.in/api_ls/member/positionHeld?mpCode=5182&locale=en
-  reason: Sansad lists 'Member, Consultative Committee, Ministry of Finance' with no period, so the Lok Sabha term and dates
-    are unknown.
-- section: elections
-  item: votes, vote %, margin, turnout, electors, NOTA for 2019
-  looked_at:
-  - https://old.eci.gov.in/files/category/1551-general-election-2019-including-vellore-pc/
-  - https://www.eci.gov.in/eci-backend/public/api/general-election-2019
-  - https://results.eci.gov.in/
-  reason: ECI's statistical-reports index links the 2019 reports to old.eci.gov.in, which resets the connection (retried 2026-12-05
-    after the host was allowed); results.eci.gov.in no longer serves 2019 pages.
-- section: affidavits
-  item: movable assets total and breakdown (cash, deposits, investments, vehicles, jewellery), 2019 and 2024
-  looked_at:
-  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629&print=true
-  - https://www.myneta.info/compare_profile.php?group_id=anvDE7GxJZZ6aJ66GjGn
-  - https://affidavit.eci.gov.in/CandidateCustomFilter
-  - https://ceo.karnataka.gov.in/
-  reason: MyNeta renders the movable-assets table through an obfuscated script (not in the page HTML) and the compare page
-    shows totals only; affidavit.eci.gov.in returns 403; ceo.karnataka.gov.in resets the connection. Movable is not recorded;
-    total and immovable (declared Nil) are.
-- section: affidavits
-  item: legal description of Representation of the People Act, 1951 section 123(3A)
-  looked_at:
-  - https://www.indiacode.nic.in/
-  - https://www.indiacode.nic.in/simple-search?query=Representation+of+the+People+Act
-  - https://indiacode.gov.in/
-  reason: 'www.indiacode.nic.in now only shows a notice that India Code moved to indiacode.gov.in (search returned 504); indiacode.gov.in
-    is not reachable from this environment and is not on the approved list (source not yet approved: indiacode.gov.in). The
-    description uses the affidavit''s own wording.'
-- section: affidavits
-  item: original ECI affidavit links (2019, 2024)
-  looked_at:
-  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
-  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
-  - https://affidavit.eci.gov.in/
-  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in returns 403.
-- section: affidavits
-  item: ITR income 2013-14 to 2016-17 (2019 affidavit)
-  looked_at:
-  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
-  reason: MyNeta shows 'Rs 0' for these years; it is not clear whether these were declared as zero or left blank.
-- section: parliament
-  item: list of debates for the 18th Lok Sabha from sansad.in
-  looked_at:
-  - https://sansad.in/api_ls/debate/participation?mpsno=5182&loksabha=18&house=LS
-  reason: Sansad reports 30 debate participations but the per-debate list endpoint was not found; the 28 debates listed come
-    from PRS MP Track.
-- section: parliament
-  item: private member bills list, 18th Lok Sabha
-  looked_at:
-  - https://prsindia.org/mptrack/18th-lok-sabha/tejasvi-surya
-  reason: PRS shows 0 private member's bills; bills list left empty accordingly.
-- section: mplads
-  item: whole section (entitlement, year totals, works)
-  looked_at:
-  - https://mplads.mospi.gov.in/
-  - https://mplads.mospi.gov.in/digigov/dashboard.html
-  - https://esakshi.mospi.gov.in/
-  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5182&house=LS
-  reason: MPLADS dashboard data is served through an encrypted client-side API; esakshi.mospi.gov.in fails (proxy 502); the
-    sansad MPLADS fund endpoint returned an empty list. Retried 2026-12-05.
-- section: duties
-  item: DISHA meetings and role
-  looked_at:
-  - https://disha.gov.in/
-  reason: disha.gov.in returns HTTP 401 (login required) on retry, 2026-12-05.
-- section: duties
-  item: SAGY villages adopted
-  looked_at:
-  - https://saanjhi.gov.in/
-  reason: saanjhi.gov.in resets the connection (retried).
-- section: promises
-  item: MP's own statements (official Facebook page) and BJP manifesto items for Bangalore South / Karnataka
-  looked_at:
-  - https://www.facebook.com/surya.tejasvi.ls/
-  - https://x.com/Tejasvi_Surya
-  reason: The official Facebook page (listed on sansad.in) redirects to the Facebook login page without an account. No X account
-    is named on a tier 1/2 page, so X cannot be used. Party manifesto site is not approved. promises.yaml not written.
-- section: archive
-  item: web.archive.org copies of sources
-  looked_at:
-  - https://web.archive.org/save/
-  reason: web.archive.org is not reachable from this environment; no tier-3 sources were used.
+  - section: basics
+    item: name in Kannada
+    looked_at:
+      - https://sansad.in/api_ls/member/5182?locale=en
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2629
+    reason: Not shown on any fetched page.
+  - section: basics
+    item: official X/Twitter account
+    looked_at:
+      - https://sansad.in/api_ls/member/5182?locale=en
+    reason: Sansad's twitter field is blank and no other tier 1/2 page fetched names an X account, so it is not listed in
+      official_accounts.
+  - section: basics
+    item: Consultative Committee, Ministry of Finance membership
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=5182&locale=en
+    reason: Sansad lists 'Member, Consultative Committee, Ministry of Finance' with no period, so the Lok Sabha term and
+      dates are unknown.
+  - section: elections
+    item: votes, vote %, margin, turnout, electors, NOTA for 2019
+    looked_at:
+      - https://old.eci.gov.in/files/category/1551-general-election-2019-including-vellore-pc/
+      - https://www.eci.gov.in/eci-backend/public/api/general-election-2019
+      - https://results.eci.gov.in/
+    reason: ECI's statistical-reports index links the 2019 reports to old.eci.gov.in, which resets the connection (retried
+      2026-12-05 after the host was allowed); results.eci.gov.in no longer serves 2019 pages.
+  - section: affidavits
+    item: legal description of Representation of the People Act, 1951 section 123(3A)
+    looked_at:
+      - https://www.indiacode.nic.in/
+      - https://www.indiacode.nic.in/simple-search?query=Representation+of+the+People+Act
+      - https://indiacode.gov.in/
+    reason: "www.indiacode.nic.in now only shows a notice that India Code moved to indiacode.gov.in (search returned 504);
+      indiacode.gov.in is not reachable from this environment and is not on the approved list (source not yet approved:
+      indiacode.gov.in). The description uses the affidavit's own wording."
+  - section: affidavits
+    item: ITR income 2013-14 to 2016-17 (2019 affidavit)
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7698
+    reason: MyNeta shows 'Rs 0' for these years; it is not clear whether these were declared as zero or left blank.
+  - section: parliament
+    item: list of debates for the 18th Lok Sabha from sansad.in
+    looked_at:
+      - https://sansad.in/api_ls/debate/participation?mpsno=5182&loksabha=18&house=LS
+    reason: Sansad reports 30 debate participations but the per-debate list endpoint was not found; the 28 debates listed
+      come from PRS MP Track.
+  - section: parliament
+    item: private member bills list, 18th Lok Sabha
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/tejasvi-surya
+    reason: PRS shows 0 private member's bills; bills list left empty accordingly.
+  - section: affidavits
+    item: movable assets breakdown (cash, deposits, investments, vehicles, jewellery), 2019 and 2024
+    looked_at:
+      - https://affidavit.eci.gov.in/CandidateCustomFilter?electionType=24-PC-GENERAL-1-46&election=24-PC-GENERAL-1-46&states=S10&phase=3&constId=26
+      - https://affidavit.eci.gov.in/CandidateCustomFilter?electionType=1-PC-GENERAL-1-1&election=1-PC-GENERAL-1-1&states=S10&phase=2&constId=26
+    reason: The ECI affidavits are scanned images with no text layer. The movable total (2019 Rs 13,46,592.58; 2024 Rs
+      4,10,30,489.95) is read from the Part B abstract and recorded. The category breakdown is not recorded because the
+      line items (accounts, mutual funds, shares, insurance policies, annexures) would have to be classified and added
+      up.
+  - section: affidavits
+    item: direct link to the affidavit PDFs (2019, 2024)
+    looked_at:
+      - https://affidavit.eci.gov.in/candidate-affidavit
+    reason: The affidavit PDF is served through a per-session signed address under
+      affidavit.eci.gov.in/affidavit-pdf-download/, so no stable PDF URL exists. Facts cite the constituency candidate
+      list page of affidavit.eci.gov.in instead.
+  - section: mplads
+    item: entitlement per year
+    looked_at:
+      - https://mplads.mospi.gov.in/digigov/dashboard.html
+    reason: The dashboard shows an 'Allocated Limit for Hon'ble MPs' for the tenure (18th Lok Sabha Rs 16,92,18,017.11, with
+      paise) but no per-year entitlement, so entitlement_per_year is not recorded; the tenure figure is in the notes.
+  - section: mplads
+    item: year totals (released, sanctioned, spent, unspent per financial year)
+    looked_at:
+      - https://mplads.mospi.gov.in/digigov/dashboard.html
+      - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5182&house=LS
+      - https://mplads.gov.in/
+      - https://esakshi.mospi.gov.in/
+    reason: The MPLADS dashboard gives tenure-to-date totals and work lists, not per-year released/sanctioned/spent/unspent.
+      Years would have to be built by adding up work and payment rows, which is not recorded. mplads.gov.in and
+      esakshi.mospi.gov.in did not respond.
+  - section: mplads
+    item: spent amount per work, works recommended but not sanctioned
+    looked_at:
+      - https://mplads.mospi.gov.in/digigov/dashboard.html
+    reason: The works list holds the 65 sanctioned works. Spent per work would need adding up payment rows (not recorded).
+      The 76 recommended works without a sanction have no sanctioned amount and are not listed.
+  - section: duties
+    item: DISHA meetings held
+    looked_at:
+      - https://erp.disha.gov.in/summary
+    reason: Parked by the owner (docs/parked.md item 2); the portal gives district meeting counts, not the member's attendance.
+  - section: duties
+    item: SAGY villages adopted (all phases)
+    looked_at:
+      - https://saanjhi.dord.gov.in/GPWiseVDPStatus.aspx
+      - https://saanjhi.dord.gov.in/GPRanking.aspx
+      - https://saanjhi.dord.gov.in/Baseline_panchayat.aspx
+      - https://saanjhi.dord.gov.in/NationalReport.aspx
+      - https://saanjhi.dord.gov.in/Sagy2Chart.aspx
+    reason: 'Checked 2026-12-06. The public SAGY portal (saanjhi.dord.gov.in) lists identified gram panchayats by state, district and block (phase-wise VDP report, GP ranking, baseline survey) but does not name the MP who adopted each one, so no village can be attributed to this MP. The phase selector stops at Phase VIII (2023), before the 18th Lok Sabha; the Phase VII and VIII state drill-downs returned an error, and every page shows "last updated 14/12/2022". The portal offers Dashboard and MIS logins; no public MP-wise report was found. Not recorded.'
+  - section: promises
+    item: BJP 2024 manifesto items about Bangalore South, Bengaluru or Karnataka
+    looked_at:
+      - https://www.bjp.org/bjp-manifesto-2024
+      - https://www.bjp.org/files/2024-04/Modi-Ki-Guarantee-Sankalp-Patra-English_2.pdf
+      - https://web.archive.org/web/20250219230140/https://www.bjp.org/files/2024-04/Modi-Ki-Guarantee-Sankalp-Patra-English_2.pdf
+    reason: www.bjp.org does not complete a connection from this environment. The English Sankalp Patra 2024 PDF (76 pages)
+      was read from its web.archive.org copy; a text search for Bengaluru, Bangalore, Karnataka and Kannada found no
+      match, so there is no manifesto item for this constituency or state to record.
+  - section: promises
+    item: MP's own statements
+    looked_at:
+      - https://www.facebook.com/surya.tejasvi.ls/
+    reason: No official X account is listed in official_accounts. The official Facebook page (listed on sansad.in) needs a
+      login, so no post text could be read.

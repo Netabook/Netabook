@@ -77,15 +77,12 @@ official_profile:
   as_of: 2024-06
   checked: '2026-12-05'
 photo:
-  value: photos/mps/g-kumar-naik.jpg
-  source:
-    name: Sansad, Lok Sabha member record
-    url: https://sansad.in/api_ls/member/5737?locale=en
-    tier: 1
-    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/023c75f7-c155-4844-b7c1-b425aa21007c?source=dsp2'
-  as_of: '2026-12-05'
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/G_Kumar_Naik.jpg/500px-G_Kumar_Naik.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:G_Kumar_Naik.jpg
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  author: 'Hbumba'
   checked: '2026-12-05'
-  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 earlier_offices: []
 current_roles:
 - value:

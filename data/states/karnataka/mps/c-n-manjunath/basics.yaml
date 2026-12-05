@@ -75,16 +75,6 @@ official_profile:
     tier: 1
   as_of: 2024-06
   checked: '2026-12-05'
-photo:
-  value: photos/mps/c-n-manjunath.jpg
-  source:
-    name: Sansad, Lok Sabha member record
-    url: https://sansad.in/api_ls/member/5590?locale=en
-    tier: 1
-    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/158eaf6b-9f02-4a89-ba65-32a9769daea3?source=dsp2'
-  as_of: '2026-12-05'
-  checked: '2026-12-05'
-  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 earlier_offices: []
 current_roles:
 - value:

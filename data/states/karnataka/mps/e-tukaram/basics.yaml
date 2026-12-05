@@ -76,16 +76,6 @@ official_profile:
     tier: 1
   as_of: 2024-06
   checked: '2026-12-05'
-photo:
-  value: photos/mps/e-tukaram.jpg
-  source:
-    name: Sansad, Lok Sabha member record
-    url: https://sansad.in/api_ls/member/5823?locale=en
-    tier: 1
-    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/91e8b783-33ac-4134-9d6d-b4e9b2e936ea?source=dsp2'
-  as_of: '2026-12-05'
-  checked: '2026-12-05'
-  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 earlier_offices:
 - value:
     office: Member of Legislative Assembly, Sandur (Karnataka), won the 2008 Karnataka Assembly election
