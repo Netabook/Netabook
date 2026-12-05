@@ -1,0 +1,728 @@
+affidavits:
+- election_year: 2013
+  house: assembly
+  constituency: Chikkaballapur
+  document:
+    name: 'MyNeta (ADR), Karnataka 2013 affidavit: K.Sudhakar, Chikkaballapur'
+    url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=306
+    tier: 2
+  education:
+    value:
+      qualification: MBBS
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: K.Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=306
+      tier: 2
+      locator: Educational Details
+    as_of: '2013'
+    checked: '2026-12-05'
+    note: 'Declared: ''MBBS''. MyNeta category: Graduate Professional.'
+  occupation_self:
+    value: DOCTOR
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: K.Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=306
+      tier: 2
+      locator: Self Profession
+    as_of: '2013'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: HOUSE WIFE DIRECTOR OF THE INDOMOUNT PVT LTD&
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: K.Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=306
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2013'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 6000000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: K.Sudhakar, Chikkaballapur'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=306
+        tier: 2
+        locator: 'Details of Immovable Assets: Totals Calculated (all holders)'
+      as_of: '2013'
+      checked: '2026-12-05'
+    total:
+      value: 22939732
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: K.Sudhakar, Chikkaballapur'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=306
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2013'
+      checked: '2026-12-05'
+  liabilities:
+    value: 304826
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: K.Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=306
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2013'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: K.Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=306
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2013'
+    checked: '2026-12-05'
+    note: Declared Nil.
+  itr_income:
+  - value:
+      financial_year: 2011-12
+      self: 1830391
+      spouse: 1834096
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: K.Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=306
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2013'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source: &id001
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: K.Sudhakar, Chikkaballapur'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=306
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2013'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source: *id001
+      as_of: '2013'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2018
+  house: assembly
+  constituency: Chikkaballapur
+  document:
+    name: 'MyNeta (ADR), Karnataka 2018 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+    url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6377
+    tier: 2
+  education:
+    value:
+      qualification: MBBS
+      institution: SIDARTHA MEDICAL COLLAGE THUMAKUR
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6377
+      tier: 2
+      locator: Educational Details
+    as_of: '2018'
+    checked: '2026-12-05'
+    note: 'Declared: ''MBBS SIDARTHA MEDICAL COLLAGE THUMAKUR'' (spelling as on MyNeta). MyNeta category: Graduate Professional.'
+  occupation_self:
+    value: MANEGING TRUST,SRI SAIKRISHAN TRUST
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6377
+      tier: 2
+      locator: Self Profession
+    as_of: '2018'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: HINDO MOUNT COMPANY SADHASHIVANAGARA
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6377
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2018'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 33936271
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6377
+        tier: 2
+        locator: 'Details of Immovable Assets: Totals Calculated (all holders)'
+      as_of: '2018'
+      checked: '2026-12-05'
+    total:
+      value: 152765774
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6377
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2018'
+      checked: '2026-12-05'
+  liabilities:
+    value: 1086663338
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6377
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2018'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6377
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2018'
+    checked: '2026-12-05'
+    note: Declared Nil.
+  itr_income:
+  - value:
+      financial_year: 2016-17
+      self: 1464571
+      spouse: 2372839
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6377
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2018'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source: &id002
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6377
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2018'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source: *id002
+      as_of: '2018'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2019
+  house: assembly
+  constituency: Chikkaballapur (bye-election 05-12-2019)
+  document:
+    name: 'MyNeta (ADR), Karnataka 2018 (Chikkaballapur bye-election 05-12-2019) affidavit: Dr. K.sudhakar'
+    url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=8701
+    tier: 2
+  education:
+    value:
+      qualification: MBBS
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 (Chikkaballapur bye-election 05-12-2019) affidavit: Dr. K.sudhakar'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=8701
+      tier: 2
+      locator: Educational Details
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: 'Declared: ''MBBS''. MyNeta category: Graduate Professional.'
+  occupation_self:
+    value: Not stated
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 (Chikkaballapur bye-election 05-12-2019) affidavit: Dr. K.sudhakar'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=8701
+      tier: 2
+      locator: Self Profession
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: MyNeta's Self Profession field is blank for this affidavit.
+  assets:
+    immovable:
+      value: 26781871
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 (Chikkaballapur bye-election 05-12-2019) affidavit: Dr. K.sudhakar'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=8701
+        tier: 2
+        locator: 'Details of Immovable Assets: Totals Calculated (all holders)'
+      as_of: '2019'
+      checked: '2026-12-05'
+    total:
+      value: 176392938
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 (Chikkaballapur bye-election 05-12-2019) affidavit: Dr. K.sudhakar'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=8701
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2019'
+      checked: '2026-12-05'
+  liabilities:
+    value: 1098881811
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 (Chikkaballapur bye-election 05-12-2019) affidavit: Dr. K.sudhakar'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=8701
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2019'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 (Chikkaballapur bye-election 05-12-2019) affidavit: Dr. K.sudhakar'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=8701
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: Declared Nil.
+  itr_income:
+  - value:
+      financial_year: 2018-19
+      self: 974030
+      spouse: 5534320
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 (Chikkaballapur bye-election 05-12-2019) affidavit: Dr. K.sudhakar'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=8701
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source: &id003
+        name: 'MyNeta (ADR), Karnataka 2018 (Chikkaballapur bye-election 05-12-2019) affidavit: Dr. K.sudhakar'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=8701
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2019'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source: *id003
+      as_of: '2019'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2023
+  house: assembly
+  constituency: Chikkaballapur
+  document:
+    name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+    url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+    tier: 2
+  education:
+    value:
+      qualification: MBBS
+      institution: Siddahartha Medical College, Tumkur, Bangalore University
+      year: '2003'
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+      tier: 2
+      locator: Educational Details
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: 'Declared: ''MBBS from Siddahartha Medical College,Tumkur,Bangalore University 2003''. MyNeta category: Graduate
+      Professional.'
+  occupation_self:
+    value: Doctor, Trustee, Share Holder
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+      tier: 2
+      locator: 'Profession or Occupation: Self'
+    as_of: '2023'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Housewife, Dentist
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+      tier: 2
+      locator: 'Profession or Occupation: Spouse'
+    as_of: '2023'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: MLA Remuneration, Rent, Partnership, Interest, Dividend, Meeting fees, Agriculture. Spouse: Company Profit.'
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2023'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 187602441
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+        url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+        tier: 2
+        locator: 'Details of Immovable Assets: Totals Calculated (all holders)'
+      as_of: '2023'
+      checked: '2026-12-05'
+    total:
+      value: 298128784
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+        url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2023'
+      checked: '2026-12-05'
+  liabilities:
+    value: 2067062283
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+  government_dues:
+    value: 72000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+      tier: 2
+      locator: 'Details of Liabilities: GST Dues (Rs 72,000); no Grand Total of all Govt Dues row value shown'
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: GST dues of Rs 72,000 declared; MyNeta shows no Grand Total of all Govt Dues for this item.
+  itr_income:
+  - value:
+      financial_year: 2021-22
+      self: 3347080
+      spouse: 6191651
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 1708909
+      spouse: 6143557
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 1009765
+      spouse: 6207749
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 974030
+      spouse: 5534320
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2017-18
+      self: 1437490
+      spouse: 3279970
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+      url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+        url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2023'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+        url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Convicted: No Cases'
+      as_of: '2023'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: PCR No. 220/2020, CC No. 35460/2022
+        court: 42nd ACMM court Bangalore, People Representation Spl. Court, Bengalore
+        sections:
+        - act: Indian Penal Code
+          section: '499'
+          description: Defamation
+        - act: Indian Penal Code
+          section: '500'
+          description: Punishment for Defamation
+        - act: Indian Penal Code
+          section: '501'
+          description: Printing or engraving matter known to be defamatory
+        - act: Indian Penal Code
+          section: '34'
+          description: Acts done by several persons in furtherance of common intention
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: Dr. K. Sudhakar, Chikkaballapur'
+        url: https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending'
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: 'Declared sections 499, 500, 501, 34 with charges framed ''No''. Declared appeal: Criminal Petition no. 1055/2023,
+        Karnataka High Court. Section descriptions are the wording MyNeta shows for each section (Brief Details of IPC / BNS).'
+- election_year: 2024
+  house: lok_sabha
+  constituency: Chikkballapur
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+    tier: 2
+  education:
+    value:
+      qualification: MBBS
+      institution: Sidharth Medical College, Tumkur, Bangalore University
+      year: '2003'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''MBBS Sidharth Medical College,Tumkur,Bangalore University-2003''. MyNeta category: Graduate Professional.'
+  occupation_self:
+    value: Doctor,Shri Sai Krishna Charitable Trust Bangalore Managing Trust
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Housewife, Dentist, MD in Endoment Impex Pvt Ltd,MD KSP Hospitality Service Pvt Ltd and Shri Sai Krishna Charitable
+      Trust
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Minister,Interest from Bank,Income from Preethi Consultancy,Income from Agriculture and Rent. Spouse: Salay
+      from Endowment Impex Pvt Ltd,KSP Hospitality Service Private Ltd,Income from SASA Store Pvt Ltd,Income from Preethi
+      Consultancy,Interest from Bank,Income from Agriculture.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 235440570
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+        tier: 2
+        locator: 'Details of Immovable Assets: Totals Calculated (all holders)'
+      as_of: 2024-04
+      checked: '2026-12-05'
+    total:
+      value: 334163156
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: 2024-04
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        agricultural_land: 36400000
+        non_agricultural_land: 38220000
+        buildings: 160820570
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+        tier: 2
+        locator: 'Details of Immovable Assets: rows i, ii, iii+iv (total column)'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: Immovable categories only, as shown on the MyNeta page (agricultural land, non-agricultural land, residential
+        buildings; commercial buildings declared Nil). Movable categories not recorded (see gaps.yaml).
+  liabilities:
+    value: 2034448949
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: 2024-04
+    checked: '2026-12-05'
+  government_dues:
+    value: 72000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+      tier: 2
+      locator: 'Details of Liabilities: GST Dues (Rs 72,000); no Grand Total of all Govt Dues row value shown'
+    as_of: 2024-04
+    checked: '2026-12-05'
+    note: GST dues of Rs 72,000 declared; MyNeta shows no Grand Total of all Govt Dues for this item.
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 4410750
+      spouse: 10572360
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 3347080
+      spouse: 6191651
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 1708909
+      spouse: 6143557
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 1009765
+      spouse: 6207749
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 974030
+      spouse: 5534320
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: 2024-04
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Convicted: No Cases'
+      as_of: 2024-04
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: PCR No.220/2020, CC 35460/2022
+        court: 42 ACMM Court Bangalore and Special Court
+        sections:
+        - act: Indian Penal Code
+          section: '499'
+          description: Defamation
+        - act: Indian Penal Code
+          section: '500'
+          description: Punishment for Defamation
+        - act: Indian Penal Code
+          section: '501'
+          description: Printing or engraving matter known to be defamatory
+        - act: Indian Penal Code
+          section: '34'
+          description: Acts done by several persons in furtherance of common intention
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Dr.K.Sudhakar, Chikkballapur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending'
+      as_of: 2024-04
+      checked: '2026-12-05'
+      note: 'Declared sections 499, 500, 501, 34 with charges framed ''No''. Declared appeal: Criminal Petition No.1055/2023.
+        Section descriptions are the wording MyNeta shows for each section (Brief Details of IPC / BNS).'
