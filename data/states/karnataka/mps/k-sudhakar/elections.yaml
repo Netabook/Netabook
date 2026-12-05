@@ -49,15 +49,13 @@ elections:
     party: BJP
     result: lost
   source:
-    name: MyNeta (ADR), Karnataka 2023 list of winners
-    url: https://www.myneta.info/karnataka2023/index.php?action=show_winners&sort=default
+    name: MyNeta (ADR), Karnataka 2023 list of candidates, Chikkaballapur
+    url: https://www.myneta.info/karnataka2023/index.php?action=show_candidates&constituency_id=742
     tier: 2
-    locator: Row 'Pradeep Eshwar, CHIKKABALLAPUR, INC'
+    locator: 'Candidate table, SNo 4 Dr. K. Sudhakar, BJP (no Winner mark); row SNo 8 Pradeep Eshwar, INC, marked Winner'
   as_of: '2023'
   checked: '2026-12-05'
-  note: 'MyNeta''s Karnataka 2023 winners list shows Pradeep Eshwar (INC) as winner for Chikkaballapur; the affidavit of Dr.
-    K. Sudhakar (BJP) for that seat is at https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795. Votes, vote
-    share, margin, turnout, electors and NOTA not recorded: no approved reachable source (see gaps.yaml).'
+  note: 'The page lists Dr. K. Sudhakar (BJP) as a candidate for Chikkaballapur and marks Pradeep Eshwar (INC) as Winner; his affidavit is at https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795. Votes, vote share, margin, turnout, electors and NOTA not recorded: no approved reachable source (see gaps.yaml).'
 - value:
     year: 2024
     house: lok_sabha

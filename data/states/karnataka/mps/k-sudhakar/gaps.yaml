@@ -125,3 +125,9 @@ gaps:
   - https://sansad.in/api_ls/member/5602?locale=en
   reason: No official X or Facebook account is listed on a tier 1/2 page, so no tier 3 quote can be recorded; the BJP manifesto
     is not on the approved source list.
+- section: affidavits
+  item: Liabilities 2023 and Lok Sabha 2024, calculated-sum figure differs from Grand Total of Liabilities (as per affidavit)
+  looked_at:
+  - https://www.myneta.info/karnataka2023/candidate.php?candidate_id=6795
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1881
+  reason: 'MyNeta shows two figures on each page. 2023 - Liabilities header (calculated sum) Rs 20,67,78,283; Grand Total of Liabilities (as per affidavit) Rs 20,67,06,283. 2024 - header Rs 20,35,20,949; Grand Total (as per affidavit) Rs 20,34,48,949. The as-per-affidavit figure is recorded; the difference is not explained on the pages.'
