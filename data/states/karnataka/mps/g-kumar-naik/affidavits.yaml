@@ -1,0 +1,173 @@
+affidavits:
+- election_year: 2024
+  house: lok_sabha
+  constituency: Raichur
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+    tier: 2
+  education:
+    value:
+      qualification: Bachelor Of Engineering, Civil
+      institution: University Of Vishveshvaraya College Of Engineering, Bengaluru
+      year: '1985'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''Bachelor Of Engineering, Civil, University Of Vishveshvaraya College Of Engineering, Bengaluru, 1985''.
+      MyNeta category: Graduate Professional.'
+  occupation_self:
+    value: Retired AS Indian Administrative  Service.
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Tool Voluntary Reirement As Bank Employee & At Present Working As Director In Education Institution
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Pension, Salary, Rental Income & Interest Income. Spouse: Salary, Rental Income, Income From Consultancy
+      & Interst Income. Dependent: Not Applicable.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 291125000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    total:
+      value: 334128505
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+  liabilities:
+    value: 50402455.94
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 4245821
+      spouse: 4160246
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 4260283
+      spouse: 4281045
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 7172824
+      spouse: 4046316
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 3774479
+      spouse: 3333860
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 3842169
+      spouse: 3829920
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items: []

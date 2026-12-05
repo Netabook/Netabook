@@ -1,0 +1,155 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/3982?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/3982?locale=en
+  reason: Sansad's social fields hold 'http://Joshipralhad' (twitter) and 'http://Pralhad Joshi' (facebook), which are not
+    working account URLs. No account URL is named on another tier 1/2 page, so official_accounts is not listed and no tier
+    3 source is used.
+- section: basics
+  item: Consultative Committee (Urban Development, Housing and Urban Poverty Alleviation) and Joint Parliamentary Committee
+    on Wakf memberships
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=3982&locale=en
+  reason: Sansad lists these with no period, so the Lok Sabha term and dates are unknown; not listed in current_roles.
+- section: basics
+  item: ministerial tenures end date for Parliamentary Affairs; Coal; and Mines
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=3982&locale=en
+  - https://sansad.in/api_ls/member/ministerHeld?mpCode=3982&locale=en
+  reason: Sansad gives '30 May 2019 onwards' with no end date; the ministerHeld endpoint returns an error. No end date is
+    recorded.
+- section: elections
+  item: votes, vote %, margin, turnout, electors, NOTA for 2004, 2009, 2014, 2019
+  looked_at:
+  - https://old.eci.gov.in/files/category/1551-general-election-2019-including-vellore-pc/
+  - https://results.eci.gov.in/
+  reason: ECI's earlier statistical reports are on old.eci.gov.in, which resets the connection; results.eci.gov.in no longer
+    serves these years.
+- section: elections
+  item: Assembly or Council elections contested, if any
+  looked_at:
+  - https://sansad.in/api_ls/member/3982?locale=en
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=3982&locale=en
+  - https://www.myneta.info/search_myneta.php?q=Pralhad+Joshi
+  reason: No Assembly or Council contest is shown on any fetched page (MyNeta search shows Lok Sabha 2004, 2009, 2014, 2019,
+    2024 for this name); the ECI Assembly reports were not reachable, so absence is not confirmed.
+- section: affidavits
+  item: movable assets total and breakdown, 2014, 2019, 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+  - https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta renders the movable-assets table through an obfuscated script (not in the page HTML); affidavit.eci.gov.in
+    is not reachable. Movable is not recorded; immovable and total are.
+- section: affidavits
+  item: movable assets, 2004
+  looked_at:
+  - https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+  reason: The 2004 page shows no movable assets table; total and immovable are recorded.
+- section: affidavits
+  item: 'education/occupation fields shown on page: 2009 and 2004 occupation, income sources, spouse occupation; 2014 income
+    sources'
+  looked_at:
+  - https://www.myneta.info/ls2009/candidate.php?candidate_id=4597
+  - https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+  - https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+  reason: Not shown on these MyNeta pages. occupation_self is filled as 'Not shown on source page' for 2004 and 2009 because
+    the schema requires the field.
+- section: affidavits
+  item: '2014 case: sections and description'
+  looked_at:
+  - https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+  - https://www.indiacode.nic.in/
+  - https://indiacode.gov.in/
+  reason: 'MyNeta lists one case where cognizance was taken: ''145(b)(c), 146, 147 and 174(a) of Railway Act 2003 (II Amendment)
+    II addl JMFC Court Dharwad. CC NO.171/2008, 25/02/2008'', with no section descriptions. Descriptions must come from India
+    Code; indiacode.gov.in is not reachable and not approved (source not yet approved: indiacode.gov.in). Only the count (1)
+    is recorded.'
+- section: affidavits
+  item: original ECI affidavit links (2004 to 2024)
+  looked_at:
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta pages do not link to the ECI affidavits; affidavit.eci.gov.in is not reachable.
+- section: affidavits
+  item: 'spouse ITR income shown as Rs 0 (2019: 2013-14 to 2016-17; 2014: 2012-13)'
+  looked_at:
+  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+  - https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+  reason: MyNeta shows 'Rs 0'; it is not clear whether declared as zero or left blank, so spouse values for those years are
+    not recorded.
+- section: affidavits
+  item: '2014 and 2024: assets by holder (self/spouse/dependents) for movable assets'
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+  reason: Movable table not in page HTML; by_holder not recorded.
+- section: parliament
+  item: 14th Lok Sabha (2004-09) counts
+  looked_at:
+  - https://prsindia.org/mptrack/14-lok-sabha/pralhad-joshi
+  reason: PRS MP Track returns 404 for the 14th Lok Sabha; sansad.in participation endpoints for that term were not found.
+- section: parliament
+  item: 18th Lok Sabha committee memberships with dates; debate participation as shown by sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=3982&locale=en
+  - https://sansad.in/api_ls/debate/participation?mpsno=3982&loksabha=18&house=LS
+  reason: Sansad reports debate participation 15 for the 18th Lok Sabha but PRS marks debates not applicable for ministers
+    and no per-debate list endpoint was found; counts are recorded as not_applicable following PRS. The official Lok Sabha
+    rule text behind PRS's statement was not located (reason quoted from PRS, tier 2).
+- section: parliament
+  item: official (non-PRS) reason that attendance, questions and private member bills do not apply to a minister
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/pralhad-venkatesh-joshi
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=50&locale=en&memberCode=3982
+  reason: The reason is PRS MP Track's own banner. Sansad's questions search returns an empty list for this member in the
+    18th Lok Sabha.
+- section: parliament
+  item: '16th and 15th Lok Sabha: committee memberships other than the Petroleum and Natural Gas chair, and 16th term full
+    lists'
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=3982&locale=en
+  reason: Only counts are required for earlier terms; other committee entries are not recorded.
+- section: mplads
+  item: whole section (entitlement, year totals, works)
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=3982&house=LS
+  - https://esakshi.mospi.gov.in/
+  reason: MPLADS dashboard data is served through an encrypted client-side API; the sansad MPLADS fund endpoint returned an
+    empty list; esakshi is not reachable. mplads.yaml not written.
+- section: duties
+  item: DISHA meetings and role
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in returns HTTP 401 (login required). duties.yaml not written.
+- section: duties
+  item: SAGY villages adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in is not reachable (connection fails).
+- section: promises
+  item: MP's own statements and BJP manifesto items for Dharwad / Karnataka / his ministries
+  looked_at:
+  - https://sansad.in/api_ls/member/3982?locale=en
+  reason: No official X or Facebook account URL could be taken from a tier 1/2 page (see basics gap), so tier 3 quotes cannot
+    be used; the party manifesto site is not approved. promises.yaml not written.
+- section: ministry
+  item: commitments with official progress data (budget announcements, stated targets, outcome budgets)
+  looked_at:
+  - https://www.pib.gov.in/
+  - https://sansad.in/api_ls/member/ministerHeld?mpCode=3982&locale=en
+  reason: 'Not researched in the time available: no ministry commitment was found on a fetched approved page. commitments
+    left empty; ministry annual reports (consumerAffairs/mnre sites) are not on the approved list (source not yet approved:
+    mnre.gov.in, consumeraffairs.nic.in).'
+- section: archive
+  item: web.archive.org copies of sources
+  looked_at:
+  - https://web.archive.org/save/
+  reason: No tier 3 sources were used, so no archive copies were made.

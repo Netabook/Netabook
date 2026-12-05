@@ -1,0 +1,1427 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 76
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: B Y Raghavendra'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/b-y-raghavendra
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: B Y Raghavendra'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/b-y-raghavendra
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: B Y Raghavendra'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/b-y-raghavendra
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 7
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: B Y Raghavendra'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/b-y-raghavendra
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. Sansad participation endpoint (https://sansad.in/api_ls/debate/participation?mpsno=4570&loksabha=18&house=LS)
+      reports 7 for the 18th Lok Sabha.
+  questions_count:
+    value: 88
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: B Y Raghavendra'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/b-y-raghavendra
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search returns 86 questions for this member in the
+      18th Lok Sabha; those 86 are listed below.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: B Y Raghavendra'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/b-y-raghavendra
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2024-07-30'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Gram Manchitra Application
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1183_RSMV9O.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1183, asked jointly with 11 other member(s).
+  - value:
+      date: '2024-07-30'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: PM-DAKSH Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1187_IWOiDS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1187, asked jointly with 12 other member(s).
+  - value:
+      date: '2024-07-30'
+      type: unstarred
+      ministry: Steel
+      subject: Revival of VISL
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1228_B5mVO9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1228.
+  - value:
+      date: '2024-08-01'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Routes under RCS-UDAN Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1704_B5hiYY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-08-01'
+    checked: '2026-12-05'
+    note: Question No. 1704.
+  - value:
+      date: '2024-08-02'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: CGHS Wellness Centre in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1914_68E4gX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-08-02'
+    checked: '2026-12-05'
+    note: Question No. 1914.
+  - value:
+      date: '2024-08-05'
+      type: starred
+      ministry: Environment, Forest and Climate Change
+      subject: Re-notification of Boundaries of Shettihalli Wildlife Area
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS195_GHS4QF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-08-05'
+    checked: '2026-12-05'
+    note: Question No. 195.
+  - value:
+      date: '2024-08-05'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Proposal for Renewal of Lease Period
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2278_WNGmle.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2278.
+  - value:
+      date: '2024-08-06'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Indian Exporters
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2357_aJ4lUo.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2357, asked jointly with 1 other member(s).
+  - value:
+      date: '2024-08-07'
+      type: unstarred
+      ministry: Communication
+      subject: BSNL Mobile Towers in Shimoga
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2714_tafNoE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-08-07'
+    checked: '2026-12-05'
+    note: Question No. 2714.
+  - value:
+      date: '2024-08-08'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Night Landing Facility at Shimoga Airport
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2865_hk7s6c.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-08-08'
+    checked: '2026-12-05'
+    note: Question No. 2865.
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Communication
+      subject: Status of BSNL Towers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU318_PLgMhA.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 318.
+  - value:
+      date: '2024-11-29'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: PM Jan Aushadhi Kendras
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU809_myPvHp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-11-29'
+    checked: '2026-12-05'
+    note: Question No. 809.
+  - value:
+      date: '2024-12-02'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Benefits under the e-Shram Card
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1042_ADGtXe.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-12-02'
+    checked: '2026-12-05'
+    note: Question No. 1042.
+  - value:
+      date: '2024-12-03'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Impact of moisture Content on Arecanut Farming
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1255_uonz6z.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-12-03'
+    checked: '2026-12-05'
+    note: Question No. 1255.
+  - value:
+      date: '2024-12-04'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Operationalization of Transmitter for Akashvani Bhadravati
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1522_2qTWip.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-12-04'
+    checked: '2026-12-05'
+    note: Question No. 1522.
+  - value:
+      date: '2024-12-05'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: UDAN Scheme for Shimoga Airport
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1645_Y8XOo8.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-12-05'
+    checked: '2026-12-05'
+    note: Question No. 1645.
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Implementation of PMMSY in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2354_aYjS9H.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-12-10'
+    checked: '2026-12-05'
+    note: Question No. 2354.
+  - value:
+      date: '2024-12-11'
+      type: unstarred
+      ministry: Railways
+      subject: "Progress and Timeline for Completion of the Shimoga to Shikharipura \nPhase 1 New Railway Line"
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2678_DFleTG.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-12-11'
+    checked: '2026-12-05'
+    note: Question No. 2678.
+  - value:
+      date: '2024-12-12'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Applications under Pradhan Mantri Vishwakarma Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2981_Q3BkbP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-12-12'
+    checked: '2026-12-05'
+    note: Question No. 2981, asked jointly with 3 other member(s).
+  - value:
+      date: '2024-12-16'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Delay in Completion of ESIC Hospital, Shivamogga in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3269_0TdmvI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+    note: Question No. 3269.
+  - value:
+      date: '2024-12-18'
+      type: unstarred
+      ministry: Railways
+      subject: Delay in Doubling work from Birur to Shivamogga Railway Station, Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3796_MkMfVW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2024-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3796.
+  - value:
+      date: '2025-03-12'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: FCI Godowns in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2127_p41Iuz.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+    note: Question No. 2127.
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Progress and Prospects of Methanol blending in Transportation Fuels
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2432_ilW5OE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-03-13'
+    checked: '2026-12-05'
+    note: Question No. 2432.
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Pulpwood Plantations by Mysore Paper Mills Ltd.
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2759_illjEk.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+    note: Question No. 2759.
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Import of Critical Minerals for EVs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2831_ytn9sI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+    note: Question No. 2831.
+  - value:
+      date: '2025-03-19'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Black Marketing of Foodgrains
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3033_ggJNGw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-03-19'
+    checked: '2026-12-05'
+    note: Question No. 3033, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-03-24'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Sea Erosion Mitigating Measures
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3731_KxTG6n.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-03-24'
+    checked: '2026-12-05'
+    note: Question No. 3731.
+  - value:
+      date: '2025-03-25'
+      type: unstarred
+      ministry: Steel
+      subject: Carbon Border Adjustment Mechanism
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3980_2ukgCR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-03-25'
+    checked: '2026-12-05'
+    note: Question No. 3980.
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Central Road Infrastructure Fund in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5436_Xe32dl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+    note: Question No. 5436.
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Rural Development
+      subject: Guaranteed Work Days  under MGNREGS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU265_6yDEw0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+    note: Question No. 265.
+  - value:
+      date: '2025-07-23'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Exploring Offshore Wind Energy in Karnataka Coast
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU570_WTFgKb.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-07-23'
+    checked: '2026-12-05'
+    note: Question No. 570.
+  - value:
+      date: '2025-07-24'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Provisioning of underground Drainage System in Religious and Pilgrimage Sites
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU910_yNme9E.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-07-24'
+    checked: '2026-12-05'
+    note: Question No. 910.
+  - value:
+      date: '2025-07-25'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: CGHS Rates Revision
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU968_eyAyaV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-07-25'
+    checked: '2026-12-05'
+    note: Question No. 968.
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Challenges faced by Arecanut Farmers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1537_wlDGeW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1537.
+  - value:
+      date: '2025-08-05'
+      type: unstarred
+      ministry: Rural Development
+      subject: Financial Settlement under PMGSY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2686_545sSa.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2686.
+  - value:
+      date: '2025-08-06'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Manufacturing Capacity of Solar Modules under  PLI Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2771_f2BwRv.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2771.
+  - value:
+      date: '2025-08-08'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Pradhan Mantri Swasthya Suraksha Yojana in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3249_y8nSpK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-08-08'
+    checked: '2026-12-05'
+    note: Question No. 3249.
+  - value:
+      date: '2025-08-12'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: National Beekeeping and Honey Mission in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3813_4xCK0E.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-08-12'
+    checked: '2026-12-05'
+    note: Question No. 3813.
+  - value:
+      date: '2025-08-20'
+      type: unstarred
+      ministry: Railways
+      subject: Revenue Generation from Konkan Railway
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4419_Cw2m86.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-08-20'
+    checked: '2026-12-05'
+    note: Question No. 4419.
+  - value:
+      date: '2025-12-01'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Registration and Enrolment under e-Shram and PM-SYM Schemes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU43_aGsk3u.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-12-01'
+    checked: '2026-12-05'
+    note: Question No. 43.
+  - value:
+      date: '2025-12-02'
+      type: starred
+      ministry: Commerce and Industry
+      subject: Export of Arecanut
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS26_7JuPb5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-12-02'
+    checked: '2026-12-05'
+    note: Question No. 26.
+  - value:
+      date: '2025-12-03'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Wind Energy Capacity in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU581_9GFrww.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-12-03'
+    checked: '2026-12-05'
+    note: Question No. 581.
+  - value:
+      date: '2025-12-04'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Credit-Linked Support and Financial Assistance under PMAY-U 2.0
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU751_XbxWGQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+    note: Question No. 751, asked jointly with 10 other member(s).
+  - value:
+      date: '2025-12-04'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: PMEGP in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU759_e2EhOn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+    note: Question No. 759.
+  - value:
+      date: '2025-12-05'
+      type: unstarred
+      ministry: Law and Justice
+      subject: Notary Application and Renewal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU947_ibdqej.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-12-05'
+    checked: '2026-12-05'
+    note: Question No. 947.
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Education
+      subject: PM SHRI Schools in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1230_IUGI25.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-12-08'
+    checked: '2026-12-05'
+    note: Question No. 1230, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-12-09'
+      type: unstarred
+      ministry: Rural Development
+      subject: Lakhpati Didi Yojana in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1529_1onWOW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-12-09'
+    checked: '2026-12-05'
+    note: Question No. 1529.
+  - value:
+      date: '2025-12-10'
+      type: unstarred
+      ministry: Railways
+      subject: Railway Line in Shivamogga
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1751_eqnZOJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-12-10'
+    checked: '2026-12-05'
+    note: Question No. 1751.
+  - value:
+      date: '2025-12-11'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: MSME Champions Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1921_XKSaJT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+    note: Question No. 1921.
+  - value:
+      date: '2025-12-12'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Saksham Anganwadi Centres in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2229_y8mX0W.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-12-12'
+    checked: '2026-12-05'
+    note: Question No. 2229, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-12-15'
+      type: unstarred
+      ministry: Finance
+      subject: Sukanya Samriddhi Yojana (SSY) in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2312_m66E2J.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+    note: Question No. 2312, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Damage to Arecanut Crop
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2548_9qzDt4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+    note: Question No. 2548.
+  - value:
+      date: '2025-12-17'
+      type: unstarred
+      ministry: Communications
+      subject: District-wise number of post offices functioning in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2884_ulOXhN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2025-12-17'
+    checked: '2026-12-05'
+    note: Question No. 2884.
+  - value:
+      date: '2026-02-03'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Climate Resilient Coastal Fishermen Villages
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU629_Rx3ZjH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-02-03'
+    checked: '2026-12-05'
+    note: Question No. 629, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Future Skills PRIME Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU761_l5Ujfq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+    note: Question No. 761.
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Sagarmala Projects in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1279_pcxrk0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+    note: Question No. 1279.
+  - value:
+      date: '2026-02-09'
+      type: unstarred
+      ministry: Culture
+      subject: Provisions under the AMASR Act
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1391_7h0EFv.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-02-09'
+    checked: '2026-12-05'
+    note: Question No. 1391.
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Allocation of Funds to Telangana under PMMSY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1766_unX1y0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1766.
+  - value:
+      date: '2026-02-13'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Impact of GST Structure on Agricultural Inputs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2445_ayepgo.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-02-13'
+    checked: '2026-12-05'
+    note: Question No. 2445.
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: New NCoEs Proposal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2579_MaWcgT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+    note: Question No. 2579.
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Rural Development
+      subject: Status of RSETI
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2898_dB0jgL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-03-10'
+    checked: '2026-12-05'
+    note: Question No. 2898.
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Routes under RCS-UDAN Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3390_CQerB6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+    note: Question No. 3390.
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Upgradation of ITIs (PM-SETU) Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3835_fRMbwL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+    note: Question No. 3835.
+  - value:
+      date: '2026-03-17'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Paramparagat Krishi Vikas Yojana in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4006_WDAti1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+    note: Question No. 4006, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-03-18'
+      type: unstarred
+      ministry: Communications
+      subject: BSNL's Revenue Performance in Mobility and FTTH
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4292_pyPUur.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+    note: Question No. 4292.
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Trade Receivables Discounting System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4529_N6IpAG.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+    note: Question No. 4529.
+  - value:
+      date: '2026-03-20'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Growth in Domestic Production of Fertilisers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4627_tSxymc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-03-20'
+    checked: '2026-12-05'
+    note: Question No. 4627.
+  - value:
+      date: '2026-03-23'
+      type: unstarred
+      ministry: Finance
+      subject: National Infrastructure Pipeline
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4845_UH6vkc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-03-23'
+    checked: '2026-12-05'
+    note: Question No. 4845.
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Progress under Rashtriya Gokul Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5130_7GZTFI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5130.
+  - value:
+      date: '2026-03-27'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Mission Shakti Implementation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5620_rowN92.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+    note: Question No. 5620.
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Implementation of PM-VBRY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU67_drNcss.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+    note: Question No. 67.
+  - value:
+      date: '2026-07-21'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Soil Health Card Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU360_kN0h0R.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-07-21'
+    checked: '2026-12-05'
+    note: Question No. 360.
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: PM-SGMBY in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU597_8NVX4g.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+    note: Question No. 597.
+  - value:
+      date: '2026-07-23'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: PM Vishwakarma Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU854_M2D9Od.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-07-23'
+    checked: '2026-12-05'
+    note: Question No. 854.
+  - value:
+      date: '2026-07-24'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Pradhan Mantri Matru Vandana Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1004_NwxjYl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-07-24'
+    checked: '2026-12-05'
+    note: Question No. 1004.
+  - value:
+      date: '2026-07-27'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Salient Features of NAPS-2
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1200_D6ffP1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-07-27'
+    checked: '2026-12-05'
+    note: Question No. 1200.
+  - value:
+      date: '2026-07-28'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: National Programme for Dairy Development
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1447_bXln2W.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1447.
+  - value:
+      date: '2026-07-30'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Four Laning of Tumkur–Shivamogga Section of NH-69
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1872_GKFUev.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1872.
+  - value:
+      date: '2026-07-31'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Pradhan Mantri Surakshit Matritva Abhiyan
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2179_xOQvpW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2179.
+  - value:
+      date: '2026-08-03'
+      type: unstarred
+      ministry: Finance
+      subject: Implementation of Atal Pension Yojana in Unorganised Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2361_LFCMdB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-08-03'
+    checked: '2026-12-05'
+    note: Question No. 2361.
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Production and Productivity of Arecanut
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2678_wZIY8m.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2678.
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Railways
+      subject: Kotegangur Coaching Depot Project at Shivamogga, Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2917_apNjuC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2917.
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Flight Operations at Shivamogga Airport
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3024_HdhUHg.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+    note: Question No. 3024.
+  - value:
+      date: '2026-08-07'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Management of Non-Communicable Diseases
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3400_c2FB4N.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3400.
+  - value:
+      date: '2026-08-10'
+      type: unstarred
+      ministry: Finance
+      subject: GST Collected from the Sale of Arecanut
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3533_qGZ6rX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-08-10'
+    checked: '2026-12-05'
+    note: Question No. 3533.
+  - value:
+      date: '2026-08-11'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Promotion of Inland Fisheries Export
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3710_sItai4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: B Y Raghavendra, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4570
+      tier: 1
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3710.
+  debates:
+  - value:
+      date: '2024-07-30'
+      title: (i) General Discussion on the Budget 2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu
+        and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: B Y Raghavendra'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/b-y-raghavendra
+      tier: 2
+      locator: Debates (Participated in 7 Debates)
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+    note: PRS page shows a garbled character between 'Budget' and '2024-25' in the title; written here with a space.
+  - value:
+      date: '2024-12-11'
+      title: Urge upon to govt for justice and compensation to farmers displaced by Sharavati Hydro Electric Project
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: B Y Raghavendra'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/b-y-raghavendra
+      tier: 2
+      locator: Debates (Participated in 7 Debates)
+    as_of: '2024-12-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-04'
+      title: Motion of Thanks on the President's Address
+      type: Motion of Thanks on the President's Address
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: B Y Raghavendra'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/b-y-raghavendra
+      tier: 2
+      locator: Debates (Participated in 7 Debates)
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-17'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: B Y Raghavendra'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/b-y-raghavendra
+      tier: 2
+      locator: Debates (Participated in 7 Debates)
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-04'
+      title: Request for Immediate Government Support for Areca Nut Farmers and Reforms in Weather-Based Crop Insurance
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: B Y Raghavendra'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/b-y-raghavendra
+      tier: 2
+      locator: Debates (Participated in 7 Debates)
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-16'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: B Y Raghavendra'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/b-y-raghavendra
+      tier: 2
+      locator: Debates (Participated in 7 Debates)
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-04-16'
+      title: The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The
+        Delimitation Bill, 2026.
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: B Y Raghavendra'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/b-y-raghavendra
+      tier: 2
+      locator: Debates (Participated in 7 Debates)
+    as_of: '2026-04-16'
+    checked: '2026-12-05'
+  bills: []
+  committees:
+  - value:
+      committee: Committee on Home Affairs
+      role: Member
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4570&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Home Affairs'', period ''26-Sep-2024 onwards'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'
+    note: Sansad lists no end date (period '26-Sep-2024 onwards').
+  - value:
+      committee: Committee on Public Undertakings
+      role: Member
+      from: '2024-08-14'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4570&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Public Undertakings'', period ''14-Aug-2024 - '''
+    as_of: '2024-08-14'
+    checked: '2026-12-05'
+    note: Sansad lists no end date (period '14-Aug-2024 - ').
+  - value:
+      committee: India-South Africa Parliamentary Friendship Group
+      role: Member
+      from: '2026-02-25'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4570&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, India– South Africa Parliamentary Friendship Group'', period ''25 Feb 2026 Onwards'''
+    as_of: '2026-02-25'
+    checked: '2026-12-05'
+    note: Sansad lists no end date (period '25 Feb 2026 Onwards').
+- lok_sabha: 17
+  attendance_pct:
+    value: 63
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: B.Y. Raghavendra'
+      url: https://prsindia.org/mptrack/17-lok-sabha/raghavendra
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 01-06-2019 to 10-02-2024.'
+  attendance_state_avg:
+    value: 71
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: B.Y. Raghavendra'
+      url: https://prsindia.org/mptrack/17-lok-sabha/raghavendra
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 79
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: B.Y. Raghavendra'
+      url: https://prsindia.org/mptrack/17-lok-sabha/raghavendra
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+  debates_count:
+    value: 17
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: B.Y. Raghavendra'
+      url: https://prsindia.org/mptrack/17-lok-sabha/raghavendra
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS state average 15.8, national average 46.7.
+  questions_count:
+    value: 220
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: B.Y. Raghavendra'
+      url: https://prsindia.org/mptrack/17-lok-sabha/raghavendra
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS state average 210, national average 210.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: B.Y. Raghavendra'
+      url: https://prsindia.org/mptrack/17-lok-sabha/raghavendra
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS national average 1.5, state average N/A.
+- lok_sabha: 16
+  attendance_pct:
+    value: 56
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 16th Lok Sabha: B.Y. Raghavendra'
+      url: https://prsindia.org/mptrack/16-lok-sabha/raghavendra
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2019-02-13'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 1 Jun 2014 to 13 Feb 2019 (member term started 13-12-2018).'
+  attendance_state_avg:
+    value: 79
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 16th Lok Sabha: B.Y. Raghavendra'
+      url: https://prsindia.org/mptrack/16-lok-sabha/raghavendra
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2019-02-13'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 80
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 16th Lok Sabha: B.Y. Raghavendra'
+      url: https://prsindia.org/mptrack/16-lok-sabha/raghavendra
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2019-02-13'
+    checked: '2026-12-05'
+  debates_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 16th Lok Sabha: B.Y. Raghavendra'
+      url: https://prsindia.org/mptrack/16-lok-sabha/raghavendra
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2019-02-13'
+    checked: '2026-12-05'
+    note: PRS state average 2.8, national average 3.2.
+  questions_count:
+    value: 12
+    source:
+      name: 'PRS Legislative Research, MP Track, 16th Lok Sabha: B.Y. Raghavendra'
+      url: https://prsindia.org/mptrack/16-lok-sabha/raghavendra
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2019-02-13'
+    checked: '2026-12-05'
+    note: PRS state average 25, national average 22.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 16th Lok Sabha: B.Y. Raghavendra'
+      url: https://prsindia.org/mptrack/16-lok-sabha/raghavendra
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2019-02-13'
+    checked: '2026-12-05'
+    note: PRS state average 0, national average 0.2.

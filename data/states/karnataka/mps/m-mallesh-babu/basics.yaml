@@ -1,0 +1,146 @@
+mp_id: m-mallesh-babu
+name:
+  value: M. Mallesh Babu
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: M. Mallesh Babu, Kolar'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+    tier: 2
+    locator: Candidate name
+  as_of: '2024'
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri M Mallesh Babu'; ECI Statistical Report 33 lists 'M. MALLESH BABU'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Mallesh&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1974-06-30'
+  source:
+    name: Sansad, Lok Sabha member biography (M Mallesh Babu)
+    url: https://sansad.in/api_ls/member/5655?locale=en
+    tier: 1
+    locator: 'Date of birth: 30-Jun-1974'
+  as_of: '1974-06-30'
+  checked: '2026-12-05'
+party:
+  value: Janata Dal (Secular)
+  source:
+    name: Sansad, Lok Sabha member biography (M Mallesh Babu)
+    url: https://sansad.in/api_ls/member/5655?locale=en
+    tier: 1
+    locator: 'Party: Janata Dal (Secular) (JD(S))'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Kolar
+    source:
+      name: Sansad, Lok Sabha member biography (M Mallesh Babu)
+      url: https://sansad.in/api_ls/member/5655?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 28
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-28 (State code S10 Karnataka, PC 28); header 'Kolar-SC'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '28-Kolar (SC)' in the ECI Delimitation Order, 2008 (PDF page 209).
+  reservation:
+    value: SC
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-28 header ''Constituency Name & Code: Kolar-SC'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Sansad lists category code 'SC' for this member.
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5655?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5655?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+earlier_offices: []
+current_roles:
+- value:
+    role: Member
+    body: Committee on Petroleum and Natural Gas
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5655&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Petroleum and Natural Gas'', period ''26 Sep 2026 onwards'''
+  as_of: '2026-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: India-Armenia Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5655&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India-Armenia Parliamentary Friendship Group'', period ''25 Feb 2026 onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: Joint Committee on the Constitution (One Hundred and Thirtieth Amendment) Bill, 2025; The Jammu and Kashmir Reorganisation
+      (Amendment) Bill, 2025; and The Government of Union Territories (Amendment) Bill, 2025
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5655&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, The Joint Committee on The Constitution (One Hundred and Thirtieth Amendment) Bill,
+      2025; ...'', period ''12-Nov-2025 -'''
+  as_of: '2025-11-12'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: Committee on Estimates
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5655&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member of the Committee on Estimates'', period ''14 Aug. 2024 onwards'''
+  as_of: '2024-08-14'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: mallesh1.mbabu@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (M Mallesh Babu)
+      url: https://sansad.in/api_ls/member/5655?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Sansad also lists malleshbabumuniswamy@gmail.com.
+  address:
+    value: Flat No. 601, 6th Floor, Krishna Tower-II, Baba Kharak Singh Marg, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (M Mallesh Babu)
+      url: https://sansad.in/api_ls/member/5655?locale=en
+      tier: 1
+      locator: Present address
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
