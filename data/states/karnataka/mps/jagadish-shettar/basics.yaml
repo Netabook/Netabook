@@ -77,15 +77,12 @@ official_profile:
   as_of: 2024-06
   checked: '2026-12-05'
 photo:
-  value: photos/mps/jagadish-shettar.jpg
-  source:
-    name: Sansad, Lok Sabha member record
-    url: https://sansad.in/api_ls/member/5733?locale=en
-    tier: 1
-    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/4748b7a6-0444-480d-9186-d88128a4350e?source=dsp2'
-  as_of: '2026-12-05'
+  image_url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Jagadish_Shettar_at_Belgaum_%282012%29.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:Jagadish_Shettar_at_Belgaum_(2012).jpg
+  license: GODL-India
+  license_url: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
+  author: 'President''s Secretariat'
   checked: '2026-12-05'
-  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 earlier_offices:
 - value:
     office: Member, Karnataka State Assembly (MLA)

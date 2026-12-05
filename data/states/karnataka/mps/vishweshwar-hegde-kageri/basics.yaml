@@ -77,15 +77,12 @@ official_profile:
   as_of: 2024-06
   checked: '2026-12-05'
 photo:
-  value: photos/mps/vishweshwar-hegde-kageri.jpg
-  source:
-    name: Sansad, Lok Sabha member record
-    url: https://sansad.in/api_ls/member/5554?locale=en
-    tier: 1
-    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/153b0ad4-437c-424c-9f68-1cce3b83d3a0?source=dsp2'
-  as_of: '2026-12-05'
+  image_url: https://upload.wikimedia.org/wikipedia/commons/b/bb/Vishweshwar_Hegde_Kageri.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:Vishweshwar_Hegde_Kageri.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  author: 'Agastya11'
   checked: '2026-12-05'
-  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 earlier_offices:
 - value:
     office: Member of Parliament, 18th Lok Sabha (Uttara Kannada)

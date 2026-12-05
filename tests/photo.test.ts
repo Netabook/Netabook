@@ -1,34 +1,25 @@
-import { cpSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
-import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { readFileSync } from "node:fs";
 import { expect, test } from "vitest";
-import { parse, stringify } from "yaml";
+import { parse } from "yaml";
 import { SCHEMAS } from "../schema/index.ts";
-import { validateRepo } from "../lib/validate-repo.ts";
 
-const MP = "data/states/karnataka/mps/example-mp";
-const photo = (value: string) => ({
-  value, source: { name: "Sansad member record", url: "https://sansad.in/api_ls/member/1?locale=en", tier: 1, locator: "photoUrl" },
-  as_of: "2026-12-05", checked: "2026-12-05",
-});
-function repo(value: string, writeFile: boolean) {
-  const root = mkdtempSync(join(tmpdir(), "netabook-photo-"));
-  cpSync("tests/fixtures/repo-ok", root, { recursive: true });
-  const p = join(root, MP, "basics.yaml"); const d = parse(readFileSync(p, "utf8"));
-  d.photo = photo(value); writeFileSync(p, stringify(d));
-  if (writeFile) { mkdirSync(join(root, "public/photos/mps"), { recursive: true }); writeFileSync(join(root, "public", value), "x"); }
-  return validateRepo(root, "2026-12-05");
-}
+const base = () => parse(readFileSync("tests/fixtures/mp/basics.yaml", "utf8"));
+const photo = {
+  image_url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Example.jpg/480px-Example.jpg",
+  file_page: "https://commons.wikimedia.org/wiki/File:Example.jpg",
+  license: "CC BY-SA 4.0",
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0",
+  author: "Example Author",
+  checked: "2026-12-05",
+};
+const ok = (p: unknown) => { const d = base(); d.photo = p; return SCHEMAS.basics.safeParse(d).success; };
 
-test("photo path must be public/photos/mps/<mp-id>.jpg form", () => {
-  const d = parse(readFileSync("tests/fixtures/mp/basics.yaml", "utf8"));
-  d.photo = photo("photos/mps/example-mp.jpg");
-  expect(SCHEMAS.basics.safeParse(d).success).toBe(true);
-  d.photo = photo("https://sansad.in/x.jpg");
-  expect(SCHEMAS.basics.safeParse(d).success).toBe(false);
+test("Wikimedia Commons photo link with free licence is accepted", () => { expect(ok(photo)).toBe(true); });
+test("image must be on upload.wikimedia.org", () => { expect(ok({ ...photo, image_url: "https://sansad.in/x.jpg" })).toBe(false); });
+test("file page must be a Commons File: page", () => { expect(ok({ ...photo, file_page: "https://en.wikipedia.org/wiki/Example" })).toBe(false); });
+test("only free licences", () => {
+  for (const l of ["CC0", "Public domain", "CC BY 4.0", "CC BY-SA 3.0", "GODL-India"]) expect(ok({ ...photo, license: l })).toBe(true);
+  expect(ok({ ...photo, license: "Fair use" })).toBe(false);
 });
-test("photo file must exist and be named after the MP", () => {
-  expect(repo("photos/mps/example-mp.jpg", true).errors).toEqual([]);
-  expect(repo("photos/mps/example-mp.jpg", false).errors.some((e) => e.message.includes("photo file"))).toBe(true);
-  expect(repo("photos/mps/someone-else.jpg", true).errors.some((e) => e.message.includes("photo file"))).toBe(true);
-});
+test("author is required", () => { const { author, ...rest } = photo; expect(ok(rest)).toBe(false); });
+test("licence link host is pinned", () => { expect(ok({ ...photo, license_url: "https://example.com/l" })).toBe(false); });

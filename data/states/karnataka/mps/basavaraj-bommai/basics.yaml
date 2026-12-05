@@ -76,15 +76,12 @@ official_profile:
   as_of: 2024-06
   checked: '2026-12-05'
 photo:
-  value: photos/mps/basavaraj-bommai.jpg
-  source:
-    name: Sansad, Lok Sabha member record
-    url: https://sansad.in/api_ls/member/5561?locale=en
-    tier: 1
-    locator: 'photoUrl: https://sansad.in/getFile/dms/fetch/9d2ba245-1a94-4b18-91d9-40766d6c746d?source=dsp2'
-  as_of: '2026-12-05'
+  image_url: https://upload.wikimedia.org/wikipedia/commons/0/03/Basavaraj_Bommai_at_Mysuru_Dasara_Festival_at_Chamundi_Hills%2C_in_Mysuru.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:Basavaraj_Bommai_at_Mysuru_Dasara_Festival_at_Chamundi_Hills,_in_Mysuru.jpg
+  license: GODL-India
+  license_url: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
+  author: 'President''s Secretariat'
   checked: '2026-12-05'
-  note: Official Lok Sabha photograph, downloaded from sansad.in and resized for the site.
 earlier_offices:
 - value:
     office: Chief Minister, Karnataka
