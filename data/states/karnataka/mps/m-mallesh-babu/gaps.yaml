@@ -1,0 +1,129 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5655?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/5655?locale=en
+  reason: Sansad's twitter, facebook and instagram fields are blank and no other tier 1/2 page fetched names an account, so
+    official_accounts is not listed.
+- section: basics
+  item: earlier offices (before the 18th Lok Sabha)
+  looked_at:
+  - https://sansad.in/api_ls/member/5655?locale=en
+  - https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5655&locale=en
+  reason: None of the fetched pages lists an earlier office; PRS shows 'First Term'. Nothing is recorded.
+- section: elections
+  item: votes, vote %, margin, position, turnout, electors, NOTA for the 2023 and 2018 Karnataka Assembly elections (Bangarapet)
+  looked_at:
+  - https://www.eci.gov.in/statistical-reports
+  - https://www.myneta.info/Karnataka2023/index.php?action=show_candidates&constituency_id=748
+  - https://www.myneta.info/karnataka2018/index.php?action=show_candidates&constituency_id=407
+  reason: The ECI statistical-report pages for state assembly elections are on old.eci.gov.in, which resets the connection;
+    MyNeta candidate lists show only the winner, not vote counts. Result recorded as lost (winner marked against another candidate
+    on MyNeta).
+- section: elections
+  item: any Assembly/Council/Lok Sabha candidacy before 2018
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+  - https://www.myneta.info/search_myneta.php?q=mallesh+babu
+  reason: MyNeta lists declarations only for Karnataka 2018, Karnataka 2023 and Lok Sabha 2024 for this name; no other source
+    fetched covers earlier elections, so none is recorded.
+- section: affidavits
+  item: legal description of Religious Institutions (Prevention of Misuse) Act, 1988 sections 3, 6 and 7
+  looked_at:
+  - https://www.indiacode.nic.in/
+  - https://indiacode.gov.in/
+  reason: 'The affidavit gives no description. On 2026-12-05 https://www.indiacode.nic.in/ returned HTTP 200 and https://indiacode.gov.in/ returned HTTP 405 to a HEAD request; the section text was not retrieved, so no description is recorded.'
+- section: affidavits
+  item: original ECI affidavit links (2018, 2023, 2024)
+  looked_at:
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6392
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in is not reachable.
+- section: affidavits
+  item: cognizance date and FIR date for the 2024 and 2023 cases other than FIR 0221/2018
+  looked_at:
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+  reason: Not stated on MyNeta (FIR date given only for FIR 0221/2018; cognizance date not given for any case).
+- section: affidavits
+  item: income-tax return details for HUF
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+  reason: The schema has no HUF field; HUF figures shown on MyNeta are not recorded.
+- section: affidavits
+  item: ITR income for financial years shown as "None ** Rs 0" (spouse 2018-19 on the 2024 affidavit; spouse 2018-19 on the
+    2023 affidavit)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1894
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=6774
+  reason: MyNeta shows no financial year with Rs 0; not clear whether declared as zero or left blank, so not recorded.
+- section: parliament
+  item: attendance by earlier terms
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+  reason: PRS shows 'First Term'; no earlier Lok Sabha term.
+- section: parliament
+  item: debates list from sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=5655&loksabha=18&house=LS
+  reason: Sansad reports 15 debate participations but the per-debate list endpoint was not found; the 15 debates listed come
+    from PRS MP Track.
+- section: parliament
+  item: private member bills list, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+  reason: PRS shows 0 private member's bills; bills list left empty accordingly.
+- section: parliament
+  item: 2 questions listed from PRS only (13.08.2026 PMFME Scheme in Karnataka; 19.12.2025 Integrated Child Development Services
+    Scheme)
+  looked_at:
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+  reason: Not returned by the Sansad questions search, so no question document link is recorded for them.
+- section: mplads
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
+  - https://esakshi.mospi.gov.in/
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
+- section: duties
+  item: DISHA district committee meetings held (per year, of 4 expected)
+  looked_at:
+  - https://disha.gov.in/
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
+- section: duties
+  item: SAGY villages adopted (all phases)
+  looked_at:
+  - https://saanjhi.dord.gov.in/GPWiseVDPStatus.aspx
+  - https://saanjhi.dord.gov.in/GPRanking.aspx
+  - https://saanjhi.dord.gov.in/Baseline_panchayat.aspx
+  - https://saanjhi.dord.gov.in/NationalReport.aspx
+  - https://saanjhi.dord.gov.in/Sagy2Chart.aspx
+  reason: 'Checked 2026-12-06. The public SAGY portal (saanjhi.dord.gov.in) lists identified gram panchayats by state, district and block (phase-wise VDP report, GP ranking, baseline survey) but does not name the MP who adopted each one, so no village can be attributed to this MP. The phase selector stops at Phase VIII (2023), before the 18th Lok Sabha; the Phase VII and VIII state drill-downs returned an error, and every page shows "last updated 14/12/2022". The portal offers Dashboard and MIS logins; no public MP-wise report was found. Not recorded.'
+- section: promises
+  item: own statements and party-manifesto items
+  looked_at:
+    - https://sansad.in/api_ls/member/5655?locale=en
+    - https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+  reason: No official X/Facebook account is listed on Sansad, so no tier 3 quote can be used; promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Kolar or Karnataka (JD(S))
+  looked_at:
+    - https://jds.ind.in/
+    - https://jds.ind.in/download.php
+  reason: jds.ind.in has a Kannada 'ಪ್ರಣಾಳಿಕೆ' section that summarises the Pancharatna programme (education, health,
+    farmers, housing, youth and women) with no document, date or constituency-specific item, and no 2024 Lok Sabha
+    manifesto document is on the site. Nothing recorded.

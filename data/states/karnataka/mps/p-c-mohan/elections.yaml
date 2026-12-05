@@ -1,0 +1,83 @@
+elections:
+- value:
+    year: 2009
+    house: lok_sabha
+    constituency: Bangalore Central
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: P.C.Mohan, Bangalore Central'
+    url: https://www.myneta.info/ls2009/candidate.php?candidate_id=742
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2009'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical reports for this election
+    are not reachable from this environment (see gaps.yaml).'
+- value:
+    year: 2013
+    house: assembly
+    constituency: Gandhinagar
+    party: BJP
+    result: lost
+  source:
+    name: 'MyNeta (ADR), Karnataka Assembly 2013: Gandhinagar candidates'
+    url: https://www.myneta.info/karnataka2013/index.php?action=show_candidates&constituency_id=37
+    tier: 2
+    locator: 'Comparison chart: ''Winner'' is Dinesh Gundu Rao (INC); P.c.mohan (BJP) is listed as a candidate without the
+      Winner mark'
+  as_of: '2013'
+  checked: '2026-12-05'
+  note: Votes and margin not recorded (not on the fetched page).
+- value:
+    year: 2014
+    house: lok_sabha
+    constituency: Bangalore Central
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: P.C. Mohan, Bangalore Central'
+    url: https://www.myneta.info/ls2014/candidate.php?candidate_id=187
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2014'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical reports for this election
+    are not reachable from this environment (see gaps.yaml).'
+- value:
+    year: 2019
+    house: lok_sabha
+    constituency: Bangalore Central
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: P. C. Mohan, Bangalore Central'
+    url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=5160
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2019'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical reports for this election
+    are not reachable from this environment (see gaps.yaml).'
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Bangalore Central
+    party: BJP
+    result: won
+    votes: 658915
+    vote_pct: 50.52
+    margin: 32707
+    position: 1
+    turnout_pct: 54.16
+    electors: 2434254
+    nota_votes: 12126
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-25 (Karnataka, Bangalore central): Electors Total, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: Votes (658915) and vote share over total valid votes (50.52%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Bangalore central / P C MOHAN. Position 1 = 'Winner' row in Report 32.

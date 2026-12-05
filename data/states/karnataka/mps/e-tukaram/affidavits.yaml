@@ -1,0 +1,677 @@
+affidavits:
+- election_year: 2013
+  house: assembly
+  constituency: Sandur
+  document:
+    name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: E. Tukaram, Sandur'
+    url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+    tier: 2
+  education:
+    value:
+      qualification: M.Com; PGDBA (Finance)
+      institution: Gulbarga University (M.Com.); St. Joseph Institution, Bangalore (PGDBA)
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+      tier: 2
+      locator: Educational Details
+    as_of: '2013'
+    checked: '2026-12-05'
+    note: 'Declared: ''M.Com Gulbarga University Year Of 1992 , PGDBA (Finance) St. Joseph Institution Bangalore 1993''.
+      MyNeta category: Post Graduate.'
+  occupation_self:
+    value: Social Service (MLA)
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+      tier: 2
+      locator: Self Profession
+    as_of: '2013'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Social Service
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2013'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 5742918
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2013'
+      checked: '2026-12-05'
+    immovable:
+      value: 5934000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2013'
+      checked: '2026-12-05'
+    total:
+      value: 11676918
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2013'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 1061000
+        bank_deposits: 225394
+        investments: 1000
+        vehicles: 50000
+        jewellery: 862500
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2013'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (a) NSS, Postal
+        Savings etc: 60,000; (b) LIC or other insurance Policies: 1,33,024; Personal loans/advance given: 33,50,000."
+  liabilities:
+    value: 6448557
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2013'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2013'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2011-12
+      self: 210000
+      spouse: 220931
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2012'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2013'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2013'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2018
+  house: assembly
+  constituency: Sandur
+  document:
+    name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: E. Tukaram, Sandur'
+    url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+    tier: 2
+  education:
+    value:
+      qualification: M COM; P,J,D,B,A
+      institution: Gulbarga University, Nandihalli (M.Com.); St Joseph College, Bangalore (P,J,D,B,A as written)
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+      tier: 2
+      locator: Educational Details
+    as_of: '2018'
+    checked: '2026-12-05'
+    note: 'Declared: ''M COM  GULBARGA UNIVERSITY NANDIHALLI  1992, P,J,D,B,A ST JOSEPH COLLEGE BANGALORE 1993''. MyNeta
+      category: Post Graduate.'
+  occupation_self:
+    value: SOCIAL WORKER
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+      tier: 2
+      locator: Self Profession
+    as_of: '2018'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: SOCIAL WORKER
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2018'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 10368501
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+        tier: 2
+        locator: 'Details of Movable Assets: Totals (Calculated as Sum of Values)'
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: The 'Gross Total Value (as per Affidavit)' row shows 'Rs 0'; the figure recorded is MyNeta's 'Totals (Calculated
+        as Sum of Values)'.
+    total:
+      value: 15964501
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: 'Immovable total not recorded: the page shows ''Total Current Market Value ... (as per Affidavit)'' as Rs 0 while
+        its own calculated line shows Rs 55,96,000 for spouse; the two disagree, so neither is entered.'
+    breakdown:
+      value:
+        cash: 470974
+        bank_deposits: 2071027
+        investments: 4000
+        vehicles: 1563000
+        jewellery: 1654500
+        other: 805000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies:
+        0; Personal loans/advance given: 38,00,000."
+  liabilities:
+    value: 6251128
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2018'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2018'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2017-18
+      self: 2906912
+      spouse: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2018'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2018'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2018'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2023
+  house: assembly
+  constituency: Sandur
+  document:
+    name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+    url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+    tier: 2
+  education:
+    value:
+      qualification: M.A.; PGDBA
+      institution: Gulbarga University, Gulbarga - Nandi Halli Postgraduate Center, Sandur (M.A.); St. Josephs University,
+        Bengaluru (PGDBA)
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+      tier: 2
+      locator: Educational Details
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: 'Declared: ''M.A. From Gulbarga University, Gulbarga - Nandi Halli Postgraduate Center, Sandur in 1992, PGDBA from
+      St. Josephs University, Bengaluru In 1993''. MyNeta category: Post Graduate.'
+  occupation_self:
+    value: Social service
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+      tier: 2
+      locator: Self Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Social Service
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: MLAs Salary. Spouse: No. Dependent: No.'
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2023'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 17737645
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
+    immovable:
+      value: 11068340
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: Page shows 'Total Current Market Value of (i) to (v) (as per Affidavit)' Rs 1,10,68,340; its separate 'Totals
+        Calculated' line shows Rs 92,68,340.
+    total:
+      value: 28805985
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2023'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 192535
+        bank_deposits: 3537231
+        investments: 1276149
+        vehicles: 1347500
+        jewellery: 2884230
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (b) LIC or
+        other insurance Policies: 0; Personal loans/advance given: 85,00,000."
+  liabilities:
+    value: 8825000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2021-22
+      self: 360000
+      spouse: 407180
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 196070
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 619880
+      spouse: 250
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 687920
+      spouse: 2243
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2023'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: E. Tukaram, Sandur'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2023'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2024
+  house: lok_sabha
+  constituency: Bellary
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+    tier: 2
+  education:
+    value:
+      qualification: PGDBA (Finance); M.Com.
+      institution: St. Josephs College of Commerce, Bangalore (PGDBA); Gulbarga University College, Nandihalli Masters Centre,
+        Sandur (M.Com.)
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''PGDBA (Finance), St.Josephs College of Commerce, Bangalore 1993, M.Com., Gulbarga University College,
+      Nandihalli Masters Centre Sandur 1992''. MyNeta category: Post Graduate.'
+  occupation_self:
+    value: Social Service
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Social Service
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: MLA Salary. Spouse: Nil. Dependent: Nil.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 22378869
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    immovable:
+      value: 12888340
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: Page shows 'Total Current Market Value of (i) to (v) (as per Affidavit)' Rs 1,28,88,340; its separate 'Totals
+        Calculated' line shows Rs 1,03,91,380.
+    total:
+      value: 35267209
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 127337
+        bank_deposits: 6476373
+        investments: 908029
+        vehicles: 1347500
+        jewellery: 3019630
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (b) LIC or
+        other insurance Policies: 0; Personal loans/advance given: 1,05,00,000."
+  liabilities:
+    value: 12325000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 480750
+      spouse: 121110
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 360000
+      spouse: 407180
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 196070
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 619880
+      spouse: 250
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: E. Tukaram, Bellary'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items: []
+asset_change:
+- value: 4287583
+  derived: true
+  formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2018 minus 2013)
+  inputs:
+  - affidavits[1].assets.total
+  - affidavits[0].assets.total
+- value: 12841484
+  derived: true
+  formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2023 minus 2018)
+  inputs:
+  - affidavits[2].assets.total
+  - affidavits[1].assets.total
+- value: 6461224
+  derived: true
+  formula: affidavits[3].assets.total - affidavits[2].assets.total (rupees, 2024 minus 2023)
+  inputs:
+  - affidavits[3].assets.total
+  - affidavits[2].assets.total

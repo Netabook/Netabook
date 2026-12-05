@@ -1,0 +1,140 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5751?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook account URLs
+  looked_at:
+  - https://sansad.in/api_ls/member/5751?locale=en
+  reason: Sansad's twitter field is blank and its facebook field reads 'Shreyas M Patel' (a name, not a URL); no tier 1/2
+    page fetched gives an account URL, so official_accounts is not listed.
+- section: basics
+  item: '''Zila Panchayt'' position'
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5751&locale=en
+  reason: Sansad lists 'Zila Panchayt' with no period and no role, so it is not recorded as a role.
+- section: elections
+  item: '2023 Assembly (Holenarasipur): votes, vote %, margin, turnout, electors, NOTA'
+  looked_at:
+  - https://www.myneta.info/Karnataka2023/index.php?action=show_winners&sort=default
+  - https://www.eci.gov.in/statistical-reports
+  - https://results.eci.gov.in/ResultAcGenMay2023/ConstituencywiseS10198.htm
+  reason: MyNeta pages carry no vote counts; the ECI statistical reports index is a script-rendered page and no 2023 Karnataka
+    report file was reachable (results.eci.gov.in returned 404).
+- section: elections
+  item: Earlier elections (before 2023)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+  reason: MyNeta lists only the 2023 Assembly and 2024 Lok Sabha affidavits for this candidate; no other contest was found
+    on a fetched page.
+- section: affidavits
+  item: assets split by self / spouse / dependents (by_holder)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+  reason: 'MyNeta shows movable assets in separate columns per holder (self, spouse, dependents, and HUF where listed), but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded. by_holder is not recorded.'
+- section: affidavits
+  item: legal description of Karnataka Forest Act sections 24(D), 24(E), 104(A) (cases, 2023 and 2024)
+  looked_at:
+  - https://www.indiacode.nic.in/
+  - https://indiacode.gov.in/
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  reason: 'The affidavit gives no description of the sections; India Code (indiacode.gov.in) is not reachable from this environment
+    and not on the approved list (source not yet approved: indiacode.gov.in). The description fields state only the section
+    as declared.'
+- section: affidavits
+  item: date of case / cognizance date and FIR details for case F.C. No. 2/2014-15
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+  reason: 'The affidavit tables show a case number and court only; no date, police station or status of appeal beyond Appeal
+    Filed: No.'
+- section: affidavits
+  item: ITR income, 2023 Assembly affidavit
+  looked_at:
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  reason: In the 2023 MyNeta page the first self ITR amount (Rs 1,61,13,198) and spouse amounts are labelled with different
+    financial years than the same amounts in the 2024 page (2022-23 vs 2021-22), so the 2023 year labels are not recorded;
+    the 2024 page values are.
+- section: affidavits
+  item: original ECI affidavit links (2023, 2024)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in is not reachable.
+- section: affidavits
+  item: affidavits before 2023
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1890
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8008
+  reason: MyNeta lists no earlier affidavits for this candidate.
+- section: parliament
+  item: list of debates from sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=5751&loksabha=18&house=LS
+  reason: Sansad reports 21 debate participations but no per-debate list endpoint was found; the 21 debates listed come from
+    PRS MP Track.
+- section: parliament
+  item: questions listed by PRS but not returned by Sansad search
+  looked_at:
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5751
+  - https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+  reason: PRS lists 31 questions; Sansad questions search returns 29. The two not in the Sansad list (including Unstarred,
+    19.12.2025, ASHA Workers in Karnataka) are counted in questions_count but not itemised, as no Sansad record was found.
+- section: parliament
+  item: private member bills list, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/shreyas-m-patel
+  reason: PRS shows 0 private member's bills; bills list left empty accordingly.
+- section: mplads
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
+  - https://esakshi.mospi.gov.in/
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
+- section: duties
+  item: DISHA district committee meetings held (per year, of 4 expected)
+  looked_at:
+  - https://disha.gov.in/
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
+- section: duties
+  item: SAGY villages adopted (all phases)
+  looked_at:
+  - https://saanjhi.dord.gov.in/GPWiseVDPStatus.aspx
+  - https://saanjhi.dord.gov.in/GPRanking.aspx
+  - https://saanjhi.dord.gov.in/Baseline_panchayat.aspx
+  - https://saanjhi.dord.gov.in/NationalReport.aspx
+  - https://saanjhi.dord.gov.in/Sagy2Chart.aspx
+  reason: 'Checked 2026-12-06. The public SAGY portal (saanjhi.dord.gov.in) lists identified gram panchayats by state, district and block (phase-wise VDP report, GP ranking, baseline survey) but does not name the MP who adopted each one, so no village can be attributed to this MP. The phase selector stops at Phase VIII (2023), before the 18th Lok Sabha; the Phase VII and VIII state drill-downs returned an error, and every page shows "last updated 14/12/2022". The portal offers Dashboard and MIS logins; no public MP-wise report was found. Not recorded.'
+- section: promises
+  item: MP's own statements and INC manifesto items for Hassan / Karnataka
+  looked_at:
+    - https://sansad.in/api_ls/member/5751?locale=en
+  reason: No official X/Facebook account URL is named on a tier 1/2 page (see basics gap), so tier 3 quotes cannot be
+    used; promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Hassan, its district or Karnataka (INC 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://manifesto.inc.in/assets/Congress-Manifesto-English-2024-Dyoxp_4E.pdf
+    - https://manifesto.inc.in/en/archive/
+  reason: The 48-page English Nyay Patra PDF was text-searched for Karnataka, Bengaluru, Mysuru and Hassan; the only
+    Karnataka mention is page 21 (printed p. 20), item 11, 'We will collaborate with the state governments to open
+    Indira Canteens that will offer subsidised meals as has been done in Karnataka and Rajasthan.' It is a national
+    promise that names Karnataka only as an example of an existing state scheme, so it was not recorded. No release date
+    is printed in the PDF text. The 2023 Karnataka Assembly manifesto is not on an approved site.
+- section: archive
+  item: web.archive.org copies of sources
+  looked_at:
+  - https://web.archive.org/save/
+  reason: No tier 3 sources were used, so no archive copies were made.

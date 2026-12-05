@@ -1,0 +1,307 @@
+mp_id: jagadish-shettar
+name:
+  value: Jagadish Shettar
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Jagadish Shettar, Belgaum'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3421
+    tier: 2
+    locator: Candidate name
+  as_of: '2024'
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri Jagadish Shettar'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Shettar&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1955-12-17'
+  source:
+    name: Sansad, Lok Sabha member biography (Jagadish Shettar)
+    url: https://sansad.in/api_ls/member/5733?locale=en
+    tier: 1
+    locator: 'Date of birth: 17-Dec-1955'
+  as_of: '1955-12-17'
+  checked: '2026-12-05'
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (Jagadish Shettar)
+    url: https://sansad.in/api_ls/member/5733?locale=en
+    tier: 1
+    locator: 'Party: Bharatiya Janata Party (BJP)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Belgaum
+    source:
+      name: Sansad, Lok Sabha member biography (Jagadish Shettar)
+      url: https://sansad.in/api_ls/member/5733?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 2
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet name S10-2 (State code S10 Karnataka, PC 2); header 'Belgaum-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '2-Belgaum' in the ECI Delimitation Order, 2008 (PDF page 207).
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-2 header ''Constituency Name & Code: Belgaum-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Sansad members list also leaves categoryCode blank for this member, where reserved seats show (SC) or (ST).
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5733?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5733?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+photo:
+  image_url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Jagadish_Shettar_at_Belgaum_%282012%29.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:Jagadish_Shettar_at_Belgaum_(2012).jpg
+  license: GODL-India
+  license_url: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
+  author: 'President''s Secretariat'
+  checked: '2026-12-05'
+earlier_offices:
+- value:
+    office: Member, Karnataka State Assembly (MLA)
+    from: '1994-06-01'
+    to: '1999-05-31'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''MLA in Karnataka State Assembly'', period ''01-Jun-1994 - 31 May 1999'''
+  as_of: '1999-05-31'
+  checked: '2026-12-05'
+- value:
+    office: Member, Karnataka State Assembly (MLA)
+    from: '1999-06-01'
+    to: '2004-06-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''MLA in Karnataka State Assembly'', period ''01-Jun-1999 - 01 June 2004'''
+  as_of: '2004-06-01'
+  checked: '2026-12-05'
+- value:
+    office: Leader of Opposition in Karnataka State Assembly
+    from: '1999-06-01'
+    to: 2004-06
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''Leader of Opposition in Karnataka State Assembly'', period ''01-Jun-1999 - June 2004'''
+  as_of: 2004-06
+  checked: '2026-12-05'
+- value:
+    office: Member, Karnataka State Assembly (MLA)
+    from: '2004-06-01'
+    to: '2008-06-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''MLA in Karnataka State Assembly'', period ''01-Jun-2004 - 01-June-2008'''
+  as_of: '2008-06-01'
+  checked: '2026-12-05'
+- value:
+    office: Minister of Revenue in Karnataka State Government
+    from: '2006-01-01'
+    to: 2007-10
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''Minister of Revenue in Karnataka State Government'', period ''01-Jan-2006 - October 2007'''
+  as_of: 2007-10
+  checked: '2026-12-05'
+- value:
+    office: Member, Karnataka State Assembly (MLA)
+    from: '2008-06-01'
+    to: '2013-06-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''MLA in Karnataka State Assembly'', period ''01-Jun-2008 - 01-June-2013'''
+  as_of: '2013-06-01'
+  checked: '2026-12-05'
+- value:
+    office: Speaker of 13th Karnataka State Legislative Assembly
+    from: '2008-06-05'
+    to: 2009-06
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''Speaker of 13th Karnataka State Legislative Assembly'', period ''05-Jun-2008 - June 2009'''
+  as_of: 2009-06
+  checked: '2026-12-05'
+- value:
+    office: Minister for Rural Development an Panchayati Raj
+    from: '2009-06-01'
+    to: 2012-07
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''Minister for Rural Development an Panchayati Raj'', period ''01-Jun-2009 - July 2012'''
+  as_of: 2012-07
+  checked: '2026-12-05'
+- value:
+    office: Chief Minister of Karnataka
+    from: '2012-07-01'
+    to: 2013-05
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''Chief Minister of Karnataka'', period ''01-Jul-2012 - May 2013'''
+  as_of: 2013-05
+  checked: '2026-12-05'
+- value:
+    office: Member, Karnataka State Assembly (MLA)
+    from: '2013-06-01'
+    to: '2018-06-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''MLA in Karnataka State Assembly'', period ''01-Jun-2013 - 01-June-2018'''
+  as_of: '2018-06-01'
+  checked: '2026-12-05'
+- value:
+    office: Leader of Opposition in Karnataka State Legislative Assembly
+    from: '2013-06-01'
+    to: 2018-06
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''Leader of Opposition in Karnataka State Legislative Assembly'', period ''01-Jun-2013 - June
+      2018'''
+  as_of: 2018-06
+  checked: '2026-12-05'
+- value:
+    office: Member, Karnataka State Assembly (MLA)
+    from: '2018-06-01'
+    to: '2023-06-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''MLA in Karnataka State Assembly'', period ''01-Jun-2018 - 01-June-2023'''
+  as_of: '2023-06-01'
+  checked: '2026-12-05'
+- value:
+    office: Minister for Industry
+    from: '2019-06-15'
+    to: 2021-07
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''Minister for Industry'', period ''15-Jun-2019 - July 2021'''
+  as_of: 2021-07
+  checked: '2026-12-05'
+- value:
+    office: Member, Karnataka State Legislative Council (MLC)
+    from: '2023-05-01'
+    to: 2024-01
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''MLC in Karnataka State Legislative Council'', period ''01-May-2023 - January-2024'''
+  as_of: 2024-01
+  checked: '2026-12-05'
+current_roles:
+- value:
+    role: Member
+    body: Committee on Privileges
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Privileges'', period ''03 March 2026 onwards'''
+  as_of: '2026-03-03'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: India-Brazil Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India- Brazil Parliamentary Friendship Group'', period ''25 Feb 2026 onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: Joint Committee on Offices of Profit (Eighteenth Lok Sabha)
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, the Joint Committee on Offices of Profit (Eighteenth Lok Sabha)'', period ''08-Oct-2024
+      onwards'''
+  as_of: '2024-10-08'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: Committee on Defence
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Defence'', period ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: jagadish.shettarmp@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Jagadish Shettar)
+      url: https://sansad.in/api_ls/member/5733?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Sansad also lists a second e-mail address.
+  address:
+    value: 42, PT. RAVI SHANKAR SHUKLA LANE, (CANNING LANE), NEW DELHI
+    source:
+      name: Sansad, Lok Sabha member biography (Jagadish Shettar)
+      url: https://sansad.in/api_ls/member/5733?locale=en
+      tier: 1
+      locator: Present address
+    as_of: '2026-12-05'
+    checked: '2026-12-05'

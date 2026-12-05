@@ -1,0 +1,159 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/3711?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/3711?locale=en
+  reason: Sansad's twitter and facebook fields are blank and no other tier 1/2 page fetched names an account, so official_accounts
+    is not written.
+- section: basics
+  item: Lok Sabha constituency for the 11th Lok Sabha term (1996) and Assembly constituency for 2004-08 term
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+  reason: Sansad lists 'Elected to 11th Lok Sabha' (1996) and 'Member, Karnataka Legislative Assembly' (2004-08) without a
+    constituency, and MyNeta has no 2004 or 1996 page found for him; elections.yaml therefore has no 1996 or 2004 entry.
+- section: basics
+  item: committee memberships in the 18th Lok Sabha
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+  reason: Sansad lists no committee membership for the current term; only the ministerial positions are listed.
+- section: elections
+  item: votes, vote %, margin, turnout, electors, NOTA for 2008, 2009, 2013, 2014, 2018 and 2023 contests
+  looked_at:
+  - https://www.myneta.info/karnatka2008/candidate.php?candidate_id=1526
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+  - https://old.eci.gov.in/
+  - https://ceo.karnataka.gov.in/
+  reason: MyNeta pages show winner marking only. The ECI statistical reports for these elections are on old.eci.gov.in and
+    ceo.karnataka.gov.in, which are not reachable from this environment.
+- section: elections
+  item: 1996 Lok Sabha (11th) and 1998/1999/2004 contests
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+  - https://www.myneta.info/search_myneta.php?q=Kumaraswamy
+  reason: No fetched page names the constituency, party or result for these elections; MyNeta search returns no entries before
+    2008 for this name.
+- section: affidavits
+  item: immovable assets total for 2014
+  looked_at:
+  - https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+  reason: The 'as per affidavit' immovable total row shows 0 while MyNeta's calculated totals show Rs 39,37,40,219; the two
+    do not agree, so neither is recorded.
+- section: affidavits
+  item: occupation (self, spouse), income sources and ITR for 2008 and 2009; income sources for 2013, 2014, 2018
+  looked_at:
+  - https://www.myneta.info/karnatka2008/candidate.php?candidate_id=1526
+  - https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+  reason: These fields are not shown on the MyNeta pages for those years. occupation_self is required by the schema, so the
+    2008 and 2009 entries carry the value 'Not shown on source page' with a note.
+- section: affidavits
+  item: spouse ITR for 2013 (financial year)
+  looked_at:
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+  reason: MyNeta shows spouse ITR income Rs 1,23,07,270 with financial year 'None'; not recorded.
+- section: affidavits
+  item: 2004 affidavit and affidavits before 2008
+  looked_at:
+  - https://www.myneta.info/search_myneta.php?q=Kumaraswamy
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+  reason: No MyNeta page found for 2004 or earlier; affidavit.eci.gov.in returns 403.
+- section: affidavits
+  item: original ECI affidavit links (all years)
+  looked_at:
+  - https://affidavit.eci.gov.in/
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in returns 403.
+- section: affidavits
+  item: legal descriptions of Prevention of Corruption Act, Mines and Minerals (Development and Regulation) Act, Karnataka
+    Forest Act, Karnataka Land (Restriction of Transfer) Act and Representation of the People Act sections
+  looked_at:
+  - https://www.indiacode.nic.in/
+  - https://indiacode.gov.in/
+  reason: 'source not yet approved: indiacode.gov.in (indiacode.nic.in only shows a notice that India Code moved). IPC section
+    descriptions use the wording on the MyNeta page; other-act sections carry a note that the source gives no description.'
+- section: affidavits
+  item: Act names for other-act sections
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+  reason: The affidavit text names these Acts in short form ('PC Act', 'MMDR Act', 'Karnataka Land Restriction and Transfer
+    Act'); the full Act names written in this file were not checked against India Code (indiacode.gov.in not reachable).
+- section: affidavits
+  item: case status and stage after the affidavit date
+  looked_at:
+  - https://ecourts.gov.in/
+  reason: Cases are recorded as declared in each affidavit; no court record was fetched.
+- section: parliament
+  item: 'earlier terms (11th and 15th Lok Sabha): attendance, debates, questions, private bills'
+  looked_at:
+  - https://prsindia.org/mptrack/15th-lok-sabha/h-d-kumaraswamy
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=15&pageNo=1&pageSize=5&locale=en&memberCode=3711
+  reason: PRS MP Track returned HTTP 500 for the 15th Lok Sabha page and no 11th Lok Sabha page exists; the sansad questions
+    endpoint returns an empty list for the 15th Lok Sabha.
+- section: parliament
+  item: debate participation in the 18th Lok Sabha
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=3711&loksabha=18&house=LS
+  reason: Sansad's participation endpoint returns a count of 2. Not recorded because PRS MP Track states that ministers' participation
+    is not reported; the four 18th Lok Sabha duties are recorded as not applicable.
+- section: mplads
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
+  - https://esakshi.mospi.gov.in/
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
+- section: duties
+  item: DISHA district committee meetings held (per year, of 4 expected)
+  looked_at:
+  - https://disha.gov.in/
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
+- section: duties
+  item: SAGY villages adopted (all phases)
+  looked_at:
+  - https://saanjhi.dord.gov.in/GPWiseVDPStatus.aspx
+  - https://saanjhi.dord.gov.in/GPRanking.aspx
+  - https://saanjhi.dord.gov.in/Baseline_panchayat.aspx
+  - https://saanjhi.dord.gov.in/NationalReport.aspx
+  - https://saanjhi.dord.gov.in/Sagy2Chart.aspx
+  reason: 'Checked 2026-12-06. The public SAGY portal (saanjhi.dord.gov.in) lists identified gram panchayats by state, district and block (phase-wise VDP report, GP ranking, baseline survey) but does not name the MP who adopted each one, so no village can be attributed to this MP. The phase selector stops at Phase VIII (2023), before the 18th Lok Sabha; the Phase VII and VIII state drill-downs returned an error, and every page shows "last updated 14/12/2022". The portal offers Dashboard and MIS logins; no public MP-wise report was found. Not recorded.'
+- section: promises
+  item: MP own statements and party manifesto items for Mandya / Karnataka
+  looked_at:
+    - https://sansad.in/api_ls/member/3711?locale=en
+    - https://x.com/hd_kumaraswamy
+  reason: No official X or Facebook account is named on sansad.in (fields blank), so tier 3 posts cannot be used.
+    promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Mandya or Karnataka (JD(S))
+  looked_at:
+    - https://jds.ind.in/
+    - https://jds.ind.in/download.php
+  reason: jds.ind.in has a Kannada 'ಪ್ರಣಾಳಿಕೆ' section that summarises the Pancharatna programme (education, health,
+    farmers, housing, youth and women) with no document, date or constituency-specific item, and no 2024 Lok Sabha
+    manifesto document is on the site. Nothing recorded.
+- section: ministry
+  item: commitments for the Ministry of Heavy Industries and Ministry of Steel
+  looked_at:
+  - https://pib.gov.in/
+  reason: No statement by the minister was fetched from an approved source (PIB search is not retrievable here); commitments
+    left empty. Tenures are from the sansad positions-held list, which gives no end date.
+- section: ministry
+  item: tenure details beyond sansad wording (any change of portfolio since 2024-06-09)
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=3711&locale=en
+  reason: Sansad lists 'Union Cabinet Minister of Heavy Industries; and Minister of Steel.' from 09-Jun-2024 with no end date;
+    no PIB swearing-in or portfolio-allocation release was fetched.
+- section: archive
+  item: web.archive.org copies of sources
+  looked_at:
+  - https://web.archive.org/save/
+  reason: No tier-3 sources were used, so no archive copies were made.

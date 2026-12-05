@@ -1,0 +1,201 @@
+affidavits:
+- election_year: 2024
+  house: lok_sabha
+  constituency: Udupi Chikmagalur
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+    tier: 2
+  education:
+    value:
+      qualification: 7th Standard
+      institution: Shambhavi School Gilliyaru
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''7th Standard Shambhavi School Gilliyaru''. MyNeta category: 5th Pass.'
+  occupation_self:
+    value: Agriculturist & Social Service
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: House Wife
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Salary received from Karnataka Legislative Council for Serving as council member MLC for the last 15 year.
+      Spouse: Not Applicable. Dependent: Not Applicable.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 6420510
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    immovable:
+      value: 23050000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: MyNeta also shows 'Totals Calculated' of Rs 2,35,50,000 for the same table; the affidavit total of Rs 2,30,50,000
+        is recorded.
+    total:
+      value: 29470510
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 145000
+        bank_deposits: 779128
+        vehicles: 4000000
+        jewellery: 1467550
+        agricultural_land: 9300000
+        non_agricultural_land: 4500000
+        buildings: 9750000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+        tier: 2
+        locator: 'Details of Immovable Assets: totals of rows i (Agricultural Land), ii (Non Agricultural Land), iv (Residential
+          Buildings); Details of Movable Assets: category totals, ''Rs'' total column'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: 'Row totals as shown on MyNeta (all holders). Commercial Buildings and Others declared ''Nil''. Movable categories
+        from ''Details of Movable Assets'' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii;
+        Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row vii; Other: other
+        assets. Declared ''Nil'': investments, other. Rows not mapped to a category and not included: (a) NSS, Postal
+        Savings etc: 30,000; (b) LIC or other insurance Policies: 2,00,000.'
+  liabilities:
+    value: 10444645
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2019-20
+      self: 392600
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+      tier: 2
+      locator: Details of PAN and status of Income Tax return (self)
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 496510
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+      tier: 2
+      locator: Details of PAN and status of Income Tax return (self)
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 2040700
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+      tier: 2
+      locator: Details of PAN and status of Income Tax return (self)
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2022-23
+      self: 1303950
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+      tier: 2
+      locator: Details of PAN and status of Income Tax return (self)
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2023-24
+      self: 2125910
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+      tier: 2
+      locator: Details of PAN and status of Income Tax return (self)
+    as_of: '2024'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Kota Srinivas Poojary, Udupi Chikmagalur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items: []

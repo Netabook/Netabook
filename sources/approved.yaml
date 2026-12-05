@@ -6,6 +6,8 @@
 # Tier 1: official government   Tier 2: established non-partisan research
 # Tier 3: the MP's own words only (verified official accounts, press releases,
 #         owner-approved news outlets) — allowed only on promise quotes.
+#         A party's own site (entry with `party:`) is allowed only for that party's
+#         manifesto items (origin: party_manifesto) on its own MPs.
 approved:
   # Tier 1 — official government
   - { domain: eci.gov.in, tier: 1, name: Election Commission of India }
@@ -32,7 +34,9 @@ approved:
   - { domain: main.sci.gov.in, tier: 1, name: Supreme Court of India }
   - { domain: karnatakajudiciary.kar.nic.in, tier: 1, name: Karnataka judiciary }
   - { domain: indiacode.nic.in, tier: 1, name: India Code (official text of laws) }
+  - { domain: indiacode.gov.in, tier: 1, name: India Code (official text of laws; new address) }
   - { domain: ceo.karnataka.gov.in, tier: 1, name: "Chief Electoral Officer, Karnataka" }
+  - { domain: dord.gov.in, tier: 1, name: "Department of Rural Development (incl. SAGY, saanjhi.dord.gov.in)" }
   # Tier 2 — established non-partisan research
   - { domain: myneta.info, tier: 2, name: MyNeta (ADR) }
   - { domain: adrindia.org, tier: 2, name: Association for Democratic Reforms }
@@ -42,3 +46,7 @@ approved:
   - { domain: x.com, tier: 3, name: X (MP's official account) }
   - { domain: twitter.com, tier: 3, name: X / Twitter (MP's official account) }
   - { domain: facebook.com, tier: 3, name: Facebook (MP's official page) }
+  # Tier 3 — party manifestos; only for manifesto items of that party's own MPs.
+  - { domain: bjp.org, tier: 3, name: Bharatiya Janata Party (manifesto), party: Bharatiya Janata Party }
+  - { domain: inc.in, tier: 3, name: Indian National Congress (manifesto), party: Indian National Congress }
+  - { domain: jds.ind.in, tier: 3, name: Janata Dal (Secular) (manifesto), party: Janata Dal (Secular) }

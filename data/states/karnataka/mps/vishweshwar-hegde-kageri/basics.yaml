@@ -1,0 +1,176 @@
+mp_id: vishweshwar-hegde-kageri
+name:
+  value: Vishweshwar Hegde Kageri
+  source:
+    name: Sansad, Lok Sabha member biography (Vishweshwar Hegde Kageri)
+    url: https://sansad.in/api_ls/member/5554?locale=en
+    tier: 1
+    locator: fullName / firstLastName
+  as_of: 2024-06
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri Vishweshwar Hegde Kageri'; MyNeta lists 'Hegde Vishweshwar' (Lok Sabha 2024 affidavit)
+    and 'Kageri Vishweshwar Hegde' (Karnataka 2023 affidavit).
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Hegde&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1961-07-10'
+  source:
+    name: Sansad, Lok Sabha member biography (Vishweshwar Hegde Kageri)
+    url: https://sansad.in/api_ls/member/5554?locale=en
+    tier: 1
+    locator: 'Date of birth: 10-Jul-1961'
+  as_of: '1961-07-10'
+  checked: '2026-12-05'
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (Vishweshwar Hegde Kageri)
+    url: https://sansad.in/api_ls/member/5554?locale=en
+    tier: 1
+    locator: 'Party: Bharatiya Janata Party (BJP)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Uttara Kannada
+    source:
+      name: Sansad, Lok Sabha member biography (Vishweshwar Hegde Kageri)
+      url: https://sansad.in/api_ls/member/5554?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 12
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-12 (State code S10 Karnataka); header 'Uttara Kannada-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '12-Uttara Kannada' in the ECI Delimitation Order, 2008 (PDF page 208).
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-12 header ''Constituency Name & Code: Uttara Kannada-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5554?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5554?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+photo:
+  image_url: https://upload.wikimedia.org/wikipedia/commons/b/bb/Vishweshwar_Hegde_Kageri.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:Vishweshwar_Hegde_Kageri.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  author: 'Agastya11'
+  checked: '2026-12-05'
+earlier_offices:
+- value:
+    office: Member of Parliament, 18th Lok Sabha (Uttara Kannada)
+    from: '2024-06-09'
+  source:
+    name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+    url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+    tier: 2
+    locator: Start of Term / End of Term (In Office)
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+  note: 'PRS lists ''No. of Term: First Term''.'
+- value:
+    office: Member, Karnataka Legislative Assembly (Six Terms)
+    from: '2008'
+    to: '2023'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5554&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Karnataka Legislative assembly (Six Terms)'', period ''2008- 2023 –'''
+  as_of: '2023'
+  checked: '2026-12-05'
+  note: Period as listed by Sansad.
+- value:
+    office: Speaker
+    from: '2019-05-01'
+    to: '2023-05-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5554&locale=en
+    tier: 1
+    locator: 'Positions held: ''Speaker'', period ''01-May-2019 - 01-05-2023'''
+  as_of: '2023-05-01'
+  checked: '2026-12-05'
+  note: Sansad lists the position as 'Speaker' without naming the body.
+- value:
+    office: Education Minister
+    from: '2008-05-01'
+    to: '2013-04-01'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5554&locale=en
+    tier: 1
+    locator: 'Positions held: ''Education Minister'', period ''01-May-2008 - 01-04-2013'''
+  as_of: '2013-04-01'
+  checked: '2026-12-05'
+  note: Sansad lists the position as 'Education Minister' without naming the government.
+current_roles:
+- value:
+    role: Member
+    body: Committee on Transport, Tourism and Culture
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5554&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Transport, Tourism and Culture'', period ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: India-Poland Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5554&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India– Poland Parliamentary Friendship Group'', period ''25 Feb 2026 Onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: vishweshwar.kageri@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Vishweshwar Hegde Kageri)
+      url: https://sansad.in/api_ls/member/5554?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Sansad also lists kageri250@gmail.com.
+  address:
+    value: Flat No. 401, Sarawathi Apartment, Dr B D Marg, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (Vishweshwar Hegde Kageri)
+      url: https://sansad.in/api_ls/member/5554?locale=en
+      tier: 1
+      locator: Present address
+    as_of: '2026-12-05'
+    checked: '2026-12-05'

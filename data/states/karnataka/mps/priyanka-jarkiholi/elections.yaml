@@ -1,0 +1,25 @@
+elections:
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Chikkodi
+    party: INC
+    result: won
+    votes: 713461
+    vote_pct: 51.31
+    margin: 90834
+    position: 1
+    turnout_pct: 78.81
+    electors: 1770523
+    nota_votes: 2608
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-1 (Karnataka, Chikkodi): Total electors, Polling Percentage, NOTA (including postal), Result Winner,
+      Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: 'Votes (713461) and vote share over total valid votes (51.31%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Chikkodi / PRIYANKA SATISH JARKIHOLI. Position 1 = ''Winner'' row in Report 32. Runner-up: Annasaheb Shankar
+    Jolle (BJP), 622627 votes.'

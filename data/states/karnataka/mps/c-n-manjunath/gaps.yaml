@@ -1,0 +1,103 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5590?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/5590?locale=en
+  reason: Sansad's twitter and facebook fields are blank and no other tier 1/2 page fetched names an official account, so
+    official_accounts is not listed.
+- section: basics
+  item: earlier offices (Director, Jayadeva Institute of Cardiovascular Sciences and Research)
+  looked_at:
+  - https://sansad.in/api_ls/member/5590?locale=en
+  reason: Sansad biography states 'Director for 18 years' at the Institute with no start or end dates; PRS lists the 18th
+    Lok Sabha as first term. earlier_offices left empty.
+- section: elections
+  item: elections contested before 2024
+  looked_at:
+  - https://sansad.in/api_ls/member/5590?locale=en
+  - https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+  - https://www.myneta.info/search_myneta.php?q=manjunath
+  reason: Sansad (number of terms 1) and PRS ('First Term') show one Lok Sabha term; the MyNeta name search shows only the
+    2024 Lok Sabha affidavit for this person. No other contest is recorded; absence of earlier contests is not asserted.
+- section: affidavits
+  item: assets split by self / spouse / dependents (by_holder)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+  reason: 'MyNeta shows movable assets in separate columns per holder (self, spouse, dependents, and HUF where listed), but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded. by_holder is not recorded.'
+- section: affidavits
+  item: immovable assets category breakdown and by-holder split, 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+  reason: MyNeta gives per-category totals across self, spouse and HUF; the schema holder split has no HUF field and category
+    totals for buildings would need summing, so only the immovable total is recorded.
+- section: affidavits
+  item: liabilities total (two figures on the same MyNeta page)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+  reason: The summary line shows Rs 14,81,46,643 and the liabilities table total shows Rs 14,81,46,673. The table total is
+    recorded; the difference is not explained on the page.
+- section: affidavits
+  item: original ECI affidavit document and 2024 asset_change
+  looked_at:
+  - https://affidavit.eci.gov.in/
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2597
+  reason: MyNeta does not link the ECI affidavit and affidavit.eci.gov.in is unreachable. Only one affidavit exists for this
+    MP, so no asset_change is derived.
+- section: parliament
+  item: list of private member bills, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+  reason: PRS shows 0 private member's bills; bills list left empty.
+- section: parliament
+  item: committee memberships with periods other than those on sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5590&locale=en
+  reason: Sansad lists the Committee on Health and Family Welfare and the IBC (Amendment) Bill Select Committee with a start
+    date only. The India-Israel Parliamentary Friendship Group is a friendship group and is listed under basics current_roles
+    only.
+- section: mplads
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
+  - https://esakshi.mospi.gov.in/
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
+- section: duties
+  item: DISHA district committee meetings held (per year, of 4 expected)
+  looked_at:
+  - https://disha.gov.in/
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
+- section: duties
+  item: SAGY villages adopted (all phases)
+  looked_at:
+  - https://saanjhi.dord.gov.in/GPWiseVDPStatus.aspx
+  - https://saanjhi.dord.gov.in/GPRanking.aspx
+  - https://saanjhi.dord.gov.in/Baseline_panchayat.aspx
+  - https://saanjhi.dord.gov.in/NationalReport.aspx
+  - https://saanjhi.dord.gov.in/Sagy2Chart.aspx
+  reason: 'Checked 2026-12-06. The public SAGY portal (saanjhi.dord.gov.in) lists identified gram panchayats by state, district and block (phase-wise VDP report, GP ranking, baseline survey) but does not name the MP who adopted each one, so no village can be attributed to this MP. The phase selector stops at Phase VIII (2023), before the 18th Lok Sabha; the Phase VII and VIII state drill-downs returned an error, and every page shows "last updated 14/12/2022". The portal offers Dashboard and MIS logins; no public MP-wise report was found. Not recorded.'
+- section: promises
+  item: MP own statements and BJP manifesto items for Bangalore Rural / Karnataka
+  looked_at:
+    - https://sansad.in/api_ls/member/5590?locale=en
+    - https://prsindia.org/mptrack/18th-lok-sabha/dr-c-n-manjunath
+  reason: No official X/Facebook account is named on any approved page, so tier 3 quotes cannot be used; no tier 1/2 page
+    fetched contains a quote with a date and venue. promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Bangalore Rural, its district or Karnataka (BJP 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://www.bjp.org/
+    - https://bjp.org/
+    - http://www.bjp.org/
+  reason: bjp.org did not respond on 2026-12-06 (HTTP/2 INTERNAL_ERROR and timeouts at 25-30 s, with a browser User-Agent,
+    www and non-www, HTTP and HTTPS, HTTP/1.1 retry), so no manifesto text could be read. Nothing recorded.

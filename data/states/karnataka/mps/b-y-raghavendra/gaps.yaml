@@ -1,0 +1,129 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/4570?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4005
+  reason: Not shown on any fetched page.
+- section: basics
+  item: Consultative Committee, Ministry of Heavy Industries and Public Enterprises membership
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=4570&locale=en
+  reason: Sansad lists 'Member, Consultative Committee, Ministry of Heavy Industries and Public Enterprises' with no period,
+    so the Lok Sabha term and dates are unknown.
+- section: basics
+  item: Standing Committee on Rural Development and Panchayati Raj membership
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=4570&locale=en
+  reason: Sansad lists 'Member, Standing Committee on Rural Development and Panchayati Raj', period '13 Sept. 2019 onwards'.
+    The start falls in the 17th Lok Sabha and Sansad gives no end date or current-term entry, so it is not recorded as a current
+    role.
+- section: basics
+  item: Sansad entries for 2009 ('Elected to 15th Lok Sabha', 'Member, Standing Committee on Industry') and 'lsExpr 15,16,17,18'
+    / 4 terms
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=4570&locale=en
+  - https://sansad.in/api_ls/member?loksabha=18&searchText=Raghavendra&page=1&size=10&locale=en
+  - https://prsindia.org/mptrack/18th-lok-sabha/b-y-raghavendra
+  - https://www.myneta.info/compare_profile.php?group_id=c6KG8Rdkm4XKbVHrACjE
+  reason: Sansad lists a 2009 election to the 15th Lok Sabha, but PRS MP Track lists the 18th Lok Sabha as the third term
+    (first term 16th, bye-election 2018) and MyNeta lists no 2009 affidavit. The sources disagree; no 2009 election is recorded.
+- section: elections
+  item: votes, vote %, margin, turnout, electors, NOTA for the 2014 Shikaripura bye-election
+  looked_at:
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
+  - https://ceo.karnataka.gov.in/
+  reason: MyNeta does not show results. ceo.karnataka.gov.in is not reachable from this environment. Not recorded.
+- section: elections
+  item: votes, vote %, margin, turnout, electors, NOTA for the 2018 Shimoga Lok Sabha bye-election and the 2019 general election
+  looked_at:
+  - https://old.eci.gov.in/files/category/1551-general-election-2019-including-vellore-pc/
+  - https://www.eci.gov.in/eci-backend/public/api/general-election-2019
+  - https://results.eci.gov.in/
+  reason: ECI's 2019 statistical reports are on old.eci.gov.in, which is refused by the network; results.eci.gov.in does not
+    serve 2019 or 2018 bye-election pages. Not recorded.
+- section: affidavits
+  item: income sources for the 2014 and 2018 affidavits
+  looked_at:
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032
+  - https://www.myneta.info/ls2014/candidate.php?candidate_id=10208
+  reason: The MyNeta pages show no 'Sources Of Income' section for these affidavits.
+- section: affidavits
+  item: legal descriptions of non-IPC sections (Prevention of Corruption Act 1988, Prevention of Money Laundering Act 2002,
+    Karnataka Land (Restriction on Transfer) Act 1991, Representation of the People Act 1951 s.125, Religious Institutions
+    (Prevention of Misuse) Act 1988 s.7, Code of Criminal Procedure s.204(b))
+  looked_at:
+  - https://www.indiacode.nic.in/
+  - https://indiacode.gov.in/
+  reason: 'source not yet approved: indiacode.gov.in (indiacode.nic.in only shows a move notice). Descriptions use the affidavit''s
+    own wording. IPC section descriptions are the wording shown on the MyNeta pages.'
+- section: affidavits
+  item: original ECI affidavit links (2014, 2018, 2019, 2024)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4005
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in is not reachable.
+- section: affidavits
+  item: cognizance dates and charges-framed dates for the 2019 and 2024 cases; case numbers for the 2018 Enforcement Directorate
+    case
+  looked_at:
+  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7055
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=4005
+  reason: Not stated in the MyNeta tables for these affidavits. charges_framed is recorded as false from the affidavit's 'No'
+    entry (or its absence from the charges-framed table).
+- section: parliament
+  item: 15th Lok Sabha counts
+  looked_at:
+  - https://prsindia.org/mptrack/15th-lok-sabha
+  reason: No PRS MP Track page found for this member in the 15th Lok Sabha; see the basics gap on conflicting Sansad entries.
+- section: parliament
+  item: 17th Lok Sabha committee membership list
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=4570&locale=en
+  reason: Sansad lists committee entries without term, apart from the 18th Lok Sabha ones recorded. Not recorded for the 17th
+    term.
+- section: mplads
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
+  - https://esakshi.mospi.gov.in/
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
+- section: duties
+  item: DISHA district committee meetings held (per year, of 4 expected)
+  looked_at:
+  - https://disha.gov.in/
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
+- section: duties
+  item: SAGY villages adopted (all phases)
+  looked_at:
+  - https://saanjhi.dord.gov.in/GPWiseVDPStatus.aspx
+  - https://saanjhi.dord.gov.in/GPRanking.aspx
+  - https://saanjhi.dord.gov.in/Baseline_panchayat.aspx
+  - https://saanjhi.dord.gov.in/NationalReport.aspx
+  - https://saanjhi.dord.gov.in/Sagy2Chart.aspx
+  reason: 'Checked 2026-12-06. The public SAGY portal (saanjhi.dord.gov.in) lists identified gram panchayats by state, district and block (phase-wise VDP report, GP ranking, baseline survey) but does not name the MP who adopted each one, so no village can be attributed to this MP. The phase selector stops at Phase VIII (2023), before the 18th Lok Sabha; the Phase VII and VIII state drill-downs returned an error, and every page shows "last updated 14/12/2022". The portal offers Dashboard and MIS logins; no public MP-wise report was found. Not recorded.'
+- section: promises
+  item: MP's own statements (official X and Facebook accounts) and BJP manifesto items for Shimoga / Karnataka
+  looked_at:
+    - https://www.x.com/byrbjp
+    - https://www.facebook.com/byrbjp
+  reason: X returns a script-only page without post text and Facebook redirects to a login page, so no post text could be
+    quoted exactly. promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Shimoga, its district or Karnataka (BJP 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://www.bjp.org/
+    - https://bjp.org/
+    - http://www.bjp.org/
+  reason: bjp.org did not respond on 2026-12-06 (HTTP/2 INTERNAL_ERROR and timeouts at 25-30 s, with a browser User-Agent,
+    www and non-www, HTTP and HTTPS, HTTP/1.1 retry), so no manifesto text could be read. Nothing recorded.
+- section: archive
+  item: web.archive.org copies of sources
+  looked_at:
+  - https://web.archive.org/save/https://www.x.com/byrbjp
+  reason: web.archive.org is refused by the network proxy (HTTP 403); no tier-3 sources were used.

@@ -1,0 +1,177 @@
+mp_id: p-c-gaddigoudar
+name:
+  value: Gaddigoudar Parvatagouda Chandanagouda
+  source:
+    name: Sansad, Lok Sabha member biography (P.C. Gaddigoudar)
+    url: https://sansad.in/api_ls/member/3984?locale=en
+    tier: 1
+    locator: 'fullName: Shri Gaddigoudar Parvatagouda Chandanagouda'
+  as_of: 2024-06
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri Gaddigoudar Parvatagouda Chandanagouda'; the roster and PRS 17th Lok Sabha page use
+    'P.C. Gaddigoudar'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Gaddigoudar&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1951-06-01'
+  source:
+    name: Sansad, Lok Sabha member biography (P.C. Gaddigoudar)
+    url: https://sansad.in/api_ls/member/3984?locale=en
+    tier: 1
+    locator: 'Date of birth: 01-Jun-1951'
+  as_of: '1951-06-01'
+  checked: '2026-12-05'
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (P.C. Gaddigoudar)
+    url: https://sansad.in/api_ls/member/3984?locale=en
+    tier: 1
+    locator: 'Party: Bharatiya Janata Party (BJP)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Bagalkot
+    source:
+      name: Sansad, Lok Sabha member biography (P.C. Gaddigoudar)
+      url: https://sansad.in/api_ls/member/3984?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 3
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-3 (State code S10 Karnataka, PC 3); header 'Bagalkot-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '3-Bagalkot' in the ECI Delimitation Order, 2008 (PDF page 207).
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-3 header ''Constituency Name & Code: Bagalkot-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/3984?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/3984?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+earlier_offices:
+- value:
+    office: Member, Karnataka Legislative Council
+    from: '1988'
+    to: '1994'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3984&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Karnataka Legislative Council'', period ''1988 - 1994'''
+  as_of: '1994'
+  checked: '2026-12-05'
+- value:
+    office: Member of Parliament, 14th Lok Sabha (Bagalkot)
+    from: 2004-05
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3984&locale=en
+    tier: 1
+    locator: 'Positions held: ''Elected to 14th Lok Sabha'', period ''May, 2004'''
+  as_of: 2004-05
+  checked: '2026-12-05'
+  note: Sansad gives no end date.
+- value:
+    office: Member of Parliament, 15th Lok Sabha (Bagalkot)
+    from: 2009-05
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3984&locale=en
+    tier: 1
+    locator: 'Positions held: ''Re-elected to 15th Lok Sabha (2nd term)'', period ''May, 2009'''
+  as_of: 2009-05
+  checked: '2026-12-05'
+  note: Sansad gives no end date.
+- value:
+    office: Member of Parliament, 16th Lok Sabha (Bagalkot)
+    from: 2014-05
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3984&locale=en
+    tier: 1
+    locator: 'Positions held: ''Re-elected to 16th Lok Sabha (3rd term)'', period ''May, 2014'''
+  as_of: 2014-05
+  checked: '2026-12-05'
+  note: Sansad gives no end date.
+- value:
+    office: Member of Parliament, 17th Lok Sabha (Bagalkot)
+    from: '2019-05-23'
+    to: '2024-06-05'
+  source:
+    name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: P.C. Gaddigoudar'
+    url: https://prsindia.org/mptrack/17-lok-sabha/pc-gaddigoudar
+    tier: 2
+    locator: Start of Term / End of Term
+  as_of: '2024-06-05'
+  checked: '2026-12-05'
+current_roles:
+- value:
+    role: Member
+    body: Committee on Personnel, Public Grievances, Law and Justice
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3984&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Personnel, Public, Grievances, Law and Justice'', period ''26-Sep-2024
+      onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: India-Mexico Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3984&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India– Mexico Parliamentary Friendship Group'', period ''25 Feb 2026 Onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: pc.gaddigoudar@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (P.C. Gaddigoudar)
+      url: https://sansad.in/api_ls/member/3984?locale=en
+      tier: 1
+      locator: email field
+    as_of: 2024-06
+    checked: '2026-12-05'
+  address:
+    value: Flat No. 704, Narmada Apartments, Dr. B.D. Marg, Near R.M.L. Hospital, New Delhi NCT of Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (P.C. Gaddigoudar)
+      url: https://sansad.in/api_ls/member/3984?locale=en
+      tier: 1
+      locator: presentFaddr / presentLaddr (present address)
+    as_of: 2024-06
+    checked: '2026-12-05'

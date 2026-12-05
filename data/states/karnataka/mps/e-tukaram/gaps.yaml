@@ -1,0 +1,126 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5823?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/5823?locale=en
+  reason: Sansad's facebook and twitter fields are blank and no other tier 1/2 page fetched names an official account, so official_accounts is not set.
+- section: basics
+  item: start and end dates of the Member of Legislative Assembly (Sandur) terms
+  looked_at:
+  - https://www.myneta.info/karnataka2023/candidate.php?candidate_id=8260
+  - https://sansad.in/api_ls/member/5823?locale=en
+  reason: Fetched pages show only that he won each election (MyNeta 'Winner'); no oath, term or resignation dates. earlier_offices records the election year only.
+- section: elections
+  item: votes, vote %, margin, position, turnout, electors, NOTA for Karnataka Assembly elections 2008, 2013, 2018, 2023 (Sandur)
+  looked_at:
+  - https://www.myneta.info/karnatka2008/candidate.php?candidate_id=387
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+  - https://www.eci.gov.in/statistical-reports
+  reason: MyNeta candidate pages give the result (Winner) but not vote counts; the ECI statistical-reports index page did not give a fetchable Karnataka Assembly report and ceo.karnataka.gov.in resets the connection.
+- section: elections
+  item: elections contested before 2008
+  looked_at:
+  - https://www.myneta.info/compare_profile.php?group_id=Px66j7gA3gxJcoAjGj
+  reason: MyNeta lists profiles for Karnataka 2008, 2013, 2018, 2023 and Lok Sabha 2024 only; no approved page fetched covers earlier elections, so none is recorded either way.
+- section: affidavits
+  item: 2008 Karnataka Assembly affidavit (Sandur)
+  looked_at:
+  - https://www.myneta.info/karnatka2008/candidate.php?candidate_id=387
+  reason: 'The MyNeta page declares education (M.Com, Gulbarga University, 1992), movable assets Rs 11,97,200, immovable Rs 25,00,000, total Rs 36,97,200, liabilities Nil, no criminal cases, but shows no declared occupation of self, which the data format requires, so the affidavit is not entered.'
+- section: affidavits
+  item: assets split by self / spouse / dependents (by_holder)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+  reason: 'MyNeta shows movable assets in separate columns per holder (self, spouse, dependents, and HUF where listed), but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded. by_holder is not recorded.'
+- section: affidavits
+  item: immovable assets total, 2018
+  looked_at:
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+  reason: The page's 'as per Affidavit' immovable total reads Rs 0 while its calculated line reads Rs 55,96,000 (spouse); the two disagree, so no immovable figure is entered.
+- section: affidavits
+  item: sources of income, 2013 and 2018
+  looked_at:
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=257
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6584
+  reason: Not shown on the fetched MyNeta pages.
+- section: affidavits
+  item: original ECI affidavit links
+  looked_at:
+  - https://affidavit.eci.gov.in/
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in is not reachable.
+- section: affidavits
+  item: ITR income for years shown as 'None / Rs 0' on MyNeta
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3386
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8260
+  reason: MyNeta shows 'None' with 'Rs 0' for unfilled slots and the spouse 2020-21 year; it is not clear whether these were declared as zero or left blank, so they are not recorded.
+- section: parliament
+  item: one question counted by PRS but absent from the Sansad questions search
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/e-tukaram
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5823
+  reason: PRS reports 57 questions and Sansad's search returns 56; the 56 are listed, the count is PRS's.
+- section: parliament
+  item: private member bills introduced
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/e-tukaram
+  reason: PRS reports 0; no bill list was available to cite beyond the count.
+- section: mplads
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
+  - https://esakshi.mospi.gov.in/
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
+- section: duties
+  item: DISHA district committee meetings held (per year, of 4 expected)
+  looked_at:
+  - https://disha.gov.in/
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
+- section: duties
+  item: SAGY villages adopted (all phases)
+  looked_at:
+  - https://saanjhi.dord.gov.in/GPWiseVDPStatus.aspx
+  - https://saanjhi.dord.gov.in/GPRanking.aspx
+  - https://saanjhi.dord.gov.in/Baseline_panchayat.aspx
+  - https://saanjhi.dord.gov.in/NationalReport.aspx
+  - https://saanjhi.dord.gov.in/Sagy2Chart.aspx
+  reason: 'Checked 2026-12-06. The public SAGY portal (saanjhi.dord.gov.in) lists identified gram panchayats by state, district and block (phase-wise VDP report, GP ranking, baseline survey) but does not name the MP who adopted each one, so no village can be attributed to this MP. The phase selector stops at Phase VIII (2023), before the 18th Lok Sabha; the Phase VII and VIII state drill-downs returned an error, and every page shows "last updated 14/12/2022". The portal offers Dashboard and MIS logins; no public MP-wise report was found. Not recorded.'
+- section: promises
+  item: MP's own public statements and party-manifesto items relevant to Bellary / Karnataka
+  looked_at:
+    - https://sansad.in/ls/members/biography/5823?from=members
+    - https://sansad.in/api_ls/member/5823?locale=en
+  reason: No official X or Facebook account is named on the sansad.in profile (its facebook and twitter fields are blank),
+    so basics.yaml has no official_accounts and no tier 3 quote is possible. promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Bellary, its district or Karnataka (INC 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://manifesto.inc.in/assets/Congress-Manifesto-English-2024-Dyoxp_4E.pdf
+    - https://manifesto.inc.in/en/archive/
+  reason: The 48-page English Nyay Patra PDF was text-searched for Karnataka, Bengaluru, Mysuru and Bellary; the only
+    Karnataka mention is page 21 (printed p. 20), item 11, 'We will collaborate with the state governments to open
+    Indira Canteens that will offer subsidised meals as has been done in Karnataka and Rajasthan.' It is a national
+    promise that names Karnataka only as an example of an existing state scheme, so it was not recorded. No release date
+    is printed in the PDF text. The 2023 Karnataka Assembly manifesto is not on an approved site.
+- section: constituency
+  item: district placement of Vijayanagara and Kampli after the 2021 creation of Vijayanagara district
+  looked_at:
+  - https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+  reason: The 2008 Order lists both under Bellary district; no later ECI page was fetched, so the districts field records Bellary only as named in the Order.

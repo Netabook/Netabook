@@ -1,0 +1,123 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5711?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter account
+  looked_at:
+  - https://sansad.in/api_ls/member/5711?locale=en
+  reason: Sansad's twitter field is blank and no other tier 1/2 page fetched names an X account, so none is listed in official_accounts.
+- section: basics
+  item: 'earlier offices: Member entries (1 Jun 2005, 1 Apr 2008, 1 Jun 2010, 1 Jun 2016, 1 Jun 2022) and Karnataka Legislative
+    Council membership'
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5711&locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+  reason: Sansad lists 'Member' with periods but no body or house; the 2024 affidavit states only 'council member MLC for
+    the last 15 year' without start dates. These are not recorded. The five minister / Leader of Opposition entries are recorded
+    with the start month only, as the end dates are given only as durations.
+- section: elections
+  item: Karnataka Legislative Council / Assembly elections contested
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+  - https://www.myneta.info/state_assembly.php?state=Karnataka
+  reason: MyNeta has no Legislative Council elections and its Karnataka assembly search pages did not return a candidate page
+    for this person; no ECI page listing council elections was found. Only the 2024 Lok Sabha election is recorded.
+- section: elections
+  item: Lok Sabha 2019 and earlier contests, if any
+  looked_at:
+  - https://www.myneta.info/LokSabha2019/index.php?action=search&name=Kota
+  reason: No candidate page for this name was returned by MyNeta Lok Sabha 2019 search; no earlier Lok Sabha contest is recorded.
+- section: affidavits
+  item: assets split by self / spouse / dependents (by_holder)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+  reason: 'MyNeta shows movable assets in separate columns per holder (self, spouse, dependents, and HUF where listed), but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded. by_holder is not recorded.'
+- section: affidavits
+  item: original ECI affidavit link (2024)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta page does not link to the ECI affidavit; affidavit.eci.gov.in is not reachable from this environment.
+- section: affidavits
+  item: affidavits before 2024 (any house, including Legislative Council candidatures)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+  reason: No earlier affidavit page for this person was found on MyNeta.
+- section: affidavits
+  item: spouse and dependents ITR income
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+  reason: MyNeta shows spouse PAN 'Y' with 'None' financial year and 'Rs 0' amounts; it is not clear whether zero was declared
+    or left blank. Only self ITR income is recorded.
+- section: affidavits
+  item: immovable assets total difference
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2323
+  reason: The affidavit total (Rs 2,30,50,000) differs from MyNeta's calculated total of the listed rows (Rs 2,35,50,000);
+    both are shown on the page and the affidavit total is recorded.
+- section: parliament
+  item: debates and bills list from sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=5711&loksabha=18&house=LS
+  reason: Sansad reports only the participation count (19); the per-debate list comes from PRS MP Track. PRS shows 0 private
+    member bills, so the bills list is empty.
+- section: parliament
+  item: questions count difference
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/kota-srinivas-poojary
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=400&locale=en&memberCode=5711
+  reason: PRS reports 228 questions; the Sansad search returns 225. The 225 are listed; the difference is not explained on
+    either page.
+- section: parliament
+  item: committee memberships from before the 18th Lok Sabha (counts only)
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5711&locale=en
+  reason: No earlier Lok Sabha term; earlier positions on Sansad do not name a body.
+- section: mplads
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
+  - https://esakshi.mospi.gov.in/
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
+- section: duties
+  item: DISHA district committee meetings held (per year, of 4 expected)
+  looked_at:
+  - https://disha.gov.in/
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
+- section: duties
+  item: SAGY villages adopted (all phases)
+  looked_at:
+  - https://saanjhi.dord.gov.in/GPWiseVDPStatus.aspx
+  - https://saanjhi.dord.gov.in/GPRanking.aspx
+  - https://saanjhi.dord.gov.in/Baseline_panchayat.aspx
+  - https://saanjhi.dord.gov.in/NationalReport.aspx
+  - https://saanjhi.dord.gov.in/Sagy2Chart.aspx
+  reason: 'Checked 2026-12-06. The public SAGY portal (saanjhi.dord.gov.in) lists identified gram panchayats by state, district and block (phase-wise VDP report, GP ranking, baseline survey) but does not name the MP who adopted each one, so no village can be attributed to this MP. The phase selector stops at Phase VIII (2023), before the 18th Lok Sabha; the Phase VII and VIII state drill-downs returned an error, and every page shows "last updated 14/12/2022". The portal offers Dashboard and MIS logins; no public MP-wise report was found. Not recorded.'
+- section: promises
+  item: MP's own statements (official Facebook page) and BJP manifesto items for Udupi Chikmagalur / Karnataka
+  looked_at:
+    - https://www.facebook.com/kotasrinivasapoojary/
+  reason: The official Facebook page listed on Sansad is a login-gated social page and was not fetched; no X account is
+    named on a tier 1/2 page. promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Udupi Chikmagalur, its district or Karnataka (BJP 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://www.bjp.org/
+    - https://bjp.org/
+    - http://www.bjp.org/
+  reason: bjp.org did not respond on 2026-12-06 (HTTP/2 INTERNAL_ERROR and timeouts at 25-30 s, with a browser User-Agent,
+    www and non-www, HTTP and HTTPS, HTTP/1.1 retry), so no manifesto text could be read. Nothing recorded.
+- section: archive
+  item: web.archive.org copies of sources
+  looked_at:
+  - https://web.archive.org/save/
+  reason: No archive copies were made; no tier 3 sources were used.

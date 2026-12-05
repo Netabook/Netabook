@@ -1,0 +1,163 @@
+affidavits:
+- election_year: 2024
+  house: lok_sabha
+  constituency: Bidar
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sagar Eshwar Khandre, Bidar'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3793
+    tier: 2
+  education:
+    value:
+      qualification: B.B.A. LLB (Honours)
+      institution: Christ (Deemed to be University) Bangalore
+      year: '2021'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sagar Eshwar Khandre, Bidar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3793
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.B.A. LLB (Honours) - Christ (Deemed to be University) Bangalore 2021''. MyNeta category: Graduate
+      Professional.'
+  occupation_self:
+    value: Social Service, Agriculture & Advocacy
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sagar Eshwar Khandre, Bidar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3793
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Not Applicable
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sagar Eshwar Khandre, Bidar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3793
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Agriculture & Advocacy. Spouse: Not Applicable. Dependent: Not Applicable.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sagar Eshwar Khandre, Bidar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3793
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 5726367
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sagar Eshwar Khandre, Bidar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3793
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    immovable:
+      value: 128647563
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sagar Eshwar Khandre, Bidar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3793
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    total:
+      value: 134373930
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sagar Eshwar Khandre, Bidar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3793
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 250000
+        bank_deposits: 2636367
+        investments: 40000
+        jewellery: 2800000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sagar Eshwar Khandre, Bidar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3793
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles, other."
+  liabilities:
+    value: 15000000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sagar Eshwar Khandre, Bidar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3793
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared as loans due to individual/entity: three hand loans of Rs 50,00,000 each (Praveen Hanamshetty,
+      Revansiddappa Veershetty, Sri Shivadatta Developers).'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sagar Eshwar Khandre, Bidar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3793
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 2592000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sagar Eshwar Khandre, Bidar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3793
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 11758640
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sagar Eshwar Khandre, Bidar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3793
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sagar Eshwar Khandre, Bidar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3793
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sagar Eshwar Khandre, Bidar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3793
+        tier: 2
+        locator: 'Details of Criminal Cases: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items: []

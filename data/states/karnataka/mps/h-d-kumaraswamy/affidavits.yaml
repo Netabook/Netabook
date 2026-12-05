@@ -1,0 +1,2161 @@
+affidavits:
+- election_year: 2008
+  house: assembly
+  constituency: Ramanagaram
+  document:
+    name: 'MyNeta (ADR), Karnataka 2008 affidavit: H D Kumara Swamy, Ramanagaram'
+    url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=1526
+    tier: 2
+  education:
+    value:
+      qualification: BSC
+      institution: National College, Jayanagar, Bangalore University
+    source:
+      name: 'MyNeta (ADR), Karnataka 2008 affidavit: H D Kumara Swamy, Ramanagaram'
+      url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=1526
+      tier: 2
+      locator: Educational Details
+    as_of: '2008'
+    checked: '2026-12-05'
+    note: 'Declared: ''BSC NATIONAL COLLEGE, JAYANAGAR, BANGALORE UNIVERSITY 1978-79''. MyNeta category: Graduate.'
+  occupation_self:
+    value: Not shown on source page
+    source:
+      name: 'MyNeta (ADR), Karnataka 2008 affidavit: H D Kumara Swamy, Ramanagaram'
+      url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=1526
+      tier: 2
+      locator: Candidate header (no Self Profession line on the page)
+    as_of: '2008'
+    checked: '2026-12-05'
+    note: The MyNeta page for this year has no Self Profession line; no occupation is recorded.
+  assets:
+    movable:
+      value: 176902347
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2008 affidavit: H D Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=1526
+        tier: 2
+        locator: 'Details of Movable Assets: Totals'
+      as_of: '2008'
+      checked: '2026-12-05'
+    immovable:
+      value: 215807071
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2008 affidavit: H D Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=1526
+        tier: 2
+        locator: 'Details of Immovable Assets: Totals'
+      as_of: '2008'
+      checked: '2026-12-05'
+    total:
+      value: 392709418
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2008 affidavit: H D Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=1526
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2008'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 141347
+        bank_deposits: 1849736
+        investments: 110339451
+        jewellery: 4807721
+        other: 59714092
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2008 affidavit: H D Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=1526
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2008'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: (a) NSS,
+        Postal Savings etc: 50,000."
+  liabilities:
+    value: 256877558
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2008 affidavit: H D Kumara Swamy, Ramanagaram'
+      url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=1526
+      tier: 2
+      locator: 'Details of Liabilities: Totals'
+    as_of: '2008'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka 2008 affidavit: H D Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=1526
+        tier: 2
+        locator: 'Details of Criminal Cases: No criminal cases'
+      as_of: '2008'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka 2008 affidavit: H D Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=1526
+        tier: 2
+        locator: 'Details of Criminal Cases: No criminal cases'
+      as_of: '2008'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2009
+  house: lok_sabha
+  constituency: Bangalore Rural
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+    url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+    tier: 2
+  education:
+    value:
+      qualification: B.Sc
+      institution: National College Jayangar Bangalore University
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+      tier: 2
+      locator: Educational Details
+    as_of: '2009'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.Sc From National College Jayangar Bangalore University In 1978-79''. MyNeta category: Graduate.'
+  occupation_self:
+    value: Not shown on source page
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+      tier: 2
+      locator: Candidate header (no Self Profession line on the page)
+    as_of: '2009'
+    checked: '2026-12-05'
+    note: The MyNeta page for this year has no Self Profession line; no occupation is recorded.
+  assets:
+    movable:
+      value: 281296170
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+        tier: 2
+        locator: 'Details of Movable Assets: Totals (Calculated as Sum of Values)'
+      as_of: '2009'
+      checked: '2026-12-05'
+      note: MyNeta shows no affidavit gross-total row for this table; the figure recorded is MyNeta's 'Totals (Calculated as
+        Sum of Values)'.
+    immovable:
+      value: 210387307
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+        tier: 2
+        locator: 'Details of Immovable Assets: Totals'
+      as_of: '2009'
+      checked: '2026-12-05'
+    total:
+      value: 491683477
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2009'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 452701
+        bank_deposits: 11881427
+        investments: 135064451
+        jewellery: 3871000
+        other: 129976591
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2009'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: (a) NSS,
+        Postal Savings etc: 50,000."
+  liabilities:
+    value: 336237223
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+      tier: 2
+      locator: 'Details of Liabilities: Totals'
+    as_of: '2009'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 3
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases: 3'
+      as_of: '2009'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+        tier: 2
+        locator: 'Details of Criminal Cases: ''Cases where convicted'': No Cases'
+      as_of: '2009'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: Criminal complaint for defamation (no case number declared)
+        sections:
+        - act: Indian Penal Code
+          section: '500'
+          description: Punishment for Defamation
+        charges_framed: null
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2009'
+      checked: '2026-12-05'
+    - value:
+        case_number: Case No 88/2008, Special CC No 208/2008
+        court: JMFC at Devadurga
+        sections:
+        - act: Representation of the People Act, 1951
+          section: '126'
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: null
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2009'
+      checked: '2026-12-05'
+    - value:
+        case_number: Case No 19713/2007, CC No 19426/2008
+        court: 8th Addl CMM Bangalore
+        sections:
+        - act: Indian Penal Code
+          section: 295A
+          description: Deliberate and malicious acts, intended to outrage religious feelings or any class by insulting its
+            religion or religious beliefs
+        - act: Indian Penal Code
+          section: '298'
+          description: Uttering, words, etc., with deliberate intent to wound the religious feelings of any person
+        - act: Indian Penal Code
+          section: '504'
+          description: Intentional insult with intent to provoke breach of the peace
+        charges_framed: null
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: H D Kumara Swamy, Bangalore Rural'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=2047
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2009'
+      checked: '2026-12-05'
+- election_year: 2013
+  house: assembly
+  constituency: Ramanagaram
+  document:
+    name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+    url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+    tier: 2
+  education:
+    value:
+      qualification: B.Sc
+      institution: National College, Jayanagar, Bangalore University
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+      tier: 2
+      locator: Educational Details
+    as_of: '2013'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.Sc in 1978 from National College,Jayanagar,Bangalore University''. MyNeta category: Graduate.'
+  occupation_self:
+    value: Public Servant & Agriculturist
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+      tier: 2
+      locator: Self Profession
+    as_of: '2013'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Public Servant & Entrerrencur,Carrying on Business of Petrol and Petroleum Project under The name & Style of
+      Nikhil Co.,Carrying The Business of Serial Production under the name and Style of Nikhil Creations
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2013'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 1084886894
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2013'
+      checked: '2026-12-05'
+    immovable:
+      value: 292820219
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
+      as_of: '2013'
+      checked: '2026-12-05'
+    total:
+      value: 1377707113
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2013'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 8144103
+        bank_deposits: 95864548
+        investments: 975582308
+        jewellery: 7448000
+        other: 63208171
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2013'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: (a) NSS,
+        Postal Savings etc: 50,000; Personal loans/advance given: 11,62,00,676."
+  liabilities:
+    value: 662123454
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2013'
+    checked: '2026-12-05'
+    note: MyNeta's header 'Liabilities' figure is its own calculated sum of the declared items (Rs 68,67,74,279); the 'Grand
+      Total of Liabilities (as per affidavit)' figure is recorded here.
+  government_dues:
+    value: 7279554
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2013'
+    checked: '2026-12-05'
+  itr_income:
+  - value:
+      financial_year: 2011-12
+      self: 1790012
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2011'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+        tier: 2
+        locator: 'Details of Criminal Cases: No criminal cases'
+      as_of: '2013'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=492
+        tier: 2
+        locator: 'Details of Criminal Cases: No criminal cases'
+      as_of: '2013'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2014
+  house: lok_sabha
+  constituency: Chikkballapur
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: H D Kumara Swamy, Chikkballapur'
+    url: https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+    tier: 2
+  education:
+    value:
+      qualification: Bachelor of Science
+      institution: National college, Jayanagara, Bangalore
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: H D Kumara Swamy, Chikkballapur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+      tier: 2
+      locator: Educational Details
+    as_of: '2014'
+    checked: '2026-12-05'
+    note: 'Declared: ''Bachelor of Science National college,Jayanagara,Bangalore in the year 1978-79''. MyNeta category:
+      Graduate.'
+  occupation_self:
+    value: Public Servant & Agriculturist
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: H D Kumara Swamy, Chikkballapur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+      tier: 2
+      locator: Self Profession
+    as_of: '2014'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Bussiness
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: H D Kumara Swamy, Chikkballapur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2014'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 1104090348
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: H D Kumara Swamy, Chikkballapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2014'
+      checked: '2026-12-05'
+    total:
+      value: 1497830567
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: H D Kumara Swamy, Chikkballapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2014'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 5551480
+        bank_deposits: 96051400
+        investments: 1047285308
+        jewellery: 7447000
+        other: 12046636
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: H D Kumara Swamy, Chikkballapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2014'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: (a) NSS,
+        Postal Savings etc: 50,000; Personal loans/advance given: 11,56,05,546."
+  liabilities:
+    value: 722317354
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: H D Kumara Swamy, Chikkballapur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2014'
+    checked: '2026-12-05'
+    note: MyNeta's header 'Liabilities' figure is its own calculated sum of the declared items (Rs 68,59,82,974); the 'Grand
+      Total of Liabilities (as per affidavit)' figure is recorded here.
+  government_dues:
+    value: 7286300
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: H D Kumara Swamy, Chikkballapur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2014'
+    checked: '2026-12-05'
+  itr_income:
+  - value:
+      financial_year: 2012-13
+      self: 1902760
+      spouse: 16630970
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: H D Kumara Swamy, Chikkballapur'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2012'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: H D Kumara Swamy, Chikkballapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases: 1'
+      as_of: '2014'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: H D Kumara Swamy, Chikkballapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+        tier: 2
+        locator: 'Details of Criminal Cases: ''Cases where convicted'': No Cases'
+      as_of: '2014'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: Spl.C.C.No.47/2012
+        court: XXIII Addl City Civil & Sessions Judge, Bangalore City
+        sections:
+        - act: Code of Criminal Procedure
+          section: '200'
+          description: Declared as '200 of Cr.P.C' in the case details; the source page lists no IPC sections for this case and
+            gives no description of this section.
+        charges_framed: true
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: H D Kumara Swamy, Chikkballapur'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=3765
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2014'
+      checked: '2026-12-05'
+- election_year: 2018
+  house: assembly
+  constituency: Channapatna
+  document:
+    name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+    url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+    tier: 2
+  education:
+    value:
+      qualification: B.Sc.
+      institution: National College, Jayanagar Bangalore University
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+      tier: 2
+      locator: Educational Details
+    as_of: '2018'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.Sc. from National College, Jayanagar Bangalore University Year 1978-79''. MyNeta category:
+      Graduate.'
+  occupation_self:
+    value: Public Servant & Agriculturist
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+      tier: 2
+      locator: Self Profession
+    as_of: '2018'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Entrepreneur, Carrying on Business of Petrol and Petroleum Product under the name of Style of Nikhil & Co and
+      Business of Movie Production under the name and Style of Channambika Films Director in Kasthuri Medias Pvt Ltd
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2018'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 1020382437
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2018'
+      checked: '2026-12-05'
+    immovable:
+      value: 651026000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
+      as_of: '2018'
+      checked: '2026-12-05'
+    total:
+      value: 1671408437
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2018'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 5450854
+        bank_deposits: 21314306
+        investments: 687962000
+        jewellery: 11785000
+        other: 48028353
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: Personal
+        loans/advance given: 24,57,79,431."
+  liabilities:
+    value: 1048784562
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2018'
+    checked: '2026-12-05'
+    note: MyNeta's header 'Liabilities' figure is its own calculated sum of the declared items (Rs 1,04,94,12,330); the
+      'Grand Total of Liabilities (as per affidavit)' figure is recorded here.
+  government_dues:
+    value: 607768
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2018'
+    checked: '2026-12-05'
+  itr_income:
+  - value:
+      financial_year: 2016-17
+      self: 4489030
+      spouse: 10824600
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2016'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 8
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases: 8'
+      as_of: '2018'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: 'Details of Criminal Cases: ''Cases where convicted'': No Cases'
+      as_of: '2018'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: Spl. CC No. 47/2012
+        court: XXIII Addl. City Civil and Sessions Judge (CCH-24), now pending before LXXX 1st Addl. City Civil and Sessions
+          Judge (CCH-82), Bangalore
+        sections:
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Prevention of Corruption Act
+          section: 13(1)(c), 13(1)(d) r/w 13(2)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        cognizance_date: '2013-07-22'
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+    - value:
+        case_number: PCR No. 27/2011, Crime No. 63/2011
+        sections:
+        - act: Indian Penal Code
+          section: '204'
+          description: Destruction of document or electronic record to prevent its production as evidence
+        - act: Indian Penal Code
+          section: '405'
+          description: Criminal breach of trust
+        - act: Indian Penal Code
+          section: '406'
+          description: Punishment for criminal breach of trust
+        - act: Indian Penal Code
+          section: '463'
+          description: Forgery
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: '471'
+          description: Using as genuine a forged document or electronic record
+        - act: Indian Penal Code
+          section: '423'
+          description: Dishonest or fraudulent execution of deed of transfer containing false statement of consideration
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Prevention of Corruption Act
+          section: 13(1)(d)(e)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Mines and Minerals (Development and Regulation) Act
+          section: 21, 23 r/w 4(1), 4(1A)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Karnataka Forest Act
+          section: 104, 104(c)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+    - value:
+        case_number: Crime No. 10/2015, SIT Bangalore
+        sections:
+        - act: Indian Penal Code
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '467'
+          description: Forgery of valuable security, will, etc.
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: '409'
+          description: Criminal breach of trust by public servant, or by banker, merchant or agent
+        - act: Indian Penal Code
+          section: '201'
+          description: Causing disappearance of evidence of offence, or giving false information to screen offender
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Prevention of Corruption Act
+          section: 13(2) r/w 13(1)(d)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Mines and Minerals (Development and Regulation) Act
+          section: 21, 23 r/w 4(1), 4(1A)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+    - value:
+        case_number: Crime No. 1/2017, SIT Bangalore
+        sections:
+        - act: Indian Penal Code
+          section: '204'
+          description: Destruction of document or electronic record to prevent its production as evidence
+        - act: Indian Penal Code
+          section: '405'
+          description: Criminal breach of trust
+        - act: Indian Penal Code
+          section: '406'
+          description: Punishment for criminal breach of trust
+        - act: Indian Penal Code
+          section: '463'
+          description: Forgery
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: '471'
+          description: Using as genuine a forged document or electronic record
+        - act: Indian Penal Code
+          section: '423'
+          description: Dishonest or fraudulent execution of deed of transfer containing false statement of consideration
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Prevention of Corruption Act
+          section: 13(1)(d), 13(1)(e); 3(A), 3(B) r/w 2
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Mines and Minerals (Development and Regulation) Act
+          section: 21, 23 r/w 4(1), 4(1A)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Karnataka Forest Act
+          section: 104, 104(c)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+    - value:
+        case_number: Crime No. 16/2014, SIT Bangalore
+        sections:
+        - act: Indian Penal Code
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '467'
+          description: Forgery of valuable security, will, etc.
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Indian Penal Code
+          section: '511'
+          description: Punishment for attempting to commit offences punishable with imprisonment for life or other imprisonment
+        - act: Prevention of Corruption Act
+          section: 13(2) r/w 13(1)(d)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Mines and Minerals (Development and Regulation) Act
+          section: 21(2), 23
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+    - value:
+        case_number: PCR No. 9/2012, Crime No. 60/2012
+        sections:
+        - act: Indian Penal Code
+          section: '406'
+          description: Punishment for criminal breach of trust
+        - act: Indian Penal Code
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: Indian Penal Code
+          section: '463'
+          description: Forgery
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: '471'
+          description: Using as genuine a forged document or electronic record
+        - act: Prevention of Corruption Act
+          section: 13(1)(c), 13(1)(d), 13(2)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Karnataka Land (Restriction of Transfer) Act
+          section: 3, 4
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+    - value:
+        case_number: PCR No. 30/2011, Crime No. 2/2012, Spl. CC No. 47/2012
+        sections:
+        - act: Indian Penal Code
+          section: '406'
+          description: Punishment for criminal breach of trust
+        - act: Indian Penal Code
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: Indian Penal Code
+          section: '463'
+          description: Forgery
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: '471'
+          description: Using as genuine a forged document or electronic record
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Indian Penal Code
+          section: '34'
+          description: Acts done by several persons in furtherance of common intention
+        - act: Prevention of Corruption Act
+          section: 13(1)(d), 13(1)(e) r/w 13(2)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Karnataka Land (Restriction of Transfer) Act
+          section: 3, 4
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+    - value:
+        case_number: Crime No. 27/2015
+        sections:
+        - act: Indian Penal Code
+          section: '409'
+          description: Criminal breach of trust by public servant, or by banker, merchant or agent
+        - act: Indian Penal Code
+          section: '418'
+          description: Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to protect
+        - act: Indian Penal Code
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Indian Penal Code
+          section: '34'
+          description: Acts done by several persons in furtherance of common intention
+        - act: Prevention of Corruption Act
+          section: 13(1)(c), 13(1)(d) r/w 13(2)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Karnataka Land (Restriction of Transfer) Act
+          section: 3, 4
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H D Kumara Swamy, Channapatna'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6455
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+- election_year: 2018
+  house: assembly
+  constituency: Ramanagaram
+  document:
+    name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+    url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+    tier: 2
+  education:
+    value:
+      qualification: B.Sc.
+      institution: National College, Jayanagar Bangalore University
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+      tier: 2
+      locator: Educational Details
+    as_of: '2018'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.Sc. from National College, Jayanagar Bangalore University Year 1978-79''. MyNeta category:
+      Graduate.'
+  occupation_self:
+    value: Public Servant & Agriculturist
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+      tier: 2
+      locator: Self Profession
+    as_of: '2018'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Entrepreneur, Carrying on Business of Petrol and Petroleum Product under the name of Style of Nikhil & Co and
+      Business of Movie Production under the name and Style of Channambika Films Director in Kasthuri Medias Pvt Ltd
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2018'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 1020382437
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2018'
+      checked: '2026-12-05'
+    immovable:
+      value: 651026000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
+      as_of: '2018'
+      checked: '2026-12-05'
+    total:
+      value: 1671408437
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2018'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 5450854
+        bank_deposits: 21314306
+        investments: 687962000
+        jewellery: 11785000
+        other: 48028353
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: Personal
+        loans/advance given: 24,57,80,001."
+  liabilities:
+    value: 1048784562
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2018'
+    checked: '2026-12-05'
+    note: MyNeta's header 'Liabilities' figure is its own calculated sum of the declared items (Rs 1,04,94,12,330); the
+      'Grand Total of Liabilities (as per affidavit)' figure is recorded here.
+  government_dues:
+    value: 607768
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2018'
+    checked: '2026-12-05'
+  itr_income:
+  - value:
+      financial_year: 2016-17
+      self: 4489030
+      spouse: 10824600
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2016'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 8
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases: 8'
+      as_of: '2018'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: 'Details of Criminal Cases: ''Cases where convicted'': No Cases'
+      as_of: '2018'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: Spl. CC No. 47/2012
+        court: XXIII Addl. City Civil and Sessions Judge (CCH-24), now pending before LXXX 1st Addl. City Civil and Sessions
+          Judge (CCH-82), Bangalore
+        sections:
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Prevention of Corruption Act
+          section: 13(1)(c), 13(1)(d) r/w 13(2)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        cognizance_date: '2013-07-22'
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+    - value:
+        case_number: PCR No. 27/2011, Crime No. 63/2011
+        sections:
+        - act: Indian Penal Code
+          section: '204'
+          description: Destruction of document or electronic record to prevent its production as evidence
+        - act: Indian Penal Code
+          section: '405'
+          description: Criminal breach of trust
+        - act: Indian Penal Code
+          section: '406'
+          description: Punishment for criminal breach of trust
+        - act: Indian Penal Code
+          section: '463'
+          description: Forgery
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: '471'
+          description: Using as genuine a forged document or electronic record
+        - act: Indian Penal Code
+          section: '423'
+          description: Dishonest or fraudulent execution of deed of transfer containing false statement of consideration
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Prevention of Corruption Act
+          section: 13(1)(d)(e)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Mines and Minerals (Development and Regulation) Act
+          section: 21, 23 r/w 4(1), 4(1A)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Karnataka Forest Act
+          section: 104, 104(c)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+    - value:
+        case_number: Crime No. 10/2015, SIT Bangalore
+        sections:
+        - act: Indian Penal Code
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '467'
+          description: Forgery of valuable security, will, etc.
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: '409'
+          description: Criminal breach of trust by public servant, or by banker, merchant or agent
+        - act: Indian Penal Code
+          section: '201'
+          description: Causing disappearance of evidence of offence, or giving false information to screen offender
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Prevention of Corruption Act
+          section: 13(2) r/w 13(1)(d)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Mines and Minerals (Development and Regulation) Act
+          section: 21, 23 r/w 4(1), 4(1A)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+    - value:
+        case_number: Crime No. 1/2017, SIT Bangalore
+        sections:
+        - act: Indian Penal Code
+          section: '204'
+          description: Destruction of document or electronic record to prevent its production as evidence
+        - act: Indian Penal Code
+          section: '405'
+          description: Criminal breach of trust
+        - act: Indian Penal Code
+          section: '406'
+          description: Punishment for criminal breach of trust
+        - act: Indian Penal Code
+          section: '463'
+          description: Forgery
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: '471'
+          description: Using as genuine a forged document or electronic record
+        - act: Indian Penal Code
+          section: '423'
+          description: Dishonest or fraudulent execution of deed of transfer containing false statement of consideration
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Prevention of Corruption Act
+          section: 13(1)(d), 13(1)(e); 3(A), 3(B) r/w 2
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Mines and Minerals (Development and Regulation) Act
+          section: 21, 23 r/w 4(1), 4(1A)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Karnataka Forest Act
+          section: 104, 104(c)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+    - value:
+        case_number: Crime No. 16/2014, SIT Bangalore
+        sections:
+        - act: Indian Penal Code
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '467'
+          description: Forgery of valuable security, will, etc.
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Indian Penal Code
+          section: '511'
+          description: Punishment for attempting to commit offences punishable with imprisonment for life or other imprisonment
+        - act: Prevention of Corruption Act
+          section: 13(2) r/w 13(1)(d)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Mines and Minerals (Development and Regulation) Act
+          section: 21(2), 23
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+    - value:
+        case_number: PCR No. 9/2012, Crime No. 60/2012
+        sections:
+        - act: Indian Penal Code
+          section: '406'
+          description: Punishment for criminal breach of trust
+        - act: Indian Penal Code
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: Indian Penal Code
+          section: '463'
+          description: Forgery
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: '471'
+          description: Using as genuine a forged document or electronic record
+        - act: Prevention of Corruption Act
+          section: 13(1)(c), 13(1)(d), 13(2)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Karnataka Land (Restriction of Transfer) Act
+          section: 3, 4
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+    - value:
+        case_number: PCR No. 30/2011, Crime No. 2/2012, Spl. CC No. 47/2012
+        sections:
+        - act: Indian Penal Code
+          section: '406'
+          description: Punishment for criminal breach of trust
+        - act: Indian Penal Code
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: Indian Penal Code
+          section: '463'
+          description: Forgery
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: '471'
+          description: Using as genuine a forged document or electronic record
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Indian Penal Code
+          section: '34'
+          description: Acts done by several persons in furtherance of common intention
+        - act: Prevention of Corruption Act
+          section: 13(1)(d), 13(1)(e) r/w 13(2)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Karnataka Land (Restriction of Transfer) Act
+          section: 3, 4
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+    - value:
+        case_number: Crime No. 27/2015
+        sections:
+        - act: Indian Penal Code
+          section: '409'
+          description: Criminal breach of trust by public servant, or by banker, merchant or agent
+        - act: Indian Penal Code
+          section: '418'
+          description: Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to protect
+        - act: Indian Penal Code
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Indian Penal Code
+          section: '34'
+          description: Acts done by several persons in furtherance of common intention
+        - act: Prevention of Corruption Act
+          section: 13(1)(c), 13(1)(d) r/w 13(2)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Karnataka Land (Restriction of Transfer) Act
+          section: 3, 4
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: H.D.Kumara Swamy, Ramanagaram'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6450
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+- election_year: 2023
+  house: assembly
+  constituency: Channapatna
+  document:
+    name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+    url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+    tier: 2
+  education:
+    value:
+      qualification: Bachelor of Science
+      institution: National College Jayanagar Bangalore Universtiy
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+      tier: 2
+      locator: Educational Details
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: 'Declared: ''Bachelor of Science Year 1978-1979, National College Jayanagar Bangalore Universtiy''. MyNeta
+      category: Graduate.'
+  occupation_self:
+    value: Public Serviant and Agriculturist
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+      tier: 2
+      locator: Self Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Enterpreneur. Carrying on Business of Petrol and Petrolietjm Product under the Name and style of Nikhil& co and
+      Director in Kasturi Medias Pvt Ltd
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Salary Income And Agricultural income. Spouse: Business Income, Salary Income, Rental Income and Interest
+      Income. Dependent: Not Applicable.'
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2023'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 964305842
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
+    immovable:
+      value: 928476952
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
+    total:
+      value: 1892782794
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2023'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 4977505
+        bank_deposits: 8879483
+        investments: 688407220
+        vehicles: 5167069
+        jewellery: 30458500
+        other: 31588606
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 62,000;
+        Personal loans/advance given: 19,48,29,693."
+  liabilities:
+    value: 766722351
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: MyNeta's header 'Liabilities' figure is its own calculated sum of the declared items (Rs 76,51,96,588); the 'Grand
+      Total of Liabilities (as per affidavit)' figure is recorded here.
+  government_dues:
+    value: 274237
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+  itr_income:
+  - value:
+      financial_year: 2021-22
+      self: 5223690
+      spouse: 11732440
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 1249400
+      spouse: 6413950
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 1997140
+      spouse: 69568610
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 2736350
+      spouse: 11745570
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2018'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2017-18
+      self: 1553230
+      spouse: 7635950
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2017'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 5
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases: 5'
+      as_of: '2023'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+        tier: 2
+        locator: 'Details of Criminal Cases: ''Cases where convicted'': No Cases'
+      as_of: '2023'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: Spl. CC No. 47/2012
+        court: XXIII Addl. City Civil and Sessions Judge (CCH-24), now pending before LXXX 1st Addl. City Civil and Sessions
+          Judge (CCH-82), Bangalore
+        sections:
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Prevention of Corruption Act
+          section: 13(1)(c), 13(1)(d) r/w 13(2)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        cognizance_date: '2013-07-22'
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2023'
+      checked: '2026-12-05'
+    - value:
+        case_number: PCR No. 27/2011 (Crime No. 63/2011)
+        court: LXXX 1st Addl. City Civil and Sessions Judge (CCH-82), Bangalore
+        sections:
+        - act: Indian Penal Code
+          section: '204'
+          description: Destruction of document or electronic record to prevent its production as evidence
+        - act: Indian Penal Code
+          section: '405'
+          description: Criminal breach of trust
+        - act: Indian Penal Code
+          section: '406'
+          description: Punishment for criminal breach of trust
+        - act: Indian Penal Code
+          section: '463'
+          description: Forgery
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: '471'
+          description: Using as genuine a forged document or electronic record
+        - act: Indian Penal Code
+          section: '423'
+          description: Dishonest or fraudulent execution of deed of transfer containing false statement of consideration
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Prevention of Corruption Act
+          section: 13(1)(d)(e)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Mines and Minerals (Development and Regulation) Act
+          section: 21, 23 r/w 4(1), 4(1A)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Karnataka Forest Act
+          section: 104, 104(c)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2023'
+      checked: '2026-12-05'
+    - value:
+        case_number: Crime No. 16/2014
+        court: LXXX 1st Addl. City Civil and Sessions Judge (CCH-82), Bangalore
+        sections:
+        - act: Indian Penal Code
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '467'
+          description: Forgery of valuable security, will, etc.
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Indian Penal Code
+          section: '511'
+          description: Punishment for attempting to commit offences punishable with imprisonment for life or other imprisonment
+        - act: Prevention of Corruption Act
+          section: 13(2) r/w 13(1)(d)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Mines and Minerals (Development and Regulation) Act
+          section: 21(2), 23
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2023'
+      checked: '2026-12-05'
+    - value:
+        case_number: PCR No. 9/2012 (Crime No. 60/2012)
+        court: LXXX 1st Addl. City Civil and Sessions Judge (CCH-82), Bangalore
+        sections:
+        - act: Indian Penal Code
+          section: '406'
+          description: Punishment for criminal breach of trust
+        - act: Indian Penal Code
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: Indian Penal Code
+          section: '463'
+          description: Forgery
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: '471'
+          description: Using as genuine a forged document or electronic record
+        - act: Prevention of Corruption Act
+          section: 13(1)(c), 13(1)(d), 13(2)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Karnataka Land (Restriction of Transfer) Act
+          section: 3, 4
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2023'
+      checked: '2026-12-05'
+    - value:
+        case_number: Crime No. 27/2015
+        court: LXXX 1st Addl. City Civil and Sessions Judge (CCH-82), Bangalore
+        sections:
+        - act: Indian Penal Code
+          section: '409'
+          description: Criminal breach of trust by public servant, or by banker, merchant or agent
+        - act: Indian Penal Code
+          section: '418'
+          description: Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to protect
+        - act: Indian Penal Code
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Indian Penal Code
+          section: '34'
+          description: Acts done by several persons in furtherance of common intention
+        - act: Prevention of Corruption Act
+          section: 13(1)(c), 13(1)(d), 13(2)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Karnataka Land (Restriction of Transfer) Act
+          section: 3, 4
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: H.D. Kumaraswamy, Channapatna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7187
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2023'
+      checked: '2026-12-05'
+- election_year: 2024
+  house: lok_sabha
+  constituency: Mandya
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+    tier: 2
+  education:
+    value:
+      qualification: Bachelor of Science
+      institution: National College Jayanagar Bangalore University
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''Bachelor of Science 1978 - 79 National College Jayanagar Bangalore University''. MyNeta category:
+      Graduate.'
+  occupation_self:
+    value: Social Worker, Politician and Agriculturist
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Entrepreneur Carrying on Business of Petrol and Petroleum Products under the name and style of Nikhil and Co and
+      Director in Kasthuri Medias Pvt Ltd
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Salary income and Agricultural Income. Spouse: Business income Rental Income and interest Income.
+      Dependent: Not Applicable.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 1022396659
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    immovable:
+      value: 1149932130
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    total:
+      value: 2172328789
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 8730527
+        bank_deposits: 17696386
+        investments: 687357000
+        vehicles: 2371813
+        jewellery: 34723471
+        other: 32291751
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 62,000;
+        Personal loans/advance given: 23,91,63,713."
+  liabilities:
+    value: 821806608
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: MyNeta's header 'Liabilities' figure is its own calculated sum of the declared items (Rs 82,18,83,134); the 'Grand
+      Total of Liabilities (as per affidavit)' figure is recorded here.
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared ''Nil'' as the grand total. Individual lines listed above it on the page: Income Tax Dues Rs 222, GST
+      Dues Rs 260, Any Other Dues Rs 76,044.'
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 3356152
+      spouse: 24606060
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 5223690
+      spouse: 11732440
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 1249400
+      spouse: 6413950
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 1997140
+      spouse: 69568610
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 2736350
+      spouse: 11745570
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2018'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 3
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases: 3'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+        tier: 2
+        locator: 'Details of Criminal Cases: ''Cases where convicted'': No Cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: Crime No. 63/2011 (PCR No. 27/2014), Karnataka Lokayuktha Police Bengaluru
+        court: Honorable LXXXI Additional City Civil & Sessions Judge Bengaluru CCH-82
+        sections:
+        - act: Indian Penal Code
+          section: '204'
+          description: Destruction of document or electronic record to prevent its production as evidence
+        - act: Indian Penal Code
+          section: '405'
+          description: Criminal breach of trust
+        - act: Indian Penal Code
+          section: '406'
+          description: Punishment for criminal breach of trust
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: '471'
+          description: Using as genuine a forged document or electronic record
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Prevention of Corruption Act
+          section: 13(1)(d)(e)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Mines and Minerals (Development and Regulation) Act
+          section: 21, 23, 4(1A)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Karnataka Forest Act
+          section: 104, 104(c)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2024'
+      checked: '2026-12-05'
+    - value:
+        case_number: Crime No. 16/2014, Special Investigation Team, Lokayuktha
+        court: Honorable LXXXI Additional City Civil & Sessions Judge Bengaluru CCH-82
+        sections:
+        - act: Indian Penal Code
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: Indian Penal Code
+          section: '465'
+          description: Punishment for forgery
+        - act: Indian Penal Code
+          section: '467'
+          description: Forgery of valuable security, will, etc.
+        - act: Indian Penal Code
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Indian Penal Code
+          section: '511'
+          description: Punishment for attempting to commit offences punishable with imprisonment for life or other imprisonment
+        - act: Prevention of Corruption Act
+          section: 13(1)(d)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Mines and Minerals (Development and Regulation) Act
+          section: 21(2), 23
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2024'
+      checked: '2026-12-05'
+    - value:
+        case_number: Crime No. 27/2015, Karnataka Lokayuktha Police, Bengaluru
+        court: Honorable LXXXI Additional City Civil & Sessions Judge Bengaluru CCH-82
+        sections:
+        - act: Indian Penal Code
+          section: '409'
+          description: Criminal breach of trust by public servant, or by banker, merchant or agent
+        - act: Indian Penal Code
+          section: '418'
+          description: Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to protect
+        - act: Indian Penal Code
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: Indian Penal Code
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: Indian Penal Code
+          section: '34'
+          description: Acts done by several persons in furtherance of common intention
+        - act: Prevention of Corruption Act
+          section: 13(1)(c), 13(1)(d), 13(2)
+          description: Declared in the affidavit; the source page gives no description of this section.
+        - act: Karnataka Land (Restriction and Transfer) Act
+          section: 3, 4
+          description: Declared in the affidavit; the source page gives no description of this section.
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: H.D. Kumaraswamy, Mandya'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2651
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2024'
+      checked: '2026-12-05'

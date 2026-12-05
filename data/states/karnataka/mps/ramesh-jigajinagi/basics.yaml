@@ -1,0 +1,208 @@
+mp_id: ramesh-jigajinagi
+name:
+  value: Ramesh Chandappa Jigajinagi
+  source:
+    name: Sansad, Lok Sabha member biography (Ramesh Chandappa Jigajinagi)
+    url: https://sansad.in/api_ls/member/170?locale=en
+    tier: 1
+    locator: firstLastName
+  as_of: 2024-06
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri Ramesh Chandappa Jigajinagi'; MyNeta 2024 lists 'Ramesh Jigajinagi'; PRS lists 'Ramesh
+    Chandappa Jigajinagi'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Jigajinagi&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1952-06-28'
+  source:
+    name: Sansad, Lok Sabha member biography (Ramesh Chandappa Jigajinagi)
+    url: https://sansad.in/api_ls/member/170?locale=en
+    tier: 1
+    locator: 'dateOfBirth: 28-Jun-1952'
+  as_of: '1952-06-28'
+  checked: '2026-12-05'
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (Ramesh Chandappa Jigajinagi)
+    url: https://sansad.in/api_ls/member/170?locale=en
+    tier: 1
+    locator: partyFname
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Bijapur
+    source:
+      name: Sansad, Lok Sabha member biography (Ramesh Chandappa Jigajinagi)
+      url: https://sansad.in/api_ls/member/170?locale=en
+      tier: 1
+      locator: constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 4
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-4 (State code S10 Karnataka, PC 4); header 'Bijapur-SC'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '4-Bijapur (SC)' in the ECI Delimitation Order, 2008 (PDF page 207).
+  reservation:
+    value: SC
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-4 header ''Constituency Name & Code: Bijapur-SC'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Sansad members list also shows categoryCode '(SC)'.
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/170?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/170?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+photo:
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ramesh_Chandappa_Jigajinagi_taking_charge_in_his_office%2C_in_the_presence_of_the_Union_Minister_for_Chemicals_%26_Fertilizers_and_Parliamentary_Affairs%2C_Shri_Ananth_Kumar%2C_in_New_Delhi_%28cropped%29.jpg/500px-thumbnail.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:Ramesh_Chandappa_Jigajinagi_taking_charge_in_his_office,_in_the_presence_of_the_Union_Minister_for_Chemicals_%26_Fertilizers_and_Parliamentary_Affairs,_Shri_Ananth_Kumar,_in_New_Delhi_(cropped).jpg
+  license: GODL-India
+  license_url: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
+  author: 'Ministry of Drinking Water and Sanitation'
+  checked: '2026-12-05'
+earlier_offices:
+- value:
+    office: Member of Parliament, 17th Lok Sabha (Bijapur)
+    from: '2019-05-23'
+    to: '2024-06-05'
+  source:
+    name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: Ramesh Chandappa Jigajinagi'
+    url: https://prsindia.org/mptrack/17-lok-sabha/ramesh-chandappa-jigajinagi
+    tier: 2
+    locator: Start of Term / End of Term
+  as_of: '2024-06-05'
+  checked: '2026-12-05'
+- value:
+    office: Union Minister of State, Ministry of Drinking Water and Sanitation
+    from: '2016-07-05'
+    to: '2019-05-25'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=170&locale=en
+    tier: 1
+    locator: 'Positions held: ''Union Minister of State, Ministry of Drinking Water and Sanitation'', period ''5 July 2016
+      - 25 May 2019'''
+  as_of: '2019-05-25'
+  checked: '2026-12-05'
+- value:
+    office: Cabinet Minister, Social Welfare and Revenue, Government of Karnataka
+    from: '1996'
+    to: '1998'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=170&locale=en
+    tier: 1
+    locator: 'Positions held: ''Cabinet Minister, Social Welfare and Revenue, Government of Karnataka'', period ''1996-98'''
+  as_of: '1998'
+  checked: '2026-12-05'
+- value:
+    office: Minister of State for Excise, Government of Karnataka
+    from: '1984'
+    to: '1985'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=170&locale=en
+    tier: 1
+    locator: 'Positions held: ''Minister of State for Excise, Government of Karnataka'', period ''1984-85'''
+  as_of: '1985'
+  checked: '2026-12-05'
+- value:
+    office: Minister of State for Home, Government of Karnataka
+    from: '1983'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=170&locale=en
+    tier: 1
+    locator: 'Positions held: ''Minister of State for Home, Government of Karnataka'', period ''1983'''
+  as_of: '1983'
+  checked: '2026-12-05'
+  note: Sansad gives no end date for this position.
+- value:
+    office: Member, Karnataka Legislative Assembly (three terms)
+    from: '1983'
+    to: '1998'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=170&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Karnataka Legislative Assembly (three terms)'', period ''1983-98'''
+  as_of: '1998'
+  checked: '2026-12-05'
+current_roles:
+- value:
+    role: Member
+    body: Committee on Social Justice and Empowerment
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=170&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Social Justice and Empowerment'', period ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: India-NORDICS Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=170&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India– NORDICS Parliamentary Friendship Group'', period ''25 Feb 2026'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: Standing Committee on Chemicals & Fertilisers
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=170&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Standing Committee on Chemicals & Fertilisers'', period ''13 Sept. 2019 onwards'''
+  as_of: '2019-09-13'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position; the entry dates from the 17th Lok Sabha.
+contact:
+  email:
+    value: rameshj@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha members list (18th Lok Sabha)
+      url: https://sansad.in/api_ls/member?loksabha=18&searchText=Jigajinagi&page=1&size=10&locale=en
+      tier: 1
+      locator: email field
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+  address:
+    value: 3, Pandit Ravi Shankar Shukla Lane, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (Ramesh Chandappa Jigajinagi)
+      url: https://sansad.in/api_ls/member/170?locale=en
+      tier: 1
+      locator: presentFaddr / presentLaddr
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Present address as listed by Sansad.

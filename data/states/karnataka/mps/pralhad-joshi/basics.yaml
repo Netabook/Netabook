@@ -1,0 +1,207 @@
+mp_id: pralhad-joshi
+name:
+  value: Pralhad Joshi
+  source:
+    name: Sansad, Lok Sabha member biography (Pralhad Joshi)
+    url: https://sansad.in/api_ls/member/3982?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri Pralhad Joshi'; PRS lists 'Pralhad Venkatesh Joshi' for the 15th to 17th Lok Sabha.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Pralhad&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1962-11-27'
+  source:
+    name: Sansad, Lok Sabha member biography (Pralhad Joshi)
+    url: https://sansad.in/api_ls/member/3982?locale=en
+    tier: 1
+    locator: 'Date of birth: 27-Nov-1962'
+  as_of: '1962-11-27'
+  checked: '2026-12-05'
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (Pralhad Joshi)
+    url: https://sansad.in/api_ls/member/3982?locale=en
+    tier: 1
+    locator: 'Party: Bharatiya Janata Party (BJP)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Dharwad
+    source:
+      name: Sansad, Lok Sabha member biography (Pralhad Joshi)
+      url: https://sansad.in/api_ls/member/3982?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 11
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-11 (State code S10 Karnataka, PC 11); header 'Dharwad-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '11-Dharwad' in the ECI Delimitation Order, 2008 (PDF page 207).
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-11 header ''Constituency Name & Code: Dharwad-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/3982?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/3982?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+photo:
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/The_Union_Minister_for_Parliamentary_Affairs%2C_Coal_and_Mines%2C_Shri_Pralhad_Joshi.jpg/500px-The_Union_Minister_for_Parliamentary_Affairs%2C_Coal_and_Mines%2C_Shri_Pralhad_Joshi.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:The_Union_Minister_for_Parliamentary_Affairs,_Coal_and_Mines,_Shri_Pralhad_Joshi.jpg
+  license: GODL-India
+  license_url: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
+  author: 'Ministry of Parliamentary Affairs'
+  checked: '2026-12-05'
+earlier_offices:
+- value:
+    office: Member of Parliament, 17th Lok Sabha (Dharwad)
+    from: '2019-05-23'
+    to: '2024-06-05'
+  source:
+    name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: Pralhad Venkatesh Joshi'
+    url: https://prsindia.org/mptrack/17-lok-sabha/pralhad-venkatesh-joshi
+    tier: 2
+    locator: Start of Term / End of Term
+  as_of: '2024-06-05'
+  checked: '2026-12-05'
+- value:
+    office: Member of Parliament, 16th Lok Sabha (Dharwad)
+    from: '2014-05-18'
+    to: '2019-05-20'
+  source:
+    name: 'PRS Legislative Research, MP Track, 16th Lok Sabha: Pralhad Venkatesh Joshi'
+    url: https://prsindia.org/mptrack/16-lok-sabha/pralhadvenkateshjoshi
+    tier: 2
+    locator: Start of Term / End of Term
+  as_of: '2019-05-20'
+  checked: '2026-12-05'
+- value:
+    office: Member of Parliament, 15th Lok Sabha (Dharwad)
+    from: '2009-05-18'
+    to: '2014-05-16'
+  source:
+    name: 'PRS Legislative Research, MP Track, 15th Lok Sabha: Pralhad Venkatesh Joshi'
+    url: https://prsindia.org/mptrack/15-lok-sabha/pralhadvenkateshjoshi
+    tier: 2
+    locator: Start of Term / End of Term
+  as_of: '2014-05-16'
+  checked: '2026-12-05'
+- value:
+    office: Member of Parliament, 14th Lok Sabha
+    from: '2004'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held (Pralhad Joshi)'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3982&locale=en
+    tier: 1
+    locator: 'Positions held: ''Elected to 14th Lok Sabha'', period ''2004'''
+  as_of: '2004'
+  checked: '2026-12-05'
+  note: Sansad gives the year only.
+- value:
+    office: President, B.J.P. Karnataka State Unit
+    from: '2012-07-12'
+    to: '2016-01-12'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held (Pralhad Joshi)'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3982&locale=en
+    tier: 1
+    locator: 'Positions held: ''President, B.J.P. Karnataka State Unit'', period ''12 July 2012 – 12 Jan. 2016'''
+  as_of: '2016-01-12'
+  checked: '2026-12-05'
+- value:
+    office: Chairperson, Standing Committee on Petroleum and Natural Gas
+    from: '2014-09-01'
+    to: '2019-05-25'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held (Pralhad Joshi)'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3982&locale=en
+    tier: 1
+    locator: 'Positions held: ''Chairperson, Standing Committee on Petroleum and Natural Gas'', period ''1 Sep. 2014  - 25
+      May 2019'''
+  as_of: '2019-05-25'
+  checked: '2026-12-05'
+current_roles:
+- value:
+    role: Union Cabinet Minister
+    body: Consumer Affairs, Food and Public Distribution; and New and Renewable Energy
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held (Pralhad Joshi)'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3982&locale=en
+    tier: 1
+    locator: 'Positions held: ''Union Cabinet Minister of Consumer Affairs, Food and Public  Distribution; and  Minister of
+      New and Renewable Energy'', period ''09-Jun-2024 - '''
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Special Invitee
+    body: General Purposes Committee, Lok Sabha
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held (Pralhad Joshi)'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3982&locale=en
+    tier: 1
+    locator: 'Positions held: ''Special Invitee, General Purposes Committee, Lok Sabha'', period ''21 Nov. 2019 onwards'''
+  as_of: '2019-11-21'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Special Invitee
+    body: Business Advisory Committee
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held (Pralhad Joshi)'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=3982&locale=en
+    tier: 1
+    locator: 'Positions held: ''Special Invitee, Business Advisory Committee'', period ''20 June 2019 onwards'''
+  as_of: '2019-06-20'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: joshi.pralhad@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Pralhad Joshi)
+      url: https://sansad.in/api_ls/member/3982?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Sansad also lists pralhadvjoshi@gmail.com.
+  address:
+    value: 11 Akbar Road, New Delhi NCT of Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (Pralhad Joshi)
+      url: https://sansad.in/api_ls/member/3982?locale=en
+      tier: 1
+      locator: Present address
+    as_of: '2026-12-05'
+    checked: '2026-12-05'

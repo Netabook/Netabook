@@ -1,0 +1,117 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5733?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3421
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/5733?locale=en
+  reason: Sansad's twitter, facebook and instagram fields are blank and no other tier 1/2 page fetched names an account, so
+    official_accounts is not written.
+- section: elections
+  item: votes, vote %, margin, turnout, electors, NOTA for Karnataka Assembly 2013, 2018, 2023 (Hubli-Dharwad-Central)
+  looked_at:
+  - https://www.myneta.info/karnataka2023/index.php?action=show_candidates&constituency_id=678
+  - https://www.myneta.info/karnataka2018/index.php?action=show_candidates&constituency_id=373
+  - https://www.myneta.info/karnataka2013/index.php?action=show_candidates&constituency_id=183
+  - https://ceo.karnataka.gov.in/
+  reason: MyNeta candidate lists show winner and affidavit data only, not vote counts. ceo.karnataka.gov.in is unreachable
+    from this environment; no other approved page with assembly results was found.
+- section: elections
+  item: Assembly elections 1994, 1999, 2004, 2008 (and the 2023 Legislative Council election)
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5733&locale=en
+  - https://www.myneta.info/karnataka2008/
+  - https://www.myneta.info/karnataka2004/
+  reason: Sansad lists the MLA terms 1994-1999, 1999-2004, 2004-2008, 2008-2013 and the MLC term 2023-2024 (recorded in basics
+    earlier_offices) but not the constituency, party or result of each election. MyNeta returns 'Page Not Found' for Karnataka
+    2004 and 2008. Not recorded as elections.
+- section: affidavits
+  item: affidavits for 2004, 2008 (and earlier) elections
+  looked_at:
+  - https://www.myneta.info/karnataka2008/
+  - https://www.myneta.info/karnataka2004/
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta has no Karnataka 2004 or 2008 pages ('Page Not Found'); affidavit.eci.gov.in is unreachable from this environment.
+- section: affidavits
+  item: assets split by self / spouse / dependents (by_holder)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3421
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6837
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=899
+  reason: 'MyNeta shows movable assets in separate columns per holder (self, spouse, dependents, and HUF where listed), but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded. by_holder is not recorded.'
+- section: affidavits
+  item: sources of income, 2013 and 2018
+  looked_at:
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6837
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=899
+  reason: The MyNeta pages for these affidavits have no 'Sources Of Income' section.
+- section: affidavits
+  item: ITR income rows shown as Rs 0 with no financial year
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3421
+  reason: MyNeta shows 'None ** Rs 0' for several years (spouse, HUF, dependents); it is not clear whether zero was declared
+    or the field left blank, so only rows with a financial year are recorded.
+- section: affidavits
+  item: original ECI affidavit links
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3421
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in is unreachable.
+- section: parliament
+  item: earlier Lok Sabha terms
+  looked_at:
+  - https://sansad.in/api_ls/member?loksabha=18&searchText=Shettar&page=1&size=10&locale=en
+  reason: 'Sansad lists ''noOfTerms: 1'' and PRS ''First Term''; there are no earlier Lok Sabha terms to record.'
+- section: parliament
+  item: private member bills list, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/jagadish-shettar
+  reason: PRS shows 0 private member bills; bills list left empty accordingly.
+- section: mplads
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
+  - https://esakshi.mospi.gov.in/
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
+- section: duties
+  item: DISHA district committee meetings held (per year, of 4 expected)
+  looked_at:
+  - https://disha.gov.in/
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
+- section: duties
+  item: SAGY villages adopted (all phases)
+  looked_at:
+  - https://saanjhi.dord.gov.in/GPWiseVDPStatus.aspx
+  - https://saanjhi.dord.gov.in/GPRanking.aspx
+  - https://saanjhi.dord.gov.in/Baseline_panchayat.aspx
+  - https://saanjhi.dord.gov.in/NationalReport.aspx
+  - https://saanjhi.dord.gov.in/Sagy2Chart.aspx
+  reason: 'Checked 2026-12-06. The public SAGY portal (saanjhi.dord.gov.in) lists identified gram panchayats by state, district and block (phase-wise VDP report, GP ranking, baseline survey) but does not name the MP who adopted each one, so no village can be attributed to this MP. The phase selector stops at Phase VIII (2023), before the 18th Lok Sabha; the Phase VII and VIII state drill-downs returned an error, and every page shows "last updated 14/12/2022". The portal offers Dashboard and MIS logins; no public MP-wise report was found. Not recorded.'
+- section: promises
+  item: MP own statements and BJP manifesto items for Belgaum / Karnataka
+  looked_at:
+    - https://sansad.in/api_ls/member/5733?locale=en
+  reason: No official X/Facebook account is named on any tier 1/2 page, so no tier 3 quote can be used; promises.yaml not
+    written.
+- section: promises
+  item: party-manifesto items naming Belgaum, its district or Karnataka (BJP 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://www.bjp.org/
+    - https://bjp.org/
+    - http://www.bjp.org/
+  reason: bjp.org did not respond on 2026-12-06 (HTTP/2 INTERNAL_ERROR and timeouts at 25-30 s, with a browser User-Agent,
+    www and non-www, HTTP and HTTPS, HTTP/1.1 retry), so no manifesto text could be read. Nothing recorded.
+- section: archive
+  item: web.archive.org copies of sources
+  looked_at:
+  - https://web.archive.org/save/
+  reason: No tier 3 sources were used, so no archive copies were needed.

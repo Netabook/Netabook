@@ -1,0 +1,121 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5753?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+  reason: Not shown on any fetched page.
+- section: basics
+  item: earlier offices
+  looked_at:
+  - https://sansad.in/api_ls/member/5753?locale=en
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5753&locale=en
+  - https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+  reason: Sansad's positions held lists only 'Elected to 18th Lok Sabha' (June 2024) and PRS shows 'First Term'; no earlier
+    office is named on a fetched page, so earlier_offices is empty.
+- section: basics
+  item: Instagram account
+  looked_at:
+  - https://sansad.in/api_ls/member/5753?locale=en
+  reason: Sansad lists an Instagram URL, but instagram.com is not on the approved list; not recorded in official_accounts.
+- section: elections
+  item: earlier elections (Lok Sabha, Assembly, Council) before 2024
+  looked_at:
+  - https://sansad.in/api_ls/member/5753?locale=en
+  - https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+  - https://www.myneta.info/search_myneta.php?q=prabha+mallikarjun
+  reason: 'No earlier election is named on Sansad or PRS (PRS: first term); the MyNeta search page returns results through
+    a script that was not available, so contests in other houses or years could not be checked.'
+- section: affidavits
+  item: affidavits before 2024
+  looked_at:
+  - https://www.myneta.info/search_myneta.php?q=prabha+mallikarjun
+  - https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+  reason: No earlier affidavit located (no earlier election found); see elections gap.
+- section: affidavits
+  item: assets split by self / spouse / dependents (by_holder)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+  reason: 'MyNeta shows movable assets in separate columns per holder (self, spouse, dependents, and HUF where listed), but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded. by_holder is not recorded.'
+- section: affidavits
+  item: ITR income for self, dependents and HUF, 2024
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+  reason: MyNeta shows 'None ** Rs 0' for the candidate's own financial years, so it is not clear whether zero was declared
+    or the year was left blank; HUF and dependent amounts are outside the schema. Only spouse totals are recorded.
+- section: affidavits
+  item: original ECI affidavit link and affidavit education details beyond MyNeta
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3393
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta pages do not link to the ECI affidavit; affidavit.eci.gov.in is not reachable.
+- section: parliament
+  item: list of debates from sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=5753&loksabha=18&house=LS
+  reason: Sansad reports 26 debate participations but no per-debate list endpoint was found; the 27 debates listed come from
+    PRS MP Track.
+- section: parliament
+  item: difference between question counts
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5753
+  reason: PRS counts 106 questions; the Sansad questions search returns 104. Both are recorded as published; the 104 Sansad
+    entries are listed.
+- section: parliament
+  item: private member bills list, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/prabha-mallikarjun
+  reason: PRS shows 0 private member's bills; bills list left empty accordingly.
+- section: mplads
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
+  - https://esakshi.mospi.gov.in/
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
+- section: duties
+  item: DISHA district committee meetings held (per year, of 4 expected)
+  looked_at:
+  - https://disha.gov.in/
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
+- section: duties
+  item: SAGY villages adopted (all phases)
+  looked_at:
+  - https://saanjhi.dord.gov.in/GPWiseVDPStatus.aspx
+  - https://saanjhi.dord.gov.in/GPRanking.aspx
+  - https://saanjhi.dord.gov.in/Baseline_panchayat.aspx
+  - https://saanjhi.dord.gov.in/NationalReport.aspx
+  - https://saanjhi.dord.gov.in/Sagy2Chart.aspx
+  reason: 'Checked 2026-12-06. The public SAGY portal (saanjhi.dord.gov.in) lists identified gram panchayats by state, district and block (phase-wise VDP report, GP ranking, baseline survey) but does not name the MP who adopted each one, so no village can be attributed to this MP. The phase selector stops at Phase VIII (2023), before the 18th Lok Sabha; the Phase VII and VIII state drill-downs returned an error, and every page shows "last updated 14/12/2022". The portal offers Dashboard and MIS logins; no public MP-wise report was found. Not recorded.'
+- section: promises
+  item: MP statements (official X and Facebook) and Congress manifesto items for Davanagere / Karnataka
+  looked_at:
+    - https://x.com/DrPrabhaSSM
+    - https://www.facebook.com/SSMDVG
+  reason: Post text is not readable without a signed-in account (X returns a script shell, Facebook redirects to login),
+    so no quote can be reproduced exactly. promises.yaml not written.
+- section: promises
+  item: party-manifesto items naming Davanagere, its district or Karnataka (INC 2024 Lok Sabha manifesto)
+  looked_at:
+    - https://manifesto.inc.in/assets/Congress-Manifesto-English-2024-Dyoxp_4E.pdf
+    - https://manifesto.inc.in/en/archive/
+  reason: The 48-page English Nyay Patra PDF was text-searched for Karnataka, Bengaluru, Mysuru and Davanagere; the only
+    Karnataka mention is page 21 (printed p. 20), item 11, 'We will collaborate with the state governments to open
+    Indira Canteens that will offer subsidised meals as has been done in Karnataka and Rajasthan.' It is a national
+    promise that names Karnataka only as an example of an existing state scheme, so it was not recorded. No release date
+    is printed in the PDF text. The 2023 Karnataka Assembly manifesto is not on an approved site.
+- section: archive
+  item: web.archive.org copies of sources
+  looked_at:
+  - https://web.archive.org/save/https://x.com/DrPrabhaSSM
+  reason: web.archive.org is not reachable from this environment; no tier 3 sources were used.
+- section: constituency
+  item: district-level indicators (Census, NFHS-5, UDISE+, PMGSY, JJM, NCRB)
+  looked_at:
+  - https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+  reason: Out of scope for the MP worker brief; the shared district dataset worker covers these.

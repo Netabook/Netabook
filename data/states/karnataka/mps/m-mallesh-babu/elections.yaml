@@ -1,0 +1,53 @@
+elections:
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Kolar
+    party: JD(S)
+    result: won
+    votes: 691481
+    vote_pct: 51.24
+    margin: 71388
+    position: 1
+    turnout_pct: 78.51
+    electors: 1728198
+    nota_votes: 5831
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-28 (Karnataka, Kolar-SC): Electors Total, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: Votes (691481) and vote share over total valid votes (51.24%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Kolar / M. MALLESH BABU. Position 1 = 'Winner' row in Report 32.
+- value:
+    year: 2023
+    house: assembly
+    constituency: Bangarapet
+    party: JD(S)
+    result: lost
+  source:
+    name: 'MyNeta (ADR), Karnataka 2023: list of candidates, Bangarapet (SC)'
+    url: https://www.myneta.info/Karnataka2023/index.php?action=show_candidates&constituency_id=748
+    tier: 2
+    locator: 'Candidate list: ''Winner'' marked against S.N. Narayanaswamy. K.M (INC); M. Mallesh Babu (JD(S)) listed without
+      it'
+  as_of: '2023'
+  checked: '2026-12-05'
+  note: Votes, vote share, margin, position, turnout, electors and NOTA not recorded (see gaps.yaml).
+- value:
+    year: 2018
+    house: assembly
+    constituency: Bangarapet
+    party: JD(S)
+    result: lost
+  source:
+    name: 'MyNeta (ADR), Karnataka 2018: list of candidates, Bangarapet'
+    url: https://www.myneta.info/karnataka2018/index.php?action=show_candidates&constituency_id=407
+    tier: 2
+    locator: 'Candidate list: ''Winner'' marked against S N Narayana Swamy K M (INC); M Mallesh Babu (JD(S)) listed without
+      it'
+  as_of: '2018'
+  checked: '2026-12-05'
+  note: Votes, vote share, margin, position, turnout, electors and NOTA not recorded (see gaps.yaml).

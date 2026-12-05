@@ -1,0 +1,130 @@
+mp_id: g-kumar-naik
+name:
+  value: G. Kumar Naik
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+    tier: 2
+    locator: Candidate name
+  as_of: '2024'
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri G Kumar Naik'; ECI Statistical Report 33 lists 'G. KUMAR NAIK.'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Naik&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1963-09-12'
+  source:
+    name: Sansad, Lok Sabha member biography (G Kumar Naik)
+    url: https://sansad.in/api_ls/member/5737?locale=en
+    tier: 1
+    locator: 'Date of birth: 12-Sep-1963'
+  as_of: '1963-09-12'
+  checked: '2026-12-05'
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (G Kumar Naik)
+    url: https://sansad.in/api_ls/member/5737?locale=en
+    tier: 1
+    locator: 'Party: Indian National Congress (INC)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Raichur
+    source:
+      name: Sansad, Lok Sabha member biography (G Kumar Naik)
+      url: https://sansad.in/api_ls/member/5737?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 6
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-6 (State code S10 Karnataka, PC 6); header 'Raichur-ST'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '6-Raichur (ST)' in the ECI Delimitation Order, 2008 (PDF page 207).
+  reservation:
+    value: ST
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-6 header ''Constituency Name & Code: Raichur-ST'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Sansad members list also shows categoryCode '(ST)' for this member.
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5737?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5737?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+photo:
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/G_Kumar_Naik.jpg/500px-G_Kumar_Naik.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:G_Kumar_Naik.jpg
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0
+  author: 'Hbumba'
+  checked: '2026-12-05'
+earlier_offices: []
+current_roles:
+- value:
+    role: Member
+    body: Committee on Communications and Information Technology
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5737&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Communications and Information Technology'', period ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: India-Kuwait Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5737&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India– Kuwait Parliamentary Friendship Group'', period ''25 Feb 2026 Onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: kumar.raichur@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (G Kumar Naik)
+      url: https://sansad.in/api_ls/member/5737?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Sansad also lists kumarnaikg@gmail.com.
+  address:
+    value: Flat No. 2301, Kosi Apartment, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (G Kumar Naik)
+      url: https://sansad.in/api_ls/member/5737?locale=en
+      tier: 1
+      locator: Present address
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Sansad lists the present address as 'FLAT NO. 2301, KOSI APARTMENT, NEW DELHI', pin 110001.

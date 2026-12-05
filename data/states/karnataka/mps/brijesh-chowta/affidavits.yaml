@@ -1,0 +1,227 @@
+affidavits:
+- election_year: 2024
+  house: lok_sabha
+  constituency: Dakshina Kannada
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+    tier: 2
+  education:
+    value:
+      qualification: BSc; Certificate course in business management of defence officers
+      institution: St. Aloysius College, Mangalore University; Indian Institute of Management, Indore
+      year: '2002'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''BSc., St. Aloysius college, mangalore university 2002, Cerftificate course in business management of
+      defence officers in Indian institute of management , indore 2010''. MyNeta category: Graduate. Year 2002 is for
+      the BSc; 2010 is for the certificate course.'
+  occupation_self:
+    value: Business
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: NA
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared as NA.
+  income_sources:
+    value: 'Self: Income from Business. Spouse: NA. Dependent: NA.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 2706365
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    immovable:
+      value: 4350000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    total:
+      value: 7056365
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 80000
+        bank_deposits: 190939
+        vehicles: 815001
+        jewellery: 900000
+        agricultural_land: 4350000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+        tier: 2
+        locator: 'Details of Immovable Assets: i Agricultural Land (five plots, Talapadi village, Ullal taluk); Details of
+          Movable Assets: category totals, ''Rs'' total column'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Immovable assets only; the movable-assets breakdown is not recorded (see gaps.yaml). Agricultural land is
+        declared as inherited, 1/4th share in each plot. Movable categories from 'Details of Movable Assets' (rows as
+        listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures,
+        shares); Vehicles: motor vehicles; Jewellery: row vii; Other: other assets. Declared 'Nil': investments, other.
+        Rows not mapped to a category and not included: Personal loans/advance given: 7,20,425."
+  liabilities:
+    value: 962010
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: loan from Canara Bank, Hampankatta branch (car loan).'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 651590
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: 2023-03
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 547860
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: 2022-03
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 470080
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: 2021-03
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 485000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: 2020-03
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 529201
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: 2019-03
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Convicted'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: Page shows 'No Cases' under Cases where Convicted.
+    items:
+    - value:
+        case_number: FIR No. 112/2017 dated 01.04.2017; CC No. 199/2018
+        police_station: Hullahalli Police Station, Nanjangud
+        court: Prl. Civil Judge & JMFC, Nanjangud, Mysuru
+        sections:
+        - act: Representation of the People Act, 1951
+          section: 127A
+          description: 'As stated in the affidavit: ''Section 127A & 133 of The Representation of People Act 1950, 1951, 1989''
+            (no description given)'
+        - act: Representation of the People Act, 1951
+          section: '133'
+          description: 'As stated in the affidavit: ''Section 127A & 133 of The Representation of People Act 1950, 1951, 1989''
+            (no description given)'
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Brijesh Chowta, Dakshina Kannada'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1889
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: 'Affidavit lists ''Section 127A & 133 of The Representation of People Act 1950, 1951, 1989''. Appeal filed: Yes.
+        Declared status of appeal: ''Crl. P.No. 2675/2024 (482) Pending Before The Honble High Court of Karnataka,
+        Bengaluru''.'

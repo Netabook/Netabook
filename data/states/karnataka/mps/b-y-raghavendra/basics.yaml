@@ -1,0 +1,185 @@
+mp_id: b-y-raghavendra
+name:
+  value: B Y Raghavendra
+  source:
+    name: Sansad, Lok Sabha member biography (B Y Raghavendra)
+    url: https://sansad.in/api_ls/member/4570?locale=en
+    tier: 1
+    locator: fullName / firstLastName
+  as_of: 2024-06
+  checked: '2026-12-05'
+  note: Sansad lists 'Shri B Y Raghavendra'; MyNeta lists 'B.Y.Raghavendra'; PRS 17th Lok Sabha page lists 'B.Y. Raghavendra'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Raghavendra&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1973-08-16'
+  source:
+    name: Sansad, Lok Sabha member biography (B Y Raghavendra)
+    url: https://sansad.in/api_ls/member/4570?locale=en
+    tier: 1
+    locator: 'Date of birth: 16-Aug-1973'
+  as_of: '1973-08-16'
+  checked: '2026-12-05'
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (B Y Raghavendra)
+    url: https://sansad.in/api_ls/member/4570?locale=en
+    tier: 1
+    locator: 'Party: Bharatiya Janata Party (BJP)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Shimoga
+    source:
+      name: Sansad, Lok Sabha member biography (B Y Raghavendra)
+      url: https://sansad.in/api_ls/member/4570?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 14
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet name S10-14 (State code S10 Karnataka, PC 14); header 'Shimoga-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '14-Shimoga' in the ECI Delimitation Order, 2008 (PDF page 208).
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-14 header ''Constituency Name & Code: Shimoga-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/4570?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/4570?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+official_accounts:
+- value: https://www.facebook.com/byrbjp
+  source:
+    name: Sansad, Lok Sabha member biography (B Y Raghavendra)
+    url: https://sansad.in/api_ls/member/4570?locale=en
+    tier: 1
+    locator: facebook field
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+- value: https://www.x.com/byrbjp
+  source:
+    name: Sansad, Lok Sabha member biography (B Y Raghavendra)
+    url: https://sansad.in/api_ls/member/4570?locale=en
+    tier: 1
+    locator: twitter field
+  as_of: '2026-12-05'
+  checked: '2026-12-05'
+  note: Sansad lists the address as 'https://www.x.com/byrbjp' in its twitter field.
+earlier_offices:
+- value:
+    office: Member, Karnataka Legislative Assembly (Shikaripura)
+    from: '2014'
+    to: '2018'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4570&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Karanataka Legislative Assembly'', period ''2014 - 2018'''
+  as_of: '2018'
+  checked: '2026-12-05'
+  note: Sansad gives only years. Constituency name Shikaripura is from the MyNeta affidavit page for the 21-08-2014 bye-election
+    (https://www.myneta.info/karnataka2013/candidate.php?candidate_id=3032).
+- value:
+    office: Member of Parliament, 16th Lok Sabha (Shimoga)
+    from: '2018-12-13'
+    to: '2019-05-20'
+  source:
+    name: 'PRS Legislative Research, MP Track, 16th Lok Sabha: B.Y. Raghavendra'
+    url: https://prsindia.org/mptrack/16-lok-sabha/raghavendra
+    tier: 2
+    locator: Start of Term / End of Term
+  as_of: '2019-05-20'
+  checked: '2026-12-05'
+  note: Sansad lists election to the 16th Lok Sabha in a bye-election on '6 Nov. 2018'.
+- value:
+    office: Member of Parliament, 17th Lok Sabha (Shimoga)
+    from: '2019-05-23'
+    to: '2024-06-05'
+  source:
+    name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: B.Y. Raghavendra'
+    url: https://prsindia.org/mptrack/17-lok-sabha/raghavendra
+    tier: 2
+    locator: Start of Term / End of Term
+  as_of: '2024-06-05'
+  checked: '2026-12-05'
+current_roles:
+- value:
+    role: Member
+    body: India-South Africa Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4570&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India– South Africa Parliamentary Friendship Group'', period ''25 Feb 2026 Onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position (period '25 Feb 2026 Onwards').
+- value:
+    role: Member
+    body: Committee on Home Affairs
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4570&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Home Affairs'', period ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position (period '26-Sep-2024 onwards').
+- value:
+    role: Member
+    body: Committee on Public Undertakings
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4570&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Public Undertakings'', period ''14-Aug-2024 - '''
+  as_of: '2024-08-14'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position (period '14-Aug-2024 - ').
+contact:
+  email:
+    value: by.raghavendra@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (B Y Raghavendra)
+      url: https://sansad.in/api_ls/member/4570?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+  address:
+    value: No. 2, Pandit Pant Marg, GPO Circle, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (B Y Raghavendra)
+      url: https://sansad.in/api_ls/member/4570?locale=en
+      tier: 1
+      locator: Present address
+    as_of: '2026-12-05'
+    checked: '2026-12-05'

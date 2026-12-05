@@ -1,0 +1,74 @@
+pc_id: bijapur
+state: karnataka
+number:
+  value: 4
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 4 (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Bijapur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 4 (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: SC
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '4-Bijapur (SC)' (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 26
+    name: Muddebihal
+    district: Bijapur
+  - number: 27
+    name: Devar Hippargi
+    district: Bijapur
+  - number: 28
+    name: Basavana Bagevadi
+    district: Bijapur
+  - number: 29
+    name: Babaleshwar
+    district: Bijapur
+  - number: 30
+    name: Bijapur City
+    district: Bijapur
+  - number: 31
+    name: Nagthan (SC)
+    district: Bijapur
+  - number: 32
+    name: Indi
+    district: Bijapur
+  - number: 33
+    name: Sindgi
+    district: Bijapur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 4 entry (PDF page 207); assembly constituencies 26-33 listed under ''3 – DISTRICT : BIJAPUR'' (PDF pages
+      180-182)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. District is the 2008 district name 'Bijapur'.
+districts:
+  value:
+  - Bijapur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 26-33 under ''3 – DISTRICT : BIJAPUR'' (PDF pages 180-182)'
+  as_of: '2008'
+  checked: '2026-12-05'

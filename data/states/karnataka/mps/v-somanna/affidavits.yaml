@@ -1,0 +1,994 @@
+affidavits:
+- election_year: 2013
+  house: assembly
+  constituency: Vijayanagar
+  document:
+    name: 'MyNeta (ADR), Karnataka 2013 affidavit: V.SOMANNA, Vijayanagar'
+    url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+    tier: 2
+  education:
+    value:
+      qualification: BA
+      institution: VV Puram College
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: V.SOMANNA, Vijayanagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+      tier: 2
+      locator: Educational Details
+    as_of: '2013'
+    checked: '2026-12-05'
+    note: 'Declared: ''BA FROM VV PURAM COLLEGE''. MyNeta category: Graduate.'
+  occupation_self:
+    value: HOUSING MINISTER OF KARNATAKA
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: V.SOMANNA, Vijayanagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+      tier: 2
+      locator: Self Profession
+    as_of: '2013'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: EDUCATION INSTITUTION OWNER
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: V.SOMANNA, Vijayanagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2013'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 56303085
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: V.SOMANNA, Vijayanagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2013'
+      checked: '2026-12-05'
+    immovable:
+      value: 178872600
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: V.SOMANNA, Vijayanagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
+      as_of: '2013'
+      checked: '2026-12-05'
+    total:
+      value: 235175685
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: V.SOMANNA, Vijayanagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2013'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 2068606
+        bank_deposits: 2472609
+        investments: 249760
+        vehicles: 1914732
+        jewellery: 3600770
+        other: 3718064
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: V.SOMANNA, Vijayanagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2013'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies:
+        2,90,000; Personal loans/advance given: 4,19,88,844."
+  liabilities:
+    value: 23974818
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: V.SOMANNA, Vijayanagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2013'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: V.SOMANNA, Vijayanagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2013'
+    checked: '2026-12-05'
+    note: Declared '0'.
+  itr_income:
+  - value:
+      financial_year: 2011-12
+      self: 4522527
+      spouse: 23565324
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2013 affidavit: V.SOMANNA, Vijayanagar'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2013'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 2
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: V.SOMANNA, Vijayanagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2013'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka 2013 affidavit: V.SOMANNA, Vijayanagar'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Convicted'
+      as_of: '2013'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2018
+  house: assembly
+  constituency: Govindarajanagar
+  document:
+    name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+    url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+    tier: 2
+  education:
+    value:
+      qualification: BA
+      institution: V.V Puram Evening College, Vishweshwarapuram, Bangalore
+      year: '1974'
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+      tier: 2
+      locator: Educational Details
+    as_of: '2018'
+    checked: '2026-12-05'
+    note: 'Declared: ''BA IN V.V Puram Evening college, Vishweshwarapuram, Bangalore-1971-72 to 1973-74''. MyNeta category:
+      Graduate.'
+  occupation_self:
+    value: The current procedure council member, Karnataka
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+      tier: 2
+      locator: Self Profession
+    as_of: '2018'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Agriculturist
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2018'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 126382817
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2018'
+      checked: '2026-12-05'
+    immovable:
+      value: 402846524
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
+      as_of: '2018'
+      checked: '2026-12-05'
+    total:
+      value: 529229341
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2018'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 1522562
+        bank_deposits: 21206180
+        investments: 5005000
+        vehicles: 10016685
+        jewellery: 5786237
+        other: 219329
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 2,00,000;
+        (b) LIC or other insurance Policies: 5,84,105; Personal loans/advance given: 8,18,42,719."
+  liabilities:
+    value: 21725189
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2018'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2018'
+    checked: '2026-12-05'
+  itr_income:
+  - value:
+      financial_year: 2016-17
+      self: 6204391
+      spouse: 8435681
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2018'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2018'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Convicted'
+      as_of: '2018'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: SPL Case No.46/2012 (PCR No.25/2011)
+        police_station: Karnataka Lokayukta Police
+        sections:
+        - act: IPC
+          section: '406'
+          description: Punishment for criminal breach of trust
+        - act: IPC
+          section: '409'
+          description: Criminal breach of trust by public servant, or by banker, merchant or agent
+        - act: IPC
+          section: '420'
+          description: Cheating and dishonestly inducing delivery of property
+        - act: IPC
+          section: '463'
+          description: Forgery
+        - act: IPC
+          section: '464'
+          description: Making a false document
+        - act: IPC
+          section: '468'
+          description: Forgery for purpose of cheating
+        - act: IPC
+          section: '471'
+          description: Using as genuine a forged document or electronic record
+        - act: IPC
+          section: 120B
+          description: Punishment of criminal conspiracy
+        - act: IPC
+          section: '34'
+          description: Acts done by several persons in furtherance of common intention
+        - act: Not named in the affidavit
+          section: 13(1)(D)
+          description: Listed as 'R/W 13(1)(D)' in the affidavit; act not named
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2018 affidavit: V SOMANNA, Govindarajanagar'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2018'
+      checked: '2026-12-05'
+      note: 'Affidavit text (abridged): Lokayukta Police submitted ''B'' report; Karnataka High Court Criminal Revision
+        Petition No.473/2012 dated 02/01/2017; special court order of 15/02/2017; Lokayukta filed SLP (Crl) Diary
+        No.24947/2017 in the Supreme Court, ''Judgement Pending''. Section descriptions are the wording on the MyNeta
+        page. MyNeta counts this as 1 criminal case.'
+- election_year: 2023
+  house: assembly
+  constituency: Varuna
+  document:
+    name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+    url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+    tier: 2
+  education:
+    value:
+      qualification: B A
+      institution: V V Puram Evening College, Bangalore
+      year: '1974'
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+      tier: 2
+      locator: Educational Details
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: 'Declared: ''B A from V V Puram Evening College Bangalore in 1971-74''. MyNeta category: Graduate.'
+  occupation_self:
+    value: Member of Karnataka Vidhan SabhaNo.166 Govindarajanagar Assembly Constituency and Minister of Housing and
+      Infrastructure Development govt of Karnataka
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+      tier: 2
+      locator: Self Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Agriculture
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Rental income, Interest on Deposits, Capital gain on Sale of property and Agricultural income. Spouse:
+      Rental income, Interest on Deposits, Capital gain on Sale of property and Agricultural Income. Dependent: No.'
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2023'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 166278620
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
+    immovable:
+      value: 316100000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
+    total:
+      value: 482378620
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2023'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 1401432
+        bank_deposits: 33687634
+        investments: 5000
+        vehicles: 4434311
+        jewellery: 11199689
+        other: 4641820
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 2,00,000;
+        (b) LIC or other insurance Policies: 6,34,105; Personal loans/advance given: 11,00,74,629."
+  liabilities:
+    value: 74383907
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2021-22
+      self: 11023748
+      spouse: 5727870
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 9567763
+      spouse: 7359956
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 6039630
+      spouse: 7654840
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 4373976
+      spouse: 8197118
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2017-18
+      self: 11784259
+      spouse: 8881585
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2023'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Convicted'
+      as_of: '2023'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: PCR No. 31/2013
+        court: Honble LXXXI Additional City Civil & Sessions Judge Bengaluru City
+        sections:
+        - act: PC Act (as named in the affidavit)
+          section: 13(1)(b)(d) & (e) r/w 13(2)
+          description: Offence under Section 13(1)(b)(d) and (e) read with Section 13(2) of the PC Act, as worded in the affidavit
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V SOMANNA, Varuna'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: 'Affidavit: complainant Ramakrishna v. accused V. Somanna; High Court of Karnataka Criminal Petition No. 11549 of
+        2022, interim order extended till next date of hearing on order dated 16-12-2022; appeal filed: Yes.'
+- election_year: 2023
+  house: assembly
+  constituency: Chamarajanagar
+  document:
+    name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+    url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+    tier: 2
+  education:
+    value:
+      qualification: B.A.
+      institution: VV Puram Evening College, Vishveshwarapuram, Bangalore
+      year: '1974'
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+      tier: 2
+      locator: Educational Details
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.A. From (VV Puram Evening College Vishveshwarapuram Bangalore) 1971-72 till 1973-74''. MyNeta
+      category: Graduate.'
+  occupation_self:
+    value: Karnataka Vidhana Sabha Sadhasyaru No 166 Govindarajanagar Vidhana Sabha Field House and Mulagala MLA karnataka
+      government
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+      tier: 2
+      locator: Self Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Farming
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Rental Income interest on deposits capital gain on sale of property and agriculture income. Spouse: Rental
+      Income interest on deposits capital gain on sale of property and agriculture income. Dependent: Nil.'
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2023'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 166278620
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
+    immovable:
+      value: 316100000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
+    total:
+      value: 482378620
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2023'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 1401432
+        bank_deposits: 33687634
+        investments: 5000
+        vehicles: 4434311
+        jewellery: 11199689
+        other: 4641820
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies:
+        8,34,105; Personal loans/advance given: 11,00,74,629."
+  liabilities:
+    value: 74383907
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2021-22
+      self: 11023748
+      spouse: 5727870
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 9567763
+      spouse: 7359956
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 6039630
+      spouse: 7654840
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 4373976
+      spouse: 8197118
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2017-18
+      self: 11784259
+      spouse: 8881585
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2023'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Convicted'
+      as_of: '2023'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: PCR No. 31/2013
+        court: Honorable LXXXI Additional City Civil & Session Judge Bengaluru City
+        sections:
+        - act: PC Act (as named in the affidavit)
+          section: 13(1)(b)(d) & (e) r/w 13(2)
+          description: Offence under Section 13(1)(b)(d) and (e) read with Section 13(2) of the PC Act, as worded in the affidavit
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Karnataka 2023 affidavit: V.SOMANNA, Chamarajanagar'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2023'
+      checked: '2026-12-05'
+      note: 'Affidavit: High Court of Karnataka Criminal Petition No 11549 of 2022, interim order extended till next date of
+        hearing on order date 16/12/2022; appeal filed: Yes.'
+- election_year: 2024
+  house: lok_sabha
+  constituency: Tumkur
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+    tier: 2
+  education:
+    value:
+      qualification: B.A
+      institution: V V Puram Evening College, Visvesvarapuram, Bengaluru
+      year: '1974'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.A , V V puram Evening college Visvesvarapuram, Bengaluru. 1971-72 to 1973-74.'' MyNeta category:
+      Graduate.'
+  occupation_self:
+    value: Former Minister, Government of karnataka
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Agriculture
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Rental Income, Interest on deposits, Capital gain on sale of property and Agricultural income. Spouse:
+      Rental Income, Interest on deposits, Capital gain on sale of property and agricultural income. Dependent: Nil.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 95705215
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    immovable:
+      value: 512100000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    total:
+      value: 607805215
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 1112605
+        bank_deposits: 49429408
+        investments: 5000
+        vehicles: 3748037
+        jewellery: 11599689
+        other: 418751
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies:
+        9,84,105; Personal loans/advance given: 2,84,07,619."
+  liabilities:
+    value: 226300461
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2023-24
+      self: 13479912
+      spouse: 5175720
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2022-23
+      self: 11023748
+      spouse: 5727870
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 9567763
+      spouse: 7359956
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 6039630
+      spouse: 7654840
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 4373976
+      spouse: 8197118
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Convicted'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: PCR No. 31/2013
+        court: Honble LXXXI Additional City Civil & Session Judge, Bengaluru City
+        sections:
+        - act: PC Act (as named in the affidavit)
+          section: 13(1)(b)(d) & (e) r/w 13(2)
+          description: Offence under Section 13(1)(b)(d) and (e) read with Section 13(2) of the PC Act, as worded in the affidavit
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: V. Somanna, Tumkur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+        tier: 2
+        locator: Details of Criminal Cases
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: 'Affidavit: High Court of Karnataka Criminal Petition (CRLP) 11549 of 2022, interim order of stay, reserved for
+        orders on 08-12-2023; appeal filed: Yes.'

@@ -1,0 +1,120 @@
+mp_id: sagar-khandre
+name:
+  value: Sagar Eshwar Khandre
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Khandre&page=1&size=10&locale=en
+    tier: 1
+    locator: mpFirstLastName
+  as_of: 2024-06
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri Sagar Eshwar Khandre'; the roster uses 'Sagar Khandre'. MyNeta and PRS list 'Sagar
+    Eshwar Khandre'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Khandre&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1997-12-29'
+  source:
+    name: Sansad, Lok Sabha member biography (Sagar Eshwar Khandre)
+    url: https://sansad.in/api_ls/member/5791?locale=en
+    tier: 1
+    locator: 'Date of birth: 29-Dec-1997'
+  as_of: '1997-12-29'
+  checked: '2026-12-05'
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Sagar Eshwar Khandre)
+    url: https://sansad.in/api_ls/member/5791?locale=en
+    tier: 1
+    locator: 'Party: Indian National Congress (INC)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Bidar
+    source:
+      name: Sansad, Lok Sabha member biography (Sagar Eshwar Khandre)
+      url: https://sansad.in/api_ls/member/5791?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 7
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-7 (State code S10 Karnataka, PC 7); header 'Bidar-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '7-Bidar' in the ECI Delimitation Order, 2008 (PDF page 207).
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-7 header ''Constituency Name & Code: Bidar-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Sansad members list also leaves categoryCode blank for this member, where reserved seats show (SC) or (ST).
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5791?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5791?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+photo:
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sagar_Khandre.jpg/500px-Sagar_Khandre.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:Sagar_Khandre.jpg
+  license: CC0
+  license_url: http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  author: 'Editorrking'
+  checked: '2026-12-05'
+earlier_offices: []
+current_roles:
+- value:
+    role: Member
+    body: Committee on Water Resources
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5791&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Water Resources'', period ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: India– Tanzania Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5791&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India– Tanzania Parliamentary Friendship Group'', period ''25 Feb 2026 Onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: sagar.khandre@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Sagar Eshwar Khandre)
+      url: https://sansad.in/api_ls/member/5791?locale=en
+      tier: 1
+    as_of: 2026-10
+    checked: '2026-12-05'
+    note: Sansad lists two email addresses; the official mpls.sansad.in address is recorded.

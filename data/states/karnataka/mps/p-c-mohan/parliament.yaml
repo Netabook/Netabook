@@ -1,0 +1,3207 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 95
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: P C Mohan'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: P C Mohan'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: P C Mohan'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 8
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: P C Mohan'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. The Sansad debate participation endpoint reports 25 for this member
+      in the 18th Lok Sabha; the 8 debates listed come from PRS MP Track.
+  questions_count:
+    value: 228
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: P C Mohan'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search returns 225 questions for this member in the
+      18th Lok Sabha; those 225 are listed below.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: P C Mohan'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2024-07-26'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Ayushman Bharat Digital Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU719_bAVs8u.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-07-26'
+    checked: '2026-12-05'
+    note: Question No. 719, asked jointly with 24 other member(s).
+  - value:
+      date: '2024-07-26'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: PM-PRANAM
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU852_9c7k5s.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-07-26'
+    checked: '2026-12-05'
+    note: Question No. 852, asked jointly with 28 other member(s).
+  - value:
+      date: '2024-07-26'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Preparedness Against Future Pandemics
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU875_NGa9jR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-07-26'
+    checked: '2026-12-05'
+    note: Question No. 875, asked jointly with 8 other member(s).
+  - value:
+      date: '2024-07-30'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Fast Track Immigration-Trusted Traveller Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1181_gwM8ix.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1181, asked jointly with 10 other member(s).
+  - value:
+      date: '2024-07-30'
+      type: unstarred
+      ministry: Rural Development
+      subject: Identification of land Parcels
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1243_xczkyb.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1243, asked jointly with 9 other member(s).
+  - value:
+      date: '2024-07-30'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Training for Panchayati Raj Representatives
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1332_xkywjc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1332, asked jointly with 23 other member(s).
+  - value:
+      date: '2024-07-30'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Loan and Insurance Scheme for Fishermen
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1344_NaZdMc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1344, asked jointly with 6 other member(s).
+  - value:
+      date: '2024-08-01'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Pathways to Amrit Kaal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1617_C0Uyr1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-08-01'
+    checked: '2026-12-05'
+    note: Question No. 1617, asked jointly with 5 other member(s).
+  - value:
+      date: '2024-08-01'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Projects Launched under AMRUT 2.0
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1619_2ltGf2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-08-01'
+    checked: '2026-12-05'
+    note: Question No. 1619, asked jointly with 7 other member(s).
+  - value:
+      date: '2024-08-02'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Promotion of Mission Vatsalya
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1863_QmgytP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-08-02'
+    checked: '2026-12-05'
+    note: Question No. 1863, asked jointly with 11 other member(s).
+  - value:
+      date: '2024-08-05'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: To Encourage Sports and Fitness among Women and Funds for Emerging Sportspersons
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2266_MUFDC8.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2266, asked jointly with 9 other member(s).
+  - value:
+      date: '2024-08-06'
+      type: unstarred
+      ministry: Textiles
+      subject: Technical Innovation in Textiles
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2501_rkBA9Z.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2501, asked jointly with 7 other member(s).
+  - value:
+      date: '2024-08-07'
+      type: unstarred
+      ministry: Space
+      subject: Indianisation of Technique in Space Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2546_rMxzSC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-08-07'
+    checked: '2026-12-05'
+    note: Question No. 2546, asked jointly with 2 other member(s).
+  - value:
+      date: '2024-11-28'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Projects under PMFME Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU514_X3spIJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-11-28'
+    checked: '2026-12-05'
+    note: Question No. 514, asked jointly with 2 other member(s).
+  - value:
+      date: '2024-12-05'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Jal Hi AMRIT Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1611_v5oMD3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-12-05'
+    checked: '2026-12-05'
+    note: Question No. 1611, asked jointly with 41 other member(s).
+  - value:
+      date: '2024-12-11'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: PMGKAY in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2654_Rn1cqp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-12-11'
+    checked: '2026-12-05'
+    note: Question No. 2654.
+  - value:
+      date: '2024-12-12'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Packaged Food Companies
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2769_BuShsl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-12-12'
+    checked: '2026-12-05'
+    note: Question No. 2769, asked jointly with 3 other member(s).
+  - value:
+      date: '2024-12-12'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Waste Management Issue in Bangalore Central
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2854_dSLe8w.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-12-12'
+    checked: '2026-12-05'
+    note: Question No. 2854.
+  - value:
+      date: '2024-12-13'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Jan Aushadhi Kendras in Bengaluru
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3081_DgKu8T.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-12-13'
+    checked: '2026-12-05'
+    note: Question No. 3081.
+  - value:
+      date: '2024-12-13'
+      type: unstarred
+      ministry: Law and Justice
+      subject: e-Courts Mission Mode Project
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3202_vGcUYH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-12-13'
+    checked: '2026-12-05'
+    note: Question No. 3202, asked jointly with 4 other member(s).
+  - value:
+      date: '2024-12-17'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Benefits from Startup India Initiative
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3652_B4ptDC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-12-17'
+    checked: '2026-12-05'
+    note: Question No. 3652.
+  - value:
+      date: '2024-12-18'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Threat of Cyber Breaches
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3772_f3ODEd.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3772.
+  - value:
+      date: '2024-12-19'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: SBM-U 2.0 in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4059_jimzbG.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-12-19'
+    checked: '2026-12-05'
+    note: Question No. 4059.
+  - value:
+      date: '2024-12-20'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Urban Primary Healthcare Centres
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4214_ykssHD.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2024-12-20'
+    checked: '2026-12-05'
+    note: Question No. 4214.
+  - value:
+      date: '2025-02-03'
+      type: unstarred
+      ministry: Education
+      subject: Vocational Education and Skill Based Learning
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU14_fPUdXE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-03'
+    checked: '2026-12-05'
+    note: Question No. 14.
+  - value:
+      date: '2025-02-04'
+      type: unstarred
+      ministry: Home Affairs
+      subject: BHARATPOL Portal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU252_biacG1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+    note: Question No. 252, asked jointly with 17 other member(s).
+  - value:
+      date: '2025-02-04'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Benefit from Startup India Initiative
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU386_6KAjsc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+    note: Question No. 386.
+  - value:
+      date: '2025-02-04'
+      type: unstarred
+      ministry: Steel
+      subject: Green Steel Manufacturing
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU396_iWdjgE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+    note: Question No. 396, asked jointly with 3 other member(s).
+  - value:
+      date: '2025-02-06'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Role of PPP in Development of Metro Cities
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU477_aclUWc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-06'
+    checked: '2026-12-05'
+    note: Question No. 477, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-02-06'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Annual Ground Water Quality Report, 2024
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU650_5ouwII.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-06'
+    checked: '2026-12-05'
+    note: Question No. 650, asked jointly with 18 other member(s).
+  - value:
+      date: '2025-02-06'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Traditional Industries
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU663_U7uiZx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-06'
+    checked: '2026-12-05'
+    note: Question No. 663.
+  - value:
+      date: '2025-02-07'
+      type: unstarred
+      ministry: Ayush
+      subject: AYUSH Visa for Foreign Nationals
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU759_MDVrQR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-07'
+    checked: '2026-12-05'
+    note: Question No. 759, asked jointly with 7 other member(s).
+  - value:
+      date: '2025-02-07'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Ayushman Vay Vandana Cards  for Senior Citizens
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU790_5X9xRT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-07'
+    checked: '2026-12-05'
+    note: Question No. 790.
+  - value:
+      date: '2025-02-10'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Career Counselling Centres in Universities
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU962_a4J9Ly.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-10'
+    checked: '2026-12-05'
+    note: Question No. 962, asked jointly with 10 other member(s).
+  - value:
+      date: '2025-02-10'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Top Five Global Sports Performers by 2047
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU975_qg9yjO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-10'
+    checked: '2026-12-05'
+    note: Question No. 975, asked jointly with 7 other member(s).
+  - value:
+      date: '2025-02-10'
+      type: unstarred
+      ministry: Culture
+      subject: Kalagram at Mahakumbh
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1014_gwGNpg.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1014, asked jointly with 5 other member(s).
+  - value:
+      date: '2025-02-11'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Initiative to Ease of Doing Business
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1240_XBLgso.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1240, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-02-11'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Enhancing Local Manufacturing in Electric Mobility
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1267_YrEhdC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1267.
+  - value:
+      date: '2025-02-13'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Achievements under Smart Cities Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1396_4O1w6H.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-13'
+    checked: '2026-12-05'
+    note: Question No. 1396, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-02-13'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Improvement in Air Connectivity
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1515_agyCPL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-02-13'
+    checked: '2026-12-05'
+    note: Question No. 1515.
+  - value:
+      date: '2025-03-10'
+      type: unstarred
+      ministry: Education
+      subject: Implementation of MMTTP
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1615_eqlymL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-10'
+    checked: '2026-12-05'
+    note: Question No. 1615.
+  - value:
+      date: '2025-03-11'
+      type: starred
+      ministry: Steel
+      subject: Decarbonization of Steel Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS168_sAYR0s.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-11'
+    checked: '2026-12-05'
+    note: Question No. 168.
+  - value:
+      date: '2025-03-12'
+      type: unstarred
+      ministry: Coal
+      subject: Research to Develop Clean Coal Technologies
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2214_fOEV0Q.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+    note: Question No. 2214.
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Deendayal Antyodaya Yojana - National Urban Livelihoods Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2414_hpXMzk.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-13'
+    checked: '2026-12-05'
+    note: Question No. 2414.
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Finance
+      subject: Ekal Anubandh
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2545_MdHpwx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+    note: Question No. 2545, asked jointly with 5 other member(s).
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Waste Recycling and Climate Change 2025 Conclave
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2573_6Xbu7G.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+    note: Question No. 2573, asked jointly with 10 other member(s).
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Training Green Skill under PMKVY-4.0
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2755_SsjI2L.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+    note: Question No. 2755.
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: NAMASTE Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2778_v7wCvU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+    note: Question No. 2778, asked jointly with 15 other member(s).
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Steel
+      subject: Implementation of PLI
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2850_AxXhuS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+    note: Question No. 2850.
+  - value:
+      date: '2025-03-19'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Development of Solar Parks in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3011_2FsRLd.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-19'
+    checked: '2026-12-05'
+    note: Question No. 3011.
+  - value:
+      date: '2025-03-20'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Increasing of Ethanol Blending beyond 20%
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3226_Gk7HeW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-20'
+    checked: '2026-12-05'
+    note: Question No. 3226, asked jointly with 18 other member(s).
+  - value:
+      date: '2025-03-20'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Credit Support to MSMEs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3227_1P2oN2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-20'
+    checked: '2026-12-05'
+    note: Question No. 3227, asked jointly with 15 other member(s).
+  - value:
+      date: '2025-03-20'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Achievements made under Light House Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3264_BdmCJP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-20'
+    checked: '2026-12-05'
+    note: Question No. 3264.
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: Law and Justice
+      subject: Use of Artificial Intelligence in Judiciary
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3476_y2TeLF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3476, asked jointly with 15 other member(s).
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: External Affairs
+      subject: Women Peacekeepers at UN Missions
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3481_yYLa2l.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3481, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Nirbhaya Fund Utilization
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3601_jJNpaw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3601.
+  - value:
+      date: '2025-03-24'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Employment Growth in Global Capability Centres
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3757_c0eyVp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-24'
+    checked: '2026-12-05'
+    note: Question No. 3757, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-03-24'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Skilling for the Renewable Energy Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3772_6PUHxk.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-24'
+    checked: '2026-12-05'
+    note: Question No. 3772.
+  - value:
+      date: '2025-03-25'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Milk Adulteration
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4031_gqHT0B.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-25'
+    checked: '2026-12-05'
+    note: Question No. 4031.
+  - value:
+      date: '2025-03-26'
+      type: unstarred
+      ministry: Communication
+      subject: BharatNet Project in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4223_stCvhd.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-26'
+    checked: '2026-12-05'
+    note: Question No. 4223.
+  - value:
+      date: '2025-03-27'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Integration of CGD Infrastructure to Bengaluru’s Town Planning
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4392_clYiFs.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-27'
+    checked: '2026-12-05'
+    note: Question No. 4392.
+  - value:
+      date: '2025-03-28'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Upgradation of Anganwadi Centres
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4675_oZvMNw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-28'
+    checked: '2026-12-05'
+    note: Question No. 4675, asked jointly with 13 other member(s).
+  - value:
+      date: '2025-03-28'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Strengthening of AIIMS and Medical Education Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4696_Ynh0Ja.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-03-28'
+    checked: '2026-12-05'
+    note: Question No. 4696.
+  - value:
+      date: '2025-04-01'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Rashtriya Gokul Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4846_Y1wr1u.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-04-01'
+    checked: '2026-12-05'
+    note: Question No. 4846.
+  - value:
+      date: '2025-04-01'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Production Linked Incentive (PLI) Scheme for Automobile and Auto Components Industry
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5046_81dnih.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-04-01'
+    checked: '2026-12-05'
+    note: Question No. 5046, asked jointly with 5 other member(s).
+  - value:
+      date: '2025-04-02'
+      type: unstarred
+      ministry: Science and Technology
+      subject: International Collaborations for Indian Researchers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5118_jhTOfd.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-04-02'
+    checked: '2026-12-05'
+    note: Question No. 5118, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Power
+      subject: Promotion and Adoption of EV  Charging Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5309_qq3RmU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+    note: Question No. 5309, asked jointly with 12 other member(s).
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Targets under Swachh Bharat Mission - Urban
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5332_14P1nm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+    note: Question No. 5332, asked jointly with 11 other member(s).
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Power
+      subject: Renewable Energy Generation in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5406_Q2zhZK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+    note: Question No. 5406.
+  - value:
+      date: '2025-04-04'
+      type: unstarred
+      ministry: External Affairs
+      subject: QUAD Foreign Ministers' Meeting
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5631_ezCKiJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-04-04'
+    checked: '2026-12-05'
+    note: Question No. 5631, asked jointly with 5 other member(s).
+  - value:
+      date: '2025-04-04'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Poshan Abhiyaan
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5704_ZBq0LM.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-04-04'
+    checked: '2026-12-05'
+    note: Question No. 5704, asked jointly with 23 other member(s).
+  - value:
+      date: '2025-04-04'
+      type: unstarred
+      ministry: Ayush
+      subject: Anaemia Control among Adolescent Girls under Mission Utkarsh
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5706_dABthe.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-04-04'
+    checked: '2026-12-05'
+    note: Question No. 5706, asked jointly with 16 other member(s).
+  - value:
+      date: '2025-07-21'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Climate -related International Investments and Collaborations
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU99_9eutkW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-21'
+    checked: '2026-12-05'
+    note: Question No. 99.
+  - value:
+      date: '2025-07-21'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Schemes for Increasing Job Opportunities
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU204_xClG8c.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-21'
+    checked: '2026-12-05'
+    note: Question No. 204, asked jointly with 12 other member(s).
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Steel
+      subject: Expansion of Steel Production Capacity
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU238_qbxP6m.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+    note: Question No. 238, asked jointly with 2 other member(s).
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Cooperation
+      subject: MoU with Quick Commerce Firms
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU418_Zy7OVh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+    note: Question No. 418, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Incentives under PM e-Drive Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU424_0205VX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+    note: Question No. 424, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-07-23'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Hydrogen Production Capacity
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU555_IkHULq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-23'
+    checked: '2026-12-05'
+    note: Question No. 555.
+  - value:
+      date: '2025-07-24'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Verticals under PMAY-U
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU704_5PlEQj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-24'
+    checked: '2026-12-05'
+    note: Question No. 704, asked jointly with 22 other member(s).
+  - value:
+      date: '2025-07-24'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Regional Rapid Transit System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU711_JXc5HE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-24'
+    checked: '2026-12-05'
+    note: Question No. 711, asked jointly with 22 other member(s).
+  - value:
+      date: '2025-07-24'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Growth of Civil Aviation Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU824_TeubVV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-24'
+    checked: '2026-12-05'
+    note: Question No. 824.
+  - value:
+      date: '2025-07-25'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Increase in MBBS and PG Seats in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1035_tCfJPG.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-25'
+    checked: '2026-12-05'
+    note: Question No. 1035.
+  - value:
+      date: '2025-07-25'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Maternal and Newborn Health Coverage under NHM
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1145_wxOghB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-25'
+    checked: '2026-12-05'
+    note: Question No. 1145, asked jointly with 45 other member(s).
+  - value:
+      date: '2025-07-25'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Reform in Pharmaceutical Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1146_yS4ikp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-25'
+    checked: '2026-12-05'
+    note: Question No. 1146, asked jointly with 30 other member(s).
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Welfare Schemes for Gig workers and Delivering Personnel
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1260_9h7NOo.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1260.
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Cyber Crime Prevention against Women and Children Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1459_LNIeE9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1459, asked jointly with 24 other member(s).
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: New Technologies in Animal Husbandry and Dairy
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1499_vAJBp9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1499.
+  - value:
+      date: '2025-07-30'
+      type: unstarred
+      ministry: Science and Technology
+      subject: Science and Technology Parks and Innovation Centres
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1704_WFcYfJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1704.
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Funds allocated under PMKSY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1888_89N88l.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 1888, asked jointly with 17 other member(s).
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Slum Rehabilitation and Affordable Housing in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1960_It2xTn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 1960.
+  - value:
+      date: '2025-08-01'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Counterfeit Drugs and Illegal Pharmaceutical Networks
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2226_nktsew.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-01'
+    checked: '2026-12-05'
+    note: Question No. 2226.
+  - value:
+      date: '2025-08-04'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Youths Benefited through PMIS in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2482_Fx7VYR.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2482.
+  - value:
+      date: '2025-08-05'
+      type: unstarred
+      ministry: Rural Development
+      subject: Credit Facility to Women Self Help Groups
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2551_O3P2KL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2551, asked jointly with 10 other member(s).
+  - value:
+      date: '2025-08-05'
+      type: unstarred
+      ministry: Cooperation
+      subject: National Cooperative Exports Limited
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2606_RPkd0g.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2606, asked jointly with 3 other member(s).
+  - value:
+      date: '2025-08-06'
+      type: unstarred
+      ministry: Mines
+      subject: Recycling and Recovery of  critical Minerals
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2882_RCJUL7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2882.
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Data on Groundwater Depth-to-Water-Level
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3007_TxQSeV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3007, asked jointly with 6 other member(s).
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Reservation for Persons with Disabilities in Housing
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3024_lP4PXl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3024, asked jointly with 20 other member(s).
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Road Safety Audit on NHs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3159_e7zHyK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3159.
+  - value:
+      date: '2025-08-08'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Health Insurance for Persons with Disabilities
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3248_p3YOXI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-08'
+    checked: '2026-12-05'
+    note: Question No. 3248, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-08-08'
+      type: unstarred
+      ministry: Law and Justice
+      subject: Access to Legal Aid and Digital Justice Delivery
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3296_dzOzqe.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-08'
+    checked: '2026-12-05'
+    note: Question No. 3296.
+  - value:
+      date: '2025-08-11'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Number of Beneficiaries Employed under PMKVY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3528_LYITMm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3528, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-08-12'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Initiatives to Promote Heavy Industries
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3697_fQBgjB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-12'
+    checked: '2026-12-05'
+    note: Question No. 3697.
+  - value:
+      date: '2025-08-18'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Solid Waste Management and Landfill Remediation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3966_K7ILWU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-18'
+    checked: '2026-12-05'
+    note: Question No. 3966, asked jointly with 7 other member(s).
+  - value:
+      date: '2025-08-18'
+      type: unstarred
+      ministry: Education
+      subject: Indian Students Studying Abroad
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4012_Gy1TxN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-18'
+    checked: '2026-12-05'
+    note: Question No. 4012.
+  - value:
+      date: '2025-08-19'
+      type: unstarred
+      ministry: Rural Development
+      subject: Ease of Doing Business by SHG
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4171_T2uTD0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-19'
+    checked: '2026-12-05'
+    note: Question No. 4171, asked jointly with 10 other member(s).
+  - value:
+      date: '2025-08-19'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: ONDC Platform
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4217_igwc4r.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-19'
+    checked: '2026-12-05'
+    note: Question No. 4217.
+  - value:
+      date: '2025-08-20'
+      type: unstarred
+      ministry: Parliamentary Affairs
+      subject: Rashtriya Karmayogi–Large Scale Jan Seva Initiative
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4371_rgVASu.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-20'
+    checked: '2026-12-05'
+    note: Question No. 4371, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-08-20'
+      type: unstarred
+      ministry: Space
+      subject: Public-Private Partnerships in Space Technology Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4508_wc5Yxw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-20'
+    checked: '2026-12-05'
+    note: Question No. 4508.
+  - value:
+      date: '2025-08-21'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Expressways Connecting Bengaluru to Major Cities
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4663_KCoPB8.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-08-21'
+    checked: '2026-12-05'
+    note: Question No. 4663.
+  - value:
+      date: '2025-12-01'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Revised Greenbelt and Plantation Norms for Sustainable Industrial Growth
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2_cvrXi2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-01'
+    checked: '2026-12-05'
+    note: Question No. 2, asked jointly with 13 other member(s).
+  - value:
+      date: '2025-12-01'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Upgradation of ITIs and NSTIs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU6_YgIBln.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-01'
+    checked: '2026-12-05'
+    note: Question No. 6, asked jointly with 29 other member(s).
+  - value:
+      date: '2025-12-01'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Amendments to Competition Act, 2002
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU120_iVvb4j.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-01'
+    checked: '2026-12-05'
+    note: Question No. 120.
+  - value:
+      date: '2025-12-02'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Disaster Relief Assistance
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU348_opyUiY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-02'
+    checked: '2026-12-05'
+    note: Question No. 348, asked jointly with 16 other member(s).
+  - value:
+      date: '2025-12-02'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Readiness of Highways and Expressways to Support Electric Vehicles
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU396_LRFGM0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-02'
+    checked: '2026-12-05'
+    note: Question No. 396.
+  - value:
+      date: '2025-12-03'
+      type: unstarred
+      ministry: Railways
+      subject: Vande Bharat Sleeper Trains in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU530_HaCcZ2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-03'
+    checked: '2026-12-05'
+    note: Question No. 530.
+  - value:
+      date: '2025-12-04'
+      type: starred
+      ministry: Road Transport and Highways
+      subject: Growth, Safety and Regulation of Electric Vehicles
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS68_pClC3j.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+    note: Question No. 68.
+  - value:
+      date: '2025-12-05'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Affordable Healthcare and Medical Value Tourism
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU921_QpboOo.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-05'
+    checked: '2026-12-05'
+    note: Question No. 921, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-12-05'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Implementation Status of the State Health Regulatory Excellence Index
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU955_P6lQuf.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-05'
+    checked: '2026-12-05'
+    note: Question No. 955, asked jointly with 12 other member(s).
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Finance
+      subject: Success of Unified Payments Interface
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1168_QnhiA9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-08'
+    checked: '2026-12-05'
+    note: Question No. 1168, asked jointly with 11 other member(s).
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Guidelines for Waste-to-Energy Plants
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1190_jfJkE1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-08'
+    checked: '2026-12-05'
+    note: Question No. 1190, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: International Skilling and Overseas Placement
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1238_wpHGK5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-08'
+    checked: '2026-12-05'
+    note: Question No. 1238.
+  - value:
+      date: '2025-12-09'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Industrial Park Rating System  3.0
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1405_tCz0Gk.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-09'
+    checked: '2026-12-05'
+    note: Question No. 1405, asked jointly with 5 other member(s).
+  - value:
+      date: '2025-12-09'
+      type: unstarred
+      ministry: Textiles
+      subject: Current Status of Modernisation of Powerloom Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1439_x4LhZa.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-09'
+    checked: '2026-12-05'
+    note: Question No. 1439, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-12-09'
+      type: unstarred
+      ministry: Steel
+      subject: AI based Digital Technologies adopted by CPSEs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1465_qsDutU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-09'
+    checked: '2026-12-05'
+    note: Question No. 1465, asked jointly with 3 other member(s).
+  - value:
+      date: '2025-12-09'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Impact of PM e-Drive on Public Transport Emissions
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1562_iucDlv.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-09'
+    checked: '2026-12-05'
+    note: Question No. 1562.
+  - value:
+      date: '2025-12-10'
+      type: unstarred
+      ministry: Science and Technology
+      subject: Initiatives to Help Technology Startups reach Unicorn
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1648_DvTLpz.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-10'
+    checked: '2026-12-05'
+    note: Question No. 1648, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-12-10'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Making India a Global Hub for Semiconductor Design
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1686_IVgbUS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-10'
+    checked: '2026-12-05'
+    note: Question No. 1686.
+  - value:
+      date: '2025-12-11'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Collaboration with Educational Institutes for Advanced Cold Chain Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1966_Crq8TX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+    note: Question No. 1966, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-12-11'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Determination of Metro Rail Fares
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2059_sTRL9T.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+    note: Question No. 2059.
+  - value:
+      date: '2025-12-12'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Presence of Microplastics in Food Items
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2131_mYl4RD.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-12'
+    checked: '2026-12-05'
+    note: Question No. 2131.
+  - value:
+      date: '2025-12-15'
+      type: unstarred
+      ministry: Finance
+      subject: GST 2.0 Structure and Economic Impact
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2327_8NNFwa.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+    note: Question No. 2327, asked jointly with 36 other member(s).
+  - value:
+      date: '2025-12-15'
+      type: unstarred
+      ministry: Education
+      subject: Basic Financial  Education in Schools and Colleges
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2457_7i6p3t.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+    note: Question No. 2457.
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Cyber Fraud Cases in Karnataka and Bengaluru
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2645_dgCzLH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+    note: Question No. 2645.
+  - value:
+      date: '2025-12-17'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Infrastructure and Ecosystem Requirements for Semiconductor Fabrication Unit
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2962_QPBfD2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-17'
+    checked: '2026-12-05'
+    note: Question No. 2962.
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Status of Implementation and Outcomes of AMRUT
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3064_7uQE2o.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3064, asked jointly with 24 other member(s).
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Second Airport for Bengaluru
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3078_IAdmek.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3078.
+  - value:
+      date: '2026-01-29'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: MRO Facilities in Bengaluru
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6_gu2zZ1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-01-29'
+    checked: '2026-12-05'
+    note: Question No. 6, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-01-29'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Compensation to Airport Operator
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU44_V3Cj9p.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-01-29'
+    checked: '2026-12-05'
+    note: Question No. 44.
+  - value:
+      date: '2026-02-02'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Insolvency and Bankruptcy Code (IBC)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU255_3q5gp5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-02'
+    checked: '2026-12-05'
+    note: Question No. 255, asked jointly with 6 other member(s).
+  - value:
+      date: '2026-02-02'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Comprehensive Internship Policy for Promotion of Sports Ecosystem
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU448_Tba2RB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-02'
+    checked: '2026-12-05'
+    note: Question No. 448, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-02-03'
+      type: unstarred
+      ministry: Steel
+      subject: PLI Scheme for Specialty Steel
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU464_gWThPC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-03'
+    checked: '2026-12-05'
+    note: Question No. 464, asked jointly with 6 other member(s).
+  - value:
+      date: '2026-02-03'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Automotive and Aerospace Manufacturing Corridor in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU566_Qbd3Re.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-03'
+    checked: '2026-12-05'
+    note: Question No. 566.
+  - value:
+      date: '2026-02-03'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: One Nation One Map
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU684_pHLkbo.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-03'
+    checked: '2026-12-05'
+    note: Question No. 684, asked jointly with 18 other member(s).
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Atomic Energy
+      subject: Homi  Bhabha Cancer Hospitals and Radiopharmaceutical Production Centres
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU710_YPeHwM.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+    note: Question No. 710, asked jointly with 5 other member(s).
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Railways
+      subject: Introduction of Amrit Bharat and Vande Bharat Sleeper trains in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU714_o6G6wr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+    note: Question No. 714, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Assessments Regarding Depleting Groundwater Levels
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU928_xVGRIE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+    note: Question No. 928, asked jointly with 22 other member(s).
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Recycling and Scrapping of Old Vehicles
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1147_sGBZy3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+    note: Question No. 1147.
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: External Affairs
+      subject: Passport Seva Digital Ecosystem
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1175_1wKar0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+    note: Question No. 1175, asked jointly with 17 other member(s).
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Ayushman Vay Vandana Card
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1221_I8A5fh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+    note: Question No. 1221, asked jointly with 17 other member(s).
+  - value:
+      date: '2026-02-09'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: e-Shram Portal and Unorganised Workers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1394_3kAfMj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-09'
+    checked: '2026-12-05'
+    note: Question No. 1394, asked jointly with 20 other member(s).
+  - value:
+      date: '2026-02-09'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: National Sports Governance Rules, 2026
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1414_wwOWD2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-09'
+    checked: '2026-12-05'
+    note: Question No. 1414, asked jointly with 18 other member(s).
+  - value:
+      date: '2026-02-09'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Measures to Reduce Plastic Consumption and Promote Alternatives
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1547_f1JpYF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-09'
+    checked: '2026-12-05'
+    note: Question No. 1547.
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: PLI-ACC Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1624_2oSB4G.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1624, asked jointly with 4 other member(s).
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: 'AI-Powered Governance: SabhaSaar'
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1626_NVB9E8.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1626, asked jointly with 16 other member(s).
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Biofortified Rice and Wheat
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1753_6kzcFb.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1753.
+  - value:
+      date: '2026-02-11'
+      type: unstarred
+      ministry: Mines
+      subject: e-waste Recycling Incentive Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1852_y5cuOJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1852, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-02-11'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Technical Internship Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1893_Z4Vvqc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1893, asked jointly with 12 other member(s).
+  - value:
+      date: '2026-02-11'
+      type: unstarred
+      ministry: Railways
+      subject: High-Speed Rail (Bullet Train) Project
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1939_MmuQB3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1939, asked jointly with 2 other member(s).
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: PM-eBus Sewa Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2077_rl9B5C.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 2077, asked jointly with 12 other member(s).
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Operational Mega Food Parks in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2100_aDZNf2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 2100.
+  - value:
+      date: '2026-02-13'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: U-WIN Portal and Vaccination Coverage
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2310_IbVdI0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-13'
+    checked: '2026-12-05'
+    note: Question No. 2310, asked jointly with 14 other member(s).
+  - value:
+      date: '2026-02-13'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Sea and River Cruise Passengers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2311_JVcKBG.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-13'
+    checked: '2026-12-05'
+    note: Question No. 2311, asked jointly with 11 other member(s).
+  - value:
+      date: '2026-02-13'
+      type: unstarred
+      ministry: Law and Justice
+      subject: SAMVAD Scheme – Access to Justice for Adivasis and Denotified/Nomadic Tribes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2316_eTXLW4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-02-13'
+    checked: '2026-12-05'
+    note: Question No. 2316, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: SOAR (Skilling for AI Readiness) Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2566_WKj49X.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+    note: Question No. 2566, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Implementation of National Clean Air Programme in Bengaluru
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2639_1pjHt4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+    note: Question No. 2639.
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Dairy Processing and Infrastructure Development Fund
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2805_4wPirW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-10'
+    checked: '2026-12-05'
+    note: Question No. 2805, asked jointly with 12 other member(s).
+  - value:
+      date: '2026-03-11'
+      type: unstarred
+      ministry: Communications
+      subject: Parcel and E-commerce Initiatives (DoP)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3047_9VdgUB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-11'
+    checked: '2026-12-05'
+    note: Question No. 3047, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-03-11'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Modernisation of Food Procurement, Storage and PDS in Bengaluru
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3063_ooXzu7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-11'
+    checked: '2026-12-05'
+    note: Question No. 3063.
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Power
+      subject: Carbon Credit Trading Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3221_uSI0Sg.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+    note: Question No. 3221, asked jointly with 9 other member(s).
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: PM-RAHAT Scheme for Road Accident Victims
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3230_HvkyvI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+    note: Question No. 3230, asked jointly with 33 other member(s).
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Financial Support for Bengaluru Metro Project
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3343_aaSBLu.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+    note: Question No. 3343.
+  - value:
+      date: '2026-03-13'
+      type: unstarred
+      ministry: Law and Justice
+      subject: Use of Artificial Intelligence in Judiciary and Safeguards
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3484_nL2Ou1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-13'
+    checked: '2026-12-05'
+    note: Question No. 3484.
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Education
+      subject: Scholarships Processed and Disbursed through the NSP
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3690_ceyEeK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+    note: Question No. 3690, asked jointly with 38 other member(s).
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Finance
+      subject: Pradhan Mantri Mudra Yojana (PMMY)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3691_GgWvH0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+    note: Question No. 3691, asked jointly with 39 other member(s).
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: E-waste Management
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3779_WfiORw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+    note: Question No. 3779.
+  - value:
+      date: '2026-03-17'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Vaccination Coverage under LHDCP
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3912_7XxzQX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+    note: Question No. 3912, asked jointly with 12 other member(s).
+  - value:
+      date: '2026-03-17'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: AgriSURE Fund
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3947_AclTtT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+    note: Question No. 3947, asked jointly with 23 other member(s).
+  - value:
+      date: '2026-03-17'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Patent Facilitation Centre
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4005_IlckMO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+    note: Question No. 4005.
+  - value:
+      date: '2026-03-18'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Foodgrain Assistance, PDS Coverage and State-Specific Provision
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4180_RSK4Hr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+    note: Question No. 4180.
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Tribal Entrepreneurship through NSTFDC
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4396_pII2Au.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+    note: Question No. 4396, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Implementation Outcomes of the PM Vishwakarma Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4404_gU7avC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+    note: Question No. 4404, asked jointly with 24 other member(s).
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Bus Accidents
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4463_OXXUEZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+    note: Question No. 4463.
+  - value:
+      date: '2026-03-20'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Mental Health Services UNDER NMHP
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4827_jn5k0I.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-20'
+    checked: '2026-12-05'
+    note: Question No. 4827.
+  - value:
+      date: '2026-03-23'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Geo-Spatial Monitoring of CAMPA Works
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4907_N0hgtj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-23'
+    checked: '2026-12-05'
+    note: Question No. 4907, asked jointly with 4 other member(s).
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Rural Development
+      subject: Status of Lakhpati  Didi
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5066_CwB6w4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5066, asked jointly with 41 other member(s).
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Textiles
+      subject: National Handicrafts Development Programme in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5133_nfocai.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5133, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Generative Artificial Intelligence
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5301_AyJAWH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5301.
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Statistics and Programme Implementation
+      subject: PAIMANA Portal and Management of Major Infrastructure Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5340_cGdl5Q.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5340, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Impact of Renewable Energy Penetration on Grid Stability
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5520_LqL7jw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5520, asked jointly with 21 other member(s).
+  - value:
+      date: '2026-03-27'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Testing Labs Established in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5658_MILAkf.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+    note: Question No. 5658.
+  - value:
+      date: '2026-03-30'
+      type: unstarred
+      ministry: Finance
+      subject: Integration of CBDC Tokens into Public Distribution System (PDS)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5758_ZJXHTe.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-03-30'
+    checked: '2026-12-05'
+    note: Question No. 5758, asked jointly with 23 other member(s).
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Science and Technology
+      subject: Participation of Women in STEM Fields
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6005_TBWRaD.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+    note: Question No. 6005, asked jointly with 7 other member(s).
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: IndiaAI Mission in Bengaluru
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6070_gLGifj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+    note: Question No. 6070.
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Atomic Energy
+      subject: Water Treatment Facilities
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6185_5Bn7cL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+    note: Question No. 6185, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Expansion of Kempegowda International Airport
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6324_Bn1DXq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6324.
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Status of PMAY-U and PMAY-U 2.0 in Karnataka and Assam
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6438_01EdWs.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6438, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-07-20'
+      type: starred
+      ministry: Labour and Employment
+      subject: Welfare Schemes for Gig and Platform Workers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS6_FOG5JC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+    note: Question No. 6.
+  - value:
+      date: '2026-07-21'
+      type: unstarred
+      ministry: Cooperation
+      subject: Bharat Taxi Service
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU318_GBIk20.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-07-21'
+    checked: '2026-12-05'
+    note: Question No. 318.
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: Railways
+      subject: Bengaluru Suburban Rail Project
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU583_1DCngB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+    note: Question No. 583.
+  - value:
+      date: '2026-07-23'
+      type: unstarred
+      ministry: Power
+      subject: Implementation of Viability Gap Funding Scheme for BESS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU697_cnoTct.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-07-23'
+    checked: '2026-12-05'
+    note: Question No. 697, asked jointly with 6 other member(s).
+  - value:
+      date: '2026-07-23'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Second Airport for Bengaluru
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU774_PSuOt6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-07-23'
+    checked: '2026-12-05'
+    note: Question No. 774.
+  - value:
+      date: '2026-07-24'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Issue of Childhood Hypertension and Obesity
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1025_ixzEL6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-07-24'
+    checked: '2026-12-05'
+    note: Question No. 1025.
+  - value:
+      date: '2026-07-27'
+      type: unstarred
+      ministry: Education
+      subject: Quota for EWS Seats in Private Unaided Schools
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1260_aW0kcJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-07-27'
+    checked: '2026-12-05'
+    note: Question No. 1260.
+  - value:
+      date: '2026-07-28'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Startup India Initiative
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1446_N4i3CT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1446, asked jointly with 7 other member(s).
+  - value:
+      date: '2026-07-28'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Implementation of AIF
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1468_LFRERs.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1468, asked jointly with 4 other member(s).
+  - value:
+      date: '2026-07-28'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Battery Manufacturing Infrastructure, Localization and Recycling
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1521_o6qWBN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1521, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-07-29'
+      type: unstarred
+      ministry: Railways
+      subject: Hydrogen Train Jind-Sonipat Corridor
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1722_nfW3N1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1722.
+  - value:
+      date: '2026-07-30'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Status of Bengaluru-Chennai Expressway
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2019_f5Lmit.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-07-30'
+    checked: '2026-12-05'
+    note: Question No. 2019.
+  - value:
+      date: '2026-07-31'
+      type: starred
+      ministry: Health and Family Welfare
+      subject: Services at AAMs in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS200_DQsmny.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 200, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-08-03'
+      type: unstarred
+      ministry: Tourism
+      subject: Tourism Competitiveness and Global Promotion of India
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2315_M4e16B.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-03'
+    checked: '2026-12-05'
+    note: Question No. 2315, asked jointly with 19 other member(s).
+  - value:
+      date: '2026-08-03'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Green Credit Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2328_aGqfFi.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-03'
+    checked: '2026-12-05'
+    note: Question No. 2328, asked jointly with 18 other member(s).
+  - value:
+      date: '2026-08-03'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: ITI Infrastructure in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2430_rn6gl1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-03'
+    checked: '2026-12-05'
+    note: Question No. 2430.
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Textiles
+      subject: Grants to Startups in  Technical Textiles
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2605_MkfMGz.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2605, asked jointly with 9 other member(s).
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Scheme to Promote Manufacturing of Electric Passenger Cars
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2686_ar8g4r.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2686.
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Railways
+      subject: Chennai-Bengaluru/Hyderabad-Bengaluru High Speed Rail Corridors
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2899_h7EEA0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2899.
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Funds for Bengaluru Metro Rail
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3087_a08f2L.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+    note: Question No. 3087.
+  - value:
+      date: '2026-08-07'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Central Adoption Resource Authority
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3279_zhtmCq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3279, asked jointly with 11 other member(s).
+  - value:
+      date: '2026-08-07'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Distribution of Fertilizers  in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3289_q1ZsSN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3289.
+  - value:
+      date: '2026-08-10'
+      type: unstarred
+      ministry: Finance
+      subject: Role of PFMS in Strengthening Direct Benefit Transfer
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3465_soKxfm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-10'
+    checked: '2026-12-05'
+    note: Question No. 3465, asked jointly with 19 other member(s).
+  - value:
+      date: '2026-08-10'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Employer and Employee facilitation Framework under ELI Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3553_LcTcg9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-10'
+    checked: '2026-12-05'
+    note: Question No. 3553, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-08-11'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Progress under SMILE Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3728_5w1bqx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3728, asked jointly with 7 other member(s).
+  - value:
+      date: '2026-08-11'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Misleading Mobile Applications
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3751_Uf05QB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3751.
+  - value:
+      date: '2026-08-12'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Millet Procurement and Distribution under the Public Distribution System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3926_z9wZw4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+    note: Question No. 3926, asked jointly with 19 other member(s).
+  - value:
+      date: '2026-08-12'
+      type: unstarred
+      ministry: Science and Technology
+      subject: National Mission on Interdisciplinary Cyber-Physical Systems (NM-ICPS)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3942_fT0hSL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+    note: Question No. 3942, asked jointly with 2 other member(s).
+  - value:
+      date: '2026-08-12'
+      type: unstarred
+      ministry: Railways
+      subject: Rollout of Kavach 4.0 on South Western Railway Zone
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4059_BFkcEg.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: P C Mohan, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4321
+      tier: 1
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+    note: Question No. 4059.
+  debates:
+  - value:
+      date: '2026-07-22'
+      title: Regarding need to constitute a regulatory body to prevent deepfake videos and to control misuse of Artificial
+        Intelligence in the country
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: P C Mohan'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: Debates (Participated in 8 Debates)
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-30'
+      title: Regarding need to take comprehensive measures to address growing threat of absorption of microplastics in food
+        chain and human body
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: P C Mohan'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: Debates (Participated in 8 Debates)
+    as_of: '2026-03-30'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-16'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: P C Mohan'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: Debates (Participated in 8 Debates)
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-09'
+      title: Regarding need to expedite Bengaluru Suburban Rail Project and expand Namma Metro to address traffic congestion
+        in Bengaluru, Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: P C Mohan'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: Debates (Participated in 8 Debates)
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-02-05'
+      title: Regarding need to establish modern waste management clusters in Bengaluru, Karnataka under Swachh Bharat Mission
+        - under 2.
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: P C Mohan'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: Debates (Participated in 8 Debates)
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-11'
+      title: Regarding need for establishment of Regional Rapid Transit System (RRTS) Corridor in Bengaluru
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: P C Mohan'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: Debates (Participated in 8 Debates)
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-22'
+      title: Regarding increasing contamination of groundwater in Bengaluru Urban, Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: P C Mohan'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: Debates (Participated in 8 Debates)
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-06'
+      title: Regarding need to grant additional e-buses to Bengaluru under PM e-Bus Sewa Scheme
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: P C Mohan'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: Debates (Participated in 8 Debates)
+    as_of: '2025-02-06'
+    checked: '2026-12-05'
+  committees:
+  - value:
+      committee: Committee on Social Justice and Empowerment
+      role: Chairperson
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4321&locale=en
+      tier: 1
+      locator: '''Chairperson of the Committee on Social Justice and Empowerment'', period ''26-Sep-2024 onwards'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
+  - value:
+      committee: Committee on Estimates
+      role: Member
+      from: '2024-08-14'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4321&locale=en
+      tier: 1
+      locator: '''Member of the Committee on Estimates'', period ''14 Aug. 2024 onwards'''
+    as_of: '2024-08-14'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
+  - value:
+      committee: Committee on Welfare of Other Backward Classes
+      role: Member
+      from: '2022-09-16'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4321&locale=en
+      tier: 1
+      locator: '''Member, Committee on Welfare of Other Backward Classes'', period ''16 Sept. 2022 onwards'''
+    as_of: '2022-09-16'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
+  - value:
+      committee: Standing Committee on External Affairs
+      role: Member
+      from: '2019-09-13'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4321&locale=en
+      tier: 1
+      locator: '''Member, Standing Committee on External Affairs'', period ''13 Sept. 2019 onwards'''
+    as_of: '2019-09-13'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
+  - value:
+      committee: India-Australia Parliamentary Friendship Group
+      role: Member
+      from: '2026-02-25'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4321&locale=en
+      tier: 1
+      locator: '''Member, India-Australia Parliamentary Friendship Group'', period ''25 Feb 2026 onwards'''
+    as_of: '2026-02-25'
+    checked: '2026-12-05'
+    note: Sansad lists no end date.
+- lok_sabha: 17
+  attendance_pct:
+    value: 82
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: P. C. Mohan'
+      url: https://prsindia.org/mptrack/17th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 01-06-2019 to 10-02-2024.'
+  attendance_state_avg:
+    value: 71
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: P. C. Mohan'
+      url: https://prsindia.org/mptrack/17th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 79
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: P. C. Mohan'
+      url: https://prsindia.org/mptrack/17th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+  debates_count:
+    value: 9
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: P. C. Mohan'
+      url: https://prsindia.org/mptrack/17th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS state average 15.8, national average 46.7.
+  questions_count:
+    value: 189
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: P. C. Mohan'
+      url: https://prsindia.org/mptrack/17th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS state average 210, national average 210.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: P. C. Mohan'
+      url: https://prsindia.org/mptrack/17th-lok-sabha/p-c-mohan
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2024-02-10'
+    checked: '2026-12-05'
+    note: PRS national average 1.5; state average shown as N/A.

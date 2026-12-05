@@ -1,0 +1,205 @@
+mp_id: p-c-mohan
+name:
+  value: P C Mohan
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: P C Mohan, Bangalore Central'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1866
+    tier: 2
+    locator: Candidate name
+  as_of: '2024'
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri P C Mohan'; PRS 17th Lok Sabha page lists 'P. C. Mohan'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Mohan&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1963-07-24'
+  source:
+    name: Sansad, Lok Sabha member biography (P C Mohan)
+    url: https://sansad.in/api_ls/member/4321?locale=en
+    tier: 1
+    locator: 'dateOfBirth: 24-Jul-1963'
+  as_of: '1963-07-24'
+  checked: '2026-12-05'
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (P C Mohan)
+    url: https://sansad.in/api_ls/member/4321?locale=en
+    tier: 1
+    locator: 'partyFname: Bharatiya Janata Party (BJP)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Bangalore Central
+    source:
+      name: Sansad, Lok Sabha member biography (P C Mohan)
+      url: https://sansad.in/api_ls/member/4321?locale=en
+      tier: 1
+      locator: constituency field
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 25
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-25 (State code S10 Karnataka, PC 25); header 'Bangalore central-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '25-Bangalore Central' in the ECI Delimitation Order, 2008 (PDF page 209).
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-25 header ''Constituency Name & Code: Bangalore central-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Sansad members list also leaves categoryCode blank for this member, where reserved seats show (SC) or (ST).
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/4321?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/4321?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+photo:
+  image_url: https://upload.wikimedia.org/wikipedia/commons/d/da/P_C_Mohanin_Bengaluru_on_April_11%2C_2018_%28cropped%29.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:P_C_Mohanin_Bengaluru_on_April_11,_2018_(cropped).jpg
+  license: GODL-India
+  license_url: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
+  author: 'Vice President''s Secretariat'
+  checked: '2026-12-05'
+earlier_offices:
+- value:
+    office: Member, Karnataka Legislative Assembly (two terms)
+    from: '1999'
+    to: '2008'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4321&locale=en
+    tier: 1
+    locator: '''Member, Karnataka Legislative Assembly (Two terms)'', period ''1999-2008'''
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Constituency and party for these terms are not stated on the Sansad page (see gaps.yaml).
+- value:
+    office: Member of Parliament, 15th Lok Sabha (Bangalore Central)
+    from: '2009'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4321&locale=en
+    tier: 1
+    locator: '''Elected to 15th Lok Sabha'', period ''2009'''
+  as_of: '2009'
+  checked: '2026-12-05'
+- value:
+    office: Member of Parliament, 16th Lok Sabha (Bangalore Central)
+    from: '2014'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4321&locale=en
+    tier: 1
+    locator: '''Re-elected to 16th Lok Sabha (2nd term)'', period ''May, 2014'''
+  as_of: '2014'
+  checked: '2026-12-05'
+- value:
+    office: Member of Parliament, 17th Lok Sabha (Bangalore Central)
+    from: '2019-05-23'
+    to: '2024-06-05'
+  source:
+    name: 'PRS Legislative Research, MP Track, 17th Lok Sabha: P. C. Mohan'
+    url: https://prsindia.org/mptrack/17th-lok-sabha/p-c-mohan
+    tier: 2
+    locator: Start of Term / End of Term
+  as_of: '2024-06-05'
+  checked: '2026-12-05'
+current_roles:
+- value:
+    role: Chairperson
+    body: Committee on Social Justice and Empowerment
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4321&locale=en
+    tier: 1
+    locator: '''Chairperson of the Committee on Social Justice and Empowerment'', period ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date.
+- value:
+    role: Member
+    body: Committee on Estimates
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4321&locale=en
+    tier: 1
+    locator: '''Member of the Committee on Estimates'', period ''14 Aug. 2024 onwards'''
+  as_of: '2024-08-14'
+  checked: '2026-12-05'
+  note: Sansad lists no end date.
+- value:
+    role: Member
+    body: Committee on Welfare of Other Backward Classes
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4321&locale=en
+    tier: 1
+    locator: '''Member, Committee on Welfare of Other Backward Classes'', period ''16 Sept. 2022 onwards'''
+  as_of: '2022-09-16'
+  checked: '2026-12-05'
+  note: Sansad lists no end date.
+- value:
+    role: Member
+    body: Standing Committee on External Affairs
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4321&locale=en
+    tier: 1
+    locator: '''Member, Standing Committee on External Affairs'', period ''13 Sept. 2019 onwards'''
+  as_of: '2019-09-13'
+  checked: '2026-12-05'
+  note: Sansad lists no end date.
+- value:
+    role: Member
+    body: India-Australia Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=4321&locale=en
+    tier: 1
+    locator: '''Member, India-Australia Parliamentary Friendship Group'', period ''25 Feb 2026 onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date.
+contact:
+  email:
+    value: contact@pcmohan.com
+    source:
+      name: Sansad, Lok Sabha members list (18th Lok Sabha)
+      url: https://sansad.in/api_ls/member?loksabha=18&searchText=Mohan&page=1&size=10&locale=en
+      tier: 1
+      locator: email field
+    as_of: 2025-08
+    checked: '2026-12-05'
+  address:
+    value: 7 Tyagaraja Marg, New Delhi NCT of Delhi, 110011
+    source:
+      name: Sansad, Lok Sabha members list (18th Lok Sabha)
+      url: https://sansad.in/api_ls/member?loksabha=18&searchText=Mohan&page=1&size=10&locale=en
+      tier: 1
+      locator: presentFaddr, presentLaddr
+    as_of: 2025-08
+    checked: '2026-12-05'
+    note: Present (Delhi) address as listed by Sansad.

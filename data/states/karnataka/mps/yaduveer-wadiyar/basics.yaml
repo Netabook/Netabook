@@ -1,0 +1,122 @@
+mp_id: yaduveer-wadiyar
+name:
+  value: Yaduveer Krishnadatta Chamaraja Wadiyar
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Yaduveer Krishnadatta Chamaraja Wadiyar, Mysore'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1900
+    tier: 2
+    locator: Candidate name
+  as_of: '2024'
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri Yaduveer Wadiyar'; PRS lists 'Yaduveer Wadiyar'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha member biography (Yaduveer Wadiyar)
+    url: https://sansad.in/api_ls/member/5682?locale=en
+    tier: 1
+    locator: 'gender (members list: Male)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1992-03-24'
+  source:
+    name: Sansad, Lok Sabha member biography (Yaduveer Wadiyar)
+    url: https://sansad.in/api_ls/member/5682?locale=en
+    tier: 1
+    locator: 'Date of birth: 24-Mar-1992'
+  as_of: '1992-03-24'
+  checked: '2026-12-05'
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (Yaduveer Wadiyar)
+    url: https://sansad.in/api_ls/member/5682?locale=en
+    tier: 1
+    locator: 'Party: Bharatiya Janata Party (BJP)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Mysore
+    source:
+      name: Sansad, Lok Sabha member biography (Yaduveer Wadiyar)
+      url: https://sansad.in/api_ls/member/5682?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 21
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-21 (State code S10 Karnataka, PC 21); header 'Mysore-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '21-Mysore' in the ECI Delimitation Order, 2008 (PDF page 208).
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-21 header ''Constituency Name & Code: Mysore-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5682?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5682?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+earlier_offices: []
+current_roles:
+- value:
+    role: Member
+    body: Committee on Science and Technology, Environment, Forests and Climate Change
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5682&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Science and Technology, Environment, Forests and Climate Change'', period
+      ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: India-Japan Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5682&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India-Japan Parliamentary Friendship Group'', period ''25 Feb 2026 onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: ykc.wadiyar@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Yaduveer Wadiyar)
+      url: https://sansad.in/api_ls/member/5682?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Sansad also lists ykcwadiyar@gmail.com.
+  address:
+    value: Flat No. B16, Tower B1, Central Government, Type-7, Residential Complex, DDU Marg, Press Enclave, New Delhi 110002
+    source:
+      name: Sansad, Lok Sabha member biography (Yaduveer Wadiyar)
+      url: https://sansad.in/api_ls/member/5682?locale=en
+      tier: 1
+      locator: Present address
+    as_of: '2026-12-05'
+    checked: '2026-12-05'

@@ -1,0 +1,941 @@
+affidavits:
+- election_year: 2004
+  house: lok_sabha
+  constituency: Dharwad North
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+    url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+    tier: 2
+  education:
+    value:
+      qualification: B.A
+      year: '1984'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+      url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+      tier: 2
+      locator: Educational Details
+    as_of: '2004'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.A(1984)''. MyNeta category: Graduate.'
+  occupation_self:
+    value: Not shown on source page
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+      url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+      tier: 2
+      locator: Page header (no profession field shown)
+    as_of: '2004'
+    checked: '2026-12-05'
+    note: The MyNeta page for this affidavit shows no profession field; logged in gaps.yaml.
+  assets:
+    movable:
+      value: 474147
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+        url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+        tier: 2
+        locator: 'Details of Movable Assets: Totals (Calculated as Sum of Values)'
+      as_of: '2004'
+      checked: '2026-12-05'
+      note: MyNeta shows no affidavit gross-total row for this table; the figure recorded is MyNeta's 'Totals (Calculated as
+        Sum of Values)'.
+    immovable:
+      value: 7286041
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+        url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+        tier: 2
+        locator: 'Details of Immovable Assets: Totals'
+      as_of: '2004'
+      checked: '2026-12-05'
+    total:
+      value: 7760188
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+        url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2004'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 20000
+        vehicles: 364147
+        jewellery: 90000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+        url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2004'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': bank_deposits, investments, other. Rows not mapped to a category and
+        not included: (b) LIC or other insurance Policies: 7,25,000."
+  liabilities:
+    value: 30067745
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+      url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+      tier: 2
+      locator: 'Details of Liabilities: Totals'
+    as_of: '2004'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 4
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+        url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2004'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+        url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+        tier: 2
+        locator: 'Cases where convicted: No Cases'
+      as_of: '2004'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: Case No.350/96, CC No.615/98
+        sections:
+        - act: Indian Penal Code
+          section: '143'
+          description: Being member of an unlawful assembly
+        - act: Indian Penal Code
+          section: '147'
+          description: Punishment for Rioting
+        - act: Indian Penal Code
+          section: '341'
+          description: wrongful restraint
+        - act: Indian Penal Code
+          section: '323'
+          description: voluntarily causing hurt
+        - act: Indian Penal Code
+          section: '352'
+          description: assault or criminal force otherwise than on grave provocation
+        - act: Indian Penal Code
+          section: '353'
+          description: Assault or criminal force to deter public servant from discharge of his duty
+        - act: Indian Penal Code
+          section: '435'
+          description: Mischief by destroying or moving, etc., a land- mark fixed by public authority Mischief by fire or
+            explosive substance with intent to cause damage to amount of one hundred or (in case of agricultural
+            produce) ten rupees
+        - act: Indian Penal Code
+          section: '506'
+          description: criminal intimidation
+        - act: Indian Penal Code
+          section: '427'
+          description: Mischief causing damage to the amount of fifty rupees
+        - act: Indian Penal Code
+          section: '149'
+          description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+        charges_framed: null
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+        url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where accused, serial 1'
+      as_of: '2004'
+      checked: '2026-12-05'
+      note: Declared as 'Date 21-08-96'. Listed by MyNeta under 'Cases where accused'; charges framed not stated. Descriptions
+        are MyNeta's wording of the sections.
+    - value:
+        case_number: Case No.91/98, CC No.281/99
+        sections:
+        - act: Indian Penal Code
+          section: '143'
+          description: Being member of an unlawful assembly
+        - act: Indian Penal Code
+          section: '147'
+          description: Punishment for Rioting
+        - act: Indian Penal Code
+          section: '353'
+          description: Assault or criminal force to deter public servant from discharge of his duty
+        - act: Indian Penal Code
+          section: '427'
+          description: Mischief causing damage to the amount of fifty rupees
+        - act: Indian Penal Code
+          section: '149'
+          description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+        charges_framed: null
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+        url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where accused, serial 2'
+      as_of: '2004'
+      checked: '2026-12-05'
+      note: Declared as 'Date 13-04-98'. Listed by MyNeta under 'Cases where accused'; charges framed not stated. Descriptions
+        are MyNeta's wording of the sections.
+    - value:
+        case_number: Case No.44/97, CC No.80/99
+        sections:
+        - act: Indian Penal Code
+          section: '452'
+          description: House-trespass after preparation for hurt, assault or wrongful restraint
+        - act: Indian Penal Code
+          section: '148'
+          description: Rioting, armed with deadly weapon
+        - act: Indian Penal Code
+          section: '427'
+          description: Mischief causing damage to the amount of fifty rupees
+        - act: Indian Penal Code
+          section: '149'
+          description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+        charges_framed: null
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+        url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where accused, serial 3'
+      as_of: '2004'
+      checked: '2026-12-05'
+      note: Declared as 'Date 30-01-97'. Listed by MyNeta under 'Cases where accused'; charges framed not stated. Descriptions
+        are MyNeta's wording of the sections.
+    - value:
+        case_number: Case No.350/95, CC No.175/02
+        sections:
+        - act: Indian Penal Code
+          section: '143'
+          description: Being member of an unlawful assembly
+        - act: Indian Penal Code
+          section: '147'
+          description: Punishment for Rioting
+        - act: Indian Penal Code
+          section: '341'
+          description: wrongful restraint
+        - act: Indian Penal Code
+          section: '353'
+          description: Assault or criminal force to deter public servant from discharge of his duty
+        - act: Indian Penal Code
+          section: '149'
+          description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+        charges_framed: null
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Pralhad Joshi, Dharwad North'
+        url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1723
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where accused, serial 4'
+      as_of: '2004'
+      checked: '2026-12-05'
+      note: Declared as 'Date 7-10-95'. Listed by MyNeta under 'Cases where accused'; charges framed not stated. Descriptions
+        are MyNeta's wording of the sections.
+- election_year: 2009
+  house: lok_sabha
+  constituency: Dharwad
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: Pralhad Joshi, Dharwad'
+    url: https://www.myneta.info/ls2009/candidate.php?candidate_id=4597
+    tier: 2
+  education:
+    value:
+      qualification: B.A
+      institution: Kadasiddeshwara Arts Collage Hubli Affiliated to The Karnataka University Dharwad
+      year: '1983'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=4597
+      tier: 2
+      locator: Educational Details
+    as_of: '2009'
+    checked: '2026-12-05'
+    note: 'Declared: ''S.S.L.C From New English School Hubli In 1978 & B.A From Kadasiddeshwara Arts Collage Hubli
+      Affiliated to The Karnataka University Dharwad In 1983''. MyNeta category: Graduate.'
+  occupation_self:
+    value: Not shown on source page
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=4597
+      tier: 2
+      locator: Page header (no profession field shown)
+    as_of: '2009'
+    checked: '2026-12-05'
+    note: The MyNeta page for this affidavit shows no profession field; logged in gaps.yaml.
+  assets:
+    movable:
+      value: 6843924
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=4597
+        tier: 2
+        locator: 'Details of Movable Assets: Totals (sum of self, spouse and dependents)'
+      as_of: '2009'
+      checked: '2026-12-05'
+    immovable:
+      value: 7568750
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=4597
+        tier: 2
+        locator: 'Details of Immovable Assets: Totals'
+      as_of: '2009'
+      checked: '2026-12-05'
+    total:
+      value: 14412674
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=4597
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2009'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 70000
+        bank_deposits: 952404
+        investments: 595000
+        vehicles: 850000
+        jewellery: 578000
+        other: 3798520
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=4597
+        tier: 2
+        locator: 'Details of Movable Assets: rows i to vii, ''Rs'' total column'
+      as_of: '2009'
+      checked: '2026-12-05'
+      note: 'Movable assets only. Cash: row i; bank_deposits: row ii; investments: row iii (bonds, debentures, shares);
+        vehicles: row v; jewellery: row vi; other: row vii (other assets). LIC policies (row iv(b)) are marked on the
+        page as not counted in total assets and are not included.'
+  liabilities:
+    value: 3182357
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=4597
+      tier: 2
+      locator: 'Details of Liabilities: Totals'
+    as_of: '2009'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=4597
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2009'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=4597
+        tier: 2
+        locator: 'Details of Criminal Cases: No criminal cases'
+      as_of: '2009'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2014
+  house: lok_sabha
+  constituency: Dharwad
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+    url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+    tier: 2
+  education:
+    value:
+      qualification: B.A.
+      institution: Kandsiddeshwar Art Collage Hubli Karnataka university
+      year: '1983'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+      tier: 2
+      locator: Educational Details
+    as_of: '2014'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.A. Kandsiddeshwar Art Collage Hubli Karnataka university 1983''. MyNeta category: Graduate.'
+  occupation_self:
+    value: Social Worker & Buisness
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+      tier: 2
+      locator: 'Profession or Occupation: Self'
+    as_of: '2014'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Private Service
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+      tier: 2
+      locator: 'Profession or Occupation: Spouse'
+    as_of: '2014'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 13992058
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2014'
+      checked: '2026-12-05'
+    immovable:
+      value: 27987600
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2014'
+      checked: '2026-12-05'
+    total:
+      value: 41979658
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2014'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 60000
+        bank_deposits: 1602116
+        investments: 2317600
+        vehicles: 545000
+        jewellery: 3678500
+        other: 3196752
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2014'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc:
+        13,06,076; (b) LIC or other insurance Policies: 12,61,014; Personal loans/advance given: 25,000."
+  liabilities:
+    value: 6739989
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2014'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2014'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2012-2013
+      self: 554030
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2014'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2014'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=1075
+        tier: 2
+        locator: 'Cases where convicted: No Cases'
+      as_of: '2014'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2019
+  house: lok_sabha
+  constituency: Dharwad
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+    url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+    tier: 2
+  education:
+    value:
+      qualification: B.A.
+      institution: Karnataka University
+      year: '1983'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+      tier: 2
+      locator: Educational Details
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.A. Karnataka University 1983''. MyNeta category: Graduate.'
+  occupation_self:
+    value: Social service & bussiness
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+      tier: 2
+      locator: 'Profession or Occupation: Self'
+    as_of: '2019'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Services(private)
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+      tier: 2
+      locator: 'Profession or Occupation: Spouse'
+    as_of: '2019'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Salry from loksabha and partner in the bussiness. Spouse: income salary. Dependent: Nil.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2019'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 30425512.28
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: Movable (30425512.28) plus immovable (80958935) does not equal the declared total (111384447); each figure is
+        recorded as shown on the page.
+    immovable:
+      value: 80958935
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2019'
+      checked: '2026-12-05'
+    total:
+      value: 111384447
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2019'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 370000
+        bank_deposits: 1770997.95
+        investments: 4119588.85
+        vehicles: 290334
+        jewellery: 3701500
+        other: 13819198.13
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc:
+        61,99,891.80; Personal loans/advance given: 1,54,000."
+  liabilities:
+    value: 51736254
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2019'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2019'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2017-2018
+      self: 5354096
+      spouse: 399990
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2016-2017
+      self: 5510928
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2015-2016
+      self: 5002635
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2014-2015
+      self: 5205361
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2013-2014
+      self: 3570723
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases'
+      as_of: '2019'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+        tier: 2
+        locator: 'Cases where Convicted: No Cases'
+      as_of: '2019'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: 0032/2018
+        police_station: Kasaba Pet P.S. Hubli
+        court: JMFC IIIrd Court Hubli
+        sections:
+        - act: Indian Penal Code
+          section: 153A
+          description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence,
+            language, etc., and doing acts prejudicial to maintenance of harmony
+        - act: Indian Penal Code
+          section: '298'
+          description: Uttering, words, etc., with deliberate intent to wound the religious feelings of any person
+        charges_framed: false
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=10408
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending, serial 1'
+      as_of: '2019'
+      checked: '2026-12-05'
+      note: 'FIR No. as declared: ''03.02.2018 Dated 31.03.2018 Kasaba Pet P.S.Hubli''. Charges framed: ''No''. Descriptions
+        are MyNeta''s wording of the sections.'
+- election_year: 2024
+  house: lok_sabha
+  constituency: Dharwad
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+    tier: 2
+  education:
+    value:
+      qualification: Bachelor of Arts
+      institution: Kadasiddeshwar Arts College Hubli affiliated to the Karnataka University Dharwad
+      year: '1983'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''Bachelor of Arts Kadasiddeshwar Arts College Hubli affiliated to the Karnataka University Dharwad
+      1983''. MyNeta category: Graduate.'
+  occupation_self:
+    value: Social Service & Business
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+      tier: 2
+      locator: 'Profession or Occupation: Self'
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Private Services & Business
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+      tier: 2
+      locator: 'Profession or Occupation: Spouse'
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Salary from Lokasabha. Spouse: Income from Salary & Business. Dependent: Not Applicable.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    movable:
+      value: 89837988
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    immovable:
+      value: 121122965
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: Total of self (Rs 11,24,83,485) and spouse (Rs 86,39,480) as printed.
+    total:
+      value: 210960953
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 210000
+        bank_deposits: 9235812
+        investments: 16269105
+        jewellery: 6675400
+        other: 12600930
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': vehicles. Rows not mapped to a category and not included: (a) NSS,
+        Postal Savings etc: 34,53,155; (b) LIC or other insurance Policies: 27,73,697; Personal loans/advance given:
+        3,86,19,885."
+  liabilities:
+    value: 80123332
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2022-2023
+      self: 3493608
+      spouse: 18107868
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-2022
+      self: 2080895
+      spouse: 15397218
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-2021
+      self: 2833248
+      spouse: 6560256
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-2020
+      self: 4625505
+      spouse: 3776375
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-2019
+      self: 6334315
+      spouse: 527710
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2024'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Pralhad Joshi, Dharwad'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3567
+        tier: 2
+        locator: 'Details of Criminal Cases: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items: []
+asset_change:
+- value: 6652486
+  derived: true
+  formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2009 minus 2004)
+  inputs:
+  - affidavits[1].assets.total
+  - affidavits[0].assets.total
+- value: 27566984
+  derived: true
+  formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2014 minus 2009)
+  inputs:
+  - affidavits[2].assets.total
+  - affidavits[1].assets.total
+- value: 69404789
+  derived: true
+  formula: affidavits[3].assets.total - affidavits[2].assets.total (rupees, 2019 minus 2014)
+  inputs:
+  - affidavits[3].assets.total
+  - affidavits[2].assets.total
+- value: 99576506
+  derived: true
+  formula: affidavits[4].assets.total - affidavits[3].assets.total (rupees, 2024 minus 2019)
+  inputs:
+  - affidavits[4].assets.total
+  - affidavits[3].assets.total
