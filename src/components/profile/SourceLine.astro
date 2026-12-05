@@ -26,6 +26,6 @@ const shown = rows.slice(0, 4);
     {shown.map((r) => (
       <span>{r.first.fact.source.name} <span class="tier">Tier {r.first.fact.source.tier}</span> · as of {r.asof} · checked {r.checked}{r.n > 1 && ` · ${r.n} facts`}<Cite fact={r.first.fact} file={file} path={r.first.path} label={label} /></span>
     ))}
-    {rows.length > shown.length && <span>and {rows.length - shown.length} more sources, each marked in the table view</span>}
+    {rows.length > shown.length && <span>and {rows.length - shown.length} more sources, each marked beside its fact</span>}
   </p>
 )}

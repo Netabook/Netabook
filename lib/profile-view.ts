@@ -11,6 +11,20 @@ export function niceMax(n: number): number {
   return 10 * k;
 }
 
+/** Axis with round tick steps (1, 2, 2.5, 5 × 10^k, integers when asked): returns the axis end and its ticks. */
+export function niceAxis(max: number, target = 4, integer = false): { max: number; ticks: Tick[] } {
+  const m = Math.max(max, integer ? 1 : 1e-9);
+  const k = Math.pow(10, Math.floor(Math.log10(m / target)));
+  const steps = [0.5, 1, 2, 2.5, 5, 10, 20].map((x) => x * k).filter((st) => !integer || Number.isInteger(st) && st >= 1);
+  let best = { top: Infinity, n: 0, st: 1 };
+  for (const st of steps.length ? steps : [1]) {
+    const n = Math.max(1, Math.ceil(m / st));
+    if (n > target + 1) continue;
+    if (n * st < best.top) best = { top: n * st, n, st };
+  }
+  return { max: best.top, ticks: Array.from({ length: best.n + 1 }, (_, i) => ({ v: i * best.st, p: (i / best.n) * 100 })) };
+}
+
 /** Evenly spaced ticks from 0 to max, with their position as a percentage. */
 export function ticks(max: number, count = 4): Tick[] {
   return Array.from({ length: count + 1 }, (_, i) => ({ v: (max / count) * i, p: (i / count) * 100 }));
