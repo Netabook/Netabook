@@ -1,0 +1,83 @@
+elections:
+- value:
+    year: 2004
+    house: lok_sabha
+    constituency: Chikkodi
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2004 affidavit: Jigajinagi Ramesh Chandappa, Chikkodi'
+    url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1698
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2004'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI reports for 2004 are not reachable (see
+    gaps.yaml).'
+- value:
+    year: 2009
+    house: lok_sabha
+    constituency: Bijapur
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2009 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+    url: https://www.myneta.info/ls2009/candidate.php?candidate_id=631
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2009'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI reports for 2009 are not reachable (see
+    gaps.yaml).'
+- value:
+    year: 2014
+    house: lok_sabha
+    constituency: Bijapur
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2014 affidavit: Ramesh Jigajinagi, Bijapur'
+    url: https://www.myneta.info/ls2014/candidate.php?candidate_id=840
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2014'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI reports for 2014 are not reachable (see
+    gaps.yaml).'
+- value:
+    year: 2019
+    house: lok_sabha
+    constituency: Bijapur
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2019 affidavit: Jigajinagi Ramesh Chandappa, Bijapur'
+    url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7031
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2019'
+  checked: '2026-12-05'
+  note: 'Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI reports for 2019 are on old.eci.gov.in,
+    which is refused by the network (see gaps.yaml).'
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Bijapur
+    party: BJP
+    result: won
+    votes: 672781
+    vote_pct: 52.21
+    margin: 77229
+    position: 1
+    turnout_pct: 66.59
+    electors: 1947976
+    nota_votes: 7502
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-4 (Karnataka, Bijapur-SC): Electors Total, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: Votes (672781) and vote share over total valid votes (52.21%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Bijapur / RAMESH JIGAJINAGI. Position 1 = 'Winner' row in Report 32.

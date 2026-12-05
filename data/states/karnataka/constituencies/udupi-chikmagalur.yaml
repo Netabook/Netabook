@@ -1,0 +1,77 @@
+pc_id: udupi-chikmagalur
+state: karnataka
+number:
+  value: 15
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 15 (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Udupi Chikmagalur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 15 (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-15 header 'Udupi Chikmagalur-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 119
+    name: Kundapura
+    district: Udupi
+  - number: 120
+    name: Udupi
+    district: Udupi
+  - number: 121
+    name: Kapu
+    district: Udupi
+  - number: 122
+    name: Karkal
+    district: Udupi
+  - number: 123
+    name: Sringeri
+    district: Chickmagalur
+  - number: 124
+    name: Mudigere
+    district: Chickmagalur
+  - number: 125
+    name: Chikmagalur
+    district: Chickmagalur
+  - number: 126
+    name: Tarikere
+    district: Chickmagalur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 15 entry (PDF page 208); assembly constituencies 119-122 listed under ''16 – DISTRICT : UDUPI'' and 123-126
+      under ''17 – DISTRICT : CHICKMAGALUR'' (PDF pages 193-194)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order; 124 Mudigere is listed as '(SC)'. Districts are the 2008 names 'Udupi'
+    and 'Chickmagalur'.
+districts:
+  value:
+  - Udupi
+  - Chickmagalur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 119-126 under ''16 – DISTRICT : UDUPI'' and ''17 – DISTRICT : CHICKMAGALUR'' (PDF pages
+      193-194)'
+  as_of: '2008'
+  checked: '2026-12-05'

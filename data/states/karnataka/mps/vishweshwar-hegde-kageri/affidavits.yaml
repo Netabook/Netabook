@@ -1,0 +1,578 @@
+affidavits:
+- election_year: 2013
+  house: assembly
+  constituency: Sirsi
+  document:
+    name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Hegde Vishweshwar, Sirsi'
+    url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=16
+    tier: 2
+  education:
+    value:
+      qualification: B.Com
+      institution: Dharwad
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Hegde Vishweshwar, Sirsi'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=16
+      tier: 2
+      locator: Educational Details
+    as_of: '2013'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.Com FROM DHARWAD''. MyNeta category: Graduate.'
+  occupation_self:
+    value: Agriculture
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Hegde Vishweshwar, Sirsi'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=16
+      tier: 2
+      locator: Self Profession
+    as_of: '2013'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: House wife
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Hegde Vishweshwar, Sirsi'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=16
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2013'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 8500000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Hegde Vishweshwar, Sirsi'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=16
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
+      as_of: '2013'
+      checked: '2026-12-05'
+    total:
+      value: 30870983
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Hegde Vishweshwar, Sirsi'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=16
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2013'
+      checked: '2026-12-05'
+  liabilities:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Hegde Vishweshwar, Sirsi'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=16
+      tier: 2
+      locator: 'Assets & Liabilities: Liabilities'
+    as_of: '2013'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Hegde Vishweshwar, Sirsi'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=16
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2013'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2011-12
+      self: 720262
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Hegde Vishweshwar, Sirsi'
+      url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=16
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2012'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Hegde Vishweshwar, Sirsi'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=16
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2013'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2013 affidavit: Hegde Vishweshwar, Sirsi'
+        url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=16
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2013'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2018
+  house: assembly
+  constituency: Sirsi
+  document:
+    name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: Hegde Vishweshwar, Sirsi'
+    url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5839
+    tier: 2
+  education:
+    value:
+      qualification: B.COM
+      institution: Karnataka colleage darawada bangalore university
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: Hegde Vishweshwar, Sirsi'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5839
+      tier: 2
+      locator: Educational Details
+    as_of: '2018'
+    checked: '2026-12-05'
+    note: 'Declared: ''B.COM Karnataka colleage darawada bangalore university 1981-82''. MyNeta category: Graduate. Year as
+      declared is ''1981-82''.'
+  occupation_self:
+    value: Agriculture
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: Hegde Vishweshwar, Sirsi'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5839
+      tier: 2
+      locator: Self Profession
+    as_of: '2018'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Housewife
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: Hegde Vishweshwar, Sirsi'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5839
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2018'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 25500000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: Hegde Vishweshwar, Sirsi'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5839
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
+      as_of: '2018'
+      checked: '2026-12-05'
+    total:
+      value: 74618553
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: Hegde Vishweshwar, Sirsi'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5839
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2018'
+      checked: '2026-12-05'
+  liabilities:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: Hegde Vishweshwar, Sirsi'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5839
+      tier: 2
+      locator: 'Assets & Liabilities: Liabilities'
+    as_of: '2018'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: Hegde Vishweshwar, Sirsi'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5839
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2018'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2016-17
+      self: 1113630
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: Hegde Vishweshwar, Sirsi'
+      url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5839
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2017'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: Hegde Vishweshwar, Sirsi'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5839
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2018'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2018 affidavit: Hegde Vishweshwar, Sirsi'
+        url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5839
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2018'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2023
+  house: assembly
+  constituency: Sirsi
+  document:
+    name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+    url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+    tier: 2
+  education:
+    value:
+      qualification: Bachelor of Commerce
+      institution: Karnataka of College Dharwad, Karnataka University Dharwad
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+      tier: 2
+      locator: Educational Details
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: 'Declared: ''Bachelor of Commerce in Karnataka of College Dharwad, Karnataka University Dharwad, - 1981-82''. MyNeta
+      category: Graduate. Year as declared is ''1981-82''.'
+  occupation_self:
+    value: Agriculture
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+      tier: 2
+      locator: Self Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: House Wife
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2023'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: MLAs Salary from Government & Agriculture. Spouse: No. Dependent: No.'
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2023'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 73500000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
+      as_of: '2023'
+      checked: '2026-12-05'
+    total:
+      value: 163009354
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2023'
+      checked: '2026-12-05'
+  liabilities:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+      tier: 2
+      locator: 'Assets & Liabilities: Liabilities'
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2023'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2021-22
+      self: 2648050
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 1458710
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 1853860
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 1658440
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2017-18
+      self: 968540
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+      url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2018'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2023'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Karnataka Assembly 2023 affidavit: Kageri Vishweshwar Hegde, Sirsi'
+        url: https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=8335
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2023'
+      checked: '2026-12-05'
+    items: []
+- election_year: 2024
+  house: lok_sabha
+  constituency: Uttara Kannada
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+    tier: 2
+  education:
+    value:
+      qualification: B. Com
+      institution: Karnataka College, Dharwad, Karnataka University
+      year: '1982'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''B. Com from Karnataka College, Dharwad, Karnataka University 1982''. MyNeta category: Graduate.'
+  occupation_self:
+    value: Ex Member of Legislative Assembly, Karnataka & Agriculturist
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: House Wife
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Assembly Pension, Agricultural Income and Interest Income. Spouse: Interest Income. Dependent: Interest
+      Income & Salary Income.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 65000000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    total:
+      value: 167409004
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+  liabilities:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+      tier: 2
+      locator: 'Assets & Liabilities: Liabilities'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: 2022-23
+      self: 3631300
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2021-22
+      self: 2898049
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2020-21
+      self: 1671107
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2019-20
+      self: 2063855
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2020'
+    checked: '2026-12-05'
+  - value:
+      financial_year: 2018-19
+      self: 2682192
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Hegde Vishweshwar, Uttara Kannada'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3407
+        tier: 2
+        locator: 'Crime-O-Meter: No criminal cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items: []
+asset_change:
+- value: 43747570
+  derived: true
+  formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2018 minus 2013)
+  inputs:
+  - affidavits[1].assets.total
+  - affidavits[0].assets.total
+- value: 88390801
+  derived: true
+  formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2023 minus 2018)
+  inputs:
+  - affidavits[2].assets.total
+  - affidavits[1].assets.total
+- value: 4399650
+  derived: true
+  formula: affidavits[3].assets.total - affidavits[2].assets.total (rupees, 2024 minus 2023)
+  inputs:
+  - affidavits[3].assets.total
+  - affidavits[2].assets.total

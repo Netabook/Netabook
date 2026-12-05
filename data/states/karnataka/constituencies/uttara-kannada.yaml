@@ -1,0 +1,75 @@
+pc_id: uttara-kannada
+state: karnataka
+number:
+  value: 12
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 12 (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Uttara Kannada
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry 12 (PDF page 208)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-12 header 'Uttara Kannada-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 14
+    name: Khanapur
+    district: Belgaum
+  - number: 15
+    name: Kittur
+    district: Belgaum
+  - number: 76
+    name: Haliyal
+    district: Uttara Kannada
+  - number: 77
+    name: Karwar
+    district: Uttara Kannada
+  - number: 78
+    name: Kumta
+    district: Uttara Kannada
+  - number: 79
+    name: Bhatkal
+    district: Uttara Kannada
+  - number: 80
+    name: Sirsi
+    district: Uttara Kannada
+  - number: 81
+    name: Yellapur
+    district: Uttara Kannada
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 12 entry (PDF page 208); assembly constituencies 14-15 under ''1 – DISTRICT : BELGAUM'' (PDF page 178) and
+      76-81 under ''10 – DISTRICT : UTTARA KANNADA'' (PDF page 188)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. District names are the 2008 district names.
+districts:
+  value:
+  - Belgaum
+  - Uttara Kannada
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 14-15 under ''1 – DISTRICT : BELGAUM''; 76-81 under ''10 – DISTRICT : UTTARA KANNADA'''
+  as_of: '2008'
+  checked: '2026-12-05'

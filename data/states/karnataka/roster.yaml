@@ -5,31 +5,31 @@
 state: karnataka
 lok_sabha: 18
 mps:
-  - { mp_id: priyanka-jarkiholi, name: "Priyanka Jarkiholi", pc_number: 1, constituency: "Chikkodi", party: "INC", union_minister: false, verified: false }
+  - { mp_id: priyanka-jarkiholi, name: "Priyanka Jarkiholi", pc_number: 1, constituency: "Chikkodi", party: "INC", union_minister: false, verified: true }
   - { mp_id: jagadish-shettar, name: "Jagadish Shettar", pc_number: 2, constituency: "Belgaum", party: "BJP", union_minister: false, verified: false }
   - { mp_id: p-c-gaddigoudar, name: "P.C. Gaddigoudar", pc_number: 3, constituency: "Bagalkot", party: "BJP", union_minister: false, verified: true }
-  - { mp_id: ramesh-jigajinagi, name: "Ramesh Jigajinagi", pc_number: 4, constituency: "Bijapur", party: "BJP", union_minister: false, verified: false }
-  - { mp_id: radhakrishna-doddamani, name: "Radhakrishna Doddamani", pc_number: 5, constituency: "Gulbarga", party: "INC", union_minister: false, verified: false }
+  - { mp_id: ramesh-jigajinagi, name: "Ramesh Jigajinagi", pc_number: 4, constituency: "Bijapur", party: "BJP", union_minister: false, verified: true }
+  - { mp_id: radhakrishna-doddamani, name: "Radhakrishna Doddamani", pc_number: 5, constituency: "Gulbarga", party: "INC", union_minister: false, verified: true }
   - { mp_id: g-kumar-naik, name: "G. Kumar Naik", pc_number: 6, constituency: "Raichur", party: "INC", union_minister: false, verified: false }
-  - { mp_id: sagar-khandre, name: "Sagar Khandre", pc_number: 7, constituency: "Bidar", party: "INC", union_minister: false, verified: false }
+  - { mp_id: sagar-khandre, name: "Sagar Khandre", pc_number: 7, constituency: "Bidar", party: "INC", union_minister: false, verified: true }
   - { mp_id: k-rajashekar-hitnal, name: "K. Rajashekar Hitnal", pc_number: 8, constituency: "Koppal", party: "INC", union_minister: false, verified: false }
   - { mp_id: e-tukaram, name: "E. Tukaram", pc_number: 9, constituency: "Bellary", party: "INC", union_minister: false, verified: false }
-  - { mp_id: basavaraj-bommai, name: "Basavaraj Bommai", pc_number: 10, constituency: "Haveri", party: "BJP", union_minister: false, verified: false }
+  - { mp_id: basavaraj-bommai, name: "Basavaraj Bommai", pc_number: 10, constituency: "Haveri", party: "BJP", union_minister: false, verified: true }
   - { mp_id: pralhad-joshi, name: "Pralhad Joshi", pc_number: 11, constituency: "Dharwad", party: "BJP", union_minister: true, verified: false }
-  - { mp_id: vishweshwar-hegde-kageri, name: "Vishweshwar Hegde Kageri", pc_number: 12, constituency: "Uttara Kannada", party: "BJP", union_minister: false, verified: false }
-  - { mp_id: prabha-mallikarjun, name: "Prabha Mallikarjun", pc_number: 13, constituency: "Davanagere", party: "INC", union_minister: false, verified: false }
+  - { mp_id: vishweshwar-hegde-kageri, name: "Vishweshwar Hegde Kageri", pc_number: 12, constituency: "Uttara Kannada", party: "BJP", union_minister: false, verified: true }
+  - { mp_id: prabha-mallikarjun, name: "Prabha Mallikarjun", pc_number: 13, constituency: "Davanagere", party: "INC", union_minister: false, verified: true }
   - { mp_id: b-y-raghavendra, name: "B.Y. Raghavendra", pc_number: 14, constituency: "Shimoga", party: "BJP", union_minister: false, verified: false }
-  - { mp_id: kota-srinivas-poojary, name: "Kota Srinivas Poojary", pc_number: 15, constituency: "Udupi Chikmagalur", party: "BJP", union_minister: false, verified: false }
-  - { mp_id: shreyas-patel, name: "Shreyas Patel", pc_number: 16, constituency: "Hassan", party: "INC", union_minister: false, verified: false }
-  - { mp_id: brijesh-chowta, name: "Brijesh Chowta", pc_number: 17, constituency: "Dakshina Kannada", party: "BJP", union_minister: false, verified: false }
-  - { mp_id: govind-karjol, name: "Govind Karjol", pc_number: 18, constituency: "Chitradurga", party: "BJP", union_minister: false, verified: false }
-  - { mp_id: v-somanna, name: "V. Somanna", pc_number: 19, constituency: "Tumkur", party: "BJP", union_minister: true, verified: false }
-  - { mp_id: h-d-kumaraswamy, name: "H.D. Kumaraswamy", pc_number: 20, constituency: "Mandya", party: "JD(S)", union_minister: true, verified: false }
+  - { mp_id: kota-srinivas-poojary, name: "Kota Srinivas Poojary", pc_number: 15, constituency: "Udupi Chikmagalur", party: "BJP", union_minister: false, verified: true }
+  - { mp_id: shreyas-patel, name: "Shreyas Patel", pc_number: 16, constituency: "Hassan", party: "INC", union_minister: false, verified: true }
+  - { mp_id: brijesh-chowta, name: "Brijesh Chowta", pc_number: 17, constituency: "Dakshina Kannada", party: "BJP", union_minister: false, verified: true }
+  - { mp_id: govind-karjol, name: "Govind Karjol", pc_number: 18, constituency: "Chitradurga", party: "BJP", union_minister: false, verified: true }
+  - { mp_id: v-somanna, name: "V. Somanna", pc_number: 19, constituency: "Tumkur", party: "BJP", union_minister: true, verified: true }
+  - { mp_id: h-d-kumaraswamy, name: "H.D. Kumaraswamy", pc_number: 20, constituency: "Mandya", party: "JD(S)", union_minister: true, verified: true }
   - { mp_id: yaduveer-wadiyar, name: "Yaduveer Wadiyar", pc_number: 21, constituency: "Mysore", party: "BJP", union_minister: false, verified: false }
-  - { mp_id: sunil-bose, name: "Sunil Bose", pc_number: 22, constituency: "Chamarajanagar", party: "INC", union_minister: false, verified: false }
-  - { mp_id: c-n-manjunath, name: "C.N. Manjunath", pc_number: 23, constituency: "Bangalore Rural", party: "BJP", union_minister: false, verified: false }
+  - { mp_id: sunil-bose, name: "Sunil Bose", pc_number: 22, constituency: "Chamarajanagar", party: "INC", union_minister: false, verified: true }
+  - { mp_id: c-n-manjunath, name: "C.N. Manjunath", pc_number: 23, constituency: "Bangalore Rural", party: "BJP", union_minister: false, verified: true }
   - { mp_id: shobha-karandlaje, name: "Shobha Karandlaje", pc_number: 24, constituency: "Bangalore North", party: "BJP", union_minister: true, verified: false }
   - { mp_id: p-c-mohan, name: "P.C. Mohan", pc_number: 25, constituency: "Bangalore Central", party: "BJP", union_minister: false, verified: false }
-  - { mp_id: tejasvi-surya, name: "Tejasvi Surya", pc_number: 26, constituency: "Bangalore South", party: "BJP", union_minister: false, verified: false }
+  - { mp_id: tejasvi-surya, name: "Tejasvi Surya", pc_number: 26, constituency: "Bangalore South", party: "BJP", union_minister: false, verified: true }
   - { mp_id: k-sudhakar, name: "K. Sudhakar", pc_number: 27, constituency: "Chikkballapur", party: "BJP", union_minister: false, verified: false }
   - { mp_id: m-mallesh-babu, name: "M. Mallesh Babu", pc_number: 28, constituency: "Kolar", party: "JD(S)", union_minister: false, verified: false }

@@ -1,0 +1,81 @@
+elections:
+- value:
+    year: 2008
+    house: assembly
+    constituency: Mudhol
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Karnataka 2008 affidavit: Govind.M.Karjol, Mudhol'
+    url: https://www.myneta.info/karnatka2008/candidate.php?candidate_id=29
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: 'Votes and other figures not recorded: ECI assembly statistical reports were not reachable (see gaps.yaml). Month
+    of result not shown on the MyNeta page.'
+- value:
+    year: 2013
+    house: assembly
+    constituency: Mudhol
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Karnataka 2013 affidavit: Govind M Karjol, Mudhol'
+    url: https://www.myneta.info/karnataka2013/candidate.php?candidate_id=5
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2013'
+  checked: '2026-12-05'
+  note: Votes and other figures not recorded (see gaps.yaml).
+- value:
+    year: 2018
+    house: assembly
+    constituency: Mudhol
+    party: BJP
+    result: won
+  source:
+    name: 'MyNeta (ADR), Karnataka 2018 affidavit: Govind Makthappa Karajol, Mudhol'
+    url: https://www.myneta.info/karnataka2018/candidate.php?candidate_id=5991
+    tier: 2
+    locator: 'Candidate header: (Winner)'
+  as_of: '2018'
+  checked: '2026-12-05'
+  note: Votes and other figures not recorded (see gaps.yaml).
+- value:
+    year: 2023
+    house: assembly
+    constituency: Mudhol (SC)
+    party: BJP
+    result: lost
+  source:
+    name: MyNeta (ADR), Karnataka 2023, Mudhol (SC) candidate list
+    url: https://www.myneta.info/karnataka2023/index.php?action=show_candidates&constituency_id=628
+    tier: 2
+    locator: 'Candidate list: ''Timmapur Ramappa Balappa'' marked Winner; Govind Makthappa Karjol (BJP) listed without Winner
+      mark'
+  as_of: '2023'
+  checked: '2026-12-05'
+  note: Votes, margin and position not recorded (see gaps.yaml).
+- value:
+    year: 2024
+    house: lok_sabha
+    constituency: Chitradurga
+    party: BJP
+    result: won
+    votes: 684890
+    vote_pct: 50.22
+    margin: 48121
+    position: 1
+    turnout_pct: 73.65
+    electors: 1857385
+    nota_votes: 3190
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: 'Sheet S10-18 (Karnataka, Chitradurga-SC): Total Electors, Polling Percentage, NOTA, Result Winner, Margin'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: Votes (684890) and vote share over total valid votes (50.22%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls),
+    row Karnataka / Chitradurga / GOVIND MAKTHAPPA KARJOL. Position 1 = Winner row in Report 32.

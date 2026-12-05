@@ -1,0 +1,151 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/5625?locale=en
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/5625?locale=en
+  reason: Sansad's facebook and twitter fields are blank and no other approved page fetched names an account, so official_accounts
+    is not listed.
+- section: basics
+  item: state-government position dated 18-Jun-2009 to 08.05.2013
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+  reason: Sansad lists only 'State Government of Karnataka' with no office name, so it is not recorded in earlier_offices.
+- section: basics
+  item: committee memberships
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+  - https://sansad.in/api_ls/member/5625?locale=en
+  reason: Sansad positions held lists no committee membership for this member.
+- section: elections
+  item: '2023 Assembly elections (Varuna and Chamarajanagar): result, votes, margin'
+  looked_at:
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+  - https://www.eci.gov.in/
+  reason: MyNeta shows the candidacies but no 'Winner' mark and no results; no ECI 2023 Karnataka assembly report was found,
+    so the elections are not recorded.
+- section: elections
+  item: '2013 Assembly election (Vijayanagar): result, votes, margin'
+  looked_at:
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+  - https://www.eci.gov.in/
+  reason: MyNeta shows the candidacy but no 'Winner' mark and no result; no ECI 2013 report was found.
+- section: elections
+  item: Assembly elections of 1994, 1999, 2004; Council terms of 2010 and 2016
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+  - https://sansad.in/api_ls/member/5625?locale=en
+  - https://www.myneta.info/search_myneta.php?q=somanna
+  reason: Sansad lists the periods held but not the party or result of each contest; MyNeta search returns no 1994/1999/2004
+    or Council record for this member.
+- section: elections
+  item: votes, margin, turnout, electors, NOTA for 2018 and 2008 Assembly elections
+  looked_at:
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+  - https://www.myneta.info/karnatka2008/candidate.php?candidate_id=146
+  - https://www.eci.gov.in/
+  reason: No ECI assembly statistical report found; MyNeta pages do not show results figures.
+- section: affidavits
+  item: 2008 Assembly affidavit (Govindraj Nagar)
+  looked_at:
+  - https://www.myneta.info/karnatka2008/candidate.php?candidate_id=146
+  reason: MyNeta shows asset totals only; education category is 'Unknown' and no occupation is shown, and the readability
+    report says 'Bad Scan' and 'Page Missing' for liabilities, so required fields cannot be sourced and the affidavit is not
+    recorded.
+- section: affidavits
+  item: affidavits for 2004 and earlier, and Council elections
+  looked_at:
+  - https://www.myneta.info/search_myneta.php?q=somanna
+  reason: No MyNeta record found for these elections.
+- section: affidavits
+  item: movable assets total and breakdown, 2013, 2018, 2023 (both), 2024
+  looked_at:
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7376
+  - https://www.myneta.info/Karnataka2023/candidate.php?candidate_id=7894
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+  reason: MyNeta renders the movable-assets table through an obfuscated script that is not in the page HTML; only total and
+    immovable are shown. Movable is not derived by subtraction.
+- section: affidavits
+  item: by-holder split of assets (self/spouse/dependents)
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+  reason: 'Not recorded: MyNeta gives separate self and spouse figures only for immovable assets and totalling them would
+    require arithmetic.'
+- section: affidavits
+  item: income sources, 2013 and 2018
+  looked_at:
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+  reason: Not shown on the MyNeta pages.
+- section: affidavits
+  item: '2013 criminal cases (2): case details and sections'
+  looked_at:
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+  reason: MyNeta lists 2 cases (PCR No.25/2011, Case No. 60/2011; PCR No.32/2012, Case No. 63/2012) with no sections stated,
+    so items are not recorded (the schema requires at least one section); counts are recorded.
+- section: affidavits
+  item: legal description of Prevention of Corruption Act, 1988 section 13(1)(b)(d)(e) and 13(2), and IPC sections
+  looked_at:
+  - https://www.indiacode.nic.in/
+  reason: indiacode.nic.in did not respond from this environment. Descriptions use the affidavit / MyNeta page wording only.
+- section: affidavits
+  item: original ECI affidavit links
+  looked_at:
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1904
+  - https://affidavit.eci.gov.in/
+  reason: MyNeta pages do not link the ECI affidavit; affidavit.eci.gov.in is unreachable.
+- section: affidavits
+  item: 2013 and 2018 case status as declared
+  looked_at:
+  - https://www.myneta.info/karnataka2013/candidate.php?candidate_id=627
+  - https://www.myneta.info/karnataka2018/candidate.php?candidate_id=6037
+  reason: The affidavits describe the cases as under cognizance with a 'B' report/discharge history; status is recorded as
+    'pending' following MyNeta's case count, with the affidavit text in the note.
+- section: parliament
+  item: committee memberships and bills, 18th Lok Sabha
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+  - https://prsindia.org/mptrack/18th-lok-sabha/v-somanna
+  reason: Sansad positions held lists no committees; PRS reports 0 private member bills but ministers are not covered (see
+    not_applicable).
+- section: parliament
+  item: questions and debates lists
+  looked_at:
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5625
+  reason: Sansad questions search returns an empty list; the member is a Union minister and PRS does not report participation.
+- section: mplads
+  item: whole section
+  looked_at:
+  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=5625&house=LS
+  - https://mplads.mospi.gov.in/
+  reason: Sansad MPLADS endpoint returned an empty list; MPLADS dashboard data is not available as page HTML. Not checked
+    further.
+- section: duties
+  item: DISHA meetings and role
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in is not reachable from this environment; not retried.
+- section: duties
+  item: SAGY villages adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in not reachable from this environment; not retried.
+- section: promises
+  item: MP statements and party-manifesto items
+  looked_at:
+  - https://sansad.in/api_ls/member/5625?locale=en
+  reason: 'Not researched: no official X/Facebook account listed, so no tier 3 quote source is available; manifesto items
+    not fetched from an approved source.'
+- section: ministry
+  item: commitments with official progress data (Jal Shakti, Railways)
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=5625&locale=en
+  reason: 'Not researched: no ministry annual report, outcome budget or PIB document was fetched.'
