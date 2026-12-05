@@ -1,0 +1,26 @@
+---
+/** Every itemised question and debate of the current term, newest first, one source mark per row.
+ *  Rendered on its own page (/karnataka/<mp>/questions/) and fetched into the profile when Parliament opens. */
+import CiteLite from "./CiteLite.astro";
+import { formatDate } from "../../../lib/format.ts";
+interface Props { cur: { t: any; i: number }; file: string }
+const { cur, file } = Astro.props;
+const qs = (cur.t.questions ?? []).map((q: any, j: number) => ({ q, j })).sort((a: any, b: any) => (a.q.value.date < b.q.value.date ? 1 : -1));
+const ds = (cur.t.debates ?? []).map((d: any, j: number) => ({ d, j })).sort((a: any, b: any) => (a.d.value.date < b.d.value.date ? 1 : -1));
+---
+<div id="pl-lists" class="pl-lists">
+  {qs.length > 0 && (
+    <section>
+      <h3 class="sub-h">All {qs.length} questions</h3>
+      <div class="scroll-x"><table class="ledger"><thead><tr><th>Date</th><th>Ministry</th><th>Subject</th><th>Type</th></tr></thead>
+        <tbody>{qs.map(({ q, j }: any) => <tr><td class="num">{formatDate(q.value.date)}<CiteLite fact={q} file={file} path={`terms[${cur.i}].questions[${j}]`} label="Question" value={q.value.subject} /></td><td>{q.value.ministry}</td><td>{q.value.url ? <a href={q.value.url} target="_blank" rel="noopener noreferrer">{q.value.subject}</a> : q.value.subject}</td><td>{q.value.type}</td></tr>)}</tbody></table></div>
+    </section>
+  )}
+  {ds.length > 0 && (
+    <section>
+      <h3 class="sub-h">All {ds.length} debates</h3>
+      <div class="scroll-x"><table class="ledger"><thead><tr><th>Date</th><th>Debate</th><th>Type</th></tr></thead>
+        <tbody>{ds.map(({ d, j }: any) => <tr><td class="num">{formatDate(d.value.date)}<CiteLite fact={d} file={file} path={`terms[${cur.i}].debates[${j}]`} label="Debate" value={d.value.title} /></td><td>{d.value.title}</td><td>{d.value.type}</td></tr>)}</tbody></table></div>
+    </section>
+  )}
+</div>

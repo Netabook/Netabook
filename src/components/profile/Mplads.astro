@@ -3,12 +3,12 @@
  *  sanctioned vs spent for completed works, and a searchable works table.
  *  No per-year data exists, so nothing here is drawn as a time series. */
 import Cite from "../Cite.astro";
-import CiteLite from "./CiteLite.astro";
+
 import SourceLine from "./SourceLine.astro";
 import { formatInr, formatInrExact, formatDate } from "../../../lib/format.ts";
 import { ranked, pctOf } from "../../../lib/profile-view.ts";
-interface Props { M: any; file: string }
-const { M, file } = Astro.props;
+interface Props { M: any; file: string; worksHref: string }
+const { M, file, worksHref } = Astro.props;
 
 const works = (M.works ?? []).map((w: any, i: number) => ({ w, i, v: w.value }));
 const notes = (M.notes ?? []).map((n: any, i: number) => ({ n, i }));
@@ -33,9 +33,6 @@ const done = works.filter((x: any) => x.v.status === "completed" && x.v.spent_am
 const doneTop = done.slice(0, 12);
 const doneMax = Math.max(1, ...doneTop.flatMap((x: any) => [x.v.sanctioned_amount, x.v.spent_amount]));
 const sumS = done.reduce((t: number, x: any) => t + x.v.sanctioned_amount, 0), sumP = done.reduce((t: number, x: any) => t + x.v.spent_amount, 0);
-const sectors = [...new Set(works.map((x: any) => sectorName(x.v.sector)))].sort() as string[];
-const districts = [...new Set(works.map((x: any) => x.v.district))].sort() as string[];
-const PAGE = 20;
 ---
 <div class="blk-grid two">
   <figure class="chart span">
@@ -104,57 +101,11 @@ const PAGE = 20;
         <SourceLine file={file} label="MPLADS works" items={works.map((x: any) => ({ fact: x.w, path: `works[${x.i}]` }))} />
       </figure>
 
-      <div class="span works" data-works data-page={PAGE}>
+      <div class="span" data-lazy={worksHref} data-pick="[data-works]">
         <h3 class="sub-h">All {works.length} works</h3>
-        <p class="sub-s">Search by place or description, or filter by stage and sector. Figures are exact.</p>
-        <div class="filters" hidden>
-          <input type="search" data-q placeholder="Search works" aria-label="Search works" />
-          <select data-f="status" aria-label="Stage"><option value="">All stages</option>{byStatus.map((r) => <option value={r.s}>{STL[r.s]} ({r.n})</option>)}</select>
-          <select data-f="sector" aria-label="Sector"><option value="">All sectors</option>{sectors.map((s) => <option value={s}>{s}</option>)}</select>
-          {districts.length > 1 && <select data-f="district" aria-label="District"><option value="">All districts</option>{districts.map((s) => <option value={s}>{s}</option>)}</select>}
-          <span class="count muted" aria-live="polite"></span>
-        </div>
-        <div class="scroll-x"><table class="ledger works-t">
-          <thead><tr><th>Work</th><th>Sector</th><th>District</th><th>Sanctioned on</th><th>Stage</th><th class="r">Sanctioned</th><th class="r">Spent</th></tr></thead>
-          <tbody>{works.map((x: any) => (
-            <tr data-row data-status={x.v.status} data-sector={sectorName(x.v.sector)} data-district={x.v.district} data-q={`${x.v.description} ${x.v.district} ${x.v.taluk ?? ""} ${x.v.village ?? ""} ${x.v.work_id}`.toLowerCase()}>
-              <td class="w-d">{x.v.description}<CiteLite fact={x.w} file={file} path={`works[${x.i}]`} label={`MPLADS work ${x.v.work_id}`} value={`${STL[x.v.status]} · sanctioned ${formatInr(x.v.sanctioned_amount)}`} exact={`${STL[x.v.status]} · sanctioned ${formatInrExact(x.v.sanctioned_amount)}${x.v.spent_amount != null ? ` · spent ${formatInrExact(x.v.spent_amount)}` : ""}`} /></td>
-              <td data-l="Sector">{sectorName(x.v.sector)}</td>
-              <td data-l="District">{[x.v.village, x.v.taluk, x.v.district].filter(Boolean).join(", ")}</td>
-              <td class="num" data-l="Sanctioned on">{x.v.sanctioned_date ? formatDate(x.v.sanctioned_date) : "—"}</td>
-              <td data-l="Stage"><span class="st-tag"><i class={`sw s-${x.v.status}`}></i>{STL[x.v.status]}</span></td>
-              <td class="num r" data-l="Sanctioned">{formatInrExact(x.v.sanctioned_amount)}</td>
-              <td class="num r" data-l="Spent">{x.v.spent_amount != null ? formatInrExact(x.v.spent_amount) : <span class="muted">Not recorded</span>}</td>
-            </tr>
-          ))}</tbody>
-        </table></div>
-        <p class="muted" data-none hidden>No works match.</p>
-        <button type="button" class="more" data-more hidden>Show all</button>
+        <p class="sub-s">The full works list with search, filters and exact figures loads when this section opens.</p>
+        <a class="pn-more" href={worksHref}>Open all {works.length} works, with sources →</a>
       </div>
     </>
   ) : <div class="span"><p class="pending">No works listed on the portal yet</p></div>}
 </div>
-
-<script is:inline>
-  for (const root of document.querySelectorAll("[data-works]")) {
-    const rows = [...root.querySelectorAll("[data-row]")], size = +root.dataset.page;
-    const q = root.querySelector("[data-q]"), sels = [...root.querySelectorAll("select[data-f]")];
-    const more = root.querySelector("[data-more]"), none = root.querySelector("[data-none]"), count = root.querySelector(".count");
-    let all = false;
-    const apply = () => {
-      const t = (q.value || "").trim().toLowerCase(); let m = 0, shown = 0;
-      for (const r of rows) {
-        let ok = !t || r.dataset.q.includes(t);
-        for (const s of sels) if (s.value && r.dataset[s.dataset.f] !== s.value) ok = false;
-        if (ok) m++;
-        const show = ok && (all || m <= size); r.hidden = !show; shown += show;
-      }
-      count.textContent = `${m} of ${rows.length} works`;
-      none.hidden = m > 0; more.hidden = all || m <= size; more.textContent = `Show all ${m}`;
-    };
-    root.querySelector(".filters").hidden = false;
-    q.addEventListener("input", apply); sels.forEach((s) => s.addEventListener("change", apply));
-    more.addEventListener("click", () => { all = true; apply(); });
-    apply();
-  }
-</script>

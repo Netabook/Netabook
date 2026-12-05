@@ -154,11 +154,20 @@ const photo = B.photo;
 const minister = ministry?.tenures?.length ? [...ministry.tenures].sort((a: any, b: any) => (b.value.from > a.value.from ? 1 : -1))[0] : null;
 
 const NAV = [
-  ["glance", "At a glance", true], ["timeline", "Timeline", hasTimeline], ["elections", "Elections", !!S.elections], ["assets", "Assets", !!S.affidavits],
-  ["cases", "Cases", !!S.affidavits], ["parliament", "Parliament", !!S.parliament], ...(entry.union_minister ? [["ministry", "Ministry", !!S.ministry]] : []),
-  ...(S.mplads ? [["mplads", "MPLADS", true]] : []), ...(S.duties?.disha?.length ? [["duties", "DISHA", true]] : []), ...(S.promises ? [["promises", "Promises", true]] : []),
-  ["constituency", "Constituency", !!pc], ...(COV.some((c) => !c.has) ? [["not-yet", "Not yet researched", false]] : []), ["coverage", "Research notes", true],
+  ["glance", "Glance", true], ["assets", "Money", !!S.affidavits], ["elections", "Elections", !!S.elections], ["parliament", "Parliament", !!S.parliament],
+  ["cases", "Cases", !!S.affidavits], ...(S.mplads ? [["mplads", "MPLADS", true]] : []), ...(S.duties?.disha?.length ? [["duties", "Duties", true]] : []),
+  ...(entry.union_minister ? [["ministry", "Ministry", !!S.ministry]] : []), ...(S.promises ? [["promises", "Promises", true]] : []),
+  ["constituency", "Seat", !!pc], ["timeline", "Timeline", hasTimeline], ["coverage", "Notes", true],
 ] as [string, string, boolean][];
+const committees = cur?.t.committees ?? [];
+const segs: any[] = pc ? pc.assembly_segments.value : [];
+const segDists = [...new Set(segs.map((s: any) => s.district))] as string[];
+const disha: any[] = S.duties?.disha ?? [];
+const roleL = (r: string) => (r === "chair" ? "Chairperson" : r === "co_chair" ? "Co-chairperson" : "Member");
+const mpWorks: any[] = S.mplads?.works ?? [];
+const STGL: Record<string, string> = { sanctioned: "Sanctioned", ongoing: "Ongoing", completed: "Completed", not_started: "Not started", cancelled: "Cancelled" };
+const mpStage = Object.keys(STGL).map((s) => ({ s, n: mpWorks.filter((w: any) => w.value.status === s).length })).filter((r) => r.n > 0);
+const mpRoot = `${base}/karnataka/${entry.mp_id}`;
 
 const title = `${name} — MP for ${B.constituency.name.value} | netabook`;
 const desc = `Sourced record of ${name}, Lok Sabha MP for ${B.constituency.name.value}, Karnataka: affidavits, elections, parliament record and constituency.`;
@@ -171,39 +180,241 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
   <div class="pf">
     <nav class="pf-crumb" aria-label="Breadcrumb"><a href={`${base}/`}>All MPs</a><span aria-hidden="true">/</span><span>Karnataka</span><span aria-hidden="true">/</span><span>{B.constituency.name.value}</span></nav>
 
-    <!-- ================= identity ================= -->
+    <!-- ================= identity: one phone screen ================= -->
     <header class="pf-hero">
-      <div class="pf-hero-top">
+      <div class="pf-id-row">
         {photo ? (
           <figure class="pf-photo">
             <span class="pf-photo-box"><img src={photo.image_url} width="300" height="400" alt={name} loading="eager" decoding="async" fetchpriority="high" referrerpolicy="no-referrer" /></span>
-            <figcaption>Photo: <a href={photo.file_page} target="_blank" rel="noopener noreferrer">{photo.author}</a>, {photo.license_url ? <a href={photo.license_url} target="_blank" rel="noopener noreferrer">{photo.license}</a> : photo.license} via Wikimedia Commons</figcaption>
           </figure>
         ) : (
           <div class="pf-mono" aria-hidden="true">{initials(name)}</div>
         )}
         <div class="pf-id">
-          <span class="kicker">Member of Parliament · {ord(B.lok_sabha)} Lok Sabha</span>
-          <h1>{name}<Cite fact={B.name} file={f("basics")} path="name" label="Name" value={name} /></h1>
+          <span class="kicker">{ord(B.lok_sabha)} Lok Sabha · Karnataka</span>
+          <h1 class={name.length > 22 ? "long" : undefined}>{name}<Cite fact={B.name} file={f("basics")} path="name" label="Name" value={name} /></h1>
           {B.name_kn && <span class="kn" lang="kn">{B.name_kn.value}<Cite fact={B.name_kn} file={f("basics")} path="name_kn" label="Name in Kannada" value={B.name_kn.value} /></span>}
-          <p class="pf-seat">
-            <b>{B.constituency.name.value}</b><Cite fact={B.constituency.name} file={f("basics")} path="constituency.name" label="Constituency" value={B.constituency.name.value} />
-            {B.constituency.number && <> · No. <span class="num">{B.constituency.number.value}</span><Cite fact={B.constituency.number} file={f("basics")} path="constituency.number" label="Constituency number" value={String(B.constituency.number.value)} /></>}
-            {" "}· {RES[B.constituency.reservation.value]} seat<Cite fact={B.constituency.reservation} file={f("basics")} path="constituency.reservation" label="Reservation" value={RES[B.constituency.reservation.value]} /> · Karnataka
-          </p>
-        </div>
-        <div class="pf-chips">
-          <span class="chip">Party: <b>{B.party.value}</b><Cite fact={B.party} file={f("basics")} path="party" label="Party" value={B.party.value} /></span>
-          {minister && <span class="chip solid"><b>Union {MIN_ROLE[minister.value.role]}</b><Cite fact={minister} file={f("ministry")} path={`tenures[${ministry.tenures.indexOf(minister)}]`} label="Ministry" value={minister.value.ministry} /></span>}
-          {entry.union_minister && !minister && <span class="chip solid"><b>Union minister</b> · ministry not yet researched</span>}
-        </div>
-        <div class="cov" aria-label="Research coverage of this page">
-          <span class="kicker">Research coverage</span>
-          <span class="cov-t"><span class="num">{covN}</span> of <span class="num">{COV.length}</span> sections researched</span>
-          <span class="cov-bar" style={`--n:${COV.length}`} aria-hidden="true">{COV.map((c) => <i class={c.has ? "" : "no"} title={`${c.label}: ${c.has ? "researched" : "not yet researched"}`}></i>)}</span>
-          <span class="cov-s">About netabook's research, not the MP. <span class="num">{gaps.length}</span> gaps logged. <a href="#coverage">Notes</a></span>
         </div>
       </div>
+      <dl class="pf-lines">
+        <div><dt>Seat</dt><dd><b>{B.constituency.name.value}</b><Cite fact={B.constituency.name} file={f("basics")} path="constituency.name" label="Constituency" value={B.constituency.name.value} />
+          {B.constituency.number && <> · No. <span class="num">{B.constituency.number.value}</span><Cite fact={B.constituency.number} file={f("basics")} path="constituency.number" label="Constituency number" value={String(B.constituency.number.value)} /></>}
+          {" "}· {RES[B.constituency.reservation.value]}<Cite fact={B.constituency.reservation} file={f("basics")} path="constituency.reservation" label="Reservation" value={RES[B.constituency.reservation.value]} /></dd></div>
+        <div><dt>Party</dt><dd>{B.party.value}<Cite fact={B.party} file={f("basics")} path="party" label="Party" value={B.party.value} /></dd></div>
+        <div><dt>Role</dt><dd>{minister
+          ? <>Union {MIN_ROLE[minister.value.role]}, {minister.value.ministry}<Cite fact={minister} file={f("ministry")} path={`tenures[${ministry.tenures.indexOf(minister)}]`} label="Ministry" value={minister.value.ministry} /></>
+          : entry.union_minister ? <>Union minister · ministry <Nyr inline /></> : <>Member of Parliament</>}</dd></div>
+      </dl>
+      <dl class="hero-nums">
+        <div>
+          <dt>Declared assets{last && <> · {last.a.election_year}</>}</dt>
+          {last ? <><dd class="hn">{tAssets[0]}<small>{tAssets[1]}</small><Cite fact={last.a.assets.total} file={f("affidavits")} path={`affidavits[${last.i}].assets.total`} label={`Total assets, ${affLabel(last.a)}`} value={formatInr(last.a.assets.total.value)} exact={formatInrExact(last.a.assets.total.value)} /></dd><dd class="hx num">{formatInrExact(last.a.assets.total.value)}</dd></> : <dd><Nyr inline /></dd>}
+        </div>
+        <div>
+          <dt>Attendance · {ord(B.lok_sabha)} LS</dt>
+          {!cur ? <dd><Nyr inline /></dd> : isNA(cur.t.attendance_pct)
+            ? <><dd class="hn sm">Not applicable<Cite fact={cur.t.attendance_pct} file={f("parliament")} path={`terms[${cur.i}].attendance_pct`} label="Attendance" /></dd><dd class="hx"><a href="#g-parliament">Official reason below</a></dd></>
+            : <><dd class="hn">{formatPct(cur.t.attendance_pct.value)}<Cite fact={cur.t.attendance_pct} file={f("parliament")} path={`terms[${cur.i}].attendance_pct`} label="Attendance" value={formatPct(cur.t.attendance_pct.value)} /></dd><dd class="hx">As published · as of {formatDate(String(cur.t.attendance_pct.as_of))}</dd></>}
+        </div>
+        <div>
+          <dt>Elections won</dt>
+          {els.length ? <><dd class="hn">{won}<small>of {els.length}</small></dd><dd class="hx">{lsEls.length} Lok Sabha{stEls.length > 0 && ` · ${stEls.length} state`}</dd></> : <dd><Nyr inline /></dd>}
+        </div>
+        <div>
+          <dt>Pending cases{last && <> · {last.a.election_year}</>}</dt>
+          {last ? <><dd class="hn">{last.a.cases.pending_count.value}<Cite fact={last.a.cases.pending_count} file={f("affidavits")} path={`affidavits[${last.i}].cases.pending_count`} label={`Pending cases, ${affLabel(last.a)}`} value={String(last.a.cases.pending_count.value)} /></dd><dd class="hx">Self-declared · not convictions</dd></> : <dd><Nyr inline /></dd>}
+        </div>
+      </dl>
+      <p class="pf-cov">
+        <span>Research coverage <b class="num">{covN} of {COV.length}</b> sections</span>
+        <span class="cov-bar" style={`--n:${COV.length}`} aria-hidden="true">{COV.map((c) => <i class={c.has ? "" : "no"} title={`${c.label}: ${c.has ? "researched" : "not yet researched"}`}></i>)}</span>
+        <a href="#coverage">About our research</a>
+      </p>
+      {photo && <p class="pf-credit">Photo: <a href={photo.file_page} target="_blank" rel="noopener noreferrer">{photo.author}</a>, {photo.license_url ? <a href={photo.license_url} target="_blank" rel="noopener noreferrer">{photo.license}</a> : photo.license} via Wikimedia Commons</p>}
+    </header>
+
+    <nav class="pf-nav" aria-label="Sections"><ol>{NAV.map(([id, label, ok]) => <li><a href={`#${id}`} class={ok ? "" : "nyr"}>{label}</a></li>)}</ol></nav>
+
+    <!-- ================= at a glance: one compact panel per topic ================= -->
+    <section id="glance" class="poster-wrap" aria-labelledby="glance-h">
+      <h2 id="glance-h" class="poster-title">At a glance</h2>
+      <div class="poster">
+        <!-- money -->
+        <article class="pn c7" id="g-money" aria-labelledby="g-money-h">
+          <h3 class="pn-h" id="g-money-h">Money</h3>
+          {last ? (
+            <>
+              <p class="pn-hero"><span class="hn">{tAssets[0]}</span><span class="hu">{tAssets[1]}<br />declared assets · {last.a.election_year}</span><Cite fact={last.a.assets.total} file={f("affidavits")} path={`affidavits[${last.i}].assets.total`} label={`Total assets, ${affLabel(last.a)}`} value={formatInr(last.a.assets.total.value)} exact={formatInrExact(last.a.assets.total.value)} /></p>
+              <p class="pn-line">Exact, as declared <b class="num">{formatInrExact(last.a.assets.total.value)}</b></p>
+              {affs.length > 1 && (
+                <figure class="mcols-f">
+                  <div class="mcols" style={`--n:${affs.length}`} role="img" aria-label={`Total declared assets by affidavit: ${affs.map((x: any) => `${affLabel(x.a)} ${formatInr(x.a.assets.total.value)}`).join("; ")}`}>
+                    {affs.map((x: any) => <span><b class={x.a.assets.total.value === 0 ? "zero" : ""} style={`--v:${pctOf(x.a.assets.total.value, aMax)}%`}></b><small>{x.a.election_year}<br />{houseShort(x.a.house) === "LS" ? "LS" : "Asm"}</small></span>)}
+                  </div>
+                  <figcaption class="cap">Total assets in each of {affs.length} affidavits · one scale · top {formatInrAxis(aMax)}</figcaption>
+                </figure>
+              )}
+              <div class="badges">
+                <span class="badge"><b>{affs.length}</b><small>Affidavits</small></span>
+                <span class="pn-line">Liabilities {formatInr(last.a.liabilities.value)}<Cite fact={last.a.liabilities} file={f("affidavits")} path={`affidavits[${last.i}].liabilities`} label={`Liabilities, ${affLabel(last.a)}`} value={formatInr(last.a.liabilities.value)} exact={formatInrExact(last.a.liabilities.value)} /><br /><span class="muted">exact <b class="num">{formatInrExact(last.a.liabilities.value)}</b></span></span>
+              </div>
+            </>
+          ) : <Nyr />}
+          <a class="pn-more" href="#assets">See all details →</a>
+        </article>
+
+        <!-- elections -->
+        <article class="pn c5" id="g-elections" aria-labelledby="g-elections-h">
+          <h3 class="pn-h" id="g-elections-h">Elections</h3>
+          {els.length ? (
+            <>
+              <p class="pn-hero"><span class="hn">{won}</span><span class="hu">won<br />of {els.length} contested</span></p>
+              <ol class="pict" aria-label={els.map((x: any) => `${x.v.year} ${HOUSE[x.v.house]}, ${x.v.constituency}: ${x.v.result}`).join("; ")}>
+                {els.map((x: any) => <li><i class={x.v.result === "won" ? "w" : "l"}></i><span>{x.v.year}</span><small>{x.v.house === "lok_sabha" ? "LS" : x.v.house === "assembly" ? "Asm" : "Cncl"}</small></li>)}
+              </ol>
+              <p class="pict-key" aria-hidden="true"><span><i class="w"></i>Won</span><span><i class="l"></i>Lost</span><span>One mark per election, oldest first</span></p>
+              <div class="badges">
+                {stEls.length > 0 && <><span class="badge"><b>{lsEls.length}</b><small>Lok Sabha</small></span><span class="badge"><b>{stEls.length}</b><small>State</small></span></>}
+                {latestFull?.v.vote_pct != null && <span class="badge"><b>{Math.round(latestFull.v.vote_pct)}%</b><small>Vote share {latestFull.v.year}</small></span>}
+                {stEls.length === 0 && latestFull?.v.turnout_pct != null && <span class="badge"><b>{Math.round(latestFull.v.turnout_pct)}%</b><small>Turnout {latestFull.v.year}</small></span>}
+              </div>
+              <SourceLine compact file={f("elections")} label="Elections" items={els.map((x: any) => ({ fact: x.e, path: `elections[${x.i}]` }))} />
+            </>
+          ) : <Nyr />}
+          <a class="pn-more" href="#elections">See all details →</a>
+        </article>
+
+        <!-- parliament -->
+        <article class="pn c7" id="g-parliament" aria-labelledby="g-parliament-h">
+          <h3 class="pn-h" id="g-parliament-h">Parliament · {ord(B.lok_sabha)} Lok Sabha</h3>
+          {!cur ? <Nyr /> : (
+            <>
+              {isNA(cur.t.attendance_pct) ? (
+                <>
+                  <p class="pn-hero"><span class="hn sm">Not applicable</span><Cite fact={cur.t.attendance_pct} file={f("parliament")} path={`terms[${cur.i}].attendance_pct`} label="Attendance" /></p>
+                  <p class="pn-reason"><span class="cap">Official reason</span>{cur.t.attendance_pct.reason}</p>
+                </>
+              ) : (
+                <>
+                  <p class="pn-hero"><span class="hn">{formatPct(cur.t.attendance_pct.value)}</span><span class="hu">attendance<br />as published</span><Cite fact={cur.t.attendance_pct} file={f("parliament")} path={`terms[${cur.i}].attendance_pct`} label="Attendance" value={formatPct(cur.t.attendance_pct.value)} /></p>
+                  <div class="mini-bullet" aria-hidden="true"><b style={`width:${cur.t.attendance_pct.value}%`}></b>
+                    {has(cur.t.attendance_state_avg) && <i style={`left:${cur.t.attendance_state_avg.value}%`}></i>}
+                    {has(cur.t.attendance_national_avg) && <i style={`left:${cur.t.attendance_national_avg.value}%`}></i>}
+                  </div>
+                  <span class="cmps">
+                    {has(cur.t.attendance_state_avg) && <span><Cmp v={cur.t.attendance_pct.value} avg={cur.t.attendance_state_avg.value} what="state" /><Cite fact={cur.t.attendance_state_avg} file={f("parliament")} path={`terms[${cur.i}].attendance_state_avg`} label="State average attendance" value={formatPct(cur.t.attendance_state_avg.value)} /></span>}
+                    {has(cur.t.attendance_national_avg) && <span><Cmp v={cur.t.attendance_pct.value} avg={cur.t.attendance_national_avg.value} what="national" /><Cite fact={cur.t.attendance_national_avg} file={f("parliament")} path={`terms[${cur.i}].attendance_national_avg`} label="National average attendance" value={formatPct(cur.t.attendance_national_avg.value)} /></span>}
+                  </span>
+                  {(has(cur.t.attendance_state_avg) || has(cur.t.attendance_national_avg)) && <span class="cmp-note">Colour shows above / below the official average only.</span>}
+                </>
+              )}
+              <div class="badges">
+                {([["questions_count", "Questions"], ["debates_count", "Debates"]] as const).map(([k, lab]) => (
+                  <span class="badge"><b>{isNA(cur.t[k]) ? "n/a" : formatCount(cur.t[k].value)}</b><small>{lab}<Cite fact={cur.t[k]} file={f("parliament")} path={`terms[${cur.i}].${k}`} label={lab} value={isNA(cur.t[k]) ? undefined : formatCount(cur.t[k].value)} /></small></span>
+                ))}
+                {committees.length > 0 && <span class="badge"><b>{committees.length}</b><small>Committees</small></span>}
+              </div>
+            </>
+          )}
+          <a class="pn-more" href="#parliament">See all details →</a>
+        </article>
+
+        <!-- cases -->
+        <article class="pn c5" id="g-cases" aria-labelledby="g-cases-h">
+          <h3 class="pn-h" id="g-cases-h">Criminal cases</h3>
+          {last ? (
+            <>
+              <p class="pn-hero"><span class="hn">{last.a.cases.pending_count.value}</span><span class="hu">pending<br />declared {last.a.election_year}</span><Cite fact={last.a.cases.pending_count} file={f("affidavits")} path={`affidavits[${last.i}].cases.pending_count`} label={`Pending cases, ${affLabel(last.a)}`} value={String(last.a.cases.pending_count.value)} /></p>
+              {last.a.cases.pending_count.value + last.a.cases.convicted_count.value > 0
+                ? <span class="unit-dots big" role="img" aria-label={`${last.a.cases.pending_count.value} pending, ${last.a.cases.convicted_count.value} convicted`}>{Array.from({ length: last.a.cases.pending_count.value }, () => <i></i>)}{Array.from({ length: last.a.cases.convicted_count.value }, () => <i class="conv"></i>)}</span>
+                : <p class="pn-line">None declared in the {affLabel(last.a)} affidavit.</p>}
+              {last.a.cases.pending_count.value > 0 && <p class="pict-key" aria-hidden="true"><span><i class="cr"></i>One pending case</span>{last.a.cases.convicted_count.value > 0 && <span><i class="cc"></i>One conviction</span>}</p>}
+              <div class="badges">
+                <span class="badge"><b>{last.a.cases.convicted_count.value}</b><small>Convicted<Cite fact={last.a.cases.convicted_count} file={f("affidavits")} path={`affidavits[${last.i}].cases.convicted_count`} label={`Convictions, ${affLabel(last.a)}`} value={String(last.a.cases.convicted_count.value)} /></small></span>
+                <span class="pn-line muted">As the candidate declared them. A pending case is not a conviction.</span>
+              </div>
+            </>
+          ) : <Nyr />}
+          <a class="pn-more" href="#cases">See all details →</a>
+        </article>
+
+        <!-- MPLADS -->
+        <article class="pn c6" id="g-mplads" aria-labelledby="g-mplads-h">
+          <h3 class="pn-h" id="g-mplads-h">MPLADS funds</h3>
+          {S.mplads ? (
+            <>
+              {mpSan ? (
+                <>
+                  <p class="pn-hero"><span class="hn">{mpSan.num}</span><span class="hu">works sanctioned<br />portal, term to date</span><Cite fact={mpSan.n} file={f("mplads")} path={`notes[${mpSan.i}]`} label={`Works sanctioned, ${ord(B.lok_sabha)} Lok Sabha`} value={mpSan.n.value} /></p>
+                  {mpSan.amt != null && <p class="pn-line">Amount {formatInr(mpSan.amt)} · exact <b class="num">{formatInrExact(mpSan.amt)}</b>, as the portal states it</p>}
+                </>
+              ) : <p class="pn-hero"><span class="hn">{mpWorks.length}</span><span class="hu">works listed<br />on the portal</span></p>}
+              {mpWorks.length > 0 && (
+                <>
+                  <div class="seg st" role="img" aria-label={`Works listed by stage: ${mpStage.map((r) => `${STGL[r.s]} ${r.n}`).join(", ")}`}>{mpStage.map((r) => <b class={`s-${r.s}`} style={`flex:${r.n}`}></b>)}</div>
+                  <p class="pict-key">{mpStage.map((r) => <span><i class={`sq s-${r.s}`}></i>{STGL[r.s]} <b class="num">{r.n}</b></span>)}</p>
+                </>
+              )}
+              <div class="badges">{mpSan && <span class="badge"><b>{mpWorks.length}</b><small>Works listed</small></span>}{mpWorks.length > 0 && <span class="pn-line muted">Stage is the portal's status for each listed work.</span>}</div>
+              <SourceLine compact file={f("mplads")} label="MPLADS" items={[...(mpSan ? [{ fact: mpSan.n, path: `notes[${mpSan.i}]` }] : []), ...mpWorks.map((w: any, i: number) => ({ fact: w, path: `works[${i}]` }))]} />
+            </>
+          ) : <Nyr />}
+          <a class="pn-more" href={S.mplads ? "#mplads" : "#not-yet"}>See all details →</a>
+        </article>
+
+        <!-- duties -->
+        <article class="pn c6" id="g-duties" aria-labelledby="g-duties-h">
+          <h3 class="pn-h" id="g-duties-h">Duties · DISHA committees</h3>
+          {disha.length ? (
+            <>
+              <p class="pn-hero"><span class="hn">{disha.length}</span><span class="hu">district<br />committee{disha.length > 1 ? "s" : ""}</span></p>
+              <ul class="dmarks">{disha.map((d: any, i: number) => (
+                <li><i class={d.role.value === "chair" ? "w" : "l"}></i><span><b>{d.district.value}</b><Cite fact={d.district} file={f("duties")} path={`disha[${i}].district`} label="DISHA district" value={d.district.value} /><small>{roleL(d.role.value)}<Cite fact={d.role} file={f("duties")} path={`disha[${i}].role`} label={`DISHA role, ${d.district.value}`} value={roleL(d.role.value)} /></small></span></li>
+              ))}</ul>
+              <p class="pict-key" aria-hidden="true">{disha.some((d: any) => d.role.value === "chair") && <span><i class="w"></i>Chairperson</span>}{disha.some((d: any) => d.role.value !== "chair") && <span><i class="l"></i>Co-chair or member</span>}</p>
+            </>
+          ) : <Nyr />}
+          <a class="pn-more" href={disha.length ? "#duties" : "#not-yet"}>See all details →</a>
+        </article>
+
+        {entry.union_minister && (
+          <article class="pn c5" id="g-ministry" aria-labelledby="g-ministry-h">
+            <h3 class="pn-h" id="g-ministry-h">Union ministry</h3>
+            {S.ministry?.tenures?.length ? (
+              <>
+                <p class="pn-hero"><span class="hn">{S.ministry.tenures.length}</span><span class="hu">ministry tenure{S.ministry.tenures.length > 1 ? "s" : ""}<br />on Sansad record</span></p>
+                <ol class="dmarks">{S.ministry.tenures.map((t: any, i: number) => ({ t, i })).sort((a: any, b: any) => (b.t.value.from > a.t.value.from ? 1 : -1)).map(({ t, i }: any) => (
+                  <li><i class="sq"></i><span><b>{MIN_ROLE[t.value.role]}</b><Cite fact={t} file={f("ministry")} path={`tenures[${i}]`} label="Ministry tenure" value={`${MIN_ROLE[t.value.role]}, ${t.value.ministry}`} /><small>{t.value.ministry} · {t.value.to ? `${formatDate(t.value.from)} – ${formatDate(t.value.to)}` : `from ${formatDate(t.value.from)}, no end date listed`}</small></span></li>
+                ))}</ol>
+              </>
+            ) : <Nyr />}
+            <a class="pn-more" href={S.ministry ? "#ministry" : "#not-yet"}>See all details →</a>
+          </article>
+        )}
+
+        <!-- seat -->
+        <article class={`pn ${entry.union_minister ? "c7" : "c12"}`} id="g-seat" aria-labelledby="g-seat-h">
+          <h3 class="pn-h" id="g-seat-h">The seat</h3>
+          {pc ? (
+            <>
+              <p class="seat-t"><b>{B.constituency.name.value}</b><span aria-hidden="true">→</span><span class="cap">Lok Sabha seat made up of</span></p>
+              <div class="seat-segs">{segDists.map((d) => <p><span class="cap">{d} district</span>{segs.filter((s: any) => s.district === d).map((s: any, k: number) => <>{k > 0 && <i aria-hidden="true"> · </i>}<span>{s.name}</span></>)}</p>)}</div>
+              <div class="badges">
+                <span class="badge"><b>{segs.length}</b><small>Assembly segments</small></span>
+                <span class="badge"><b>{segDists.length}</b><small>District{segDists.length > 1 ? "s" : ""}</small></span>
+              </div>
+              <SourceLine compact file={pcFile} label="Assembly segments" items={[{ fact: pc.assembly_segments, path: "assembly_segments" }]} />
+            </>
+          ) : <Nyr />}
+          <a class="pn-more" href="#constituency">See all details →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= details: collapsed by default, each opens from its panel ================= -->
+    <h2 class="poster-title" id="details">All details<span>Every chart, table and source. Tap a section to open it.</span></h2>
+
+    <Block id="about" no={n()} title="Personal details and contact">
       <dl class="pf-facts">
         <div><dt>Born</dt><dd>{B.date_of_birth ? <Fact fact={B.date_of_birth} file={f("basics")} path="date_of_birth" as="date" label="Date of birth" /> : <Nyr inline />}</dd></div>
         <div><dt>Gender</dt><dd><span style="text-transform:capitalize">{B.gender.value}</span><Cite fact={B.gender} file={f("basics")} path="gender" label="Gender" value={B.gender.value} /></dd></div>
@@ -212,214 +423,12 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
         {B.contact?.email && <div><dt>Email</dt><dd><a href={`mailto:${B.contact.email.value}`}>{B.contact.email.value.split("@")[0]}@<wbr />{B.contact.email.value.split("@")[1]}</a><Cite fact={B.contact.email} file={f("basics")} path="contact.email" label="Email" value={B.contact.email.value} /></dd></div>}
         {B.contact?.address && <div><dt>Address</dt><dd>{B.contact.address.value}<Cite fact={B.contact.address} file={f("basics")} path="contact.address" label="Address" value={B.contact.address.value} /></dd></div>}
         {B.official_accounts?.map((a: any, i: number) => <div><dt>Official account</dt><dd><a href={a.value} target="_blank" rel="noopener noreferrer">{new URL(a.value).hostname.replace(/^www\./, "")}</a><Cite fact={a} file={f("basics")} path={`official_accounts[${i}]`} label="Official account" value={a.value} /></dd></div>)}
+        <div><dt>Current positions</dt><dd>{B.current_roles.length} listed on Sansad · <a href="#timeline">timeline</a></dd></div>
       </dl>
-    </header>
-
-    <nav class="pf-nav" aria-label="Sections"><ol>{NAV.map(([id, label, ok]) => <li><a href={`#${id}`} class={ok ? "" : "nyr"}>{label}</a></li>)}</ol></nav>
-
-    <!-- ================= at a glance ================= -->
-    <section id="glance" class="glance-wrap" aria-labelledby="glance-h">
-      <h2 id="glance-h" class="visually-hidden">At a glance</h2>
-      <div class="glance">
-        <div class="tile w2">
-          <span class="tile-k">Declared assets{last && <> · {last.a.election_year} affidavit</>}</span>
-          {last ? (
-            <>
-              <span class="tile-v">{tAssets[0]}<span class="u">{tAssets[1]}</span><Cite fact={last.a.assets.total} file={f("affidavits")} path={`affidavits[${last.i}].assets.total`} label={`Total assets, ${affLabel(last.a)}`} value={formatInr(last.a.assets.total.value)} exact={formatInrExact(last.a.assets.total.value)} /></span>
-              <span class="tile-s">Exact <b class="num">{formatInrExact(last.a.assets.total.value)}</b> · {affs.length} affidavit{affs.length > 1 ? "s" : ""} on record</span>
-              {affs.length > 1 && (
-                <div class="tip-host" tabindex="0" aria-label={`Total declared assets by affidavit: ${affs.map((x: any) => `${x.a.election_year} ${formatInr(x.a.assets.total.value)}`).join("; ")}`}>
-                  <div class="spark">
-                    <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-                      <polygon class="area" points={`${sparkPts[0].x},100 ${sparkPts.map((p) => `${p.x},${100 - p.y}`).join(" ")} ${sparkPts[sparkPts.length - 1].x},100`} />
-                      <polyline points={sparkPts.map((p) => `${p.x},${100 - p.y}`).join(" ")} />
-                    </svg>
-                    {sparkPts.map((p) => <i style={`left:${p.x}%;bottom:${p.y}%`}></i>)}
-                  </div>
-                  <div class="spark-x"><span>{y0}</span><span>Same scale as the chart below</span><span>{y1}</span></div>
-                  <span class="tip l">{affs.map((x: any) => <span style="display:block"><span class="tk">{x.a.election_year} {houseShort(x.a.house)}</span> <b>{formatInr(x.a.assets.total.value)}</b></span>)}</span>
-                </div>
-              )}
-            </>
-          ) : <Nyr inline />}
-        </div>
-        <div class="tile">
-          <span class="tile-k">Declared liabilities</span>
-          {last ? (
-            <>
-              <span class="tile-v">{tLiab[0]}<span class="u">{tLiab[1]}</span><Cite fact={last.a.liabilities} file={f("affidavits")} path={`affidavits[${last.i}].liabilities`} label={`Liabilities, ${affLabel(last.a)}`} value={formatInr(last.a.liabilities.value)} exact={formatInrExact(last.a.liabilities.value)} /></span>
-              <span class="tile-s">Exact <b class="num">{formatInrExact(last.a.liabilities.value)}</b> · {last.a.election_year}</span>
-            </>
-          ) : <Nyr inline />}
-        </div>
-        <div class="tile">
-          <span class="tile-k">Criminal cases declared</span>
-          {last ? (
-            <>
-              <span class="tile-v"><span class="num">{last.a.cases.pending_count.value}</span><span class="u">pending</span><Cite fact={last.a.cases.pending_count} file={f("affidavits")} path={`affidavits[${last.i}].cases.pending_count`} label={`Pending cases, ${affLabel(last.a)}`} value={String(last.a.cases.pending_count.value)} /></span>
-              <span class="tile-s"><b class="num">{last.a.cases.convicted_count.value}</b> convicted<Cite fact={last.a.cases.convicted_count} file={f("affidavits")} path={`affidavits[${last.i}].cases.convicted_count`} label={`Convictions, ${affLabel(last.a)}`} value={String(last.a.cases.convicted_count.value)} /> · {last.a.election_year}. Pending is not a conviction.</span>
-            </>
-          ) : <Nyr inline />}
-        </div>
-        <div class="tile w2">
-          <span class="tile-k">Attendance · {ord(B.lok_sabha)} Lok Sabha</span>
-          {!cur ? <Nyr inline /> : isNA(cur.t.attendance_pct) ? (
-            <>
-              <span class="na-chip">Not applicable<Cite fact={cur.t.attendance_pct} file={f("parliament")} path={`terms[${cur.i}].attendance_pct`} label="Attendance" /></span>
-              <span class="tile-s">{cur.t.attendance_pct.reason}</span>
-            </>
-          ) : (
-            <>
-              <span class="tile-v"><span class="num">{formatPct(cur.t.attendance_pct.value)}</span><Cite fact={cur.t.attendance_pct} file={f("parliament")} path={`terms[${cur.i}].attendance_pct`} label="Attendance" value={formatPct(cur.t.attendance_pct.value)} /></span>
-              <div class="mini-bullet" aria-hidden="true"><b style={`width:${cur.t.attendance_pct.value}%`}></b>
-                {has(cur.t.attendance_state_avg) && <i style={`left:${cur.t.attendance_state_avg.value}%`}></i>}
-                {has(cur.t.attendance_national_avg) && <i style={`left:${cur.t.attendance_national_avg.value}%`}></i>}
-              </div>
-              <span class="cmps">
-                {has(cur.t.attendance_state_avg) && <span><Cmp v={cur.t.attendance_pct.value} avg={cur.t.attendance_state_avg.value} what="state" /><Cite fact={cur.t.attendance_state_avg} file={f("parliament")} path={`terms[${cur.i}].attendance_state_avg`} label="State average attendance" value={formatPct(cur.t.attendance_state_avg.value)} /></span>}
-                {has(cur.t.attendance_national_avg) && <span><Cmp v={cur.t.attendance_pct.value} avg={cur.t.attendance_national_avg.value} what="national" /><Cite fact={cur.t.attendance_national_avg} file={f("parliament")} path={`terms[${cur.i}].attendance_national_avg`} label="National average attendance" value={formatPct(cur.t.attendance_national_avg.value)} /></span>}
-              </span>
-              {(has(cur.t.attendance_state_avg) || has(cur.t.attendance_national_avg)) && <span class="cmp-note">Colour shows above / below the official average only.</span>}
-            </>
-          )}
-        </div>
-        {(["questions_count", "debates_count"] as const).map((k) => (
-          <div class="tile">
-            <span class="tile-k">{k === "questions_count" ? "Questions asked" : "Debates taken part in"}</span>
-            {!cur ? <Nyr inline /> : isNA(cur.t[k]) ? (
-              <><span class="na-chip">Not applicable<Cite fact={cur.t[k]} file={f("parliament")} path={`terms[${cur.i}].${k}`} label={k === "questions_count" ? "Questions" : "Debates"} /></span><span class="tile-s">Union minister; official reason in the source sheet.</span></>
-            ) : (
-              <><span class="tile-v"><span class="num">{formatCount(cur.t[k].value)}</span><Cite fact={cur.t[k]} file={f("parliament")} path={`terms[${cur.i}].${k}`} label={k === "questions_count" ? "Questions" : "Debates"} value={formatCount(cur.t[k].value)} /></span><span class="tile-s">{ord(B.lok_sabha)} Lok Sabha, as of {formatDate(String(cur.t[k].as_of))}</span></>
-            )}
-          </div>
-        ))}
-        <a class="tile" href="#elections">
-          <span class="tile-k">Elections on record</span>
-          {els.length ? <><span class="tile-v"><span class="num">{els.length}</span></span><span class="tile-s"><b class="num">{won}</b> won · <b class="num">{els.length - won}</b> lost · {lsEls.length} Lok Sabha{stEls.length > 0 && `, ${stEls.length} state`}</span></> : <Nyr inline />}
-        </a>
-        <a class="tile" href="#timeline">
-          <span class="tile-k">Current positions</span>
-          <span class="tile-v"><span class="num">{B.current_roles.length}</span></span>
-          <span class="tile-s">Committees and other bodies listed on Sansad</span>
-        </a>
-        <div class="tile w2">
-          <span class="tile-k"><a href={S.mplads ? "#mplads" : "#not-yet"}>MPLADS funds</a></span>
-          {mpSan ? (
-            <>
-              <span class="tile-v"><span class="num">{mpSan.num}</span><span class="u">works sanctioned</span><Cite fact={mpSan.n} file={f("mplads")} path={`notes[${mpSan.i}]`} label="Works sanctioned, 18th Lok Sabha" value={mpSan.n.value} /></span>
-              <span class="tile-s">{mpSan.amt != null && <>Amount <b class="num">{formatInr(mpSan.amt)}</b> · exact <b class="num">{formatInrExact(mpSan.amt)}</b>, as the portal states it</>}</span>
-            </>
-          ) : S.mplads ? <><span class="tile-v"><span class="num">{S.mplads.works?.length ?? 0}</span><span class="u">works listed</span></span><span class="tile-s">MPLADS portal</span></> : <Nyr inline />}
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= timeline ================= -->
-    <Block id="timeline" no={n()} title="Public life timeline" note={`Elections, offices held, Union ministry and ${ord(B.lok_sabha)} Lok Sabha committees on one time axis, ${tl0} to ${formatDate(endDate)}. Bars with no end date in the source fade out at the last checked date.`}>
-      {hasTimeline ? (
-        <figure class="chart">
-          <div class="legend" aria-hidden="true">
-            {els.length > 0 && <><span><i class="sw dot"></i>Election won</span><span><i class="sw ring"></i>Election lost</span></>}
-            {officeRows.some((r) => r.kind === "bar") && <span><i class="sw"></i>Office held</span>}
-            {officeRows.some((r) => r.kind === "pt") && <span><i class="sw" style="transform:rotate(45deg) scale(.8)"></i>Office, start date only</span>}
-            {minRows.length > 0 && <span><i class="sw"></i>Union ministry</span>}
-            {comRows.length > 0 && <span><i class="sw d2"></i>Committee</span>}
-          </div>
-          <div class="tl" style={`--tick-w:${(step / tlSpan) * 100}%`}>
-            <div class="tl-axis" aria-hidden="true">{tlTicks.map((y) => <span style={`left:${tx(y)}%`}>{y}</span>)}</div>
-            {([["Lok Sabha elections", lsEls], ["State legislature elections", stEls]] as [string, any[]][]).filter(([, l]) => l.length).map(([lane, list]) => (
-              <div class="tl-row">
-                <span class="tl-lbl">{lane}<small>{list.map((x: any) => x.v.year).join(", ")}</small></span>
-                <div class="tl-track tl-elect">
-                  {list.map((x: any) => (
-                    <span class="tip-host tl-hit" tabindex="0" style={`left:${tx(x.v.year + 0.4)}%`} aria-label={`${x.v.year} ${HOUSE[x.v.house]}, ${x.v.constituency}: ${x.v.result}`}>
-                      <i class={`tl-pt ${x.v.result}`}></i>
-                      <span class={`tip ${tipSide(tx(x.v.year))}`}><b>{x.v.year}</b> · {HOUSE[x.v.house]}<br />{x.v.constituency} · {x.v.party}<br />{x.v.result === "won" ? "Won" : "Lost"}{x.v.vote_pct != null && ` · ${x.v.vote_pct}% of votes`}</span>
-                    </span>
-                  ))}
-                </div>
-              </div>
-            ))}
-            {([["Offices held earlier", officeRows], ["Union ministry", minRows], [`Committees, ${ord(B.lok_sabha)} Lok Sabha`, comRows]] as [string, Row[]][]).filter(([, r]) => r.length).map(([lane, rows]) => (
-              <>
-                <div class="tl-lane">{lane}</div>
-                {rows.map((r) => (
-                  <div class="tl-row">
-                    <span class="tl-lbl"><span>{r.label}<Cite fact={r.fact} file={r.file} path={r.path} label={r.label} value={r.sub} /></span><small>{r.sub}</small></span>
-                    <div class="tl-track" aria-hidden="true">
-                      {r.kind === "bar"
-                        ? <i class={`tl-bar ${r.cls ?? ""} ${r.open ? "open" : ""}`} style={`left:${tx(r.from)}%;width:${Math.max(0.8, tx(r.to!) - tx(r.from))}%`}></i>
-                        : <i class="tl-pt ev" style={`left:${tx(r.from)}%`}></i>}
-                    </div>
-                  </div>
-                ))}
-              </>
-            ))}
-          </div>
-          <SourceLine file={f("basics")} label="Timeline" items={[
-            ...els.map((x: any) => ({ fact: x.e, path: `elections[${x.i}]` })),
-            ...officeRows.map((r) => ({ fact: r.fact, path: r.path })), ...minRows.map((r) => ({ fact: r.fact, path: r.path })), ...comRows.map((r) => ({ fact: r.fact, path: r.path })),
-          ]} />
-        </figure>
-      ) : <Nyr />}
-      {B.current_roles.length > 0 && (
-        <details class="tv" style="margin-top:0.75rem">
-          <summary>Current positions listed on Sansad ({B.current_roles.length})</summary>
-          <ul class="plain">{B.current_roles.map((r: any, i: number) => <li><span>{r.value.role}, {r.value.body}<Cite fact={r} file={f("basics")} path={`current_roles[${i}]`} label="Current position" value={`${r.value.role}, ${r.value.body}`} /></span><small>as of {formatDate(String(r.as_of))}</small></li>)}</ul>
-        </details>
-      )}
-    </Block>
-
-    <!-- ================= elections ================= -->
-    <Block id="elections" no={n()} title="Elections" note="Every election on record, newest first. Vote share is the share of valid votes polled in that constituency.">
-      {els.length ? (
-        <div class="blk-grid two">
-          <figure class="chart">
-            <div class="legend" aria-hidden="true"><span><i class="sw dot"></i>Won</span><span><i class="sw ring"></i>Lost</span><span><i class="sw"></i>Vote share on a 0–100% bar</span></div>
-            <ol class="ev-list">
-              {[...els].reverse().map((x: any) => (
-                <li class="ev">
-                  <span class="ev-y">{x.v.year}</span>
-                  <span class="ev-rail"><i class={x.v.result === "lost" ? "lost" : ""}></i></span>
-                  <div class="ev-b">
-                    <span class="ev-t">{x.v.result === "won" ? "Won" : "Lost"} · {x.v.constituency}<span class="h">{HOUSE[x.v.house]}</span><Cite fact={x.e} file={f("elections")} path={`elections[${x.i}]`} label={`${x.v.year} ${HOUSE[x.v.house]} election, ${x.v.constituency}`} value={`${x.v.result === "won" ? "Won" : "Lost"}${x.v.vote_pct != null ? ` · ${x.v.vote_pct}%` : ""}`} /></span>
-                    <span class="ev-m">Party: {x.v.party}{x.v.votes != null && <> · <span class="num">{formatCount(x.v.votes)}</span> votes</>}{x.v.margin != null && <> · margin <span class="num">{formatCount(x.v.margin)}</span></>}</span>
-                    {x.v.vote_pct != null
-                      ? <span class="ev-share"><span class="hbar-t"><b style={`width:${x.v.vote_pct}%`}></b></span><span>{x.v.vote_pct}%</span></span>
-                      : <span class="ev-nr">Vote share not recorded</span>}
-                  </div>
-                </li>
-              ))}
-            </ol>
-            <SourceLine file={f("elections")} label="Elections" items={els.map((x: any) => ({ fact: x.e, path: `elections[${x.i}]` }))} />
-          </figure>
-          {latestFull ? (
-            <div class="chart" style="align-content:start">
-              <h3 class="sub-h">{latestFull.v.year} {HOUSE[latestFull.v.house]} result, {latestFull.v.constituency}</h3>
-              <p class="sub-s">All figures from one sourced result record.<Cite fact={latestFull.e} file={f("elections")} path={`elections[${latestFull.i}]`} label={`${latestFull.v.year} result`} value={latestFull.v.result === "won" ? "Won" : "Lost"} /></p>
-              <div class="stats">
-                {latestFull.v.votes != null && <div class="stat"><span class="stat-k">Votes</span><span class="stat-v">{formatCount(latestFull.v.votes)}</span></div>}
-                {latestFull.v.vote_pct != null && <div class="stat"><span class="stat-k">Vote share</span><span class="stat-v">{latestFull.v.vote_pct}%</span></div>}
-                {latestFull.v.margin != null && <div class="stat"><span class="stat-k">Margin</span><span class="stat-v">{formatCount(latestFull.v.margin)}</span><span class="stat-s">votes over the runner-up</span></div>}
-                {latestFull.v.turnout_pct != null && <div class="stat"><span class="stat-k">Turnout</span><span class="stat-v">{latestFull.v.turnout_pct}%</span></div>}
-                {latestFull.v.electors != null && <div class="stat"><span class="stat-k">Electors</span><span class="stat-v">{formatCount(latestFull.v.electors)}</span></div>}
-                {latestFull.v.nota_votes != null && <div class="stat"><span class="stat-k">NOTA votes</span><span class="stat-v">{formatCount(latestFull.v.nota_votes)}</span></div>}
-              </div>
-              {latestFull.v.vote_pct != null && latestFull.v.turnout_pct != null && (
-                <ul class="hbars" style="margin-top:0.4rem">
-                  <li class="hbar"><span class="hbar-l">Vote share, of valid votes</span><span class="hbar-v">{latestFull.v.vote_pct}%</span><span class="hbar-t"><b style={`width:${latestFull.v.vote_pct}%`}></b></span></li>
-                  <li class="hbar"><span class="hbar-l">Turnout, of electors</span><span class="hbar-v">{latestFull.v.turnout_pct}%</span><span class="hbar-t"><b class="d2" style={`width:${latestFull.v.turnout_pct}%`}></b></span></li>
-                </ul>
-              )}
-              {latestFull.e.note && <p class="sub-s" style="margin-top:0.4rem!important">Note from the record: {latestFull.e.note}</p>}
-            </div>
-          ) : <div><h3 class="sub-h">Vote counts</h3><Nyr /></div>}
-        </div>
-      ) : <Nyr />}
     </Block>
 
     <!-- ================= assets ================= -->
-    <Block id="assets" no={n()} title="Assets & liabilities" note="As declared in election affidavits, on one shared scale. Charts round to lakh or crore; the table gives every figure exactly as declared.">
+    <Block id="assets" no={n()} title="Money: assets and liabilities" note="As declared in election affidavits, on one shared scale. Charts round to lakh or crore; the table gives every figure exactly as declared.">
       {affs.length ? (
         <div class="blk-grid two">
           <figure class="chart span">
@@ -576,50 +585,50 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
       ) : <Nyr />}
     </Block>
 
-    <!-- ================= cases ================= -->
-    <Block id="cases" no={n()} title="Criminal cases" note="As declared by the candidate in each affidavit. A pending case is not a conviction.">
-      {affs.length ? (
-        <div class="blk-grid">
+    <!-- ================= elections ================= -->
+    <Block id="elections" no={n()} title="Elections" note="Every election on record, newest first. Vote share is the share of valid votes polled in that constituency.">
+      {els.length ? (
+        <div class="blk-grid two">
           <figure class="chart">
-            <div class="legend" aria-hidden="true"><span><i class="sw ring"></i>One pending case</span><span><i class="sw" style="background:var(--ink)"></i>One conviction</span></div>
-            <div class="units">
-              {affs.map((x: any) => {
-                const pn = x.a.cases.pending_count.value, cv = x.a.cases.convicted_count.value;
-                return (
-                  <div class="unit-row">
-                    <span class="y">{x.a.election_year}<small>{sameYear(x.a) ? x.a.constituency : HOUSE[x.a.house]}</small></span>
-                    <span class="unit-dots" role="img" aria-label={`${pn} pending, ${cv} convicted`}>
-                      {pn + cv === 0 ? <span class="none">None declared</span> : <>{Array.from({ length: pn }, () => <i></i>)}{Array.from({ length: cv }, () => <i class="conv"></i>)}</>}
-                    </span>
-                    <span class="c">{pn} pending<Cite fact={x.a.cases.pending_count} file={f("affidavits")} path={`affidavits[${x.i}].cases.pending_count`} label={`Pending cases, ${affLabel(x.a)}`} value={String(pn)} /> · {cv} convicted<Cite fact={x.a.cases.convicted_count} file={f("affidavits")} path={`affidavits[${x.i}].cases.convicted_count`} label={`Convictions, ${affLabel(x.a)}`} value={String(cv)} /></span>
+            <div class="legend" aria-hidden="true"><span><i class="sw dot"></i>Won</span><span><i class="sw ring"></i>Lost</span><span><i class="sw"></i>Vote share on a 0–100% bar</span></div>
+            <ol class="ev-list">
+              {[...els].reverse().map((x: any) => (
+                <li class="ev">
+                  <span class="ev-y">{x.v.year}</span>
+                  <span class="ev-rail"><i class={x.v.result === "lost" ? "lost" : ""}></i></span>
+                  <div class="ev-b">
+                    <span class="ev-t">{x.v.result === "won" ? "Won" : "Lost"} · {x.v.constituency}<span class="h">{HOUSE[x.v.house]}</span><Cite fact={x.e} file={f("elections")} path={`elections[${x.i}]`} label={`${x.v.year} ${HOUSE[x.v.house]} election, ${x.v.constituency}`} value={`${x.v.result === "won" ? "Won" : "Lost"}${x.v.vote_pct != null ? ` · ${x.v.vote_pct}%` : ""}`} /></span>
+                    <span class="ev-m">Party: {x.v.party}{x.v.votes != null && <> · <span class="num">{formatCount(x.v.votes)}</span> votes</>}{x.v.margin != null && <> · margin <span class="num">{formatCount(x.v.margin)}</span></>}</span>
+                    {x.v.vote_pct != null
+                      ? <span class="ev-share"><span class="hbar-t"><b style={`width:${x.v.vote_pct}%`}></b></span><span>{x.v.vote_pct}%</span></span>
+                      : <span class="ev-nr">Vote share not recorded</span>}
                   </div>
-                );
-              })}
-            </div>
-            <p class="note-strip">A pending case is not a conviction. Counts are as the candidate declared them; the same case can appear in more than one affidavit.</p>
+                </li>
+              ))}
+            </ol>
+            <SourceLine file={f("elections")} label="Elections" items={els.map((x: any) => ({ fact: x.e, path: `elections[${x.i}]` }))} />
           </figure>
-          {anyCaseItems && [...affs].reverse().filter((x: any) => x.a.cases.items.length).map((x: any, k: number) => {
-            const body = (
-              <div class="cases">
-                {x.a.cases.items.map((c: any, j: number) => (
-                  <article class="case">
-                    <div class="case-h"><b>{c.value.case_number}<Cite fact={c} file={f("affidavits")} path={`affidavits[${x.i}].cases.items[${j}]`} label={`Case ${c.value.case_number}`} value={c.value.status === "convicted" ? "Convicted" : "Pending"} /></b><span class={`case-st ${c.value.status === "convicted" ? "conv" : ""}`}>{c.value.status === "convicted" ? "Convicted" : "Pending"}</span></div>
-                    <dl>
-                      {c.value.court && <><dt>Court</dt><dd>{c.value.court}</dd></>}
-                      {c.value.police_station && <><dt>Police station</dt><dd>{c.value.police_station}</dd></>}
-                      <dt>Charges framed</dt><dd>{c.value.charges_framed === null ? "Not stated" : c.value.charges_framed ? "Yes" : "No"}</dd>
-                      {c.value.cognizance_date && <><dt>Cognizance</dt><dd>{formatDate(c.value.cognizance_date)}</dd></>}
-                      {c.value.sentence && <><dt>Sentence</dt><dd>{c.value.sentence}</dd></>}
-                    </dl>
-                    <ul>{c.value.sections.map((s: any) => <li><code>{s.act.replace("Indian Penal Code", "IPC")} {s.section}</code><span>{s.description}</span></li>)}</ul>
-                  </article>
-                ))}
+          {latestFull ? (
+            <div class="chart" style="align-content:start">
+              <h3 class="sub-h">{latestFull.v.year} {HOUSE[latestFull.v.house]} result, {latestFull.v.constituency}</h3>
+              <p class="sub-s">All figures from one sourced result record.<Cite fact={latestFull.e} file={f("elections")} path={`elections[${latestFull.i}]`} label={`${latestFull.v.year} result`} value={latestFull.v.result === "won" ? "Won" : "Lost"} /></p>
+              <div class="stats">
+                {latestFull.v.votes != null && <div class="stat"><span class="stat-k">Votes</span><span class="stat-v">{formatCount(latestFull.v.votes)}</span></div>}
+                {latestFull.v.vote_pct != null && <div class="stat"><span class="stat-k">Vote share</span><span class="stat-v">{latestFull.v.vote_pct}%</span></div>}
+                {latestFull.v.margin != null && <div class="stat"><span class="stat-k">Margin</span><span class="stat-v">{formatCount(latestFull.v.margin)}</span><span class="stat-s">votes over the runner-up</span></div>}
+                {latestFull.v.turnout_pct != null && <div class="stat"><span class="stat-k">Turnout</span><span class="stat-v">{latestFull.v.turnout_pct}%</span></div>}
+                {latestFull.v.electors != null && <div class="stat"><span class="stat-k">Electors</span><span class="stat-v">{formatCount(latestFull.v.electors)}</span></div>}
+                {latestFull.v.nota_votes != null && <div class="stat"><span class="stat-k">NOTA votes</span><span class="stat-v">{formatCount(latestFull.v.nota_votes)}</span></div>}
               </div>
-            );
-            return k === 0
-              ? <div><h3 class="sub-h">Cases listed in the {affLabel(x.a)} affidavit</h3><p class="sub-s">{x.a.cases.items.length} case{x.a.cases.items.length > 1 ? "s" : ""}, sections as declared.</p>{body}</div>
-              : <details class="tv"><summary>Cases listed in the {affLabel(x.a)} affidavit ({x.a.cases.items.length})</summary>{body}</details>;
-          })}
+              {latestFull.v.vote_pct != null && latestFull.v.turnout_pct != null && (
+                <ul class="hbars" style="margin-top:0.4rem">
+                  <li class="hbar"><span class="hbar-l">Vote share, of valid votes</span><span class="hbar-v">{latestFull.v.vote_pct}%</span><span class="hbar-t"><b style={`width:${latestFull.v.vote_pct}%`}></b></span></li>
+                  <li class="hbar"><span class="hbar-l">Turnout, of electors</span><span class="hbar-v">{latestFull.v.turnout_pct}%</span><span class="hbar-t"><b class="d2" style={`width:${latestFull.v.turnout_pct}%`}></b></span></li>
+                </ul>
+              )}
+              {latestFull.e.note && <p class="sub-s" style="margin-top:0.4rem!important">Note from the record: {latestFull.e.note}</p>}
+            </div>
+          ) : <div><h3 class="sub-h">Vote counts</h3><Nyr /></div>}
         </div>
       ) : <Nyr />}
     </Block>
@@ -722,18 +731,12 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
               )}
 
               <div class="span">
-                {qs.length > 0 && (
-                  <details class="tv">
-                    <summary>All {qs.length} questions (table)</summary>
-                    <div class="scroll-x"><table class="ledger"><thead><tr><th>Date</th><th>Ministry</th><th>Subject</th><th>Type</th></tr></thead>
-                      <tbody>{qs.map((q: any, j: number) => ({ q, j })).sort((a: any, b: any) => (a.q.value.date < b.q.value.date ? 1 : -1)).map(({ q, j }: any) => <tr><td class="num">{formatDate(q.value.date)}<Cite fact={q} file={f("parliament")} path={`terms[${cur.i}].questions[${j}]`} label="Question" value={q.value.subject} /></td><td>{q.value.ministry}</td><td>{q.value.url ? <a href={q.value.url} target="_blank" rel="noopener noreferrer">{q.value.subject}</a> : q.value.subject}</td><td>{q.value.type}</td></tr>)}</tbody></table></div>
-                  </details>
-                )}
-                {ds.length > 0 && (
-                  <details class="tv">
-                    <summary>All {ds.length} debates (table)</summary>
-                    <div class="scroll-x"><table class="ledger"><thead><tr><th>Date</th><th>Debate</th><th>Type</th></tr></thead><tbody>{ds.map((d: any, j: number) => ({ d, j })).sort((a: any, b: any) => (a.d.value.date < b.d.value.date ? 1 : -1)).map(({ d, j }: any) => <tr><td class="num">{formatDate(d.value.date)}<Cite fact={d} file={f("parliament")} path={`terms[${cur.i}].debates[${j}]`} label="Debate" value={d.value.title} /></td><td>{d.value.title}</td><td>{d.value.type}</td></tr>)}</tbody></table></div>
-                  </details>
+                {(qs.length > 0 || ds.length > 0) && (
+                  <div data-lazy={`${mpRoot}/questions/`} data-pick="#pl-lists">
+                    <h3 class="sub-h">Every itemised question and debate</h3>
+                    <p class="sub-s">The full lists, newest first with a source mark per row, load when this section opens.</p>
+                    <a class="pn-more" href={`${mpRoot}/questions/`}>Open all {qs.length} questions and {ds.length} debates, with sources →</a>
+                  </div>
                 )}
                 {(cur.t.bills?.length ?? 0) > 0 && (
                   <details class="tv" open>
@@ -786,6 +789,54 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
       )}
     </Block>
 
+    <!-- ================= cases ================= -->
+    <Block id="cases" no={n()} title="Criminal cases" note="As declared by the candidate in each affidavit. A pending case is not a conviction.">
+      {affs.length ? (
+        <div class="blk-grid">
+          <figure class="chart">
+            <div class="legend" aria-hidden="true"><span><i class="sw ring"></i>One pending case</span><span><i class="sw" style="background:var(--ink)"></i>One conviction</span></div>
+            <div class="units">
+              {affs.map((x: any) => {
+                const pn = x.a.cases.pending_count.value, cv = x.a.cases.convicted_count.value;
+                return (
+                  <div class="unit-row">
+                    <span class="y">{x.a.election_year}<small>{sameYear(x.a) ? x.a.constituency : HOUSE[x.a.house]}</small></span>
+                    <span class="unit-dots" role="img" aria-label={`${pn} pending, ${cv} convicted`}>
+                      {pn + cv === 0 ? <span class="none">None declared</span> : <>{Array.from({ length: pn }, () => <i></i>)}{Array.from({ length: cv }, () => <i class="conv"></i>)}</>}
+                    </span>
+                    <span class="c">{pn} pending<Cite fact={x.a.cases.pending_count} file={f("affidavits")} path={`affidavits[${x.i}].cases.pending_count`} label={`Pending cases, ${affLabel(x.a)}`} value={String(pn)} /> · {cv} convicted<Cite fact={x.a.cases.convicted_count} file={f("affidavits")} path={`affidavits[${x.i}].cases.convicted_count`} label={`Convictions, ${affLabel(x.a)}`} value={String(cv)} /></span>
+                  </div>
+                );
+              })}
+            </div>
+            <p class="note-strip">A pending case is not a conviction. Counts are as the candidate declared them; the same case can appear in more than one affidavit.</p>
+          </figure>
+          {anyCaseItems && [...affs].reverse().filter((x: any) => x.a.cases.items.length).map((x: any, k: number) => {
+            const body = (
+              <div class="cases">
+                {x.a.cases.items.map((c: any, j: number) => (
+                  <article class="case">
+                    <div class="case-h"><b>{c.value.case_number}<Cite fact={c} file={f("affidavits")} path={`affidavits[${x.i}].cases.items[${j}]`} label={`Case ${c.value.case_number}`} value={c.value.status === "convicted" ? "Convicted" : "Pending"} /></b><span class={`case-st ${c.value.status === "convicted" ? "conv" : ""}`}>{c.value.status === "convicted" ? "Convicted" : "Pending"}</span></div>
+                    <dl>
+                      {c.value.court && <><dt>Court</dt><dd>{c.value.court}</dd></>}
+                      {c.value.police_station && <><dt>Police station</dt><dd>{c.value.police_station}</dd></>}
+                      <dt>Charges framed</dt><dd>{c.value.charges_framed === null ? "Not stated" : c.value.charges_framed ? "Yes" : "No"}</dd>
+                      {c.value.cognizance_date && <><dt>Cognizance</dt><dd>{formatDate(c.value.cognizance_date)}</dd></>}
+                      {c.value.sentence && <><dt>Sentence</dt><dd>{c.value.sentence}</dd></>}
+                    </dl>
+                    <ul>{c.value.sections.map((s: any) => <li><code>{s.act.replace("Indian Penal Code", "IPC")} {s.section}</code><span>{s.description}</span></li>)}</ul>
+                  </article>
+                ))}
+              </div>
+            );
+            return k === 0
+              ? <div><h3 class="sub-h">Cases listed in the {affLabel(x.a)} affidavit</h3><p class="sub-s">{x.a.cases.items.length} case{x.a.cases.items.length > 1 ? "s" : ""}, sections as declared.</p>{body}</div>
+              : <details class="tv"><summary>Cases listed in the {affLabel(x.a)} affidavit ({x.a.cases.items.length})</summary>{body}</details>;
+          })}
+        </div>
+      ) : <Nyr />}
+    </Block>
+
     <!-- ================= ministry ================= -->
     {entry.union_minister && (
       <Block id="ministry" no={n()} title="As Union minister" note="Ministry tenures as listed on the member's Sansad record.">
@@ -808,7 +859,7 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
     <!-- ================= optional sections, rendered only when researched ================= -->
     {S.mplads && (
       <Block id="mplads" no={n()} title="MPLADS funds" note={`MP Local Area Development Scheme, ${ord(B.lok_sabha)} Lok Sabha, from the MoSPI MPLADS portal. The portal gives term-to-date totals and a works list, not year-by-year figures, so nothing here is drawn over time.`}>
-        <Mplads M={S.mplads} file={f("mplads")} />
+        <Mplads M={S.mplads} file={f("mplads")} worksHref={`${mpRoot}/works/`} />
       </Block>
     )}
     {S.duties?.disha?.length > 0 && (
@@ -855,6 +906,62 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
       ) : <Nyr />}
     </Block>
 
+    <!-- ================= timeline ================= -->
+    <Block id="timeline" no={n()} title="Public life timeline" note={`Elections, offices held, Union ministry and ${ord(B.lok_sabha)} Lok Sabha committees on one time axis, ${tl0} to ${formatDate(endDate)}. Bars with no end date in the source fade out at the last checked date.`}>
+      {hasTimeline ? (
+        <figure class="chart">
+          <div class="legend" aria-hidden="true">
+            {els.length > 0 && <><span><i class="sw dot"></i>Election won</span><span><i class="sw ring"></i>Election lost</span></>}
+            {officeRows.some((r) => r.kind === "bar") && <span><i class="sw"></i>Office held</span>}
+            {officeRows.some((r) => r.kind === "pt") && <span><i class="sw" style="transform:rotate(45deg) scale(.8)"></i>Office, start date only</span>}
+            {minRows.length > 0 && <span><i class="sw"></i>Union ministry</span>}
+            {comRows.length > 0 && <span><i class="sw d2"></i>Committee</span>}
+          </div>
+          <div class="tl" style={`--tick-w:${(step / tlSpan) * 100}%`}>
+            <div class="tl-axis" aria-hidden="true">{tlTicks.map((y) => <span style={`left:${tx(y)}%`}>{y}</span>)}</div>
+            {([["Lok Sabha elections", lsEls], ["State legislature elections", stEls]] as [string, any[]][]).filter(([, l]) => l.length).map(([lane, list]) => (
+              <div class="tl-row">
+                <span class="tl-lbl">{lane}<small>{list.map((x: any) => x.v.year).join(", ")}</small></span>
+                <div class="tl-track tl-elect">
+                  {list.map((x: any) => (
+                    <span class="tip-host tl-hit" tabindex="0" style={`left:${tx(x.v.year + 0.4)}%`} aria-label={`${x.v.year} ${HOUSE[x.v.house]}, ${x.v.constituency}: ${x.v.result}`}>
+                      <i class={`tl-pt ${x.v.result}`}></i>
+                      <span class={`tip ${tipSide(tx(x.v.year))}`}><b>{x.v.year}</b> · {HOUSE[x.v.house]}<br />{x.v.constituency} · {x.v.party}<br />{x.v.result === "won" ? "Won" : "Lost"}{x.v.vote_pct != null && ` · ${x.v.vote_pct}% of votes`}</span>
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
+            {([["Offices held earlier", officeRows], ["Union ministry", minRows], [`Committees, ${ord(B.lok_sabha)} Lok Sabha`, comRows]] as [string, Row[]][]).filter(([, r]) => r.length).map(([lane, rows]) => (
+              <>
+                <div class="tl-lane">{lane}</div>
+                {rows.map((r) => (
+                  <div class="tl-row">
+                    <span class="tl-lbl"><span>{r.label}<Cite fact={r.fact} file={r.file} path={r.path} label={r.label} value={r.sub} /></span><small>{r.sub}</small></span>
+                    <div class="tl-track" aria-hidden="true">
+                      {r.kind === "bar"
+                        ? <i class={`tl-bar ${r.cls ?? ""} ${r.open ? "open" : ""}`} style={`left:${tx(r.from)}%;width:${Math.max(0.8, tx(r.to!) - tx(r.from))}%`}></i>
+                        : <i class="tl-pt ev" style={`left:${tx(r.from)}%`}></i>}
+                    </div>
+                  </div>
+                ))}
+              </>
+            ))}
+          </div>
+          <SourceLine file={f("basics")} label="Timeline" items={[
+            ...els.map((x: any) => ({ fact: x.e, path: `elections[${x.i}]` })),
+            ...officeRows.map((r) => ({ fact: r.fact, path: r.path })), ...minRows.map((r) => ({ fact: r.fact, path: r.path })), ...comRows.map((r) => ({ fact: r.fact, path: r.path })),
+          ]} />
+        </figure>
+      ) : <Nyr />}
+      {B.current_roles.length > 0 && (
+        <details class="tv" style="margin-top:0.75rem">
+          <summary>Current positions listed on Sansad ({B.current_roles.length})</summary>
+          <ul class="plain">{B.current_roles.map((r: any, i: number) => <li><span>{r.value.role}, {r.value.body}<Cite fact={r} file={f("basics")} path={`current_roles[${i}]`} label="Current position" value={`${r.value.role}, ${r.value.body}`} /></span><small>as of {formatDate(String(r.as_of))}</small></li>)}</ul>
+        </details>
+      )}
+    </Block>
+
     <!-- ================= not yet researched ================= -->
     {COV.some((c) => !c.has) && (
       <Block id="not-yet" no={n()} title="Not yet researched" note="These sections have no researched data yet. That says nothing about the MP. Where we looked, and why it is missing, is listed under each.">
@@ -892,4 +999,40 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
     </Block>
   </div>
   <SourceSheet />
+  <script>
+    import { initWorks } from "../../scripts/works.ts";
+    /* Detail sections are <details>: open the one an anchor points at (nav, "See all details", shared links). */
+    const openTo = (id: string, scroll = false) => {
+      const el = id ? document.getElementById(id) : null;
+      if (!el) return;
+      for (let p: HTMLElement | null = el; p; p = p.parentElement) if (p instanceof HTMLDetailsElement) p.open = true;
+      if (scroll) el.scrollIntoView();
+    };
+    const fromHash = () => openTo(decodeURIComponent(location.hash.slice(1)), true);
+    fromHash();
+    addEventListener("hashchange", fromHash);
+    document.addEventListener("click", (e) => {
+      const a = (e.target as Element).closest?.('a[href^="#"]');
+      if (a) openTo(a.getAttribute("href")!.slice(1));
+    });
+    /* Heavy lists live on their own pages; fetch them into the section when it opens. The link stays if this fails. */
+    const load = async (box: HTMLElement) => {
+      if (box.dataset.state) return;
+      box.dataset.state = "loading";
+      try {
+        const r = await fetch(box.dataset.lazy!);
+        if (!r.ok) throw new Error(String(r.status));
+        const frag = new DOMParser().parseFromString(await r.text(), "text/html").querySelector(box.dataset.pick!);
+        if (!frag) throw new Error("missing");
+        box.replaceChildren(document.importNode(frag, true));
+        box.dataset.state = "done";
+        box.querySelectorAll<HTMLElement>("[data-works]").forEach(initWorks);
+      } catch { box.dataset.state = ""; }
+    };
+    for (const d of document.querySelectorAll<HTMLDetailsElement>("details[data-fold]")) {
+      const go = () => { if (d.open) d.querySelectorAll<HTMLElement>("[data-lazy]").forEach(load); };
+      d.addEventListener("toggle", () => { go(); if (d.open && location.hash !== `#${d.id}`) history.replaceState(null, "", `#${d.id}`); });
+      go();
+    }
+  </script>
 </Base>

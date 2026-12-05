@@ -1,0 +1,27 @@
+---
+/** Full MPLADS works list for one MP. Also the no-JS fallback for the profile's MPLADS section. */
+import Base from "../../../layouts/Base.astro";
+import WorksTable from "../../../components/profile/WorksTable.astro";
+import SourceSheet from "../../../components/profile/SourceSheet.astro";
+import { loadState, type MpData } from "../../../../lib/load-data.ts";
+import "../../../styles/profile.css";
+
+export function getStaticPaths() {
+  const state = loadState(process.cwd(), "karnataka");
+  return state.mps.filter((mp) => mp.sections.basics && mp.sections.mplads?.works?.length).map((mp) => ({ params: { mp: mp.entry.mp_id }, props: { mp } }));
+}
+const { mp } = Astro.props as { mp: MpData };
+const B = mp.sections.basics;
+const ord = (n: number) => `${n}${n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] ?? "th"}`;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const back = `${base}/karnataka/${mp.entry.mp_id}/`;
+---
+<Base title={`${B.name.value}: MPLADS works | netabook`} description={`Every MPLADS work listed on the MoSPI portal for ${B.name.value}, with exact figures and sources.`}>
+  <div class="pf sub-page">
+    <nav class="pf-crumb" aria-label="Breadcrumb"><a href={`${base}/`}>All MPs</a><span aria-hidden="true">/</span><a href={back}>{B.name.value}</a><span aria-hidden="true">/</span><span>MPLADS works</span></nav>
+    <h1 class="sub-title">{B.name.value}: MPLADS works, {ord(B.lok_sabha)} Lok Sabha</h1>
+    <p class="muted">As listed on the MoSPI MPLADS portal. Each row has a source mark. <a href={`${back}#mplads`}>Back to the MPLADS summary</a></p>
+    <WorksTable M={mp.sections.mplads} file={`${mp.dir}/mplads.yaml`} />
+  </div>
+  <SourceSheet />
+</Base>
