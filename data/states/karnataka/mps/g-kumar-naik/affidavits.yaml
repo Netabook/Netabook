@@ -18,8 +18,8 @@ affidavits:
       locator: Educational Details
     as_of: '2024'
     checked: '2026-12-05'
-    note: 'Declared: ''Bachelor Of Engineering, Civil, University Of Vishveshvaraya College Of Engineering, Bengaluru, 1985''.
-      MyNeta category: Graduate Professional.'
+    note: 'Declared: ''Bachelor Of Engineering, Civil, University Of Vishveshvaraya College Of Engineering, Bengaluru,
+      1985''. MyNeta category: Graduate Professional.'
   occupation_self:
     value: Retired AS Indian Administrative  Service.
     source:
@@ -39,8 +39,8 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   income_sources:
-    value: 'Self: Pension, Salary, Rental Income & Interest Income. Spouse: Salary, Rental Income, Income From Consultancy
-      & Interst Income. Dependent: Not Applicable.'
+    value: 'Self: Pension, Salary, Rental Income & Interest Income. Spouse: Salary, Rental Income, Income From Consultancy &
+      Interst Income. Dependent: Not Applicable.'
     source:
       name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
       url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
@@ -49,6 +49,18 @@ affidavits:
     as_of: '2024'
     checked: '2026-12-05'
   assets:
+    movable:
+      value: 43003504.95
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+        tier: 2
+        locator: 'Details of Movable Assets: Gross Total Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: Movable (43003504.95) plus immovable (291125000) does not equal the declared total (334128505); each figure is
+        recorded as shown on the page.
     immovable:
       value: 291125000
       unit: inr
@@ -69,6 +81,25 @@ affidavits:
         locator: 'Assets & Liabilities: Assets'
       as_of: '2024'
       checked: '2026-12-05'
+    breakdown:
+      value:
+        cash: 125013
+        bank_deposits: 32369533.58
+        investments: 833568.69
+        vehicles: 258533
+        jewellery: 6337600
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: G. Kumar Naik, Raichur'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3585
+        tier: 2
+        locator: "Details of Movable Assets: category totals, 'Rs' total column"
+      as_of: '2024'
+      checked: '2026-12-05'
+      note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank
+        deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: row
+        vii; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (a) NSS, Postal
+        Savings etc: 30,79,256.68."
   liabilities:
     value: 50402455.94
     unit: inr
