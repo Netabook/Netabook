@@ -426,7 +426,7 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
                   );
                 })}
               </div>
-              <div class="cols-x" aria-hidden="true">{affs.map((x: any) => <span>{x.a.election_year}<small>{sameYear(x.a) ? x.a.constituency : houseShort(x.a.house)}</small></span>)}</div>
+              <div class="cols-x" aria-hidden="true">{affs.map((x: any) => <span>{x.a.election_year}<small>{sameYear(x.a) ? (affs.length > 5 ? x.a.constituency.slice(0, 4) + "." : x.a.constituency) : affs.length > 5 && x.a.house !== "lok_sabha" ? "Asm" : houseShort(x.a.house)}</small></span>)}</div>
             </div>
             {affs.some((x: any) => x.a.liabilities.value === 0 || x.a.assets.total.value === 0) && <p class="sub-s" style="margin:0!important">A flat line on the baseline is a declared ₹0 (nil), not missing data.</p>}
             {(S.affidavits.asset_change?.length ?? 0) > 0 && (
