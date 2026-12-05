@@ -21,6 +21,7 @@ type Kind = { kind: string; idField?: string; id?: string; mpFolder?: string };
 /** Which schema a data file uses, from its path relative to the repo root. */
 function kindOf(rel: string): Kind | null {
   const parts = rel.split(sep);
+  if (parts.length === 2 && parts[0] === "data" && parts[1] === "corrections.yaml") return { kind: "corrections" };
   if (parts[0] !== "data" || parts[1] !== "states" || parts.length < 4) return null;
   const rest = parts.slice(3);
   const file = rest[rest.length - 1];
