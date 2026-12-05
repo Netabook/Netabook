@@ -89,12 +89,10 @@ gaps:
     reason: The works list holds the 65 sanctioned works. Spent per work would need adding up payment rows (not recorded).
       The 76 recommended works without a sanction have no sanctioned amount and are not listed.
   - section: duties
-    item: DISHA meeting counts for 2026-2027 and earlier years
+    item: DISHA meetings held
     looked_at:
       - https://erp.disha.gov.in/summary
-    reason: The district summary has no Bengaluru Urban row for 2026-2027 so no count is recorded for that year. Years
-      before 2024-2025 were not recorded because the committee role is listed for the 18th Lok Sabha only. The DISHA
-      portal gives district meeting counts only, not the member's attendance.
+    reason: Parked by the owner (docs/parked.md item 2); the portal gives district meeting counts, not the member's attendance.
   - section: duties
     item: SAGY villages adopted
     looked_at:

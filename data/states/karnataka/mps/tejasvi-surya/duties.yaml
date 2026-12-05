@@ -19,28 +19,4 @@ disha:
       as_of: '2026-12-05'
       checked: '2026-12-05'
       note: The list gives the designation 'Co-Chairperson' for this member in the Bengaluru Urban district committee.
-    meetings:
-      - value:
-          year: 2024
-          held: 1
-          expected: 4
-        source:
-          name: 'DISHA meeting portal, District-wise summary (financial year 2024-2025, Karnataka, Bengaluru Urban)'
-          url: https://erp.disha.gov.in/summary
-          tier: 1
-          locator: "Page data from https://erp.disha.gov.in/api/reports/districtSummary (year 2024-2025, stateCode 10): districtName 'Bengaluru Urban', firstQuarter 0, secondQuarter 1, thirdQuarter 0, fourthQuarter 0"
-        as_of: '2025-03'
-        checked: '2026-12-05'
-        note: Financial year 2024-2025 (April 2024 to March 2025). The count is for the district committee, not for this member's attendance.
-      - value:
-          year: 2025
-          held: 1
-          expected: 4
-        source:
-          name: 'DISHA meeting portal, District-wise summary (financial year 2025-2026, Karnataka, Bengaluru Urban)'
-          url: https://erp.disha.gov.in/summary
-          tier: 1
-          locator: "Page data from https://erp.disha.gov.in/api/reports/districtSummary (year 2025-2026, stateCode 10): districtName 'Bengaluru Urban', firstQuarter 0, secondQuarter 1, thirdQuarter 0, fourthQuarter 0"
-        as_of: '2026-12-05'
-        checked: '2026-12-05'
-        note: Financial year 2025-2026 (April 2025 to March 2026). The count is for the district committee, not for this member's attendance.
+    meetings: []
