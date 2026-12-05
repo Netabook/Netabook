@@ -1,0 +1,176 @@
+affidavits:
+- election_year: 2024
+  house: lok_sabha
+  constituency: Chamarajanagar
+  document:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+    tier: 2
+  education:
+    value:
+      qualification: Second Year Pre University Examination (12th Pass)
+      institution: Sri Sathya Sai Loka Seva Pre University College, Alike
+      year: '2000'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+      tier: 2
+      locator: Educational Details
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: 'Declared: ''Second Year Pre University Examination, Department of Pre University Education, Govt of Karnataka,
+      Sri Sathya Sai Loka Seva Pre University College, Alike Year of Passing 2000''. MyNeta category: 12th Pass.'
+  occupation_self:
+    value: Social Service, Agriculture and Business
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+      tier: 2
+      locator: Self Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  occupation_spouse:
+    value: Not Applicable
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+      tier: 2
+      locator: Spouse Profession
+    as_of: '2024'
+    checked: '2026-12-05'
+  income_sources:
+    value: 'Self: Agriculture & Business. Spouse: Not Applicable. Dependent: Not Applicable.'
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+      tier: 2
+      locator: Sources Of Income (Details)
+    as_of: '2024'
+    checked: '2026-12-05'
+  assets:
+    immovable:
+      value: 43158000
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+        tier: 2
+        locator: 'Details of Immovable Assets: Total Current Market Value (as per Affidavit)'
+      as_of: '2024'
+      checked: '2026-12-05'
+    total:
+      value: 78466251
+      unit: inr
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+        tier: 2
+        locator: 'Assets & Liabilities: Assets'
+      as_of: '2024'
+      checked: '2026-12-05'
+  liabilities:
+    value: 55678947
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of Liabilities (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+  government_dues:
+    value: 0
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+      tier: 2
+      locator: 'Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)'
+    as_of: '2024'
+    checked: '2026-12-05'
+    note: Declared 'Nil'.
+  itr_income:
+  - value:
+      financial_year: '2022-23'
+      self: 655230
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2023'
+    checked: '2026-12-05'
+  - value:
+      financial_year: '2021-22'
+      self: 1000000
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2022'
+    checked: '2026-12-05'
+  - value:
+      financial_year: '2020-21'
+      self: 1810780
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2021'
+    checked: '2026-12-05'
+  - value:
+      financial_year: '2018-19'
+      self: 432480
+    unit: inr
+    source:
+      name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+      tier: 2
+      locator: Details of PAN and status of Income Tax return
+    as_of: '2019'
+    checked: '2026-12-05'
+  cases:
+    pending_count:
+      value: 1
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+        tier: 2
+        locator: 'Crime-O-Meter: Number of Criminal Cases: 1'
+      as_of: '2024'
+      checked: '2026-12-05'
+    convicted_count:
+      value: 0
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Convicted: No Cases'
+      as_of: '2024'
+      checked: '2026-12-05'
+    items:
+    - value:
+        case_number: CC 320/2018
+        police_station: Rural Police Station Nanjangud, Nanjangud Mysore District
+        court: PRL. Civil Judge (Jr. Dn) & JMFC Court Nanjangud, Nanjangud Mysore District
+        sections:
+        - act: Indian Penal Code
+          section: '171'
+          description: Wearing grab or carrying token used by public servant with fraudulent intent
+        charges_framed: true
+        status: pending
+      source:
+        name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: Sunil Bose, Chamarajanagar'
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2193
+        tier: 2
+        locator: 'Details of Criminal Cases: Cases where Pending'
+      as_of: '2018-02-07'
+      checked: '2026-12-05'
+      note: 'Declared: FIR No. 0181/2017, case no. CC 320/2018; charges framed ''Yes'', date charges framed 07 Feb 2018; appeal
+        filed ''No''. Section description is the wording shown on the MyNeta page for IPC Section-171 (India Code text not
+        retrievable, see gaps.yaml).'

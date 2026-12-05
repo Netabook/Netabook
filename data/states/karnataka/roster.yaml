@@ -26,7 +26,7 @@ mps:
   - { mp_id: v-somanna, name: "V. Somanna", pc_number: 19, constituency: "Tumkur", party: "BJP", union_minister: true, verified: false }
   - { mp_id: h-d-kumaraswamy, name: "H.D. Kumaraswamy", pc_number: 20, constituency: "Mandya", party: "JD(S)", union_minister: true, verified: true }
   - { mp_id: yaduveer-wadiyar, name: "Yaduveer Wadiyar", pc_number: 21, constituency: "Mysore", party: "BJP", union_minister: false, verified: false }
-  - { mp_id: sunil-bose, name: "Sunil Bose", pc_number: 22, constituency: "Chamarajanagar", party: "INC", union_minister: false, verified: false }
+  - { mp_id: sunil-bose, name: "Sunil Bose", pc_number: 22, constituency: "Chamarajanagar", party: "INC", union_minister: false, verified: true }
   - { mp_id: c-n-manjunath, name: "C.N. Manjunath", pc_number: 23, constituency: "Bangalore Rural", party: "BJP", union_minister: false, verified: false }
   - { mp_id: shobha-karandlaje, name: "Shobha Karandlaje", pc_number: 24, constituency: "Bangalore North", party: "BJP", union_minister: true, verified: false }
   - { mp_id: p-c-mohan, name: "P.C. Mohan", pc_number: 25, constituency: "Bangalore Central", party: "BJP", union_minister: false, verified: false }
