@@ -48,8 +48,7 @@ gaps:
   looked_at:
   - https://www.indiacode.nic.in/
   - https://indiacode.gov.in/
-  reason: 'The affidavit gives no description; India Code (indiacode.gov.in) is not reachable from this environment (source
-    not yet approved: indiacode.gov.in). The description uses the affidavit''s own wording.'
+  reason: 'The affidavit gives no description. On 2026-12-05 https://www.indiacode.nic.in/ returned HTTP 200 and https://indiacode.gov.in/ returned HTTP 405 to a HEAD request; the section text was not retrieved, so no description is recorded.'
 - section: affidavits
   item: original ECI affidavit links (2018, 2023, 2024)
   looked_at:
@@ -104,20 +103,17 @@ gaps:
   - https://mplads.gov.in/
   - https://esakshi.mospi.gov.in/
   - https://mplads.mospi.gov.in/
-  reason: 'MPLADS portals are not reachable from this environment (sources not yet approved/reachable: mplads.gov.in, esakshi.mospi.gov.in).
-    mplads.yaml not written.'
+  reason: 'On 2026-12-05 https://mplads.gov.in/ timed out (curl exit 28, --max-time 20), https://esakshi.mospi.gov.in/ did not resolve (curl exit 6), and https://mplads.mospi.gov.in/ returned HTTP 405 to a HEAD request. No MPLADS data was retrieved; mplads.yaml not written.'
 - section: duties
   item: DISHA committee chair/co-chair role and meetings
   looked_at:
   - https://disha.gov.in/
-  reason: 'disha.gov.in is not reachable from this environment (source not yet approved: disha.gov.in). duties.yaml not written.'
+  reason: 'On 2026-12-05 https://disha.gov.in/ returned HTTP 200 to a HEAD request, but the DISHA committee record was not retrieved from it. duties.yaml not written.'
 - section: duties
   item: SAGY adopted villages
   looked_at:
   - https://saanjhi.gov.in/
-  reason: 'saanjhi.gov.in is not reachable from this environment (source not yet approved: saanjhi.gov.in). duties.yaml not
-    written. The member asked Lok Sabha questions on SAGY (24.03.2026, 05.08.2025) but those do not state adopted villages
-    in the data fetched.'
+  reason: 'On 2026-12-05 https://saanjhi.gov.in/ returned HTTP 200 to a HEAD request, but the adopted-village record was not retrieved from it. duties.yaml not written. The member asked Lok Sabha questions on SAGY (24.03.2026, 05.08.2025) but those do not state adopted villages in the data fetched.'
 - section: promises
   item: own statements and party-manifesto items
   looked_at:
