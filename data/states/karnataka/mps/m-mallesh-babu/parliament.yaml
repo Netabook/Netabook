@@ -1,0 +1,703 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 90
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 15
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. Sansad debate participation endpoint also returns 15 for the 18th
+      Lok Sabha (https://sansad.in/api_ls/debate/participation?mpsno=5655&loksabha=18&house=LS).
+  questions_count:
+    value: 32
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search returns 30 questions for this member in the
+      18th Lok Sabha; the 2 not returned there (13.08.2026 and 19.12.2025) are listed from PRS.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2024-08-05'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: To Establish Sports Complex in Kolar
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2233_vQ5oed.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2024-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2233.
+  - value:
+      date: '2024-08-06'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: APMC regulated Mandis
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2419_AxlOSY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2024-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2419.
+  - value:
+      date: '2024-08-07'
+      type: unstarred
+      ministry: Mines
+      subject: Closure of Bharat Gold Mines
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2668_StrtYL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2024-08-07'
+    checked: '2026-12-05'
+    note: Question No. 2668.
+  - value:
+      date: '2024-08-08'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Krishna River Water to Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2882_lhyN3w.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2024-08-08'
+    checked: '2026-12-05'
+    note: Question No. 2882.
+  - value:
+      date: '2024-12-16'
+      type: starred
+      ministry: Labour and Employment
+      subject: Employment Issues in Narsapur and Vemagal Industrial Area
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS292_05uJ9E.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+    note: Question No. 292.
+  - value:
+      date: '2024-12-20'
+      type: unstarred
+      ministry: AYUSH
+      subject: AYUSH Hospitals in Kolar
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4156_8CFqKa.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2024-12-20'
+    checked: '2026-12-05'
+    note: Question No. 4156.
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Contractual Employment Practices at Tata Wistron facility in Kolar
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1169_Bb06oi.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1169.
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Food Processing Units Operating under PPP
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2016_b06ohS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2016.
+  - value:
+      date: '2025-08-05'
+      type: unstarred
+      ministry: Rural Development
+      subject: SAGY Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2682_MC2JFK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2025-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2682.
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Extension of Bengaluru Metro Purple Line
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3206_3ylcMt.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3206.
+  - value:
+      date: '2025-08-12'
+      type: unstarred
+      ministry: Rural Development
+      subject: Allocation of Funds under PMGSY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3798_lbwKNI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2025-08-12'
+    checked: '2026-12-05'
+    note: Question No. 3798.
+  - value:
+      date: '2025-12-09'
+      type: unstarred
+      ministry: Social Justice and Empowerment
+      subject: Welfare Scheme for Scheduled Castes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1478_Vi54ty.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2025-12-09'
+    checked: '2026-12-05'
+    note: Question No. 1478.
+  - value:
+      date: '2025-12-15'
+      type: unstarred
+      ministry: Education
+      subject: Funds for Educational Institute in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2354_YQSAmB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+    note: Question No. 2354.
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Fisheries and Animal Husbandry Schemes in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2618_IrO6o8.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+    note: Question No. 2618.
+  - value:
+      date: '2025-12-17'
+      type: unstarred
+      ministry: Communications
+      subject: BharatNet implementation in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2887_R9HjUO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2025-12-17'
+    checked: '2026-12-05'
+    note: Question No. 2887.
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Functional Household Tap Connections in Karnataka under Jal Jeevan Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3151_yQ5xL1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3151.
+  - value:
+      date: '2025-12-19'
+      type: starred
+      ministry: Women and Child Development
+      subject: Integrated Child Development Services Scheme
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Questions details (32 questions asked)
+    as_of: '2025-12-19'
+    checked: '2026-12-05'
+    note: Listed by PRS MP Track; not returned by the Sansad questions search for this member.
+  - value:
+      date: '2026-03-20'
+      type: unstarred
+      ministry: AYUSH
+      subject: New AYUSH Institutions in Kolar, Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4711_w4cV2d.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2026-03-20'
+    checked: '2026-12-05'
+    note: Question No. 4711.
+  - value:
+      date: '2026-03-23'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Corporate Social Responsibility (CSR) Funds spent in Kolar
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4909_pP1msX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2026-03-23'
+    checked: '2026-12-05'
+    note: Question No. 4909.
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Rural Development
+      subject: Restructuring of SAGY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5193_ASDAv7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5193.
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Communications
+      subject: Closure of Colonial-era Post Offices in Kolar Gold Fields
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5377_poU0vC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5377.
+  - value:
+      date: '2026-03-27'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: PM-Kisan Samriddhi Kendras
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5671_6BzJLM.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+    note: Question No. 5671.
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Power
+      subject: Irregular Power Supply in Kolar District of Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6228_7Y1NHw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6228.
+  - value:
+      date: '2026-07-31'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Saksham Anganwadi and POSHAN 2.0 in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2131_bp3Mda.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2131.
+  - value:
+      date: '2026-08-03'
+      type: unstarred
+      ministry: Education
+      subject: PM SHRI Schemes in Kolar
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2375_rRWRWM.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2026-08-03'
+    checked: '2026-12-05'
+    note: Question No. 2375.
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: SVAMITVA Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2545_eDHCmv.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2545.
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Communications
+      subject: Implementation of the Prime Minister Wi-Fi Access Network Interface (PM-WANI) Scheme in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2810_cYzAvX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2026-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2810.
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: UDAN Scheme for Kolar District
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3138_4Nec9s.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+    note: Question No. 3138.
+  - value:
+      date: '2026-08-07'
+      type: unstarred
+      ministry: AYUSH
+      subject: Initiatives for Promotion of AYUSH
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3358_gEH26R.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2026-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3358.
+  - value:
+      date: '2026-08-10'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Strengthening Youth Employment and Workforce Participation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3550_pgYfoe.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2026-08-10'
+    checked: '2026-12-05'
+    note: Question No. 3550.
+  - value:
+      date: '2026-08-12'
+      type: unstarred
+      ministry: Communications
+      subject: Upgradation of Infrastructure and Adoption of New Technology in Post Offices in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3955_SreRDX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: M Mallesh Babu, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5655
+      tier: 1
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+    note: Question No. 3955.
+  - value:
+      date: '2026-08-13'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: PMFME Scheme in Karnataka
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Questions details (32 questions asked)
+    as_of: '2026-08-13'
+    checked: '2026-12-05'
+    note: Listed by PRS MP Track; not returned by the Sansad questions search for this member.
+  debates:
+  - value:
+      date: '2024-07-25'
+      title: (i) General Discussion on the Budget-2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu
+        and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Debates (Participated in 15 Debates)
+    as_of: '2024-07-25'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-12'
+      title: The Disaster Management (Amendment) Bill, 2024
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Debates (Participated in 15 Debates)
+    as_of: '2024-12-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-13'
+      title: Discussion on the glorious journey of 75 years of the Constitution of India
+      type: LS - Short Duration Discussions (Rule-193)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Debates (Participated in 15 Debates)
+    as_of: '2024-12-13'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-16'
+      title: Demand to ensure the restoration of the disrupted village connectivity roads in Kolar
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Debates (Participated in 15 Debates)
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-17'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Debates (Participated in 15 Debates)
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-19'
+      title: Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Debates (Participated in 15 Debates)
+    as_of: '2025-03-19'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-02'
+      title: (i) The Waqf (Amendment) Bill, 2025 and (ii) The Mussalman Wakf (Repeal) Bill, 2024
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Debates (Participated in 15 Debates)
+    as_of: '2025-04-02'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-04-03'
+      title: Issue Regarding Contractual Labour Practices at Tata Electronics Unit in Kolar
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Debates (Participated in 15 Debates)
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-28'
+      title: Discussion on India's strong, successful and decisive "Operation Sindoor" in response to terrorist attack in
+        Pahalgam
+      type: LS - Short Duration Discussions (Rule-193)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Debates (Participated in 15 Debates)
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+    note: PRS page shows replacement characters for the apostrophe and quotation marks in the title; rendered here as ' and
+      ".
+  - value:
+      date: '2025-12-05'
+      title: Urgent Need to Increase Train Capacity and Expedite Direct Rail Connectivity between Kolar and Bengaluru
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Debates (Participated in 15 Debates)
+    as_of: '2025-12-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-12-10'
+      title: Discussion on Election Reforms
+      type: LS - Short Duration Discussions (Rule-193)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Debates (Participated in 15 Debates)
+    as_of: '2025-12-10'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-11'
+      title: Resolution regarding Removal of Speaker
+      type: Other
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Debates (Participated in 15 Debates)
+    as_of: '2026-03-11'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-03-16'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Debates (Participated in 15 Debates)
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-07-28'
+      title: The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Debates (Participated in 15 Debates)
+    as_of: '2026-07-28'
+    checked: '2026-12-05'
+  - value:
+      date: '2026-11-30'
+      title: The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment)
+        Second Bill, 2026 and The Delimitation (Second) Bill, 2026
+      type: Government Bills
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: M Mallesh Babu'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/m-mallesh-babu
+      tier: 2
+      locator: Debates (Participated in 15 Debates)
+    as_of: '2026-11-30'
+    checked: '2026-12-05'
+  bills: []
+  committees:
+  - value:
+      committee: Committee on Estimates
+      role: Member
+      from: '2024-08-14'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5655&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member of the Committee on Estimates'', period ''14 Aug. 2024 onwards'''
+    as_of: '2024-08-14'
+    checked: '2026-12-05'
+  - value:
+      committee: Committee on Personnel, Public Grievances, Law and Justice
+      role: Member
+      from: '2024-09-26'
+      to: '2026-09-25'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5655&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Personnel, Public Grievances, Law and Justice'', period ''26-Sep-2024
+        - 25-Sep-2026'''
+    as_of: '2026-09-25'
+    checked: '2026-12-05'
+  - value:
+      committee: Joint Committee on the Constitution (One Hundred and Thirtieth Amendment) Bill, 2025; The Jammu and Kashmir
+        Reorganisation (Amendment) Bill, 2025; and The Government of Union Territories (Amendment) Bill, 2025
+      role: Member
+      from: '2025-11-12'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5655&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, The Joint Committee on The Constitution (One Hundred and Thirtieth Amendment) Bill,
+        2025; ...'', period ''12-Nov-2025 -'''
+    as_of: '2025-11-12'
+    checked: '2026-12-05'
+  - value:
+      committee: Committee on Petroleum and Natural Gas
+      role: Member
+      from: '2026-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5655&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Petroleum and Natural Gas'', period ''26 Sep 2026 onwards'''
+    as_of: '2026-09-26'
+    checked: '2026-12-05'
