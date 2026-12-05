@@ -335,11 +335,11 @@ details.tv > summary:hover { color: var(--ink); }
 
 /* ---------- photo (official Lok Sabha portrait) ---------- */
 .pf-photo { position: relative; margin: 0; width: 5.6rem; align-self: start; display: grid; gap: 0.3rem; }
-.pf-photo img { display: block; width: 100%; height: auto; aspect-ratio: 372 / 480; object-fit: cover; object-position: 50% 20%; border-radius: 16px; background: var(--surface-2);
-  box-shadow: 0.35rem 0.35rem 0 0 var(--d1); }
-.pf-photo figcaption { font: 500 0.64rem/1.25 var(--sans); color: var(--ink-3); }
-.pf-photo figcaption .cite { margin-left: 0.15em; }
-@media (min-width: 760px) { .pf-photo { width: 9rem; } .pf-photo img { border-radius: 22px; } }
+.pf-photo-box { display: block; aspect-ratio: 3 / 4; border-radius: 16px; overflow: hidden; background: var(--surface-2); box-shadow: 0.35rem 0.35rem 0 0 var(--d1); }
+.pf-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; }
+.pf-photo figcaption { font: 500 0.62rem/1.3 var(--sans); color: var(--ink-3); overflow-wrap: anywhere; }
+.pf-photo figcaption a { color: inherit; }
+@media (min-width: 760px) { .pf-photo { width: 9rem; } .pf-photo-box { border-radius: 22px; } }
 
 .glance-wrap { scroll-margin-top: 3.6rem; }
 .tl-hit { position: absolute; top: 0; bottom: 0; width: 1.4rem; transform: translateX(-50%); display: block; }
@@ -414,3 +414,21 @@ details.tv > summary:hover { color: var(--ink); }
   .works-t td[data-l] { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0.5rem; padding-left: 0 !important; }
   .works-t td[data-l]::before { content: attr(data-l); color: var(--ink-3); font-size: 0.74rem; }
 }
+
+/* ---------- comparison with official averages: the only meaningful colour on the page ----------
+   Owner rule: colour only where an official benchmark exists. Two hues, identical everywhere, always with ▲/▼ + words.
+   Validated with the indigo data ink, --pairs all (dataviz validate_palette.js):
+     light on #ffffff:  indigo #3b38b5 · above #0090b0 · below #b86200 — all checks PASS (worst CVD ΔE 19.4, normal 23.4)
+     dark  on #16161a:  indigo #8a8cef · above #22b0bb · below #d9822a — all checks PASS (worst CVD ΔE 9.5, normal 16.3) */
+.pf { --above: #0090b0; --below: #b86200; }
+@media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .pf { --above: #22b0bb; --below: #d9822a; } }
+:root[data-theme="dark"] .pf { --above: #22b0bb; --below: #d9822a; }
+.cmps { display: flex; flex-wrap: wrap; gap: 0.3rem 0.4rem; align-items: center; }
+.cmps > span { display: inline-flex; align-items: center; }
+.cmp { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.18rem 0.5rem 0.18rem 0.35rem; border-radius: 999px; font: 600 0.74rem/1.2 var(--sans); color: var(--ink); border: 1px solid var(--rule-2); background: var(--surface-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.cmp i { font-style: normal; font-size: 0.62rem; display: inline-grid; place-items: center; width: 1.05rem; height: 1.05rem; border-radius: 50%; color: #fff; background: var(--ink-3); }
+.cmp-up { border-color: color-mix(in srgb, var(--above) 55%, transparent); background: color-mix(in srgb, var(--above) 12%, var(--card)); }
+.cmp-up i { background: var(--above); }
+.cmp-dn { border-color: color-mix(in srgb, var(--below) 55%, transparent); background: color-mix(in srgb, var(--below) 12%, var(--card)); }
+.cmp-dn i { background: var(--below); }
+.cmp-note { font-size: 0.7rem; color: var(--ink-3); }

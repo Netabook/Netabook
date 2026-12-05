@@ -26,11 +26,12 @@ const mps = [...state.mps].sort((a, b) => a.entry.pc_number - b.entry.pc_number)
           const inner = (
             <>
               {B?.photo
-                ? <img src={`${base}/${B.photo.value}`} width="372" height="480" alt="" loading="lazy" decoding="async" style="width:2.6rem;height:auto;aspect-ratio:372/480;border-radius:8px;object-fit:cover;background:var(--surface-2)" />
-                : <span aria-hidden="true" style="width:2.6rem;aspect-ratio:372/480;border-radius:8px;display:grid;place-items:center;background:var(--surface-2);color:var(--ink-3);font:700 0.8rem/1 var(--sans)">{String(m.entry.pc_number).padStart(2, "0")}</span>}
+                ? <span style="width:2.6rem;aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:var(--surface-2);display:block"><img src={B.photo.image_url} width="300" height="400" alt={B.name.value} loading="lazy" decoding="async" referrerpolicy="no-referrer" style="width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block" /></span>
+                : <span aria-hidden="true" style="width:2.6rem;aspect-ratio:3/4;border-radius:8px;display:grid;place-items:center;background:var(--surface-2);color:var(--ink-3);font:700 0.8rem/1 var(--sans)">{B ? B.name.value.split(/[\s.]+/).filter(Boolean).map((w: string, i: number, a: string[]) => (i === 0 || i === a.length - 1 ? w[0] : "")).join("").toUpperCase() : String(m.entry.pc_number).padStart(2, "0")}</span>}
               <span>
                 <span style="display:block; font:650 1.2rem/1.15 var(--sans); letter-spacing:-0.02em"><span class="num" style="color:var(--ink-3); font-weight:500; font-size:0.85rem; margin-right:0.35rem">{String(m.entry.pc_number).padStart(2, "0")}</span>{m.entry.constituency}</span>
                 {B && <span style="display:block">{B.name.value} · {B.party.value}</span>}
+                {B?.photo && <span style="display:block; font-size:0.68rem; color:var(--ink-3)">Photo: {B.photo.author}, {B.photo.license} via Wikimedia Commons</span>}
                 <span class="kicker" style="display:block; margin-top:0.3rem">{B ? `${done} of ${SECTIONS.length} sections researched` : "Not yet researched"}</span>
               </span>
             </>
@@ -44,7 +45,7 @@ const mps = [...state.mps].sort((a, b) => a.entry.pc_number - b.entry.pc_number)
           );
         })}
       </ol>
-      <p class="muted" style="font-size:0.78rem; margin-top:0.75rem">Photos: sansad.in (Lok Sabha Secretariat), the official photograph on each member's Sansad record. Each profile page links the exact record.</p>
+      <p class="muted" style="font-size:0.78rem; margin-top:0.75rem">Photos are freely licensed images shown from Wikimedia Commons; each profile links the file page and licence. MPs without one show initials.</p>
       <p id="none" class="muted" hidden>No MP matches that search.</p>
     </section>
   </div>

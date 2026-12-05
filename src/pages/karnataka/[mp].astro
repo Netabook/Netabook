@@ -6,6 +6,7 @@ import Block from "../../components/profile/Block.astro";
 import Nyr from "../../components/profile/Nyr.astro";
 import SourceLine from "../../components/profile/SourceLine.astro";
 import Mplads from "../../components/profile/Mplads.astro";
+import Cmp from "../../components/profile/Cmp.astro";
 import SourceSheet from "../../components/profile/SourceSheet.astro";
 import { loadState, slugify, type MpData } from "../../../lib/load-data.ts";
 import { formatInr, formatInrExact, formatInrAxis, formatCount, formatDate, formatPct, promiseLabel } from "../../../lib/format.ts";
@@ -175,8 +176,8 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
       <div class="pf-hero-top">
         {photo ? (
           <figure class="pf-photo">
-            <img src={`${base}/${photo.value}`} width="372" height="480" alt={`${name}, official Lok Sabha photograph`} loading="eager" decoding="async" fetchpriority="high" />
-            <figcaption>Photo: sansad.in (Lok Sabha Secretariat)<Cite fact={photo} file={f("basics")} path="photo" label="Photo" value="Official Lok Sabha photograph" /></figcaption>
+            <span class="pf-photo-box"><img src={photo.image_url} width="300" height="400" alt={name} loading="eager" decoding="async" fetchpriority="high" referrerpolicy="no-referrer" /></span>
+            <figcaption>Photo: <a href={photo.file_page} target="_blank" rel="noopener noreferrer">{photo.author}</a>, {photo.license_url ? <a href={photo.license_url} target="_blank" rel="noopener noreferrer">{photo.license}</a> : photo.license} via Wikimedia Commons</figcaption>
           </figure>
         ) : (
           <div class="pf-mono" aria-hidden="true">{initials(name)}</div>
@@ -274,10 +275,11 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
                 {has(cur.t.attendance_state_avg) && <i style={`left:${cur.t.attendance_state_avg.value}%`}></i>}
                 {has(cur.t.attendance_national_avg) && <i style={`left:${cur.t.attendance_national_avg.value}%`}></i>}
               </div>
-              <span class="tile-s">
-                {has(cur.t.attendance_state_avg) && <>State average <b class="num">{formatPct(cur.t.attendance_state_avg.value)}</b><Cite fact={cur.t.attendance_state_avg} file={f("parliament")} path={`terms[${cur.i}].attendance_state_avg`} label="State average attendance" value={formatPct(cur.t.attendance_state_avg.value)} /> · </>}
-                {has(cur.t.attendance_national_avg) && <>national average <b class="num">{formatPct(cur.t.attendance_national_avg.value)}</b><Cite fact={cur.t.attendance_national_avg} file={f("parliament")} path={`terms[${cur.i}].attendance_national_avg`} label="National average attendance" value={formatPct(cur.t.attendance_national_avg.value)} /></>}
+              <span class="cmps">
+                {has(cur.t.attendance_state_avg) && <span><Cmp v={cur.t.attendance_pct.value} avg={cur.t.attendance_state_avg.value} what="state" /><Cite fact={cur.t.attendance_state_avg} file={f("parliament")} path={`terms[${cur.i}].attendance_state_avg`} label="State average attendance" value={formatPct(cur.t.attendance_state_avg.value)} /></span>}
+                {has(cur.t.attendance_national_avg) && <span><Cmp v={cur.t.attendance_pct.value} avg={cur.t.attendance_national_avg.value} what="national" /><Cite fact={cur.t.attendance_national_avg} file={f("parliament")} path={`terms[${cur.i}].attendance_national_avg`} label="National average attendance" value={formatPct(cur.t.attendance_national_avg.value)} /></span>}
               </span>
+              {(has(cur.t.attendance_state_avg) || has(cur.t.attendance_national_avg)) && <span class="cmp-note">Colour shows above / below the official average only.</span>}
             </>
           )}
         </div>
@@ -645,6 +647,11 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
                       {has(cur.t.attendance_national_avg) && <i class={`bullet-ref dn ${tipSide(cur.t.attendance_national_avg.value)}`} style={`left:${cur.t.attendance_national_avg.value}%`}><em>National avg {formatPct(cur.t.attendance_national_avg.value)}</em></i>}
                     </div>
                     <div class="bullet-axis" aria-hidden="true"><span style="left:0">0%</span><span style="left:50%">50%</span><span style="left:100%">100%</span></div>
+                    <span class="cmps">
+                      {has(cur.t.attendance_state_avg) && <Cmp v={cur.t.attendance_pct.value} avg={cur.t.attendance_state_avg.value} what="state" />}
+                      {has(cur.t.attendance_national_avg) && <Cmp v={cur.t.attendance_pct.value} avg={cur.t.attendance_national_avg.value} what="national" />}
+                    </span>
+                    {(has(cur.t.attendance_state_avg) || has(cur.t.attendance_national_avg)) && <span class="cmp-note">Colour shows above / below the official average only.</span>}
                     <SourceLine file={f("parliament")} label="Attendance" items={[
                       { fact: cur.t.attendance_pct, path: `terms[${cur.i}].attendance_pct` },
                       ...(cur.t.attendance_state_avg ? [{ fact: cur.t.attendance_state_avg, path: `terms[${cur.i}].attendance_state_avg` }] : []),
@@ -764,8 +771,8 @@ const tLiab = last ? split(formatInr(last.a.liabilities.value)) : ["", ""];
                             {has(t.attendance_national_avg) && <i class={`bullet-ref dn ${tipSide(t.attendance_national_avg.value)}`} style={`left:${t.attendance_national_avg.value}%`}><em>National avg {formatPct(t.attendance_national_avg.value)}</em></i>}
                           </div>
                           <span class="tile-s">Attendance <b class="num">{formatPct(t.attendance_pct.value)}</b><Cite fact={t.attendance_pct} file={f("parliament")} path={`${p}.attendance_pct`} label={`Attendance, ${ord(t.lok_sabha)} Lok Sabha`} value={formatPct(t.attendance_pct.value)} />
-                            {has(t.attendance_state_avg) && <> · state average<Cite fact={t.attendance_state_avg} file={f("parliament")} path={`${p}.attendance_state_avg`} label="State average" value={formatPct(t.attendance_state_avg.value)} /></>}
-                            {has(t.attendance_national_avg) && <> · national average<Cite fact={t.attendance_national_avg} file={f("parliament")} path={`${p}.attendance_national_avg`} label="National average" value={formatPct(t.attendance_national_avg.value)} /></>}
+                            {has(t.attendance_state_avg) && <> · <Cmp v={t.attendance_pct.value} avg={t.attendance_state_avg.value} what="state" /><Cite fact={t.attendance_state_avg} file={f("parliament")} path={`${p}.attendance_state_avg`} label="State average" value={formatPct(t.attendance_state_avg.value)} /></>}
+                            {has(t.attendance_national_avg) && <> · <Cmp v={t.attendance_pct.value} avg={t.attendance_national_avg.value} what="national" /><Cite fact={t.attendance_national_avg} file={f("parliament")} path={`${p}.attendance_national_avg`} label="National average" value={formatPct(t.attendance_national_avg.value)} /></>}
                           </span>
                         </>
                       )}
