@@ -1,0 +1,143 @@
+gaps:
+- section: basics
+  item: name in Kannada
+  looked_at:
+  - https://sansad.in/api_ls/member/3984?locale=en
+  reason: Not shown on any fetched page.
+- section: basics
+  item: official X/Twitter and Facebook accounts
+  looked_at:
+  - https://sansad.in/api_ls/member/3984?locale=en
+  reason: Sansad's facebook and twitter fields are blank and no other tier 1/2 page fetched names an account, so official_accounts
+    is not set.
+- section: basics
+  item: current committee memberships with no period or with a 2019 start (Standing Committee on Agriculture, Animal Husbandry
+    and Food Processing chairperson; General Purposes Committee; Committee on Estimates; Consultative Committee, Ministry
+    of Textiles; Consultative Committee, Ministry of Road Transport and Highways and Shipping)
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=3984&locale=en
+  reason: Sansad lists these with 'onwards' or no period and no end date, so whether they apply to the 18th Lok Sabha is not
+    stated.
+- section: basics
+  item: 'Karnataka Legislative Council 1988-1994: election year, constituency and party'
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=3984&locale=en
+  - https://sansad.in/api_ls/member/3984?locale=en
+  reason: Sansad lists only 'Member, Karnataka Legislative Council 1988 - 1994'; no election details.
+- section: elections
+  item: Council election (1988) result, votes and margin
+  looked_at:
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=3984&locale=en
+  reason: No election-level source fetched for the Karnataka Legislative Council.
+- section: elections
+  item: votes, vote %, margin, turnout, electors, NOTA for 2004, 2009, 2014, 2019
+  looked_at:
+  - https://old.eci.gov.in/files/category/1551-general-election-2019-including-vellore-pc/
+  - https://results.eci.gov.in/
+  reason: ECI statistical reports for these years are on old.eci.gov.in, which is not reachable from the research environment;
+    only the win is recorded, from MyNeta.
+- section: elections
+  item: losing contests, if any, before 2004 and Assembly contests
+  looked_at:
+  - https://sansad.in/api_ls/member/3984?locale=en
+  - https://sansad.in/api_ls/member/positionHeld?mpCode=3984&locale=en
+  reason: Sansad lists no Assembly or earlier Lok Sabha contests; no source covers contests that were lost.
+- section: affidavits
+  item: movable assets total and breakdown for 2004, 2014, 2019, 2024 (and breakdown for 2009)
+  looked_at: &id001
+  - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3930
+  - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=7248
+  - https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+  - https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+  - https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+  reason: MyNeta renders the movable-assets table through a script that is not in the page HTML for these years (2009 shows
+    a movable total only for all holders); affidavit.eci.gov.in returns 403. Total assets and immovable assets are recorded;
+    movable is not computed by subtraction.
+- section: affidavits
+  item: by-holder split (self, spouse, dependents) of assets
+  looked_at: *id001
+  reason: Declared values by holder are shown only for immovable assets and liabilities in the page text; the total-asset
+    split by holder was not readable, so by_holder is not recorded.
+- section: affidavits
+  item: occupation (self) for 2004 and 2009
+  looked_at:
+  - https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+  - https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+  reason: These MyNeta pages show no profession fields; occupation_self carries the text 'Not shown on MyNeta page' because
+    the schema requires the field.
+- section: affidavits
+  item: government dues for 2004 and 2009
+  looked_at:
+  - https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+  - https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+  reason: The pages list dues rows as 'Nil' but show no grand-total line, so government_dues is not recorded for these years.
+- section: affidavits
+  item: income sources for 2004, 2009, 2014; spouse occupation for 2004, 2009
+  looked_at:
+  - https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+  - https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+  - https://www.myneta.info/ls2014/candidate.php?candidate_id=1218
+  reason: Fields not shown on these MyNeta pages.
+- section: affidavits
+  item: ITR income for 2004, 2009; spouse and dependent ITR for 2014, 2019, 2024
+  looked_at: *id001
+  reason: MyNeta shows 'Rs 0' for spouse/dependents with PAN not given or no financial year; not recorded.
+- section: affidavits
+  item: original ECI affidavit documents (2004-2024)
+  looked_at:
+  - https://affidavit.eci.gov.in/
+  reason: affidavit.eci.gov.in returns 403; MyNeta pages do not link to the ECI affidavit.
+- section: parliament
+  item: attendance, debates, questions and private bills for the 14th, 15th and 16th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/16-lok-sabha/p-c-gaddigoudar
+  - https://prsindia.org/mptrack/15-lok-sabha/p-c-gaddigoudar
+  - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=16&pageNo=1&pageSize=5&locale=en&memberCode=3984
+  reason: 'PRS MP Track pages for the 14th-16th terms were not found (HTTP 500 / no listing). The schema needs attendance
+    and bills for a term, so these terms are omitted. Sansad''s counts: questions 77 (14th), 410 (15th), 94 (16th); debate
+    participations 7, 12, 10.'
+- section: parliament
+  item: full list of debates for the 18th Lok Sabha from sansad.in
+  looked_at:
+  - https://sansad.in/api_ls/debate/participation?mpsno=3984&loksabha=18&house=LS
+  reason: Sansad reports 1 participation but no per-debate list endpoint was found; the 1 debate listed comes from PRS MP
+    Track.
+- section: parliament
+  item: private member bills list, 18th Lok Sabha
+  looked_at:
+  - https://prsindia.org/mptrack/18th-lok-sabha/p-c-gaddigoudar
+  reason: PRS shows 0 private member bills; bills list left empty.
+- section: mplads
+  item: whole section (entitlement, year totals, works)
+  looked_at:
+  - https://mplads.mospi.gov.in/
+  - https://esakshi.mospi.gov.in/
+  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=3984&house=LS
+  reason: MPLADS dashboard data is served through a client-side API not readable here; esakshi.mospi.gov.in fails; the Sansad
+    MPLADS fund endpoint returned an empty list.
+- section: duties
+  item: DISHA meetings and role
+  looked_at:
+  - https://disha.gov.in/
+  reason: disha.gov.in not reachable (login required / blocked).
+- section: duties
+  item: SAGY villages adopted
+  looked_at:
+  - https://saanjhi.gov.in/
+  reason: saanjhi.gov.in not reachable.
+- section: promises
+  item: whole section (own statements and BJP manifesto items for Bagalkot / Karnataka)
+  looked_at:
+  - https://sansad.in/api_ls/member/3984?locale=en
+  reason: No official X/Facebook account is listed on an official page (so no tier 3 quote is permitted) and no manifesto
+    document on an approved domain was fetched.
+- section: affidavits
+  item: self occupation, 2004 affidavit
+  looked_at:
+  - https://www.myneta.info/LokSabha2004/candidate.php?candidate_id=1641
+  reason: page does not show occupation
+- section: affidavits
+  item: self occupation, 2009 affidavit
+  looked_at:
+  - https://www.myneta.info/ls2009/candidate.php?candidate_id=2262
+  reason: page does not show occupation

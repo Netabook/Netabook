@@ -7,7 +7,7 @@ lok_sabha: 18
 mps:
   - { mp_id: priyanka-jarkiholi, name: "Priyanka Jarkiholi", pc_number: 1, constituency: "Chikkodi", party: "INC", union_minister: false, verified: true }
   - { mp_id: jagadish-shettar, name: "Jagadish Shettar", pc_number: 2, constituency: "Belgaum", party: "BJP", union_minister: false, verified: false }
-  - { mp_id: p-c-gaddigoudar, name: "P.C. Gaddigoudar", pc_number: 3, constituency: "Bagalkot", party: "BJP", union_minister: false, verified: false }
+  - { mp_id: p-c-gaddigoudar, name: "P.C. Gaddigoudar", pc_number: 3, constituency: "Bagalkot", party: "BJP", union_minister: false, verified: true }
   - { mp_id: ramesh-jigajinagi, name: "Ramesh Jigajinagi", pc_number: 4, constituency: "Bijapur", party: "BJP", union_minister: false, verified: true }
   - { mp_id: radhakrishna-doddamani, name: "Radhakrishna Doddamani", pc_number: 5, constituency: "Gulbarga", party: "INC", union_minister: false, verified: true }
   - { mp_id: g-kumar-naik, name: "G. Kumar Naik", pc_number: 6, constituency: "Raichur", party: "INC", union_minister: false, verified: true }
