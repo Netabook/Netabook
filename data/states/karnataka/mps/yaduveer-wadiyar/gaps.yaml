@@ -62,15 +62,18 @@ gaps:
   - https://esakshi.mospi.gov.in/
   reason: MPLADS and eSAKSHI portals are not reachable from this environment; mplads.yaml not written.
 - section: duties
-  item: DISHA meetings and chair/co-chair role for Mysore and Kodagu districts
+  item: DISHA district committee meetings held (per year, of 4 expected)
   looked_at:
   - https://disha.gov.in/
-  reason: disha.gov.in is not reachable from this environment; duties.yaml not written.
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
 - section: duties
-  item: SAGY villages adopted
+  item: SAGY villages adopted (all phases)
   looked_at:
   - https://saanjhi.gov.in/
-  reason: saanjhi.gov.in is not reachable from this environment.
+  - https://saanjhi.dord.gov.in/
+  reason: 'saanjhi.gov.in only shows a redirect page to saanjhi.dord.gov.in (fetched 2026-12-05). source not yet approved: saanjhi.dord.gov.in (dord.gov.in).'
 - section: promises
   item: MP own statements and party manifesto items for Mysore/Karnataka
   looked_at:

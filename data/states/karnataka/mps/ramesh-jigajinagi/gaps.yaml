@@ -108,15 +108,18 @@ gaps:
   reason: MPLADS dashboard data is served through an encrypted client-side API; esakshi.mospi.gov.in is not reachable; the
     Sansad MPLADS fund endpoint returns an empty list.
 - section: duties
-  item: DISHA meetings and role
+  item: DISHA district committee meetings held (per year, of 4 expected)
   looked_at:
   - https://disha.gov.in/
-  reason: disha.gov.in returns HTTP 401 (login required).
+  - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+  - https://erp.disha.gov.in/compliancepublic
+  reason: The published chairperson list has no meeting counts. The meeting-compliance page (erp.disha.gov.in/compliancepublic) is a client-side app that loads district-level quarterly data from an API on erp.disha.gov.in; that API was not queried (automated access to it was not permitted in this run), and its data is per district, not per MP. Meetings not recorded.
 - section: duties
-  item: SAGY villages adopted
+  item: SAGY villages adopted (all phases)
   looked_at:
   - https://saanjhi.gov.in/
-  reason: saanjhi.gov.in is not reachable (connection fails).
+  - https://saanjhi.dord.gov.in/
+  reason: 'saanjhi.gov.in only shows a redirect page to saanjhi.dord.gov.in (fetched 2026-12-05). source not yet approved: saanjhi.dord.gov.in (dord.gov.in).'
 - section: promises
   item: MP's own statements and BJP manifesto items for Bijapur / Karnataka
   looked_at:
