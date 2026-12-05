@@ -116,13 +116,14 @@ gaps:
   reason: PRS shows figures for 01-06-2019 to 10-02-2024 while stating ministers do not sign the attendance register, ask
     questions or introduce private member bills; the figures are recorded as shown with that note.
 - section: mplads
-  item: whole section (entitlement, year totals, works)
+  item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
   looked_at:
   - https://mplads.mospi.gov.in/
+  - https://mplads.gov.in/
   - https://esakshi.mospi.gov.in/
-  - https://sansad.in/api_poi/cons-connect/mplad/mp-fund?mpCode=4616&house=LS
-  reason: MPLADS portal data is served through a client-side API not readable here; esakshi.mospi.gov.in is not reachable;
-    the Sansad MPLADS endpoint returned an empty list.
+  reason: The MPLADS portal dashboard (mplads.mospi.gov.in) shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works
+    reports carry no per-year released/unspent figures, no entitlement per year, and no village or taluk field. Spent amounts per work are
+    recorded only where the Works Completed report gives one amount. mplads.gov.in and esakshi.mospi.gov.in are not reachable from this environment.
 - section: duties
   item: DISHA meetings and role
   looked_at:
