@@ -1,0 +1,46 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    not_applicable: true
+    reason: 'PRS Legislative Research: ''This MP is a minister. Ministers represent the government in debates, so we do not
+      report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'''
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: V Somanna'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/v-somanna
+      tier: 2
+      locator: Banner note; Attendance
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    not_applicable: true
+    reason: 'PRS Legislative Research: ''This MP is a minister. Ministers represent the government in debates, so we do not
+      report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'''
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: V Somanna'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/v-somanna
+      tier: 2
+      locator: Banner note; No. of Debates
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  questions_count:
+    not_applicable: true
+    reason: 'PRS Legislative Research: ''This MP is a minister. Ministers represent the government in debates, so we do not
+      report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'''
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: V Somanna'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/v-somanna
+      tier: 2
+      locator: Banner note; No. of Questions
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  private_bills_count:
+    not_applicable: true
+    reason: 'PRS Legislative Research: ''This MP is a minister. Ministers represent the government in debates, so we do not
+      report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'''
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: V Somanna'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/v-somanna
+      tier: 2
+      locator: Banner note; Private Member's Bills
+    as_of: '2026-12-03'
+    checked: '2026-12-05'

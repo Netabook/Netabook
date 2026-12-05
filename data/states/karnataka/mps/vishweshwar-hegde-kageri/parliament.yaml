@@ -1,0 +1,3349 @@
+terms:
+- lok_sabha: 18
+  attendance_pct:
+    value: 95
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: 'Parliamentary Activity: Attendance, Selected MP'
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: 'PRS: data corresponds to the period from 24-06-2024 to 03-12-2026.'
+  attendance_state_avg:
+    value: 81
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Attendance, State Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  attendance_national_avg:
+    value: 85
+    unit: percent
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Attendance, National Average
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+  debates_count:
+    value: 13
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: No. of Debates, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 11.8, national average 21.7. Sansad debate participation endpoint reports 17 for the 18th Lok
+      Sabha; the 13 debates listed below come from PRS MP Track.
+  questions_count:
+    value: 245
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: No. of Questions, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 96, national average 120. Sansad questions search returns 239 questions for this member in the
+      18th Lok Sabha; those 239 are listed below.
+  private_bills_count:
+    value: 0
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Private Member's Bills, Selected MP
+    as_of: '2026-12-03'
+    checked: '2026-12-05'
+    note: PRS state average 0.1, national average 0.4.
+  questions:
+  - value:
+      date: '2024-08-05'
+      type: unstarred
+      ministry: Culture
+      subject: Monuments in Uttara Kannada
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2138_or7V3p.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2138.
+  - value:
+      date: '2024-08-06'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Support to Vanilla Farmers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2361_9209Wt.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2361.
+  - value:
+      date: '2024-08-07'
+      type: unstarred
+      ministry: Railways
+      subject: Konkan Railway Uttara Kannada Region
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2628_ddlChP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-08-07'
+    checked: '2026-12-05'
+    note: Question No. 2628.
+  - value:
+      date: '2024-08-08'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Upgradation of SHs into NHs in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2881_fMcutL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-08-08'
+    checked: '2026-12-05'
+    note: Question No. 2881.
+  - value:
+      date: '2024-08-09'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Sea Erosion
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3112_DLQzK2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-08-09'
+    checked: '2026-12-05'
+    note: Question No. 3112.
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Communications
+      subject: Reforms in Satellite Communication
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU264_RWQwHr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 264, asked jointly with 4 other member(s).
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Radar Forecasting System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU265_0LDcli.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 265.
+  - value:
+      date: '2024-11-27'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Digital Radio and Direct to Mobile Broadcast
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU439_f151LT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+    note: Question No. 439, asked jointly with 8 other member(s).
+  - value:
+      date: '2024-11-28'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Regional Connectivity Scheme (RCS) - UDAN
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU477_pfWorl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-11-28'
+    checked: '2026-12-05'
+    note: Question No. 477, asked jointly with 28 other member(s).
+  - value:
+      date: '2024-11-29'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Increase of MBBS Seats in Medical College
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU697_t2xHCQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-11-29'
+    checked: '2026-12-05'
+    note: Question No. 697, asked jointly with 22 other member(s).
+  - value:
+      date: '2024-11-29'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: India Chem, 2024
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU898_L0hWCX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-11-29'
+    checked: '2026-12-05'
+    note: Question No. 898, asked jointly with 16 other member(s).
+  - value:
+      date: '2024-12-03'
+      type: unstarred
+      ministry: Rural Development
+      subject: Progress of DAY-NRLM
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1191_d5Uz8q.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-12-03'
+    checked: '2026-12-05'
+    note: Question No. 1191, asked jointly with 6 other member(s).
+  - value:
+      date: '2024-12-03'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Training of Panchayati Raj Representatives
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1204_9aH5R4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-12-03'
+    checked: '2026-12-05'
+    note: Question No. 1204, asked jointly with 3 other member(s).
+  - value:
+      date: '2024-12-04'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: PLI Scheme for Solar PV Module
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1418_Edvm7x.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-12-04'
+    checked: '2026-12-05'
+    note: Question No. 1418, asked jointly with 12 other member(s).
+  - value:
+      date: '2024-12-04'
+      type: unstarred
+      ministry: Planning
+      subject: Shoonya Campaign
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1465_bno2uS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-12-04'
+    checked: '2026-12-05'
+    note: Question No. 1465, asked jointly with 5 other member(s).
+  - value:
+      date: '2024-12-05'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Jal Hi AMRIT Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1611_v5oMD3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-12-05'
+    checked: '2026-12-05'
+    note: Question No. 1611, asked jointly with 41 other member(s).
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Cases of Cyber Crimes
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2302_SdSnBH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-12-10'
+    checked: '2026-12-05'
+    note: Question No. 2302, asked jointly with 23 other member(s).
+  - value:
+      date: '2024-12-10'
+      type: unstarred
+      ministry: Heavy Industries
+      subject: Phase-III of FAME Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2448_7DstiP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-12-10'
+    checked: '2026-12-05'
+    note: Question No. 2448, asked jointly with 4 other member(s).
+  - value:
+      date: '2024-12-11'
+      type: unstarred
+      ministry: Railways
+      subject: Percentage of Electrified Tracks
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2679_c6KdAQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-12-11'
+    checked: '2026-12-05'
+    note: Question No. 2679, asked jointly with 1 other member(s).
+  - value:
+      date: '2024-12-12'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Highway Projects in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2823_fRyB6V.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-12-12'
+    checked: '2026-12-05'
+    note: Question No. 2823.
+  - value:
+      date: '2024-12-13'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Waterways in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3133_crTVj3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-12-13'
+    checked: '2026-12-05'
+    note: Question No. 3133.
+  - value:
+      date: '2024-12-16'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Study on Western Ghats
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3294_kUteXV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-12-16'
+    checked: '2026-12-05'
+    note: Question No. 3294.
+  - value:
+      date: '2024-12-17'
+      type: unstarred
+      ministry: Textiles
+      subject: Creation of Empoloyment
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3595_bBBHdQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-12-17'
+    checked: '2026-12-05'
+    note: Question No. 3595, asked jointly with 3 other member(s).
+  - value:
+      date: '2024-12-18'
+      type: starred
+      ministry: Coal
+      subject: Setting up of MSDIs under Coal Subsidiaries
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS330_IxknmL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-12-18'
+    checked: '2026-12-05'
+    note: Question No. 330, asked jointly with 1 other member(s).
+  - value:
+      date: '2024-12-19'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: One Nation, One Location Initiative
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3963_XPf7Ul.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-12-19'
+    checked: '2026-12-05'
+    note: Question No. 3963, asked jointly with 2 other member(s).
+  - value:
+      date: '2024-12-19'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Subsidy Applications
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3975_kmZfWb.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2024-12-19'
+    checked: '2026-12-05'
+    note: Question No. 3975.
+  - value:
+      date: '2025-02-03'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: MoU between IEPFA and ACCA
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU38_2z0Stu.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-02-03'
+    checked: '2026-12-05'
+    note: Question No. 38, asked jointly with 19 other member(s).
+  - value:
+      date: '2025-02-03'
+      type: unstarred
+      ministry: Education
+      subject: Enhancement of Material Cost under PM POSHAN Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU39_FDUgm9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-02-03'
+    checked: '2026-12-05'
+    note: Question No. 39, asked jointly with 23 other member(s).
+  - value:
+      date: '2025-02-04'
+      type: unstarred
+      ministry: Home Affairs
+      subject: BHARATPOL Portal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU252_biacG1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+    note: Question No. 252, asked jointly with 17 other member(s).
+  - value:
+      date: '2025-02-04'
+      type: unstarred
+      ministry: Cooperation
+      subject: BBSSL Products
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU254_z8f8PI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+    note: Question No. 254, asked jointly with 4 other member(s).
+  - value:
+      date: '2025-02-04'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Objective of Entrepreneurship Development Conference
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU409_IyxI2L.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+    note: Question No. 409, asked jointly with 14 other member(s).
+  - value:
+      date: '2025-02-06'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Role of PPP in Development of Metro Cities
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU477_aclUWc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-02-06'
+    checked: '2026-12-05'
+    note: Question No. 477, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-02-06'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Initiatives taken by AAI for Growth of Airports
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU497_xJZee4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-02-06'
+    checked: '2026-12-05'
+    note: Question No. 497, asked jointly with 11 other member(s).
+  - value:
+      date: '2025-02-06'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Annual Ground Water Quality Report, 2024
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU650_5ouwII.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-02-06'
+    checked: '2026-12-05'
+    note: Question No. 650, asked jointly with 18 other member(s).
+  - value:
+      date: '2025-02-06'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Subsidies under PMEGP
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU651_gJJO9Q.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-02-06'
+    checked: '2026-12-05'
+    note: Question No. 651, asked jointly with 13 other member(s).
+  - value:
+      date: '2025-02-07'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Production of Nafithromycin
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU715_nItfgr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-02-07'
+    checked: '2026-12-05'
+    note: Question No. 715, asked jointly with 7 other member(s).
+  - value:
+      date: '2025-02-07'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Impact of Special Campaign 4.0 on Fertilizer Production
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU727_pJpZdp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-02-07'
+    checked: '2026-12-05'
+    note: Question No. 727, asked jointly with 12 other member(s).
+  - value:
+      date: '2025-02-11'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Financial Support to Startups
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1359_9GYw3h.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1359, asked jointly with 2 other member(s).
+  - value:
+      date: '2025-02-13'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Cold Chain Scheme in Tripura
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1521_qQIZ6k.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-02-13'
+    checked: '2026-12-05'
+    note: Question No. 1521, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-03-10'
+      type: unstarred
+      ministry: Education
+      subject: Decline in Enrollment in Schools in Rural Area
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1684_gisln1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-10'
+    checked: '2026-12-05'
+    note: Question No. 1684.
+  - value:
+      date: '2025-03-11'
+      type: unstarred
+      ministry: Rural Development
+      subject: New Survey under PMAY-G in 2024
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1897_esvXYi.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-11'
+    checked: '2026-12-05'
+    note: Question No. 1897.
+  - value:
+      date: '2025-03-12'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: National Bio-energy Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2074_gZCA0S.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+    note: Question No. 2074, asked jointly with 21 other member(s).
+  - value:
+      date: '2025-03-12'
+      type: unstarred
+      ministry: Mines
+      subject: e-Bill System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2115_Jg77A0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+    note: Question No. 2115, asked jointly with 6 other member(s).
+  - value:
+      date: '2025-03-12'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Leakages in PDS System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2118_478uBL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+    note: Question No. 2118.
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Impact of Urban Planning Reforms
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2316_7xR1HE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-13'
+    checked: '2026-12-05'
+    note: Question No. 2316, asked jointly with 10 other member(s).
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Skill Development and Workforce Training in Aerospace Manufacturing
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2325_6lpCBU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-13'
+    checked: '2026-12-05'
+    note: Question No. 2325, asked jointly with 13 other member(s).
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Integrated Water Resources Management
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2328_VqrSIH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-13'
+    checked: '2026-12-05'
+    note: Question No. 2328, asked jointly with 7 other member(s).
+  - value:
+      date: '2025-03-13'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Loss of Groundwater
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2383_a5PVfs.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-13'
+    checked: '2026-12-05'
+    note: Question No. 2383.
+  - value:
+      date: '2025-03-17'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Under Graduation Employment Generation Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2557_JEELiP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-17'
+    checked: '2026-12-05'
+    note: Question No. 2557.
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Cooperation
+      subject: Sahkar Se Samridhi
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2782_z0pCxO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+    note: Question No. 2782, asked jointly with 3 other member(s).
+  - value:
+      date: '2025-03-18'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Effective use of Disaster Relief Funds
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2861_o9bhkx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+    note: Question No. 2861, asked jointly with 4 other member(s).
+  - value:
+      date: '2025-03-19'
+      type: unstarred
+      ministry: Planning
+      subject: Governance structure in States and State Public Universities
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3006_c4ILmU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-19'
+    checked: '2026-12-05'
+    note: Question No. 3006, asked jointly with 7 other member(s).
+  - value:
+      date: '2025-03-20'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Support to MSMEs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3235_D2NAbq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-20'
+    checked: '2026-12-05'
+    note: Question No. 3235, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Palna Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3455_1Tt0mw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3455, asked jointly with 10 other member(s).
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: External Affairs
+      subject: Women Peacekeepers at UN Missions
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3481_yYLa2l.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3481, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-03-21'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Supply of Banned Drugs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3524_ClvSbp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-21'
+    checked: '2026-12-05'
+    note: Question No. 3524.
+  - value:
+      date: '2025-03-24'
+      type: unstarred
+      ministry: Education
+      subject: Pradhan Mantri Yuva Udyamita Vikas Abhiyan (PM-YUVA) Yojana-2.0
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3799_ctXKt7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-24'
+    checked: '2026-12-05'
+    note: Question No. 3799.
+  - value:
+      date: '2025-03-25'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: More Power to Panchayats
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3961_32AWzm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-25'
+    checked: '2026-12-05'
+    note: Question No. 3961, asked jointly with 4 other member(s).
+  - value:
+      date: '2025-03-25'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Private Sector Investment in LWE-affected Areas
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3989_Tr9MsC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-03-25'
+    checked: '2026-12-05'
+    note: Question No. 3989.
+  - value:
+      date: '2025-04-03'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Open Network Digital Commerce
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5335_Yzn4Jk.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-04-03'
+    checked: '2026-12-05'
+    note: Question No. 5335, asked jointly with 2 other member(s).
+  - value:
+      date: '2025-07-21'
+      type: unstarred
+      ministry: Finance
+      subject: Stand-up India Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU18_4CPqcj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-21'
+    checked: '2026-12-05'
+    note: Question No. 18, asked jointly with 32 other member(s).
+  - value:
+      date: '2025-07-21'
+      type: unstarred
+      ministry: Culture
+      subject: Denotification of Sites under AMASR Act, 1958
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU68_Wc2Puw.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-21'
+    checked: '2026-12-05'
+    note: Question No. 68.
+  - value:
+      date: '2025-07-21'
+      type: unstarred
+      ministry: Education
+      subject: Upgradation of New Residential Schools
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU205_fTptw9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-21'
+    checked: '2026-12-05'
+    note: Question No. 205, asked jointly with 37 other member(s).
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Textiles
+      subject: Firefighting Suits under NTTM
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU245_OMgdb7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+    note: Question No. 245, asked jointly with 3 other member(s).
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Cooperation
+      subject: Meri Samiti Mera Patal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU426_i8UeYX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+    note: Question No. 426, asked jointly with 18 other member(s).
+  - value:
+      date: '2025-07-22'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Sustainable Modernisation of Fisheries Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU429_1EhxCL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+    note: Question No. 429, asked jointly with 6 other member(s).
+  - value:
+      date: '2025-07-23'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Green Hydrogen Certificate Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU506_3uiWOy.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-23'
+    checked: '2026-12-05'
+    note: Question No. 506, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-07-23'
+      type: unstarred
+      ministry: Communications
+      subject: DHRUVA Policy
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU532_oUp2FJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-23'
+    checked: '2026-12-05'
+    note: Question No. 532, asked jointly with 3 other member(s).
+  - value:
+      date: '2025-07-24'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Verticals under PMAY-U
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU704_5PlEQj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-24'
+    checked: '2026-12-05'
+    note: Question No. 704, asked jointly with 22 other member(s).
+  - value:
+      date: '2025-07-24'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Mega Food Parks and Cold Chain Projects under PMKSY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU715_pouPZX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-24'
+    checked: '2026-12-05'
+    note: Question No. 715, asked jointly with 15 other member(s).
+  - value:
+      date: '2025-07-24'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Pending NHs Proposals in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU725_mo0kJf.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-24'
+    checked: '2026-12-05'
+    note: Question No. 725.
+  - value:
+      date: '2025-07-25'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Death due to Snake-bite
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1060_eF6kSX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-25'
+    checked: '2026-12-05'
+    note: Question No. 1060, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Swavalambini Women Entrepreneurship Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1179_HJU1J0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1179, asked jointly with 24 other member(s).
+  - value:
+      date: '2025-07-28'
+      type: unstarred
+      ministry: Tourism
+      subject: Development of theTourism Hubs in Karnataka
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1328_RABdLr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1328.
+  - value:
+      date: '2025-07-29'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Aqua Parks under PMMSY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1422_vx99Ty.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1422, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-07-30'
+      type: unstarred
+      ministry: Railways
+      subject: Direct Train Service between Mysuru and Goa
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1750_hymbjx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1750.
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Modernisation of Command Area Development and Water Management
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1851_a4zn2C.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 1851, asked jointly with 32 other member(s).
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Objectives of Aircraft Objects Bill, 2025
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1864_WGZZ1t.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 1864, asked jointly with 14 other member(s).
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Satellite-based Tolling System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1865_Rb7VwW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 1865, asked jointly with 19 other member(s).
+  - value:
+      date: '2025-07-31'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Funds allocated under PMKSY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1888_89N88l.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-07-31'
+    checked: '2026-12-05'
+    note: Question No. 1888, asked jointly with 17 other member(s).
+  - value:
+      date: '2025-08-01'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Smart POSHAN Anganwadi Certification
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2088_K4HDCY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-01'
+    checked: '2026-12-05'
+    note: Question No. 2088, asked jointly with 21 other member(s).
+  - value:
+      date: '2025-08-04'
+      type: unstarred
+      ministry: Culture
+      subject: 10th BRICS Culture Ministers Meeting
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2307_R2zVqt.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2307, asked jointly with 5 other member(s).
+  - value:
+      date: '2025-08-04'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Impact and Outcomes of 11 Year Transformative Reforms
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2326_Pu7Kds.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2326, asked jointly with 12 other member(s).
+  - value:
+      date: '2025-08-04'
+      type: unstarred
+      ministry: Culture
+      subject: Financial Assistance to Cultural Organisations
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2454_ST5a8S.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2454, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-08-05'
+      type: unstarred
+      ministry: Rural Development
+      subject: Credit Facility to Women Self Help Groups
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2551_O3P2KL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2551, asked jointly with 10 other member(s).
+  - value:
+      date: '2025-08-06'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Prices of Essential Food Items
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2791_XM1Ces.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2791, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-08-06'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Free Foodgrain Distribution under PMGKAY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2917_7oy9mZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-06'
+    checked: '2026-12-05'
+    note: Question No. 2917, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Healthy Childhood through Pure Water and Sanitation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2991_7cST33.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 2991, asked jointly with 20 other member(s).
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Data on Groundwater Depth-to-Water-Level
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3007_TxQSeV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3007, asked jointly with 6 other member(s).
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Margin Money Subsidy under PMEGP
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3019_d3QPwx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3019, asked jointly with 15 other member(s).
+  - value:
+      date: '2025-08-07'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Households Covered under City Gas Distribution Network
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3126_VhVpQC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3126, asked jointly with 5 other member(s).
+  - value:
+      date: '2025-08-08'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: AAMs in Rural and Urban Areas
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3263_lvm8Nv.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-08'
+    checked: '2026-12-05'
+    note: Question No. 3263, asked jointly with 17 other member(s).
+  - value:
+      date: '2025-08-08'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Progress of Supplementary Nutrition Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3321_WKKA3j.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-08'
+    checked: '2026-12-05'
+    note: Question No. 3321, asked jointly with 5 other member(s).
+  - value:
+      date: '2025-08-11'
+      type: unstarred
+      ministry: Tourism
+      subject: SDS under Pradhan Mantri Janjatiya Unnat Gram Abhiyan
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3468_3bfomJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3468, asked jointly with 11 other member(s).
+  - value:
+      date: '2025-08-11'
+      type: unstarred
+      ministry: Finance
+      subject: Data on Cross-Border UPI Transaction
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3493_IxuDsb.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3493, asked jointly with 13 other member(s).
+  - value:
+      date: '2025-08-11'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Status of Project Elephant
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3508_2q5nrh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-11'
+    checked: '2026-12-05'
+    note: Question No. 3508, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-08-18'
+      type: unstarred
+      ministry: Culture
+      subject: Cultural Mapping under MGMD
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3951_VXbxRP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-18'
+    checked: '2026-12-05'
+    note: Question No. 3951, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-08-18'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Solid Waste Management and Landfill Remediation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3966_K7ILWU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-18'
+    checked: '2026-12-05'
+    note: Question No. 3966, asked jointly with 7 other member(s).
+  - value:
+      date: '2025-08-18'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Impact of IBC on Ease of Doing Business
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4138_A8ayRq.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-18'
+    checked: '2026-12-05'
+    note: Question No. 4138, asked jointly with 6 other member(s).
+  - value:
+      date: '2025-08-19'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Model Women-Friendly Gram Panchayats
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4179_hYWrOT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-19'
+    checked: '2026-12-05'
+    note: Question No. 4179, asked jointly with 10 other member(s).
+  - value:
+      date: '2025-08-19'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Scheme to Promote FPOs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4201_URLajJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-19'
+    checked: '2026-12-05'
+    note: Question No. 4201, asked jointly with 2 other member(s).
+  - value:
+      date: '2025-08-19'
+      type: unstarred
+      ministry: Rural Development
+      subject: Status of PMGSY in the Country
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4206_JR3eR1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-19'
+    checked: '2026-12-05'
+    note: Question No. 4206.
+  - value:
+      date: '2025-08-20'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Progress Report of Mission Mausam
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4433_QhGamB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-20'
+    checked: '2026-12-05'
+    note: Question No. 4433, asked jointly with 6 other member(s).
+  - value:
+      date: '2025-08-20'
+      type: unstarred
+      ministry: Prime Minister
+      subject: Special Maternity Leave
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4539_Y6mCkB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-20'
+    checked: '2026-12-05'
+    note: Question No. 4539.
+  - value:
+      date: '2025-08-21'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Conversion of Municipal Solid Wastes into Compressed Bio-Gas
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4695_QTkePM.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-08-21'
+    checked: '2026-12-05'
+    note: Question No. 4695, asked jointly with 4 other member(s).
+  - value:
+      date: '2025-12-01'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Revised Greenbelt and Plantation Norms for Sustainable Industrial Growth
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2_cvrXi2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-01'
+    checked: '2026-12-05'
+    note: Question No. 2, asked jointly with 13 other member(s).
+  - value:
+      date: '2025-12-01'
+      type: unstarred
+      ministry: Education
+      subject: Establishment of Malaviya Mission Teacher Training Centres(MMTTCs)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU22_sUgT0d.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-01'
+    checked: '2026-12-05'
+    note: Question No. 22, asked jointly with 26 other member(s).
+  - value:
+      date: '2025-12-02'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Disaster Relief Assistance
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU348_opyUiY.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-02'
+    checked: '2026-12-05'
+    note: Question No. 348, asked jointly with 16 other member(s).
+  - value:
+      date: '2025-12-02'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: Sustainable Fishing in Exclusive Economic Zone
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU387_4xKxkT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-02'
+    checked: '2026-12-05'
+    note: Question No. 387, asked jointly with 2 other member(s).
+  - value:
+      date: '2025-12-03'
+      type: unstarred
+      ministry: Mines
+      subject: State Mining Readiness Index
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU519_Q0ejKG.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-03'
+    checked: '2026-12-05'
+    note: Question No. 519, asked jointly with 3 other member(s).
+  - value:
+      date: '2025-12-03'
+      type: unstarred
+      ministry: Mines
+      subject: Critical Minerals and Deep-Sea Exploration
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU557_TKNFbC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-03'
+    checked: '2026-12-05'
+    note: Question No. 557, asked jointly with 1 other member(s).
+  - value:
+      date: '2025-12-04'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Rationalisation of GST Rate
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU708_HUefQk.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+    note: Question No. 708, asked jointly with 23 other member(s).
+  - value:
+      date: '2025-12-04'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Rajmarg Yatra an NHAI-One Mobile Application
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU731_Bgclcd.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-04'
+    checked: '2026-12-05'
+    note: Question No. 731, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Guidelines for Waste-to-Energy Plants
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1190_jfJkE1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-08'
+    checked: '2026-12-05'
+    note: Question No. 1190, asked jointly with 8 other member(s).
+  - value:
+      date: '2025-12-08'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: Strengthen the Social Security for Holistic Worker Welfare
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1244_kJEwtp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-08'
+    checked: '2026-12-05'
+    note: Question No. 1244.
+  - value:
+      date: '2025-12-09'
+      type: unstarred
+      ministry: Cooperation
+      subject: Impact of GST Rationalisation on Cooperatives
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1451_8MOh9U.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-09'
+    checked: '2026-12-05'
+    note: Question No. 1451, asked jointly with 16 other member(s).
+  - value:
+      date: '2025-12-09'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: Foreign Direct Investment
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1533_xuwLVe.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-09'
+    checked: '2026-12-05'
+    note: Question No. 1533, asked jointly with 4 other member(s).
+  - value:
+      date: '2025-12-10'
+      type: unstarred
+      ministry: Railways
+      subject: Data regarding Passenger Volumes/Revenues/Occupancy/Freight Performance
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1661_YK0HnI.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-10'
+    checked: '2026-12-05'
+    note: Question No. 1661, asked jointly with 6 other member(s).
+  - value:
+      date: '2025-12-11'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Financial and Functional Sustainability of Integrated Command Centres in Smart Cities
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1848_XoRCSH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+    note: Question No. 1848, asked jointly with 24 other member(s).
+  - value:
+      date: '2025-12-11'
+      type: unstarred
+      ministry: Power
+      subject: Expansion of Natural Gas Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1857_nZaT3W.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+    note: Question No. 1857, asked jointly with 10 other member(s).
+  - value:
+      date: '2025-12-11'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Rural Households with FHTCs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1889_TT5mbL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-11'
+    checked: '2026-12-05'
+    note: Question No. 1889, asked jointly with 11 other member(s).
+  - value:
+      date: '2025-12-12'
+      type: unstarred
+      ministry: Health and Family Welfare
+      subject: Creation of Specialist Doctor Posts in Ayurveda
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2191_qJ88E7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-12'
+    checked: '2026-12-05'
+    note: Question No. 2191.
+  - value:
+      date: '2025-12-15'
+      type: unstarred
+      ministry: Finance
+      subject: GST 2.0 Structure and Economic Impact
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2327_8NNFwa.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+    note: Question No. 2327, asked jointly with 36 other member(s).
+  - value:
+      date: '2025-12-15'
+      type: unstarred
+      ministry: Tourism
+      subject: National Integrated Database of Hospitality Industry (NIDHI+)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2369_rxVfwX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+    note: Question No. 2369, asked jointly with 6 other member(s).
+  - value:
+      date: '2025-12-15'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Health Risks arising from Deteriorating Air Quality
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2382_xCoEJ1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-15'
+    checked: '2026-12-05'
+    note: Question No. 2382, asked jointly with 7 other member(s).
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Development of Crop Varieties using Radiation Technique
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2534_myYJ0l.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+    note: Question No. 2534, asked jointly with 5 other member(s).
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Incentives to Farmers Cultivating Commercial Crops
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2549_5XQyKO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+    note: Question No. 2549, asked jointly with 9 other member(s).
+  - value:
+      date: '2025-12-16'
+      type: unstarred
+      ministry: Rural Development
+      subject: Fund Convergence of MGNREGS
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2586_QCNM8k.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-16'
+    checked: '2026-12-05'
+    note: Question No. 2586, asked jointly with 14 other member(s).
+  - value:
+      date: '2025-12-17'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Simplification of BIS Certification Procedures for MSMEs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2787_ErMWv3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-17'
+    checked: '2026-12-05'
+    note: Question No. 2787, asked jointly with 3 other member(s).
+  - value:
+      date: '2025-12-17'
+      type: unstarred
+      ministry: Communications
+      subject: Universal Services Obligation Fund (USOF)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2981_e1UVUT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-17'
+    checked: '2026-12-05'
+    note: Question No. 2981, asked jointly with 2 other member(s).
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Findings of Dynamic Groundwater Resources Assessment
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3012_umJjcu.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3012, asked jointly with 29 other member(s).
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Status of Implementation and Outcomes of AMRUT
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3064_7uQE2o.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3064, asked jointly with 24 other member(s).
+  - value:
+      date: '2025-12-18'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Dam Rehabilitation, Safety Audits and Implementation of DRIP
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3084_32ngdy.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2025-12-18'
+    checked: '2026-12-05'
+    note: Question No. 3084, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-01-29'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Routes under UDAN Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1_ZjjKfo.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-01-29'
+    checked: '2026-12-05'
+    note: Question No. 1, asked jointly with 12 other member(s).
+  - value:
+      date: '2026-01-29'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: MRO Facilities in Bengaluru
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6_gu2zZ1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-01-29'
+    checked: '2026-12-05'
+    note: Question No. 6, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-01-29'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Financial Support and Credit Facilitation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU195_xuQe4W.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-01-29'
+    checked: '2026-12-05'
+    note: Question No. 195, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-01-29'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Status of Project Completion under Smart Cities Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU199_uSRtpn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-01-29'
+    checked: '2026-12-05'
+    note: Question No. 199, asked jointly with 5 other member(s).
+  - value:
+      date: '2026-02-02'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: PMVBRY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU248_88wLXX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-02'
+    checked: '2026-12-05'
+    note: Question No. 248, asked jointly with 16 other member(s).
+  - value:
+      date: '2026-02-02'
+      type: unstarred
+      ministry: Finance
+      subject: Public Procurement Reforms and Financial Governance
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU260_h9idAV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-02'
+    checked: '2026-12-05'
+    note: Question No. 260, asked jointly with 5 other member(s).
+  - value:
+      date: '2026-02-02'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Conservation and Management of Wetlands under Amrit Dharohar Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU317_5cMQH9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-02'
+    checked: '2026-12-05'
+    note: Question No. 317, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-02-02'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Comprehensive Internship Policy for Promotion of Sports Ecosystem
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU448_Tba2RB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-02'
+    checked: '2026-12-05'
+    note: Question No. 448, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-02-03'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: Pradhan Mantri Fasal Bima Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU496_DO5aVo.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-03'
+    checked: '2026-12-05'
+    note: Question No. 496, asked jointly with 4 other member(s).
+  - value:
+      date: '2026-02-03'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Drone-Based Land Surveys and Digitisation of Property Records
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU690_5mJRa6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-03'
+    checked: '2026-12-05'
+    note: Question No. 690, asked jointly with 23 other member(s).
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Strengthening Weather Forecasting System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU696_dVN9OP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+    note: Question No. 696, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Supporting Community Radio Movement in India
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU740_R8Acxo.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+    note: Question No. 740, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-02-04'
+      type: unstarred
+      ministry: Communications
+      subject: National Broadband Mission (NBM) 2.0
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU912_Y766ji.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-04'
+    checked: '2026-12-05'
+    note: Question No. 912, asked jointly with 26 other member(s).
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: New Oil and Gas Exploration Blocks
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU939_uGCz4E.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+    note: Question No. 939, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Individual and Community Forest Rights Claims
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU949_JPFJDA.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+    note: Question No. 949, asked jointly with 11 other member(s).
+  - value:
+      date: '2026-02-05'
+      type: unstarred
+      ministry: Power
+      subject: Power Demand
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU966_38Udb7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-05'
+    checked: '2026-12-05'
+    note: Question No. 966, asked jointly with 13 other member(s).
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: PANKHUDI – Integrated Digital Portal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1166_RbJjxW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+    note: Question No. 1166, asked jointly with 23 other member(s).
+  - value:
+      date: '2026-02-06'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Promotion of Nano Fertilizers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1185_9uYPl5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-06'
+    checked: '2026-12-05'
+    note: Question No. 1185, asked jointly with 26 other member(s).
+  - value:
+      date: '2026-02-09'
+      type: unstarred
+      ministry: Finance
+      subject: RuPay Kisan Credit Cards (KCCs)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1381_wz9sL7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-09'
+    checked: '2026-12-05'
+    note: Question No. 1381, asked jointly with 27 other member(s).
+  - value:
+      date: '2026-02-09'
+      type: unstarred
+      ministry: Labour and Employment
+      subject: National Career Service (NCS) Platform and Employment Facilitation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1400_O4OpE5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-09'
+    checked: '2026-12-05'
+    note: Question No. 1400, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-02-09'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Wildlife and Animal Conservation Initiatives
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1425_I9Syzj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-09'
+    checked: '2026-12-05'
+    note: Question No. 1425, asked jointly with 11 other member(s).
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Fisheries, Animal Husbandry and Dairying
+      subject: National Livestock Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1629_je321u.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1629, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-02-10'
+      type: unstarred
+      ministry: Rural Development
+      subject: Namo Drone Didi Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1630_6o6C79.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-10'
+    checked: '2026-12-05'
+    note: Question No. 1630, asked jointly with 17 other member(s).
+  - value:
+      date: '2026-02-11'
+      type: unstarred
+      ministry: Communications
+      subject: Internet Penetration in Rural Areas
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1859_AtOPAc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1859, asked jointly with 21 other member(s).
+  - value:
+      date: '2026-02-11'
+      type: unstarred
+      ministry: Prime Minister
+      subject: Forecasting of Crop Production by ISRO
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1860_aH1Jxn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-11'
+    checked: '2026-12-05'
+    note: Question No. 1860, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Swachh Bharat Mission (Grameen) - Phase II
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2076_yH69Ww.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 2076, asked jointly with 17 other member(s).
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: PM-eBus Sewa Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2077_rl9B5C.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 2077, asked jointly with 12 other member(s).
+  - value:
+      date: '2026-02-12'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Coverage and Impact of Unified Pipeline Tariff
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2102_QKF7yV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-02-12'
+    checked: '2026-12-05'
+    note: Question No. 2102, asked jointly with 6 other member(s).
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Finance
+      subject: GST Compliance and Return-Filing Reforms
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2559_yGd6nU.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+    note: Question No. 2559, asked jointly with 14 other member(s).
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: SOAR (Skilling for AI Readiness) Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2566_WKj49X.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+    note: Question No. 2566, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-03-09'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Digital Modernisation of Corporate Compliance Framework
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2595_NeRxDo.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-09'
+    checked: '2026-12-05'
+    note: Question No. 2595, asked jointly with 6 other member(s).
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Rural Development
+      subject: National Social Assistance Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2778_FGnYWT.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-10'
+    checked: '2026-12-05'
+    note: Question No. 2778, asked jointly with 20 other member(s).
+  - value:
+      date: '2026-03-10'
+      type: unstarred
+      ministry: Rural Development
+      subject: Transitioning from MGNREGS to VB-G RAM G
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2795_muzp5r.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-10'
+    checked: '2026-12-05'
+    note: Question No. 2795, asked jointly with 30 other member(s).
+  - value:
+      date: '2026-03-11'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Modernization of Food Procurement, Storage and Distribution Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3014_mTGGFQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-11'
+    checked: '2026-12-05'
+    note: Question No. 3014, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-03-11'
+      type: unstarred
+      ministry: Statistics and Programme Implementation
+      subject: Support for Statistical Strengthening (SSS)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3022_urS52m.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-11'
+    checked: '2026-12-05'
+    note: Question No. 3022.
+  - value:
+      date: '2026-03-11'
+      type: unstarred
+      ministry: Prime Minister
+      subject: Mission Karmayogi
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3061_Wm2348.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-11'
+    checked: '2026-12-05'
+    note: Question No. 3061, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Tribal Affairs
+      subject: Pradhan Mantri Vanbandhu Kalyan Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3222_Oc3tNr.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+    note: Question No. 3222, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Empowerment of Gram Panchayats and Village Water & Sanitation Committees
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3236_7XM0b2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+    note: Question No. 3236, asked jointly with 9 other member(s).
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Expansion of PM SVANidhi Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3241_Iq10hm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+    note: Question No. 3241, asked jointly with 20 other member(s).
+  - value:
+      date: '2026-03-12'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Micro Food Processing Enterprises Formalised under PMFME Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3247_aj76Hl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-12'
+    checked: '2026-12-05'
+    note: Question No. 3247, asked jointly with 23 other member(s).
+  - value:
+      date: '2026-03-13'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Digitisation of Anganwadi Centres
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3481_gacqo1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-13'
+    checked: '2026-12-05'
+    note: Question No. 3481, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Education
+      subject: Scholarships Processed and Disbursed through the NSP
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3690_ceyEeK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+    note: Question No. 3690, asked jointly with 38 other member(s).
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Finance
+      subject: Pradhan Mantri Mudra Yojana (PMMY)
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3691_GgWvH0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+    note: Question No. 3691, asked jointly with 39 other member(s).
+  - value:
+      date: '2026-03-16'
+      type: unstarred
+      ministry: Culture
+      subject: Promotion of Artists under the KSVY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3708_JdTgXX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-16'
+    checked: '2026-12-05'
+    note: Question No. 3708, asked jointly with 20 other member(s).
+  - value:
+      date: '2026-03-17'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Rashtriya Gram Swaraj Abhiyan
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3946_gHPRrX.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-17'
+    checked: '2026-12-05'
+    note: Question No. 3946, asked jointly with 21 other member(s).
+  - value:
+      date: '2026-03-18'
+      type: unstarred
+      ministry: Communications
+      subject: Financial Inclusion and Citizen-Centric Services
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4148_tqwAeO.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+    note: Question No. 4148, asked jointly with 7 other member(s).
+  - value:
+      date: '2026-03-18'
+      type: unstarred
+      ministry: Statistics and Programme Implementation
+      subject: Revision of key Economic Indices and Monitoring of Infrastructure Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4182_xUuWwF.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+    note: Question No. 4182, asked jointly with 4 other member(s).
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Projects under PMKSY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4392_0wYHoh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+    note: Question No. 4392, asked jointly with 23 other member(s).
+  - value:
+      date: '2026-03-19'
+      type: unstarred
+      ministry: Micro, Small and Medium Enterprises
+      subject: Implementation Outcomes of the PM Vishwakarma Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4404_gU7avC.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-19'
+    checked: '2026-12-05'
+    note: Question No. 4404, asked jointly with 24 other member(s).
+  - value:
+      date: '2026-03-20'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Revision of Nutrient-based Subsidy
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4640_GFOKmp.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-20'
+    checked: '2026-12-05'
+    note: Question No. 4640, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-03-20'
+      type: unstarred
+      ministry: AYUSH
+      subject: Expansion and Cultivation of Medicinal Plants
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4783_XIy7aL.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-20'
+    checked: '2026-12-05'
+    note: Question No. 4783, asked jointly with 27 other member(s).
+  - value:
+      date: '2026-03-23'
+      type: unstarred
+      ministry: Finance
+      subject: Extension of Rupay Kisan Credit Card to Cooperative Societies
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4831_EyUdR1.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-23'
+    checked: '2026-12-05'
+    note: Question No. 4831, asked jointly with 12 other member(s).
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Rural Development
+      subject: Saansad Adarsh Gram Yojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5074_tmp1fl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5074, asked jointly with 36 other member(s).
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Commerce and Industry
+      subject: District Export Hubs
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5109_bmg27T.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5109, asked jointly with 12 other member(s).
+  - value:
+      date: '2026-03-24'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Assessment of Own Source Revenue
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5116_xUvMWH.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-24'
+    checked: '2026-12-05'
+    note: Question No. 5116, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Agricultural Feeders Solarised under PM-KUSUM
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5292_1MeyXZ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5292, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Information and Broadcasting
+      subject: Digital-First Content Strategy by Prasar Bharati
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5312_8LVYQ5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5312, asked jointly with 9 other member(s).
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: One Nation One Ration Card
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5319_NKdbZn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5319, asked jointly with 25 other member(s).
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: Communications
+      subject: Sanchar Sathi Portal
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5345_ZQcI2i.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5345, asked jointly with 19 other member(s).
+  - value:
+      date: '2026-03-25'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Pilot Projects for Offshore Wind Energy
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5353_zCpSIs.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-25'
+    checked: '2026-12-05'
+    note: Question No. 5353, asked jointly with 6 other member(s).
+  - value:
+      date: '2026-03-27'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Fertilizer Usage and Subsidy Rationalisation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5531_JhVpR5.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-27'
+    checked: '2026-12-05'
+    note: Question No. 5531, asked jointly with 13 other member(s).
+  - value:
+      date: '2026-03-30'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Utilisation of Funds under NCAP, 2026
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5757_b1GmiJ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-30'
+    checked: '2026-12-05'
+    note: Question No. 5757, asked jointly with 16 other member(s).
+  - value:
+      date: '2026-03-30'
+      type: unstarred
+      ministry: Culture
+      subject: Gyan Bharatam Mission for Digitisation of Heritage Manuscript
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5781_7KMJfG.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-03-30'
+    checked: '2026-12-05'
+    note: Question No. 5781, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Fortified Rice
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5996_hFThco.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+    note: Question No. 5996, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Mines
+      subject: Star Rating of Mines
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6002_IXhU3l.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+    note: Question No. 6002, asked jointly with 11 other member(s).
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: Communications
+      subject: 4G Saturation Project in Uncovered Villages
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6183_7nfBu9.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+    note: Question No. 6183, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-04-01'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Capacity of National Bioenergy Programme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6209_ZvniBj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-04-01'
+    checked: '2026-12-05'
+    note: Question No. 6209, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Crude Oil and Natural Gas Production
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6222_Xxuq9s.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6222, asked jointly with 18 other member(s).
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Housing and Urban Affairs
+      subject: Progress achieved under Smart Cities Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6297_4QM4tv.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6297, asked jointly with 11 other member(s).
+  - value:
+      date: '2026-04-02'
+      type: unstarred
+      ministry: Jal Shakti
+      subject: Review of Implementation of Jal Jeevan Mission
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6437_7yqJny.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-04-02'
+    checked: '2026-12-05'
+    note: Question No. 6437, asked jointly with 21 other member(s).
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Finance
+      subject: Scheme for Special Assistance to States for Capital Investment
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU11_UsDzGN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+    note: Question No. 11, asked jointly with 28 other member(s).
+  - value:
+      date: '2026-07-20'
+      type: unstarred
+      ministry: Skill Development and Entrepreneurship
+      subject: Strengthening Skill Development Ecosystem
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU228_PpCP2E.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-20'
+    checked: '2026-12-05'
+    note: Question No. 228, asked jointly with 41 other member(s).
+  - value:
+      date: '2026-07-21'
+      type: unstarred
+      ministry: Agriculture and Farmers Welfare
+      subject: National Mission on Natural Farming
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU243_TxDgh0.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-21'
+    checked: '2026-12-05'
+    note: Question No. 243, asked jointly with 18 other member(s).
+  - value:
+      date: '2026-07-21'
+      type: unstarred
+      ministry: Rural Development
+      subject: Phase-wise Construction of Rural Roads under PMGSY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU244_aq6qmK.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-21'
+    checked: '2026-12-05'
+    note: Question No. 244, asked jointly with 36 other member(s).
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Implementation of Mission Mausam
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU466_mVV00d.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+    note: Question No. 466, asked jointly with 9 other member(s).
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: New and Renewable Energy
+      subject: Draft Floating Solar PV Potential Assessment Report
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU471_EDpkOQ.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+    note: Question No. 471, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: Electronics and Information Technology
+      subject: Progress under India Semiconductor Mission 2.0
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU483_2k5xlV.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+    note: Question No. 483, asked jointly with 9 other member(s).
+  - value:
+      date: '2026-07-22'
+      type: unstarred
+      ministry: Prime Minister's Office
+      subject: National Standards for Civil Service Training Institutions
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU626_B0KSoz.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-22'
+    checked: '2026-12-05'
+    note: Question No. 626, asked jointly with 1 other member(s).
+  - value:
+      date: '2026-07-23'
+      type: unstarred
+      ministry: Civil Aviation
+      subject: Air Cargo Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU701_frcncW.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-23'
+    checked: '2026-12-05'
+    note: Question No. 701, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-07-23'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Progress under PMKSY
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU739_FmZGx6.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-23'
+    checked: '2026-12-05'
+    note: Question No. 739, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-07-24'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Sagarmala Programme and Port Modernisation
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU940_PDYTxe.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-24'
+    checked: '2026-12-05'
+    note: Question No. 940, asked jointly with 12 other member(s).
+  - value:
+      date: '2026-07-24'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: One Nation One Fertilizer Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU944_vor0Tn.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-24'
+    checked: '2026-12-05'
+    note: Question No. 944, asked jointly with 30 other member(s).
+  - value:
+      date: '2026-07-27'
+      type: unstarred
+      ministry: Culture
+      subject: Kala Sanskriti Vikas Yojana and Repertory Grants
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1190_R1RDtm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-27'
+    checked: '2026-12-05'
+    note: Question No. 1190, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-07-28'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Revamped Rashtriya Gram Swaraj Abhiyan
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1430_RpApEf.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1430, asked jointly with 9 other member(s).
+  - value:
+      date: '2026-07-28'
+      type: unstarred
+      ministry: Home Affairs
+      subject: Cyber Crime Mitigation Centre
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1431_aEhUf7.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-28'
+    checked: '2026-12-05'
+    note: Question No. 1431, asked jointly with 26 other member(s).
+  - value:
+      date: '2026-07-29'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Long Range Forecast System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1839_9LMyNx.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-29'
+    checked: '2026-12-05'
+    note: Question No. 1839.
+  - value:
+      date: '2026-07-30'
+      type: unstarred
+      ministry: Food Processing Industries
+      subject: Capacity Enhancement in the Food Processing Sector
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1850_ClkDun.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1850, asked jointly with 9 other member(s).
+  - value:
+      date: '2026-07-30'
+      type: unstarred
+      ministry: Petroleum and Natural Gas
+      subject: Uninterrupted and Adequate availability of Petroleum Fuels
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1863_MSyn5e.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-30'
+    checked: '2026-12-05'
+    note: Question No. 1863, asked jointly with 23 other member(s).
+  - value:
+      date: '2026-07-31'
+      type: unstarred
+      ministry: AYUSH
+      subject: Implementation of AYUSH Quality Mark
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2078_U0V4DS.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2078, asked jointly with 19 other member(s).
+  - value:
+      date: '2026-07-31'
+      type: unstarred
+      ministry: External Affairs
+      subject: Expenditure on Evacuation Operations
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2081_RTvirB.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2081, asked jointly with 11 other member(s).
+  - value:
+      date: '2026-07-31'
+      type: unstarred
+      ministry: Women and Child Development
+      subject: Beti Bachao Beti Padhao Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2086_0EfUqE.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2086, asked jointly with 45 other member(s).
+  - value:
+      date: '2026-07-31'
+      type: unstarred
+      ministry: Chemicals and Fertilizers
+      subject: Reduction in Dependence on Imports of Fertilizers
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2088_6H6hN3.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-07-31'
+    checked: '2026-12-05'
+    note: Question No. 2088, asked jointly with 30 other member(s).
+  - value:
+      date: '2026-08-03'
+      type: unstarred
+      ministry: Youth Affairs and Sports
+      subject: Khelo Bharat Niti and Grassroots Sports Development
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2336_tQOJ0B.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-08-03'
+    checked: '2026-12-05'
+    note: Question No. 2336, asked jointly with 32 other member(s).
+  - value:
+      date: '2026-08-03'
+      type: unstarred
+      ministry: Tourism
+      subject: Key Performance Indicators for Sustainable Tourism Infrastructure
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2348_LIqDf2.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-08-03'
+    checked: '2026-12-05'
+    note: Question No. 2348, asked jointly with 12 other member(s).
+  - value:
+      date: '2026-08-03'
+      type: unstarred
+      ministry: Corporate Affairs
+      subject: Status of Small Companies
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2422_jsnrPN.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-08-03'
+    checked: '2026-12-05'
+    note: Question No. 2422, asked jointly with 7 other member(s).
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Panchayati Raj
+      subject: Panchayat Empowerment & Accountability Incentive Scheme
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2564_mGei5q.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2564, asked jointly with 20 other member(s).
+  - value:
+      date: '2026-08-04'
+      type: unstarred
+      ministry: Cooperation
+      subject: Fisheries Cooperatives
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2598_wx05z4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-08-04'
+    checked: '2026-12-05'
+    note: Question No. 2598, asked jointly with 14 other member(s).
+  - value:
+      date: '2026-08-05'
+      type: unstarred
+      ministry: Statistics and Programme Implementation
+      subject: National Household Income Survey
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2782_6gLZ9k.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-08-05'
+    checked: '2026-12-05'
+    note: Question No. 2782, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Multimodal Logistics Parks under Bharatmala Pariyojana
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3005_Jocowh.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+    note: Question No. 3005, asked jointly with 15 other member(s).
+  - value:
+      date: '2026-08-06'
+      type: unstarred
+      ministry: Road Transport and Highways
+      subject: Parvatmala Pariyojana and Ropeway Projects
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3133_R3YvRP.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-08-06'
+    checked: '2026-12-05'
+    note: Question No. 3133, asked jointly with 10 other member(s).
+  - value:
+      date: '2026-08-07'
+      type: unstarred
+      ministry: Ports, Shipping and Waterways
+      subject: Tourism at Lighthouses
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3233_R4EsOl.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-08-07'
+    checked: '2026-12-05'
+    note: Question No. 3233, asked jointly with 3 other member(s).
+  - value:
+      date: '2026-08-10'
+      type: unstarred
+      ministry: Finance
+      subject: Role of PFMS in Strengthening Direct Benefit Transfer
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3465_soKxfm.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-08-10'
+    checked: '2026-12-05'
+    note: Question No. 3465, asked jointly with 19 other member(s).
+  - value:
+      date: '2026-08-10'
+      type: unstarred
+      ministry: Environment, Forest and Climate Change
+      subject: Ek Ped Maa Ke Naam Campaign
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3511_6JEFtj.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-08-10'
+    checked: '2026-12-05'
+    note: Question No. 3511, asked jointly with 25 other member(s).
+  - value:
+      date: '2026-08-12'
+      type: unstarred
+      ministry: Mines
+      subject: Operationalisation of Auctioned Mineral Blocks
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3923_XJtAvc.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+    note: Question No. 3923, asked jointly with 8 other member(s).
+  - value:
+      date: '2026-08-12'
+      type: unstarred
+      ministry: Consumer Affairs, Food and Public Distribution
+      subject: Millet Procurement and Distribution under the Public Distribution System
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3926_z9wZw4.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+    note: Question No. 3926, asked jointly with 19 other member(s).
+  - value:
+      date: '2026-08-12'
+      type: unstarred
+      ministry: Earth Sciences
+      subject: Advanced Marine Station for Ocean Biology
+      url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3993_s2wBfD.pdf?source=lsapps
+    source:
+      name: 'Sansad, Lok Sabha questions search (member: Vishweshwar Hegde Kageri, 18th Lok Sabha)'
+      url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5554
+      tier: 1
+    as_of: '2026-08-12'
+    checked: '2026-12-05'
+    note: Question No. 3993, asked jointly with 3 other member(s).
+  debates:
+  - value:
+      date: '2026-03-18'
+      title: Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers
+        Welfare
+      type: Demands for Grants
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2026-03-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-08-05'
+      title: Regarding need to expedite construction of roads under Pradhan Mantri Gram Sadak Yojna in Uttara Kannada Parliamentary
+        Constituency, Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2025-08-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-28'
+      title: Regarding need to put in place a system for regular maintenance of Rain Gauges in Uttara Kannada and other districts
+        in Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2025-07-28'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-07-22'
+      title: Regarding need to implement National Bamboo Mission Projects in Uttara Kannada Parliamentary Constituency, Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2025-07-22'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-18'
+      title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2025-03-18'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-03-12'
+      title: Regarding need to upgrade the State Highway No. 69 from Kumta to Tadas in Karnataka to the National Highway
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2025-03-12'
+    checked: '2026-12-05'
+  - value:
+      date: '2025-02-11'
+      title: Discussion on The Union Budget 2025-2026
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2025-02-11'
+    checked: '2026-12-05'
+    note: The PRS page shows a corrupted character in this title; it is omitted here.
+  - value:
+      date: '2025-02-04'
+      title: Motion of Thanks on the President's Address
+      type: Motion of Thanks on the President's Address
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2025-02-04'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-12-05'
+      title: Regarding need to develop Gokarna in Uttara Kannada Parliamentary Constituency as a Spiritual Tourism Cluster
+        under Special Assistance to States for Capital Investment
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2024-12-05'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-11-27'
+      title: Regarding need to address the problems in operation of Telephone Exchange in Karwar SSA in Uttara Kannada Parliamentary
+        constituency, Karnataka
+      type: LS - Matters under (Rule-377)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2024-11-27'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-31'
+      title: Discussion on the Demand for Grant No. 85 under the control of the Ministry of Railways
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2024-07-31'
+    checked: '2026-12-05'
+  - value:
+      date: '2024-07-30'
+      title: (i) General Discussion on the Budget 2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu
+        and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.
+      type: Budget (General)
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2024-07-30'
+    checked: '2026-12-05'
+    note: The PRS page shows a corrupted character in this title; it is omitted here.
+  - value:
+      date: '2024-07-22'
+      title: Request to govt give appropriate directions to bring administrative reform in the state of Karnataka
+      type: Special Mention
+    source:
+      name: 'PRS Legislative Research, MP Track, 18th Lok Sabha: Vishweshwar Hegde Kageri'
+      url: https://prsindia.org/mptrack/18th-lok-sabha/vishweshwar-hegde
+      tier: 2
+      locator: Debates (Participated in 13 Debates)
+    as_of: '2024-07-22'
+    checked: '2026-12-05'
+  bills: []
+  committees:
+  - value:
+      committee: Committee on Transport, Tourism and Culture
+      role: Member
+      from: '2024-09-26'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5554&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, Committee on Transport, Tourism and Culture'', period ''26-Sep-2024 onwards'''
+    as_of: '2024-09-26'
+    checked: '2026-12-05'
+  - value:
+      committee: India-Poland Parliamentary Friendship Group
+      role: Member
+      from: '2026-02-25'
+    source:
+      name: 'Sansad, Lok Sabha member profile: positions held'
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5554&locale=en
+      tier: 1
+      locator: 'Positions held: ''Member, India– Poland Parliamentary Friendship Group'', period ''25 Feb 2026 Onwards'''
+    as_of: '2026-02-25'
+    checked: '2026-12-05'

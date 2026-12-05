@@ -1,0 +1,76 @@
+pc_id: gulbarga
+state: karnataka
+number:
+  value: 5
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '5-Gulbarga (SC)' (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Gulbarga
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Karnataka parliamentary constituencies, entry '5-Gulbarga (SC)' (PDF page 207)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: SC
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S10-5 header 'Gulbarga-SC'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+  note: Also '5-Gulbarga (SC)' in the ECI Delimitation Order, 2008 (PDF page 207).
+assembly_segments:
+  value:
+  - number: 34
+    name: Afzalpur
+    district: Gulbarga
+  - number: 35
+    name: Jewargi
+    district: Gulbarga
+  - number: 39
+    name: Gurmitkal
+    district: Gulbarga
+  - number: 40
+    name: Chittapur (SC)
+    district: Gulbarga
+  - number: 41
+    name: Sedam
+    district: Gulbarga
+  - number: 43
+    name: Gulbarga Rural (SC)
+    district: Gulbarga
+  - number: 44
+    name: Gulbarga Dakshin
+    district: Gulbarga
+  - number: 45
+    name: Gulbarga Uttar
+    district: Gulbarga
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 5 entry (PDF page 207); assembly constituencies 34, 35, 39, 40, 41, 43, 44, 45 listed under ''4 – DISTRICT
+      : GULBARGA'' (PDF pages 182-183)'
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: 'Segment names as spelled in the 2008 order; ''(SC)'' marks reserved segments there. District is the 2008 district
+    name ''Gulbarga'': the order lists Gurmitkal (39), which covers part of Yadgir Taluk, under that district.'
+districts:
+  value:
+  - Gulbarga
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 34, 35, 39, 40, 41, 43, 44, 45 under ''4 – DISTRICT : GULBARGA'' (PDF pages 182-183)'
+  as_of: '2008'
+  checked: '2026-12-05'

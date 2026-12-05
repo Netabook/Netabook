@@ -1,0 +1,121 @@
+mp_id: sunil-bose
+name:
+  value: Sunil Bose
+  source:
+    name: Sansad, Lok Sabha member biography (Sunil Bose)
+    url: https://sansad.in/api_ls/member/5758?locale=en
+    tier: 1
+    locator: 'Full name: Shri Sunil Bose'
+  as_of: '2024-06'
+  checked: '2026-12-05'
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Sunil&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: '2024-06'
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1981-08-31'
+  source:
+    name: Sansad, Lok Sabha member biography (Sunil Bose)
+    url: https://sansad.in/api_ls/member/5758?locale=en
+    tier: 1
+    locator: 'Date of birth: 31-Aug-1981'
+  as_of: '1981-08-31'
+  checked: '2026-12-05'
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Sunil Bose)
+    url: https://sansad.in/api_ls/member/5758?locale=en
+    tier: 1
+    locator: 'Party: Indian National Congress (INC)'
+  as_of: '2024-06'
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Chamarajanagar
+    source:
+      name: Sansad, Lok Sabha member biography (Sunil Bose)
+      url: https://sansad.in/api_ls/member/5758?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: '2024-06'
+    checked: '2026-12-05'
+  number:
+    value: 22
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S10-22 (State code S10 Karnataka, PC 22); header 'Chamarajanagar-SC'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '22- Chamarajanagar (SC)' in the ECI Delimitation Order, 2008 (PDF page 208).
+  reservation:
+    value: SC
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-22 header ''Constituency Name & Code: Chamarajanagar-SC'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Sansad member biography also lists category code 'SC'.
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5758?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5758?from=members
+    tier: 1
+  as_of: '2024-06'
+  checked: '2026-12-05'
+earlier_offices: []
+current_roles:
+- value:
+    role: Member
+    body: Committee on Commerce
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5758&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Commerce'', period ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: India–Mongolia Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5758&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India– Mongolia Parliamentary Friendship Group'', period ''25 Feb 2026 Onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: sunilbose.mp@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Sunil Bose)
+      url: https://sansad.in/api_ls/member/5758?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: '2026-12-05'
+    checked: '2026-12-05'
+    note: Sansad also lists sunilbose81@gmail.com.
+  address:
+    value: 29, Duplex North Avenue, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (Sunil Bose)
+      url: https://sansad.in/api_ls/member/5758?locale=en
+      tier: 1
+      locator: Present address
+    as_of: '2026-12-05'
+    checked: '2026-12-05'

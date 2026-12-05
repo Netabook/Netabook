@@ -1,0 +1,134 @@
+mp_id: shreyas-patel
+name:
+  value: Shreyas M Patel
+  source:
+    name: Sansad, Lok Sabha member biography (Shreyas M Patel)
+    url: https://sansad.in/api_ls/member/5751?locale=en
+    tier: 1
+    locator: firstLastName / fullName
+  as_of: 2024-06
+  checked: '2026-12-05'
+  note: Sansad lists the member as 'Shri Shreyas M Patel'; ECI and MyNeta 2024 spell the name 'SHREYAS. M. PATEL'; PRS lists
+    'Shreyas M Patel'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Shreyas&page=1&size=10&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: '2026-12-05'
+date_of_birth:
+  value: '1991-04-15'
+  source:
+    name: Sansad, Lok Sabha member biography (Shreyas M Patel)
+    url: https://sansad.in/api_ls/member/5751?locale=en
+    tier: 1
+    locator: 'Date of birth: 15-April-1991'
+  as_of: '1991-04-15'
+  checked: '2026-12-05'
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Shreyas M Patel)
+    url: https://sansad.in/api_ls/member/5751?locale=en
+    tier: 1
+    locator: 'Party: Indian National Congress (INC)'
+  as_of: 2024-06
+  checked: '2026-12-05'
+constituency:
+  name:
+    value: Hassan
+    source:
+      name: Sansad, Lok Sabha member biography (Shreyas M Patel)
+      url: https://sansad.in/api_ls/member/5751?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: '2026-12-05'
+  number:
+    value: 16
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet name S10-16 (State code S10 Karnataka, PC 16); header 'Hassan-GEN'
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+    note: Also listed as '16-Hassan' in the ECI Delimitation Order, 2008.
+  reservation:
+    value: GEN
+    source:
+      name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: 'Sheet S10-16 header ''Constituency Name & Code: Hassan-GEN'''
+    as_of: '2024-06-04'
+    checked: '2026-12-05'
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5751?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5751?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: '2026-12-05'
+earlier_offices: []
+current_roles:
+- value:
+    role: Member
+    body: Committee on Commerce
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5751&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, Committee on Commerce'', period ''26-Sep-2024 onwards'''
+  as_of: '2024-09-26'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: The Select Committee on the Insolvency and Bankruptcy Code (Amendment) Bill, 2025
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5751&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, The Select Committee on the Insolvency and Bankruptcy Code (Amendment) Bill, 2025'',
+      period ''01-Oct-2025 - '''
+  as_of: '2025-10-01'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+- value:
+    role: Member
+    body: India-Maldives Parliamentary Friendship Group
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5751&locale=en
+    tier: 1
+    locator: 'Positions held: ''Member, India-Maldives Parliamentary Friendship Group'', period ''25 Feb 2026 Onwards'''
+  as_of: '2026-02-25'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: shreyaspatel.mp@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha members list (18th Lok Sabha)
+      url: https://sansad.in/api_ls/member?loksabha=18&searchText=Shreyas&page=1&size=10&locale=en
+      tier: 1
+      locator: email field
+    as_of: '2026-10-15'
+    checked: '2026-12-05'
+  address:
+    value: 12 River Bank Road War 11 Hole Narsipur Hassan Karnataka, 573211
+    source:
+      name: Sansad, Lok Sabha member biography (Shreyas M Patel)
+      url: https://sansad.in/api_ls/member/5751?locale=en
+      tier: 1
+      locator: permanentFaddr / permanentLaddr
+    as_of: '2026-10-15'
+    checked: '2026-12-05'
+    note: Sansad lists this as the permanent address.
