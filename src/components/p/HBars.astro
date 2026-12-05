@@ -1,0 +1,24 @@
+---
+/** Horizontal bars on one scale. Each row can be focused (tap) or hovered to show its exact values. */
+interface Bar { v: number; text: string; grey?: boolean }
+interface Props { rows: { label: string; bars: Bar[]; tip: string }[]; legend?: { label: string; grey?: boolean }[]; caption: string }
+const { rows, legend, caption } = Astro.props;
+---
+<figure class="chart">
+  {legend && <p class="lg">{legend.map((l) => <span><i class:list={["k", { grey: l.grey }]}></i>{l.label}</span>)}</p>}
+  <ul class="hb">
+    {rows.map((r) => (
+      <li tabindex="0" aria-label={`${r.label}: ${r.tip}`}>
+        <span class="hb-l">{r.label}</span>
+        {r.bars.map((b) => (
+          <span class="hb-b">
+            {b.v >= 0 ? <span class="hb-t"><b class:list={{ grey: b.grey }} style={`width:${Math.max(b.v, 0.4)}%`}></b></span> : <span class="hb-t none"></span>}
+            <span class="hb-v">{b.text}</span>
+          </span>
+        ))}
+        <span class="tip" aria-hidden="true">{r.tip}</span>
+      </li>
+    ))}
+  </ul>
+  <figcaption>{caption}</figcaption>
+</figure>

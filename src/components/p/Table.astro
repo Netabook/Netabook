@@ -1,0 +1,12 @@
+---
+/** A plain table. On phones each row stacks as label / value lines. Long tables show 10 rows and a "Show all" button (JS); without JS every row shows. */
+interface Props { head: { label: string; num?: boolean }[]; page?: boolean; caption?: string }
+const { head, page, caption } = Astro.props;
+---
+<div class="tw">
+  <table class="tbl" data-page={page ? "10" : undefined}>
+    {caption && <caption>{caption}</caption>}
+    <thead><tr>{head.map((h) => <th class:list={{ n: h.num }} scope="col">{h.label}</th>)}</tr></thead>
+    <tbody><slot /></tbody>
+  </table>
+</div>

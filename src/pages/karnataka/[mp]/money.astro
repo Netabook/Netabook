@@ -1,0 +1,143 @@
+---
+/** Money tab: assets and liabilities as declared in election affidavits. Exact figures in every table. */
+import Profile from "../../../layouts/Profile.astro";
+import StatRow from "../../../components/p/StatRow.astro";
+import HBars from "../../../components/p/HBars.astro";
+import Table from "../../../components/p/Table.astro";
+import Sources from "../../../components/p/Sources.astro";
+import Nr from "../../../components/p/Nr.astro";
+import { profilePaths, model } from "../../../profile/model.ts";
+import { Book } from "../../../profile/sources.ts";
+import { formatInr, formatInrExact, formatInrAxis, formatDate } from "../../../../lib/format.ts";
+import { niceAxis, pctOf, HOUSE } from "../../../../lib/profile-view.ts";
+import { ASSET_CATEGORIES } from "../../../../schema/mp.ts";
+
+export function getStaticPaths() { return profilePaths(); }
+const { mp, state } = Astro.props as any;
+const m = model(mp, state);
+const { f, affs, last, S } = m;
+const file = f("affidavits");
+const ex = (v: any) => (v == null ? "—" : formatInrExact(v.value ?? v));
+const newest = [...affs].reverse();
+const lab = (a: any) => `${a.election_year} · ${HOUSE[a.house]} · ${a.constituency}`;
+
+/* assets and liabilities */
+const b1 = new Book("al");
+const axis = niceAxis(Math.max(1, ...affs.flatMap((x: any) => [x.a.assets.total.value, x.a.liabilities.value])), 4);
+for (const x of newest) {
+  const p = `affidavits[${x.i}]`;
+  b1.add(`Total assets, ${lab(x.a)}`, x.a.assets.total, file, `${p}.assets.total`);
+  if (x.a.assets.movable) b1.add(`Movable assets, ${lab(x.a)}`, x.a.assets.movable, file, `${p}.assets.movable`);
+  if (x.a.assets.immovable) b1.add(`Immovable assets, ${lab(x.a)}`, x.a.assets.immovable, file, `${p}.assets.immovable`);
+  b1.add(`Liabilities, ${lab(x.a)}`, x.a.liabilities, file, `${p}.liabilities`);
+  if (x.a.government_dues) b1.add(`Government dues, ${lab(x.a)}`, x.a.government_dues, file, `${p}.government_dues`);
+}
+const anyDues = affs.some((x: any) => x.a.government_dues);
+const rows = affs.map((x: any) => ({
+  label: lab(x.a),
+  bars: [
+    { v: pctOf(x.a.assets.total.value, axis.max), text: formatInr(x.a.assets.total.value) },
+    { v: pctOf(x.a.liabilities.value, axis.max), text: formatInr(x.a.liabilities.value), grey: true },
+  ],
+  tip: `Assets ${formatInrExact(x.a.assets.total.value)} · Liabilities ${formatInrExact(x.a.liabilities.value)}`,
+}));
+const change = S.affidavits?.asset_change ?? [];
+
+/* what the assets are */
+const CAT: Record<string, string> = { cash: "Cash", bank_deposits: "Bank deposits", investments: "Investments", vehicles: "Vehicles", jewellery: "Jewellery",
+  agricultural_land: "Agricultural land", non_agricultural_land: "Non-agricultural land", buildings: "Buildings", other: "Other" };
+const withBreak = newest.filter((x: any) => x.a.assets.breakdown);
+const cats = ASSET_CATEGORIES.filter((c) => withBreak.some((x: any) => x.a.assets.breakdown.value[c] != null));
+const b2 = new Book("cat");
+withBreak.forEach((x: any) => b2.add(`Asset categories, ${lab(x.a)}`, x.a.assets.breakdown, file, `affidavits[${x.i}].assets.breakdown`));
+
+/* income */
+const itr = newest.flatMap((x: any) => (x.a.itr_income ?? []).map((r: any, j: number) => ({ x, r, j })));
+const itrSpouse = itr.some(({ r }: any) => r.value.spouse != null);
+const b3 = new Book("itr");
+itr.forEach(({ x, r, j }: any) => b3.add(`Income tax return, ${lab(x.a)}`, r, file, `affidavits[${x.i}].itr_income[${j}]`));
+
+/* education and occupation */
+const b4 = new Book("edu");
+if (last) {
+  const p = `affidavits[${last.i}]`;
+  b4.add("Education", last.a.education, file, `${p}.education`);
+  if (last.a.occupation_self) b4.add("Occupation", last.a.occupation_self, file, `${p}.occupation_self`);
+  if (last.a.occupation_spouse) b4.add("Spouse's occupation", last.a.occupation_spouse, file, `${p}.occupation_spouse`);
+  if (last.a.income_sources) b4.add("Sources of income", last.a.income_sources, file, `${p}.income_sources`);
+}
+const edu = last?.a.education.value;
+---
+<Profile m={m} tab="money" title="Money">
+  {!affs.length ? (
+    <section class="sec"><h2>Assets and liabilities</h2><Nr reason={m.why("affidavits")} /></section>
+  ) : (
+    <>
+      <section class="sec" id="assets">
+        <h2>Assets and liabilities</h2>
+        <p class="note">As declared by the candidate in each election affidavit. Bars are rounded; the table gives every figure exactly as declared.</p>
+        <HBars rows={rows} legend={[{ label: "Total assets" }, { label: "Liabilities", grey: true }]} caption={`One scale for all bars, 0 to ${formatInrAxis(axis.max)}. Hover or tap a row for the exact figures.`} />
+        <Table head={[{ label: "Affidavit" }, { label: "Total assets", num: true }, { label: "Movable", num: true }, { label: "Immovable", num: true }, { label: "Liabilities", num: true }, ...(anyDues ? [{ label: "Government dues", num: true }] : [])]}>
+          {newest.map((x: any) => (
+            <tr>
+              <td data-l="Affidavit">{lab(x.a)}</td>
+              <td class="n" data-l="Total assets">{ex(x.a.assets.total)}</td>
+              <td class="n" data-l="Movable">{x.a.assets.movable ? ex(x.a.assets.movable) : "Not split"}</td>
+              <td class="n" data-l="Immovable">{x.a.assets.immovable ? ex(x.a.assets.immovable) : "Not split"}</td>
+              <td class="n" data-l="Liabilities">{ex(x.a.liabilities)}</td>
+              {anyDues && <td class="n" data-l="Government dues">{x.a.government_dues ? ex(x.a.government_dues) : "Not stated"}</td>}
+            </tr>
+          ))}
+        </Table>
+        {change.length > 0 && (
+          <div class="rows">
+            {change.map((d: any) => {
+              const span = (d.formula.match(/\(rupees, ([^)]+)\)/) ?? [])[1] ?? "Change";
+              const sign = d.value < 0 ? "−" : "+";
+              return <StatRow label={`Change in total assets, ${span}`} value={`${sign}${formatInr(Math.abs(d.value))}`}>Exactly {sign}{formatInrExact(Math.abs(d.value))} · calculated by netabook as the later affidavit's total minus the earlier one's</StatRow>;
+            })}
+          </div>
+        )}
+        <Sources entries={b1.list()} />
+      </section>
+
+      <section class="sec" id="categories">
+        <h2>What the assets are</h2>
+        {cats.length ? (
+          <>
+            <p class="note">Each category as declared, exact.</p>
+            <Table head={[{ label: "Category" }, ...withBreak.map((x: any) => ({ label: `${x.a.election_year} ${x.a.house === "lok_sabha" ? "LS" : "Assembly"}`, num: true }))]}>
+              {cats.map((c) => (
+                <tr><td data-l="Category">{CAT[c]}</td>{withBreak.map((x: any) => <td class="n" data-l={lab(x.a)}>{x.a.assets.breakdown.value[c] != null ? formatInrExact(x.a.assets.breakdown.value[c]) : "Not stated"}</td>)}</tr>
+              ))}
+            </Table>
+            <Sources entries={b2.list()} />
+          </>
+        ) : <Nr reason="the affidavits on record have not been broken down by category yet." />}
+      </section>
+
+      {itr.length > 0 && (
+        <section class="sec" id="income">
+          <h2>Income declared in tax returns</h2>
+          <p class="note">Total income shown in income tax returns, as listed in each affidavit, exact.</p>
+          <Table head={[{ label: "Financial year" }, { label: "Self", num: true }, ...(itrSpouse ? [{ label: "Spouse", num: true }] : []), { label: "Listed in" }]}>
+            {itr.map(({ x, r }: any) => <tr><td data-l="Financial year">{r.value.financial_year}</td><td class="n" data-l="Self">{r.value.self != null ? formatInrExact(r.value.self) : "Not stated"}</td>{itrSpouse && <td class="n" data-l="Spouse">{r.value.spouse != null ? formatInrExact(r.value.spouse) : "Not stated"}</td>}<td data-l="Listed in">{x.a.election_year} affidavit</td></tr>)}
+          </Table>
+          <Sources entries={b3.list()} />
+        </section>
+      )}
+
+      <section class="sec" id="education">
+        <h2>Education and occupation</h2>
+        <p class="note">From the {lab(last.a)} affidavit.</p>
+        <div class="rows">
+          <StatRow label="Education" value={edu.qualification}>{[edu.institution, edu.year && formatDate(edu.year)].filter(Boolean).join(" · ")}</StatRow>
+          {last.a.occupation_self && <StatRow label="Occupation" value={last.a.occupation_self.value} />}
+          {last.a.occupation_spouse && <StatRow label="Spouse's occupation" value={last.a.occupation_spouse.value} />}
+          {last.a.income_sources && <StatRow label="Sources of income" value={last.a.income_sources.value} />}
+        </div>
+        <Sources entries={b4.list()} />
+      </section>
+    </>
+  )}
+</Profile>

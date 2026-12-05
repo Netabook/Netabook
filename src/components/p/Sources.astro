@@ -1,0 +1,24 @@
+---
+/** One "Sources" disclosure per section: every source behind the section, grouped by URL. */
+import type { SourceEntry } from "../../profile/sources.ts";
+interface Props { entries: SourceEntry[] }
+const { entries } = Astro.props;
+const cap = (l: string[], n: number) => (l.length > n ? `${l.slice(0, n).join("; ")}; and ${l.length - n} more` : l.join("; "));
+---
+{entries.length > 0 && (
+  <details class="srcs">
+    <summary>Sources ({entries.length})</summary>
+    <ol>
+      {entries.map((e) => (
+        <li id={e.id}>
+          <p><a href={e.url} target="_blank" rel="noopener noreferrer">{e.name}</a> · Tier {e.tier}</p>
+          <p>As of {e.asof} · checked {e.checked}{e.archive && <> · <a href={e.archive} target="_blank" rel="noopener noreferrer">archived copy</a></>}</p>
+          {e.locators.length > 0 && <p>Where: {cap(e.locators, 4)}</p>}
+          <p>Used for: {cap(e.labels, 6)}{e.n > 1 && ` (${e.n} facts)`}</p>
+          {e.notes.map((n) => <p>Note: {n}</p>)}
+          <p><a href={e.report} target="_blank" rel="noopener noreferrer">Report an error</a></p>
+        </li>
+      ))}
+    </ol>
+  </details>
+)}

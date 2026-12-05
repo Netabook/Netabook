@@ -1,9 +1,0 @@
----
-import Shell from "../../layouts/DesignShell.astro";
-import Profile from "../../components/ds/Profile.astro";
-import { ministerProfile } from "../../design/sample.ts";
-const p = ministerProfile();
----
-<Shell title={`${p.name.v}, MP for ${p.constituency.name.v} | netabook`} current="home" shareText={`${p.name.v}, MP for ${p.constituency.name.v}: sourced record on netabook`}>
-  <Profile p={p} />
-</Shell>

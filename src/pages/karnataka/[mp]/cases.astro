@@ -1,0 +1,57 @@
+---
+/** Cases tab: criminal cases as the candidate declared them in each affidavit. */
+import Profile from "../../../layouts/Profile.astro";
+import Table from "../../../components/p/Table.astro";
+import Sources from "../../../components/p/Sources.astro";
+import Nr from "../../../components/p/Nr.astro";
+import { profilePaths, model } from "../../../profile/model.ts";
+import { Book } from "../../../profile/sources.ts";
+import { formatDate } from "../../../../lib/format.ts";
+import { HOUSE } from "../../../../lib/profile-view.ts";
+
+export function getStaticPaths() { return profilePaths(); }
+const { mp, state } = Astro.props as any;
+const m = model(mp, state);
+const { f, affs } = m;
+const file = f("affidavits");
+const newest = [...affs].reverse();
+const lab = (a: any) => `${a.election_year} · ${HOUSE[a.house]} · ${a.constituency}`;
+const b1 = new Book("counts");
+newest.forEach((x: any) => { b1.add(`Pending cases, ${lab(x.a)}`, x.a.cases.pending_count, file, `affidavits[${x.i}].cases.pending_count`); b1.add(`Convictions, ${lab(x.a)}`, x.a.cases.convicted_count, file, `affidavits[${x.i}].cases.convicted_count`); });
+const items = newest.flatMap((x: any) => x.a.cases.items.map((c: any, j: number) => ({ x, c, j })));
+const b2 = new Book("items");
+items.forEach(({ x, c, j }: any) => b2.add(`Case ${c.value.case_number}`, c, file, `affidavits[${x.i}].cases.items[${j}]`));
+---
+<Profile m={m} tab="cases" title="Cases">
+  <section class="sec" id="counts">
+    <h2>Criminal cases declared</h2>
+    {!affs.length ? <Nr reason={m.why("affidavits")} /> : (
+      <>
+        <p class="note">As declared by the candidate in each election affidavit. A pending case is not a conviction. The same case can appear in more than one affidavit.</p>
+        <Table head={[{ label: "Affidavit" }, { label: "Pending", num: true }, { label: "Convicted", num: true }]}>
+          {newest.map((x: any) => <tr><td data-l="Affidavit">{lab(x.a)}</td><td class="n" data-l="Pending">{x.a.cases.pending_count.value}</td><td class="n" data-l="Convicted">{x.a.cases.convicted_count.value}</td></tr>)}
+        </Table>
+        <Sources entries={b1.list()} />
+      </>
+    )}
+  </section>
+  {items.length > 0 && (
+    <section class="sec" id="cases">
+      <h2>Cases listed in the affidavits</h2>
+      <p class="note">Sections and courts as declared, newest affidavit first.</p>
+      <Table head={[{ label: "Affidavit" }, { label: "Case" }, { label: "Status" }, { label: "Court or police station" }, { label: "Sections" }, { label: "Charges framed" }]}>
+        {items.map(({ x, c }: any) => (
+          <tr>
+            <td data-l="Affidavit">{lab(x.a)}</td>
+            <td data-l="Case">{c.value.case_number}</td>
+            <td data-l="Status">{c.value.status === "convicted" ? `Convicted${c.value.sentence ? `, ${c.value.sentence}` : ""}` : "Pending"}</td>
+            <td data-l="Court">{[c.value.court, c.value.police_station].filter(Boolean).join(" · ") || "Not stated"}{c.value.cognizance_date && ` · cognizance ${formatDate(c.value.cognizance_date)}`}</td>
+            <td data-l="Sections">{c.value.sections.map((s: any) => `${s.act.replace("Indian Penal Code", "IPC")} ${s.section} (${s.description})`).join("; ")}</td>
+            <td data-l="Charges framed">{c.value.charges_framed === null ? "Not stated" : c.value.charges_framed ? "Yes" : "No"}</td>
+          </tr>
+        ))}
+      </Table>
+      <Sources entries={b2.list()} />
+    </section>
+  )}
+</Profile>

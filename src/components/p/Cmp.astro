@@ -1,0 +1,9 @@
+---
+/** Comparison with an official average: the only coloured text on the page (attendance only). */
+import { formatPct } from "../../../lib/format.ts";
+interface Props { v: number; avg: number; what: string }
+const { v, avg, what } = Astro.props;
+const d = Math.round((v - avg) * 10) / 10;
+const k = d > 0 ? "up" : d < 0 ? "dn" : "eq";
+---
+<span class={`cmp ${k}`}>{k === "up" ? "▲ above" : k === "dn" ? "▼ below" : "= equal to"} {what} avg {formatPct(avg)}</span>

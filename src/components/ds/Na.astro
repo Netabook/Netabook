@@ -1,7 +1,0 @@
----
-/** "Not applicable": a different state from zero and from "not yet researched". Always sourced. */
-import Src from "./Src.astro";
-interface Props { na: { reason: string; s: string; a: string; c: string }; l: string; short?: boolean }
-const { na, l, short = false } = Astro.props;
----
-<span class="na"><span class="na-tag">Not applicable</span>{!short && <span>{na.reason}</span>}<Src f={na} l={l} v={`Not applicable: ${na.reason}`} /></span>

@@ -1,8 +1,0 @@
----
-interface Props { id: string; n: string; t: string; meta?: string }
-const { id, n, t, meta } = Astro.props;
----
-<section class="sec" id={id} aria-labelledby={`${id}-t`}>
-  <header class="sec-h"><span class="sec-n">§{n}</span><h2 class="sec-t" id={`${id}-t`}>{t}</h2>{meta && <span class="sec-meta">{meta}</span>}</header>
-  <slot />
-</section>

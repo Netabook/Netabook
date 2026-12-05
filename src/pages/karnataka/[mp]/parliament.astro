@@ -1,0 +1,145 @@
+---
+/** Parliament tab: the current term's record, then the itemised lists and earlier terms. */
+import Profile from "../../../layouts/Profile.astro";
+import StatRow from "../../../components/p/StatRow.astro";
+import Cmp from "../../../components/p/Cmp.astro";
+import Table from "../../../components/p/Table.astro";
+import Sources from "../../../components/p/Sources.astro";
+import Nr from "../../../components/p/Nr.astro";
+import { profilePaths, model, isNA, has, ord } from "../../../profile/model.ts";
+import { Book } from "../../../profile/sources.ts";
+import { formatPct, formatCount, formatDate } from "../../../../lib/format.ts";
+
+export function getStaticPaths() { return profilePaths(); }
+const { mp, state } = Astro.props as any;
+const m = model(mp, state);
+const { f, cur, earlier, B } = m;
+const file = f("parliament");
+const P = cur ? `terms[${cur.i}]` : "";
+const t = cur?.t;
+const att = t?.attendance_pct;
+const b1 = new Book("term");
+const id: Record<string, string | undefined> = {};
+if (cur) for (const [k, l] of [["attendance_pct", "Attendance"], ["attendance_state_avg", "State average attendance"], ["attendance_national_avg", "National average attendance"], ["questions_count", "Questions"], ["debates_count", "Debates"], ["private_bills_count", "Private member bills"]]) {
+  if (t[k]) id[k] = b1.add(l, t[k], file, `${P}.${k}`);
+}
+const committees = (t?.committees ?? []).map((c: any, j: number) => ({ c, j }));
+committees.forEach(({ c, j }: any) => b1.add("Committee membership", c, file, `${P}.committees[${j}]`));
+const qs = (t?.questions ?? []).map((q: any, j: number) => ({ q, j })).sort((a: any, b: any) => (a.q.value.date < b.q.value.date ? 1 : -1));
+const ds = (t?.debates ?? []).map((d: any, j: number) => ({ d, j })).sort((a: any, b: any) => (a.d.value.date < b.d.value.date ? 1 : -1));
+const bills = (t?.bills ?? []).map((b: any, j: number) => ({ b, j }));
+const bq = new Book("q"); qs.forEach(({ q, j }: any) => bq.add("Questions", q, file, `${P}.questions[${j}]`));
+const bd = new Book("d"); ds.forEach(({ d, j }: any) => bd.add("Debates", d, file, `${P}.debates[${j}]`));
+const bb = new Book("b"); bills.forEach(({ b, j }: any) => bb.add("Private member bills", b, file, `${P}.bills[${j}]`));
+const starred = qs.filter((x: any) => x.q.value.type === "starred").length;
+const be = new Book("earlier");
+for (const x of earlier) for (const k of ["attendance_pct", "attendance_state_avg", "attendance_national_avg", "questions_count", "debates_count", "private_bills_count"]) {
+  if (x.t[k]) be.add(`${ord(x.t.lok_sabha)} Lok Sabha record`, x.t[k], file, `terms[${x.i}].${k}`);
+}
+const cell = (v: any, pct = false) => (!v ? "Not stated" : isNA(v) ? "Not applicable" : pct ? formatPct(v.value) : formatCount(v.value));
+const count = (key: string, label: string, extra?: string) => ({ key, label, extra });
+---
+<Profile m={m} tab="parliament" title="Parliament">
+  {!cur ? (
+    <section class="sec"><h2>{ord(B.lok_sabha)} Lok Sabha</h2><Nr reason={m.why("parliament")} /></section>
+  ) : (
+    <>
+      <section class="sec" id="term">
+        <h2>{ord(B.lok_sabha)} Lok Sabha</h2>
+        {has(att) && (
+          <figure class="chart">
+            <div class="bullet" role="img" aria-label={`Attendance ${formatPct(att.value)}${has(t.attendance_state_avg) ? `, state average ${formatPct(t.attendance_state_avg.value)}` : ""}${has(t.attendance_national_avg) ? `, national average ${formatPct(t.attendance_national_avg.value)}` : ""}`}>
+              <b style={`width:${att.value}%`}></b>
+              {has(t.attendance_state_avg) && <i class="st" style={`left:${t.attendance_state_avg.value}%`}></i>}
+              {has(t.attendance_national_avg) && <i style={`left:${t.attendance_national_avg.value}%`}></i>}
+            </div>
+            <p class="lg">
+              <span><i class="k"></i>This MP {formatPct(att.value)}</span>
+              {has(t.attendance_state_avg) && <span><i class="k line st"></i>State average {formatPct(t.attendance_state_avg.value)}</span>}
+              {has(t.attendance_national_avg) && <span><i class="k line"></i>National average {formatPct(t.attendance_national_avg.value)}</span>}
+            </p>
+            <figcaption>Attendance on a 0 to 100% scale. The averages are the official ones published with the figure.</figcaption>
+          </figure>
+        )}
+        <div class="rows">
+          {isNA(att) ? <StatRow label="Attendance" value="Not applicable" src={id.attendance_pct}>{att.reason}</StatRow> : (
+            <StatRow label="Attendance" value={formatPct(att.value)} src={id.attendance_pct}>
+              <span class="cmps">
+                {has(t.attendance_state_avg) && <Cmp v={att.value} avg={t.attendance_state_avg.value} what="state" />}
+                {has(t.attendance_national_avg) && <Cmp v={att.value} avg={t.attendance_national_avg.value} what="national" />}
+                <span>as of {formatDate(String(att.as_of))}</span>
+              </span>
+            </StatRow>
+          )}
+          {[count("questions_count", "Questions asked", qs.length ? `${qs.length} itemised below · ${starred} starred, ${qs.length - starred} unstarred` : undefined),
+            count("debates_count", "Debates taken part in", ds.length ? `${ds.length} itemised below` : undefined),
+            count("private_bills_count", "Private member bills")].map((r) => (
+            isNA(t[r.key]) && isNA(att) ? null : isNA(t[r.key])
+              ? <StatRow label={r.label} value="Not applicable" src={id[r.key]}>{t[r.key].reason}</StatRow>
+              : <StatRow label={r.label} value={formatCount(t[r.key].value)} src={id[r.key]}>{[r.extra, `as of ${formatDate(String(t[r.key].as_of))}`].filter(Boolean).join(" · ")}</StatRow>
+          ))}
+          {isNA(att) && <StatRow label="Questions, debates and private member bills" value="Not applicable">Covered by the same official reason as attendance.</StatRow>}
+          {committees.length > 0 && <StatRow label="Committee memberships" value={String(committees.length)}>Listed below</StatRow>}
+        </div>
+        {committees.length > 0 && (
+          <Table head={[{ label: "Committee" }, { label: "Role" }, { label: "From" }, { label: "To" }]}>
+            {committees.map(({ c }: any) => <tr><td data-l="Committee">{c.value.committee}</td><td data-l="Role">{c.value.role}</td><td data-l="From">{formatDate(c.value.from)}</td><td data-l="To">{c.value.to ? formatDate(c.value.to) : "No end date listed"}</td></tr>)}
+          </Table>
+        )}
+        <Sources entries={b1.list()} />
+      </section>
+
+      {qs.length > 0 && (
+        <section class="sec" id="questions">
+          <h2>Questions</h2>
+          <p class="note">Newest first. Starred questions get an oral answer in the House; unstarred get a written answer.</p>
+          <Table page head={[{ label: "Date" }, { label: "Ministry" }, { label: "Subject" }, { label: "Type" }]}>
+            {qs.map(({ q }: any) => <tr><td data-l="Date" class="num">{formatDate(q.value.date)}</td><td data-l="Ministry">{q.value.ministry}</td><td data-l="Subject">{q.value.url ? <a href={q.value.url} target="_blank" rel="noopener noreferrer">{q.value.subject}</a> : q.value.subject}</td><td data-l="Type">{q.value.type}</td></tr>)}
+          </Table>
+          <Sources entries={bq.list()} />
+        </section>
+      )}
+
+      {ds.length > 0 && (
+        <section class="sec" id="debates">
+          <h2>Debates</h2>
+          <Table page head={[{ label: "Date" }, { label: "Debate" }, { label: "Type" }]}>
+            {ds.map(({ d }: any) => <tr><td data-l="Date" class="num">{formatDate(d.value.date)}</td><td data-l="Debate">{d.value.title}</td><td data-l="Type">{d.value.type}</td></tr>)}
+          </Table>
+          <Sources entries={bd.list()} />
+        </section>
+      )}
+
+      {bills.length > 0 && (
+        <section class="sec" id="bills">
+          <h2>Private member bills</h2>
+          <Table head={[{ label: "Bill" }, { label: "Introduced" }, { label: "Status" }]}>
+            {bills.map(({ b }: any) => <tr><td data-l="Bill">{b.value.title}</td><td data-l="Introduced">{formatDate(b.value.introduced)}</td><td data-l="Status">{b.value.status}</td></tr>)}
+          </Table>
+          <Sources entries={bb.list()} />
+        </section>
+      )}
+    </>
+  )}
+
+  {earlier.length > 0 && (
+    <section class="sec" id="earlier">
+      <h2>Earlier Lok Sabha terms</h2>
+      <Table head={[{ label: "Term" }, { label: "Attendance", num: true }, { label: "State avg", num: true }, { label: "National avg", num: true }, { label: "Questions", num: true }, { label: "Debates", num: true }, { label: "Bills", num: true }]}>
+        {earlier.map((x: any) => (
+          <tr>
+            <td data-l="Term">{ord(x.t.lok_sabha)} Lok Sabha</td>
+            <td class="n" data-l="Attendance">{cell(x.t.attendance_pct, true)}</td>
+            <td class="n" data-l="State avg">{cell(x.t.attendance_state_avg, true)}</td>
+            <td class="n" data-l="National avg">{cell(x.t.attendance_national_avg, true)}</td>
+            <td class="n" data-l="Questions">{cell(x.t.questions_count)}</td>
+            <td class="n" data-l="Debates">{cell(x.t.debates_count)}</td>
+            <td class="n" data-l="Bills">{cell(x.t.private_bills_count)}</td>
+          </tr>
+        ))}
+      </Table>
+      {earlier.filter((x: any) => isNA(x.t.attendance_pct)).map((x: any) => <p class="note">{ord(x.t.lok_sabha)} Lok Sabha, not applicable: {x.t.attendance_pct.reason}</p>)}
+      <Sources entries={be.list()} />
+    </section>
+  )}
+</Profile>

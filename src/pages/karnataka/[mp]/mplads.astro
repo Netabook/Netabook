@@ -1,0 +1,80 @@
+---
+/** MPLADS tab: portal totals as stated, works by stage (one stacked bar), the works list. No time series: the portal gives none. */
+import Profile from "../../../layouts/Profile.astro";
+import StatRow from "../../../components/p/StatRow.astro";
+import Table from "../../../components/p/Table.astro";
+import Sources from "../../../components/p/Sources.astro";
+import Nr from "../../../components/p/Nr.astro";
+import { profilePaths, model, ord } from "../../../profile/model.ts";
+import { Book } from "../../../profile/sources.ts";
+import { formatInr, formatInrExact, formatDate } from "../../../../lib/format.ts";
+
+export function getStaticPaths() { return profilePaths(); }
+const { mp, state } = Astro.props as any;
+const m = model(mp, state);
+const { f, S, B } = m;
+const M = S.mplads;
+const file = f("mplads");
+const notes = (M?.notes ?? []).map((n: any, i: number) => ({ n, i }));
+const rs = (t: string) => { const x = t.match(/Rs\s*([\d,]+(?:\.\d+)?)/); return x ? Number(x[1].replace(/,/g, "")) : null; };
+const TERM = [["Allocated limit", /^Allocated Limit/i], ["Works recommended", /^Works Recommended/i], ["Works sanctioned", /^Works Sanctioned/i],
+  ["Expenditure on completed and ongoing works", /^Expenditure/i], ["Works completed", /^Works Completed/i]] as const;
+const termRows = TERM.map(([label, re]) => { const x = notes.find((y: any) => re.test(y.n.value)); return x ? { label, ...x, amt: rs(x.n.value) } : null; }).filter(Boolean) as any[];
+const other = notes.filter((x: any) => !termRows.some((r) => r.i === x.i));
+const b1 = new Book("portal");
+const tid: Record<number, string | undefined> = {};
+notes.forEach((x: any) => (tid[x.i] = b1.add("Portal totals", x.n, file, `notes[${x.i}]`)));
+
+const works = (M?.works ?? []).map((w: any, i: number) => ({ w, i, v: w.value }));
+const STL: Record<string, string> = { sanctioned: "Sanctioned", ongoing: "Ongoing", completed: "Completed", not_started: "Not started", cancelled: "Cancelled" };
+const byStage = Object.keys(STL).map((s) => { const l = works.filter((x: any) => x.v.status === s); return { s, n: l.length, amt: l.reduce((t: number, x: any) => t + x.v.sanctioned_amount, 0) }; }).filter((r) => r.n > 0);
+const sector = (s: string) => s.replace(/^\d+(\.\d+)*\s+/, "");
+const b2 = new Book("works");
+works.forEach((x: any) => b2.add("MPLADS works", x.w, file, `works[${x.i}]`));
+---
+<Profile m={m} tab="mplads" title="MPLADS">
+  {!M ? (
+    <section class="sec"><h2>MPLADS funds</h2><Nr reason={m.why("mplads")} /></section>
+  ) : (
+    <>
+      <section class="sec" id="portal">
+        <h2>MPLADS funds, {ord(B.lok_sabha)} Lok Sabha</h2>
+        <p class="note">Term-to-date totals from the MoSPI MPLADS portal. The portal does not give year-by-year figures, so nothing here is shown over time. Each line under a value is the portal's own text.</p>
+        {termRows.length ? (
+          <div class="rows">
+            {termRows.map((r) => <StatRow label={r.label} value={r.amt != null ? formatInr(r.amt) : ""} src={tid[r.i]}>“{r.n.value}”</StatRow>)}
+          </div>
+        ) : <Nr reason="the portal totals have not been recorded yet." />}
+        {other.map((x: any) => <p class="note">Portal note: “{x.n.value}”</p>)}
+        <Sources entries={b1.list()} />
+      </section>
+
+      <section class="sec" id="works">
+        <h2>Works</h2>
+        {!works.length ? <Nr reason="no works are listed on the portal yet." /> : (
+          <>
+            <figure class="chart">
+              <div class="stack" role="img" aria-label={byStage.map((r) => `${STL[r.s]} ${r.n}`).join(", ")}>{byStage.map((r) => <b class={`s-${r.s}`} style={`flex:${r.n}`} title={`${STL[r.s]}: ${r.n} works, ${formatInrExact(r.amt)} sanctioned`}></b>)}</div>
+              <p class="lg">{byStage.map((r) => <span><i class={`k s-${r.s}`}></i>{STL[r.s]} {r.n}</span>)}</p>
+              <figcaption>{works.length} works listed, by the portal's stage for each. Shades step from sanctioned to completed and do not rank anything.</figcaption>
+            </figure>
+            <Table page head={[{ label: "Work" }, { label: "Sector" }, { label: "Place" }, { label: "Sanctioned on" }, { label: "Stage" }, { label: "Sanctioned", num: true }, { label: "Spent", num: true }]}>
+              {works.map((x: any) => (
+                <tr>
+                  <td data-l="Work">{x.v.description}</td>
+                  <td data-l="Sector">{sector(x.v.sector)}</td>
+                  <td data-l="Place">{[x.v.village, x.v.taluk, x.v.district].filter(Boolean).join(", ")}</td>
+                  <td data-l="Sanctioned on">{x.v.sanctioned_date ? formatDate(x.v.sanctioned_date) : "Not stated"}</td>
+                  <td data-l="Stage">{STL[x.v.status]}</td>
+                  <td class="n" data-l="Sanctioned">{formatInrExact(x.v.sanctioned_amount)}</td>
+                  <td class="n" data-l="Spent">{x.v.spent_amount != null ? formatInrExact(x.v.spent_amount) : "Not recorded"}</td>
+                </tr>
+              ))}
+            </Table>
+          </>
+        )}
+        <Sources entries={b2.list()} />
+      </section>
+    </>
+  )}
+</Profile>

@@ -27,9 +27,9 @@ excluded" once the owner rules it out for good.
 
 | # | Item | Parked on | Why | Revisit when |
 |---|------|-----------|-----|--------------|
-| 9 | Remove `/design/` sample pages, `src/styles/ds.css` and their old fonts | 2026-12-06 | Fictional sample data must not ship. | Site PR to main. |
+| 9 | Remove `/design/` sample pages, `src/styles/ds.css` and their old fonts | 2026-12-06 | Done on build/profile-v2 (pages, ds.css, DesignShell, sample data and the four old font packages removed). | Closes when that branch merges. |
 | 10 | MP photos for 16 MPs | 2026-12-06 | Photos are hotlinked from Wikimedia Commons (not stored), free licences only, identity checked by Wikidata date of birth = Sansad date of birth. 12 MPs have one. No usable image for: Priyanka Jarkiholi, Radhakrishna Doddamani, Shreyas Patel, V. Somanna, C.N. Manjunath, K. Sudhakar, M. Mallesh Babu (Wikidata identity mismatch or missing date of birth); Gaddigoudar, Hitnal, Tukaram, Raghavendra, Kota Srinivas Poojary, Brijesh Chowta, Govind Karjol (no free image); Yaduveer Wadiyar, Sunil Bose (only non-portrait images). Initials shown instead. | A free portrait is uploaded to Commons, or Wikidata is corrected. |
-| 11 | Profile page weight (~660 KB raw for long question lists) | 2026-12-06 | Fine now; grows with data. | Pages get slow on mobile; load long lists as JSON. |
+| 11 | Profile page weight | 2026-12-06 | Profile is now split into one static page per tab; the largest tab page is ~133 KB raw. | A single tab grows past ~300 KB; then load its long list as JSON. |
 
 ## Decided — excluded
 

@@ -1,9 +1,0 @@
----
-/** "Not yet researched": one identical neutral state everywhere. inline = chip for a single field. */
-import { href } from "../../design/fmt.ts";
-interface Props { inline?: boolean; what?: string }
-const { inline = false, what } = Astro.props;
----
-{inline ? <span class="nyr-chip">Not yet researched</span> : (
-  <div class="nyr" role="note"><b>Not yet researched</b><span>{what ? `${what} has` : "This has"} not been checked by netabook yet. It says nothing about the MP. <a href={`${href("method")}#coverage`}>How research is scheduled</a></span></div>
-)}
