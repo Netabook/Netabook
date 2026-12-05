@@ -55,7 +55,7 @@ describe("MP schema rules", () => {
   });
   test("attendance may be not_applicable", () => {
     const d = load("tests/fixtures/mp/parliament.yaml");
-    d.terms[0].attendance_pct = { not_applicable: true, reason: "Union minister", source: d.terms[0].debates_count.source };
+    d.terms[0].attendance_pct = { not_applicable: true, reason: "Union minister", source: d.terms[0].debates_count.source, as_of: "2026-08-12", checked: "2026-12-05" };
     expect(SCHEMAS.parliament.safeParse(d).success).toBe(true);
   });
   test("duplicate promise ids fail", () => {

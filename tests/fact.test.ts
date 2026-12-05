@@ -26,7 +26,7 @@ describe("fact", () => {
     expect(F.safeParse({ ...ok, opinion: "bad" }).success).toBe(false);
   });
   test("notApplicable and derived parse", () => {
-    expect(notApplicable.safeParse({ not_applicable: true, reason: "Union minister", source: src }).success).toBe(true);
+    expect(notApplicable.safeParse({ not_applicable: true, reason: "Union minister", source: src, as_of: "2026-08-12", checked: "2026-12-05" }).success).toBe(true);
     expect(derived(z.number()).safeParse({ value: 12.5, derived: true, formula: "(b-a)/a*100", inputs: ["a", "b"] }).success).toBe(true);
   });
 });

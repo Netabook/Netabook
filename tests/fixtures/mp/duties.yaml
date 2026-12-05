@@ -1,6 +1,6 @@
 disha:
-  - district: Example
-    role: { value: chair, source: &d { name: DISHA, url: "https://disha.gov.in/x", tier: 1 }, as_of: "2025-01-01", checked: "2026-12-05" }
+  - district: { value: Example, source: &d { name: DISHA, url: "https://disha.gov.in/x", tier: 1 }, as_of: "2025-01-01", checked: "2026-12-05" }
+    role: { value: chair, source: *d, as_of: "2025-01-01", checked: "2026-12-05" }
     meetings:
       - { value: { year: 2025, held: 2, expected: 4 }, source: *d, as_of: "2025-12-31", checked: "2026-12-05" }
 sagy:

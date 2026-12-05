@@ -61,12 +61,16 @@ Work only inside your worktree. Commits must be authored as the owner:
 ## Rules (these are not negotiable)
 
 - Only domains in `sources/approved.yaml`, with the tier it gives.
-- If you need an official government site (`*.gov.in`, `*.nic.in`) that is not
-  on the list, add it in its **own commit** titled `source: add <domain>` so the
-  owner can approve or reject it separately. Never add any other kind of site.
+- **Never edit `sources/approved.yaml`.** If you need an official government
+  site (`*.gov.in`, `*.nic.in`) that is not on the list, record each fact you
+  could not add in `gaps.yaml` with reason `source not yet approved: <domain>`,
+  and list the domains under "Sources proposed" in your PR body. The owner adds
+  approved domains in their own pull request (CI blocks a PR that changes the
+  list together with data). Never propose any other kind of site.
 - Tier 3 (MP's own verified accounts, press releases, approved news outlets) is
   for the `quote` of a promise only. Try to save it at
-  `https://web.archive.org/save/<url>` and record `archive_url`.
+  `https://web.archive.org/save/<url>` and record `archive_url`
+  (only web.archive.org or archive.ph links are accepted).
 - Never estimate, round, infer or fill in. Unsourced ⇒ `gaps.yaml`.
 - No adjectives or opinions, anywhere: not "poor", "only", "massive", "failed".
 - `as_of` = the date the fact refers to; `checked` = today, when you saw it.
@@ -84,4 +88,4 @@ gh pr create --base main --title "Research: <MP name> (<constituency>)" --body-f
 
 The PR body follows `.github/pull_request_template.md`, with the number of gaps.
 Do not add any "Generated with" or Claude line. Then report back: the PR link,
-counts per section, gap count, and any `source: add` commits.
+counts per section, gap count, and any proposed sources.

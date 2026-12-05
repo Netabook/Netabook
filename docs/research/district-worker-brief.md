@@ -48,8 +48,9 @@ final report (district files have no gaps field).
 
 ## Rules
 
-Same as the MP brief: approved domains only; `source: add <domain>` commits for
-missing official sites; never estimate; no adjectives.
+Same as the MP brief: approved domains only; never edit `sources/approved.yaml`
+(list needed official sites under "Sources proposed" in the PR body); never
+estimate; no adjectives.
 
 ## Finish
 

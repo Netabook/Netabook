@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-const httpUrl = z.url({ protocol: /^https?$/ });
+export const httpUrl = z.url({ protocol: /^https?$/ });
 
 /** Where a fact comes from. `tier` must match the approved-source list. */
 export const Source = z
@@ -46,7 +46,7 @@ export function fact<T extends z.ZodType>(value: T) {
 
 /** A field that does not apply to this MP (e.g. a minister's attendance), with the official reason. */
 export const notApplicable = z
-  .object({ not_applicable: z.literal(true), reason: z.string().min(1), source: Source })
+  .object({ not_applicable: z.literal(true), reason: z.string().min(1), source: Source, as_of: PartialDate, checked: FullDate })
   .strict();
 
 /** A value we calculated from sourced inputs. */

@@ -10,6 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -18,3 +20,6 @@ jobs:
       - run: npx tsc
       - run: npm test
       - run: npm run validate
+      - name: Approved-source changes must be their own pull request
+        if: github.event_name == 'pull_request'
+        run: git diff --name-only origin/${{ github.base_ref }}...HEAD | npx tsx scripts/check-pr-files.ts

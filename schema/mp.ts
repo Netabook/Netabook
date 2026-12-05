@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { Source, fact, notApplicable, derived, PartialDate, FullDate } from "./fact.ts";
+import { Source, fact, notApplicable, derived, PartialDate, FullDate, httpUrl } from "./fact.ts";
 
 const s = z.string().min(1);
 const int = z.number().int();
@@ -7,8 +7,10 @@ const count = z.number().int().nonnegative();
 const pct = z.number().min(0).max(100);
 const obj = <T extends z.ZodRawShape>(shape: T) => z.object(shape).strict();
 
+/** A fact whose amounts are integer rupees, with unit "inr". */
+export const inrFact = <T extends z.ZodType>(v: T) => fact(v).extend({ unit: z.literal("inr") });
 /** Integer rupees with unit "inr". */
-export const money = fact(count).extend({ unit: z.literal("inr") });
+export const money = inrFact(count);
 
 export const Basics = obj({
   mp_id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
@@ -20,7 +22,7 @@ export const Basics = obj({
   constituency: obj({ name: fact(s), number: fact(int), reservation: fact(z.enum(["GEN", "SC", "ST"])) }),
   house: z.literal("lok_sabha"),
   lok_sabha: int,
-  official_profile: fact(z.url()),
+  official_profile: fact(httpUrl),
   earlier_offices: z.array(fact(obj({ office: s, from: PartialDate, to: PartialDate.optional() }))),
   current_roles: z.array(fact(obj({ role: s, body: s }))),
   contact: obj({ email: fact(z.email()).optional(), address: fact(s).optional() }).optional(),
@@ -57,7 +59,6 @@ export const Case = obj({
   adr_serious: z.boolean().optional(),
 });
 
-const inrFact = <T extends z.ZodType>(v: T) => fact(v).extend({ unit: z.literal("inr") });
 
 export const Affidavits = obj({
   affidavits: z.array(
@@ -98,7 +99,7 @@ export const Parliament = obj({
       debates_count: metric,
       questions_count: metric,
       private_bills_count: metric,
-      questions: z.array(fact(obj({ date: FullDate, type: z.enum(["starred", "unstarred"]), ministry: s, subject: s, url: z.url() }))).optional(),
+      questions: z.array(fact(obj({ date: FullDate, type: z.enum(["starred", "unstarred"]), ministry: s, subject: s, url: httpUrl }))).optional(),
       debates: z.array(fact(obj({ date: FullDate, title: s, type: s }))).optional(),
       bills: z.array(fact(obj({ title: s, introduced: PartialDate, status: s }))).optional(),
       committees: z.array(fact(obj({ committee: s, role: s, from: PartialDate, to: PartialDate.optional() }))).optional(),
@@ -109,10 +110,10 @@ export const Parliament = obj({
 export const Mplads = obj({
   entitlement_per_year: money,
   years: z.array(
-    fact(obj({ year: z.string().regex(/^\d{4}-\d{2}$/), released: count, sanctioned: count, spent: count, unspent: count })),
+    inrFact(obj({ year: z.string().regex(/^\d{4}-\d{2}$/), released: count, sanctioned: count, spent: count, unspent: count })),
   ),
   works: z.array(
-    fact(
+    inrFact(
       obj({
         work_id: s, description: s, sector: s, district: s, taluk: s.optional(), village: s.optional(),
         recommended_date: PartialDate.optional(), sanctioned_date: PartialDate.optional(),
@@ -127,7 +128,7 @@ export const Mplads = obj({
 export const Duties = obj({
   disha: z.array(
     obj({
-      district: s,
+      district: fact(s),
       role: fact(z.enum(["chair", "co_chair", "member"])),
       meetings: z.array(fact(obj({ year: int, held: count, expected: z.literal(4) }))),
     }),

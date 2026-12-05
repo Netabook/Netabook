@@ -45,18 +45,25 @@ const IndicatorIdEnum = z.enum(INDICATORS.map((i) => i.id) as [IndicatorId, ...I
 export const Constituency = obj({
   pc_id: slug,
   state: slug,
-  number: z.number().int().positive(),
-  name: s,
-  reservation: z.enum(["GEN", "SC", "ST"]),
+  number: fact(z.number().int().positive()),
+  name: fact(s),
+  reservation: fact(z.enum(["GEN", "SC", "ST"])),
   assembly_segments: fact(z.array(obj({ number: z.number().int().positive(), name: s, district: s })).min(1)),
   districts: fact(z.array(s).min(1)),
 });
 
+const UNIT_OF: Record<string, string> = Object.fromEntries(INDICATORS.map((i) => [i.id, i.unit]));
+
 export const District = obj({
   district_id: slug,
-  name: s,
+  name: fact(s),
   state: slug,
   indicators: z.partialRecord(IndicatorIdEnum, fact(z.number())),
+}).superRefine((d, ctx) => {
+  for (const [id, f] of Object.entries(d.indicators)) {
+    if (f && f.unit !== UNIT_OF[id])
+      ctx.addIssue({ code: "custom", path: ["indicators", id, "unit"], message: `unit for ${id} must be "${UNIT_OF[id]}"` });
+  }
 });
 
 export const Roster = obj({

@@ -45,11 +45,47 @@ function walk(node: unknown, path: string, visit: (n: Record<string, unknown>, p
   }
 }
 
+const ARCHIVE_HOSTS = ["web.archive.org", "archive.org", "archive.ph", "archive.today", "archive.is"];
+const hostOf = (u: string) => { try { return new URL(u).hostname.toLowerCase(); } catch { return null; } };
+const onDomain = (host: string, d: string) => host === d || host.endsWith("." + d);
+
+/** Resolve a path like `affidavits[0].assets.total` inside a document. */
+function resolvePath(doc: unknown, path: string): unknown {
+  const tokens = path.match(/[^.[\]]+/g) ?? [];
+  let cur: any = doc;
+  for (const t of tokens) {
+    if (cur === null || typeof cur !== "object") return undefined;
+    cur = Array.isArray(cur) ? cur[Number(t)] : cur[t];
+  }
+  return cur;
+}
+
 function checkSourcesAndDates(doc: unknown, file: string, approved: ApprovedSource[], today: string, errors: Issue[], warnings: Issue[]) {
   walk(doc, "", (n, path) => {
+    const here = (k: string) => (path ? `${path}.${k}` : k);
+    // Links inside values (e.g. official_profile, question urls) must also be on approved domains.
+    for (const [k, v] of Object.entries(n)) {
+      if (typeof v !== "string" || isSource(n) || !/^[a-z][a-z0-9+.-]*:\S/i.test(v) || /^\d/.test(v)) continue;
+      if (!/^https?:\/\//i.test(v)) { errors.push({ file, path: here(k), message: `link must be http(s): ${v}` }); continue; }
+      const host = hostOf(v);
+      if (!host || !approved.some((a) => onDomain(host, a.domain)))
+        errors.push({ file, path: here(k), message: `link host ${host ?? v} is not approved (see sources/approved.yaml)` });
+    }
+    if (n.derived === true && Array.isArray(n.inputs)) {
+      for (const input of n.inputs) {
+        const t = resolvePath(doc, String(input)) as Record<string, unknown> | undefined;
+        const ok = isObj(t) && typeof t.value === "number" && (isObj(t.source) || t.derived === true);
+        if (!ok) errors.push({ file, path, message: `derived input "${input}" does not resolve to a sourced number in this file` });
+      }
+    }
     if (isSource(n)) {
       const msg = checkSource(n as any, approved);
       if (msg) errors.push({ file, path, message: msg });
+      if (typeof n.archive_url === "string") {
+        const h = hostOf(n.archive_url);
+        if (!h || !ARCHIVE_HOSTS.some((d) => onDomain(h, d)))
+          errors.push({ file, path: here("archive_url"), message: `archive_url must be on an archive service (${ARCHIVE_HOSTS.join(", ")})` });
+      }
       if (n.tier === 3) {
         if (!/(^|\.)quote\.source$/.test(path))
           errors.push({ file, path, message: "tier 3 only allowed for an MP's own quoted words (a promise quote)" });
