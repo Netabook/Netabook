@@ -135,3 +135,135 @@ tr[hidden], .tbl tr[hidden] { display: none !important; }
 
 
 @media (min-width: 760px) { .pf { padding-top: 2.5rem; } }
+
+/* ---------- topic colours (owner, 2026-12-06: "I don't like monochrome") ----------
+   Colour names WHICH PART OF THE RECORD you are looking at: one hue per topic, used for that
+   topic's card edge, tab marker and chart ink. It never means good or bad. Excluded on purpose:
+   saffron/amber, green, red and any hue that reads as a party colour. Cases use neutral ink so a
+   count is never dressed in an alarm colour. Every coloured mark sits next to words that name it.
+   Checked with the dataviz validator: all four topic inks ≥3:1 on white and on the dark surface;
+   they are never placed side by side in one chart, so each chart uses one hue plus a tint. */
+.pf {
+  --c-money: #00857a; --c-parl: #3b38b5; --c-elec: #8a5a32; --c-mplads: #b8336a; --c-cases: #4c4c55; --c-roles: #4c4c55;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .pf { --c-money: #2aa89b; --c-parl: #8a8cef; --c-elec: #c98a50; --c-mplads: #e0679a; --c-cases: #b6b6be; --c-roles: #b6b6be; }
+}
+:root[data-theme="dark"] .pf { --c-money: #2aa89b; --c-parl: #8a8cef; --c-elec: #c98a50; --c-mplads: #e0679a; --c-cases: #b6b6be; --c-roles: #b6b6be; }
+.pf, .c-parl, .tc-parliament { --tc: var(--c-parl); }
+.t-money, .c-money, .tc-money { --tc: var(--c-money); }
+.t-elections, .c-elec, .tc-elections { --tc: var(--c-elec); }
+.t-mplads, .c-mplads, .tc-mplads { --tc: var(--c-mplads); }
+.t-cases, .c-cases, .tc-cases { --tc: var(--c-cases); }
+.t-more, .c-roles, .tc-more { --tc: var(--c-roles); }
+.tc-overview { --tc: var(--ink); }
+/* each tab's charts take its topic ink; a tint of it is the second series */
+.pf[class*="t-"] { --d1: var(--tc); --tint: color-mix(in srgb, var(--tc) 32%, var(--surface)); }
+.t-mplads { --s1: color-mix(in srgb, var(--tc) 30%, var(--surface)); --s2: color-mix(in srgb, var(--tc) 62%, var(--surface)); --s3: var(--tc); }
+.card.c-mplads { --s1: color-mix(in srgb, var(--tc) 30%, var(--surface)); --s2: color-mix(in srgb, var(--tc) 62%, var(--surface)); --s3: var(--tc); }
+.pf .sec h2::before { content: ""; display: inline-block; width: 0.625rem; height: 0.625rem; border-radius: 3px; background: var(--tc); margin-right: 0.5rem; vertical-align: 0.05em; }
+.tabs a::before { content: ""; display: inline-block; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--tc); margin-right: 0.4rem; vertical-align: 0.1em; opacity: .9; }
+.tabs a.tc-overview::before { display: none; }
+.tabs a[aria-current="page"] { border-bottom-color: var(--tc); }
+
+/* header chips */
+.ph-chips { display: flex; flex-wrap: wrap; gap: 0.375rem; margin-top: 0.5rem !important; }
+.ph-chips span { padding: 0.125rem 0.625rem; border-radius: 99px; background: var(--surface-2); color: var(--ink-2); font-size: var(--t1); }
+
+/* ---------- overview: the person first, then one card per topic ---------- */
+.pf.t-overview { max-width: 72rem; }
+@media (min-width: 760px) {
+  .t-overview .ph { grid-template-columns: 6rem minmax(0, 1fr); gap: 1.5rem; }
+  .t-overview .ph-img { width: 6rem; border-radius: 12px; }
+  .t-overview .ph h1 { font-size: 2.5rem; letter-spacing: -0.035em; }
+}
+.t-overview .tab-body { gap: 1.5rem; padding-top: 1.5rem; }
+.who { display: grid; gap: 1rem; }
+.facts { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem 1.5rem; }
+@media (min-width: 760px) { .facts { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.facts div { display: grid; gap: 0.125rem; min-width: 0; }
+.facts dt { font-size: var(--t1); color: var(--ink-3); }
+.facts dd { margin: 0; overflow-wrap: anywhere; }
+.cov { display: grid; gap: 0.375rem; font-size: var(--t1); color: var(--ink-3); max-width: 28rem; }
+.cov a { color: inherit; }
+.cov-bar { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 3px; height: 6px; }
+.cov-bar i { border-radius: 2px; background: var(--rule); }
+.cov-bar i.on { background: var(--ink); }
+
+.ov { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+@media (min-width: 640px) { .ov { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1040px) { .ov { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.card { position: relative; display: grid; gap: 0.625rem; align-content: start; padding: 1.25rem 1.25rem 1rem; background: var(--surface); border-radius: 14px; box-shadow: var(--shadow); border-top: 4px solid var(--tc); color: inherit; text-decoration: none; min-width: 0; transition: transform 150ms ease, box-shadow 150ms ease; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 2px 4px rgba(20,20,30,.06), 0 16px 32px -16px rgba(20,20,30,.25); }
+.card:focus-visible { outline: 2px solid var(--tc); outline-offset: 3px; }
+.card-k { font-size: var(--t1); font-weight: 600 !important; color: var(--tc); }
+.card-v { font-size: var(--t4); line-height: 1.1; letter-spacing: -0.025em; font-weight: 600 !important; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.card-v small { font-size: var(--t2); letter-spacing: 0; color: var(--ink-2); font-weight: 400; }
+.card-v.small { font-size: var(--t3); letter-spacing: -0.01em; }
+.card-s { font-size: var(--t1); color: var(--ink-2); }
+.card-nr { color: var(--ink-3); padding: 0.75rem 0; }
+.card-go { margin-top: 0.25rem; padding-top: 0.625rem; border-top: 1px solid var(--rule); font-size: var(--t1); color: var(--tc); }
+.card .lg { gap: 0.25rem 0.875rem; }
+.k.tint { background: var(--tint, color-mix(in srgb, var(--tc) 32%, var(--surface))); }
+.k.round { border-radius: 50%; background: var(--tc); }
+.k.round.ring { background: transparent; box-shadow: inset 0 0 0 2px var(--tc); }
+.card .k { background: var(--tc); }
+.card .k.tint { background: color-mix(in srgb, var(--tc) 32%, var(--surface)); }
+.card .k.round.ring { background: transparent; }
+.card .k[class*="s-"] { background: unset; }
+.card .k.s-sanctioned { background: var(--s1); } .card .k.s-ongoing { background: var(--s2); } .card .k.s-completed { background: var(--s3); } .card .k.s-not_started, .card .k.s-cancelled { background: var(--s0); }
+
+/* money mini columns */
+.mcols { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; align-items: end; height: 84px; border-bottom: 1px solid var(--rule-2); }
+.mc { display: flex; align-items: flex-end; justify-content: center; gap: 2px; height: 100%; }
+.mc b, .mc i { display: block; width: min(16px, 42%); border-radius: 3px 3px 0 0; }
+.mc b { background: var(--tc); }
+.mc i { background: color-mix(in srgb, var(--tc) 32%, var(--surface)); }
+.mx { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; font-size: 0.75rem; color: var(--ink-3); text-align: center; margin-top: -0.25rem; font-variant-numeric: tabular-nums; }
+
+/* attendance gauge */
+.gauge { position: relative; height: 0.875rem; border-radius: 99px; background: var(--track); }
+.gauge b { position: absolute; inset: 0 auto 0 0; border-radius: 99px; background: var(--tc); }
+.gauge i { position: absolute; top: -0.3rem; bottom: -0.3rem; width: 2px; margin-left: -1px; background: var(--ink); }
+.gauge i.st { background: var(--ink-3); }
+.trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; font-size: var(--t1); color: var(--ink-2); }
+.trio span { display: grid; padding: 0.5rem 0.625rem; border-radius: 8px; background: color-mix(in srgb, var(--tc) 8%, var(--surface)); }
+.trio b { font-size: var(--t3); color: var(--ink); font-variant-numeric: tabular-nums; }
+
+/* elections dots */
+.eld { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 0.75rem; }
+.eld li { display: grid; justify-items: center; gap: 0.25rem; }
+.eld .d { width: 1.125rem; height: 1.125rem; border-radius: 50%; background: var(--tc); }
+.eld li.l .d { background: transparent; box-shadow: inset 0 0 0 2.5px var(--tc); }
+.eld .y { font-size: 0.75rem; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.vh { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* MPLADS term bars */
+.tbars { display: grid; gap: 0.375rem; font-size: var(--t1); }
+.tb { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto; gap: 0.5rem; align-items: center; color: var(--ink-2); }
+.tt { height: 0.5rem; border-radius: 99px; background: var(--track); overflow: hidden; }
+.tt b { display: block; height: 100%; border-radius: 99px; background: var(--tc); }
+.tb-allocated .tt b { background: color-mix(in srgb, var(--tc) 30%, var(--surface)); }
+.tb-sanctioned .tt b { background: color-mix(in srgb, var(--tc) 62%, var(--surface)); }
+.tv { font-variant-numeric: tabular-nums; color: var(--ink); }
+
+/* cases units */
+.units { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; font-size: var(--t1); color: var(--ink-3); }
+.units i { width: 0.875rem; height: 0.875rem; border-radius: 50%; box-shadow: inset 0 0 0 2px var(--tc); }
+.units i.on { background: var(--tc); }
+
+/* roles mini list */
+.mini { margin: 0; display: grid; gap: 0.5rem; font-size: var(--t1); }
+.mini div { display: grid; gap: 0.125rem; }
+.mini dt { color: var(--ink-3); }
+.mini dd { margin: 0; color: var(--ink); overflow-wrap: anywhere; }
+
+/* long material folded away: open it when you want it */
+.fold { border-top: 1px solid var(--rule); }
+.fold > summary { cursor: pointer; padding: 0.75rem 0; list-style: none; color: var(--tc); font-size: var(--t2); }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary::after { content: " ▾"; }
+.fold[open] > summary::after { content: " ▴"; }
+.fold > :not(summary) { margin-bottom: 1rem; }
+.minrole { display: grid; gap: 0.125rem; padding: 0.625rem 0.75rem; border-radius: 8px; background: color-mix(in srgb, var(--tc) 8%, var(--surface)); font-size: var(--t1); color: var(--ink-2); }
+.minrole b { color: var(--ink); font-size: var(--t2); }

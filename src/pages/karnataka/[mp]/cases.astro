@@ -39,6 +39,7 @@ items.forEach(({ x, c, j }: any) => b2.add(`Case ${c.value.case_number}`, c, fil
     <section class="sec" id="cases">
       <h2>Cases listed in the affidavits</h2>
       <p class="note">Sections and courts as declared, newest affidavit first.</p>
+      <details class="fold"><summary>Every case, with sections ({items.length})</summary>
       <Table head={[{ label: "Affidavit" }, { label: "Case" }, { label: "Status" }, { label: "Court or police station" }, { label: "Sections" }, { label: "Charges framed" }]}>
         {items.map(({ x, c }: any) => (
           <tr>
@@ -51,6 +52,7 @@ items.forEach(({ x, c, j }: any) => b2.add(`Case ${c.value.case_number}`, c, fil
           </tr>
         ))}
       </Table>
+      </details>
       <Sources entries={b2.list()} />
     </section>
   )}

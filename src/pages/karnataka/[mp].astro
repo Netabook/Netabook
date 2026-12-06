@@ -1,71 +1,223 @@
 ---
-/** Overview tab: the key facts in one phone screen, each row linking to its tab. */
+/** Overview tab: who this person is, then one card per topic with its headline figure and one small chart.
+ *  Each card links to its tab, where the full record sits. Nothing here is a rating: colour names the topic only. */
 import Profile from "../../layouts/Profile.astro";
-import StatRow from "../../components/p/StatRow.astro";
 import Cmp from "../../components/p/Cmp.astro";
 import Sources from "../../components/p/Sources.astro";
-import { profilePaths, model, isNA, has } from "../../profile/model.ts";
+import { profilePaths, model, isNA, has, ord } from "../../profile/model.ts";
 import { Book } from "../../profile/sources.ts";
-import { formatInr, formatInrExact, formatPct } from "../../../lib/format.ts";
-import { HOUSE } from "../../../lib/profile-view.ts";
+import { formatInr, formatPct, formatDate, formatCount } from "../../../lib/format.ts";
+import { HOUSE, pctOf } from "../../../lib/profile-view.ts";
 
 export function getStaticPaths() { return profilePaths(); }
 const { mp, state } = Astro.props as any;
 const m = model(mp, state);
-const { B, f, last, cur, els, won, mpSan, S } = m;
+const { B, f, last, cur, els, won, affs, S, mpTerm } = m;
 const root = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/karnataka/${m.entry.mp_id}/`;
 const bk = new Book("ov");
+const fa = f("affidavits");
+
+/* who they are */
 bk.add("Name", B.name, f("basics"), "name");
-bk.add("Constituency", B.constituency.name, f("basics"), "constituency.name");
 bk.add("Party", B.party, f("basics"), "party");
+bk.add("Constituency", B.constituency.name, f("basics"), "constituency.name");
+const dob = B.date_of_birth;
+if (dob) bk.add("Date of birth", dob, f("basics"), "date_of_birth");
+const edu = last?.a.education?.value;
+const occ = last?.a.occupation_self?.value;
+if (last?.a.education) bk.add("Education", last.a.education, fa, `affidavits[${last.i}].education`);
+if (last?.a.occupation_self) bk.add("Occupation", last.a.occupation_self, fa, `affidavits[${last.i}].occupation_self`);
+const firstWin = els.find((x: any) => x.v.result === "won");
 if (m.minister) bk.add("Role (Union ministry)", m.minister, f("ministry"), `tenures[${S.ministry.tenures.indexOf(m.minister)}]`);
-const ap = last ? `affidavits[${last.i}]` : "";
+
+/* money: total assets and liabilities in every affidavit, one scale */
+affs.forEach((x: any) => {
+  bk.add("Declared assets", x.a.assets.total, fa, `affidavits[${x.i}].assets.total`);
+  bk.add("Declared liabilities", x.a.liabilities, fa, `affidavits[${x.i}].liabilities`);
+});
+const aMax = Math.max(1, ...affs.flatMap((x: any) => [x.a.assets.total.value, x.a.liabilities.value]));
+const short = (a: any) => `${a.election_year} ${a.house === "lok_sabha" ? "LS" : HOUSE[a.house]}`;
+
+/* cases */
 if (last) {
-  bk.add("Declared assets", last.a.assets.total, f("affidavits"), `${ap}.assets.total`);
-  bk.add("Declared liabilities", last.a.liabilities, f("affidavits"), `${ap}.liabilities`);
-  bk.add("Pending cases", last.a.cases.pending_count, f("affidavits"), `${ap}.cases.pending_count`);
-  bk.add("Convictions", last.a.cases.convicted_count, f("affidavits"), `${ap}.cases.convicted_count`);
+  bk.add("Pending cases", last.a.cases.pending_count, fa, `affidavits[${last.i}].cases.pending_count`);
+  bk.add("Convictions", last.a.cases.convicted_count, fa, `affidavits[${last.i}].cases.convicted_count`);
 }
-const att = cur?.t.attendance_pct;
+const pending = last?.a.cases.pending_count.value ?? 0;
+const convicted = last?.a.cases.convicted_count.value ?? 0;
+
+/* parliament */
+const T = cur?.t;
+const att = T?.attendance_pct;
 if (cur) {
-  bk.add("Attendance", att, f("parliament"), `terms[${cur.i}].attendance_pct`);
-  if (has(cur.t.attendance_state_avg)) bk.add("State average attendance", cur.t.attendance_state_avg, f("parliament"), `terms[${cur.i}].attendance_state_avg`);
-  if (has(cur.t.attendance_national_avg)) bk.add("National average attendance", cur.t.attendance_national_avg, f("parliament"), `terms[${cur.i}].attendance_national_avg`);
+  const P = `terms[${cur.i}]`;
+  bk.add("Attendance", att, f("parliament"), `${P}.attendance_pct`);
+  if (has(T.attendance_state_avg)) bk.add("State average attendance", T.attendance_state_avg, f("parliament"), `${P}.attendance_state_avg`);
+  if (has(T.attendance_national_avg)) bk.add("National average attendance", T.attendance_national_avg, f("parliament"), `${P}.attendance_national_avg`);
+  for (const k of ["questions_count", "debates_count", "private_bills_count"]) if (has(T[k])) bk.add(k.replace("_count", "").replace("_", " "), T[k], f("parliament"), `${P}.${k}`);
 }
+const counts = cur ? [["Questions", T.questions_count], ["Debates", T.debates_count], ["Private bills", T.private_bills_count]] as [string, any][] : [];
+
+/* elections */
 els.forEach((x: any) => bk.add("Election results", x.e, f("elections"), `elections[${x.i}]`));
-if (mpSan) bk.add("MPLADS works sanctioned", mpSan.n, f("mplads"), `notes[${mpSan.i}]`);
-const years = els.map((x: any) => `${x.v.year} ${x.v.house === "lok_sabha" ? "Lok Sabha" : HOUSE[x.v.house]}`);
+
+/* MPLADS: portal term totals on one scale, works by stage */
+const terms = (["allocated", "sanctioned", "spent"] as const).map((k) => ({ k, x: (mpTerm as any)[k] })).filter((t) => t.x?.amt != null);
+terms.forEach((t) => bk.add("MPLADS portal totals", t.x.n, f("mplads"), `notes[${t.x.i}]`));
+const tMax = Math.max(1, ...terms.map((t) => t.x.amt));
+const TL: Record<string, string> = { allocated: "Allocated limit", sanctioned: "Works sanctioned", spent: "Spent on works" };
+const works = S.mplads?.works ?? [];
+works.forEach((w: any, i: number) => i < 1 && bk.add("MPLADS works", w, f("mplads"), `works[${i}]`));
+const STAGES = [["completed", "Completed"], ["ongoing", "Ongoing"], ["sanctioned", "Sanctioned"], ["not_started", "Not started"], ["cancelled", "Cancelled"]] as const;
+const byStage = STAGES.map(([s, l]) => ({ s, l, n: works.filter((w: any) => w.value.status === s).length })).filter((r) => r.n > 0);
+
+/* roles */
+const disha = S.duties?.disha ?? [];
+disha.forEach((d: any, i: number) => bk.add("DISHA role", d.role, f("duties"), `disha[${i}].role`));
+const DR: Record<string, string> = { chair: "Chair", co_chair: "Co-chair", member: "Member" };
+const sagy = S.duties?.sagy?.villages;
+const committees = T?.committees ?? [];
+
+const minRoleI = (B.current_roles ?? []).findIndex((r: any) => /minister/i.test(r.value.role));
+const minRole = minRoleI >= 0 ? B.current_roles[minRoleI] : null;
+if (minRole) bk.add("Current ministerial role", minRole, f("basics"), `current_roles[${minRoleI}]`);
+const pc = (v: number, max: number) => `${Math.max(1.5, pctOf(v, max))}%`;
 ---
 <Profile m={m} tab="" title="Overview">
-  <section class="sec" aria-label="Key facts">
-    <div class="rows">
-      {last ? (
-        <StatRow big label="Declared assets" value={formatInr(last.a.assets.total.value)} href={`${root}money/`}>Exactly {formatInrExact(last.a.assets.total.value)} · {m.affLabel(last.a)} affidavit</StatRow>
-      ) : <StatRow label="Declared assets" value="Not yet researched" muted href={`${root}money/`} />}
-      {last && <StatRow label="Declared liabilities" value={formatInr(last.a.liabilities.value)} href={`${root}money/`}>Exactly {formatInrExact(last.a.liabilities.value)}</StatRow>}
-      {last ? (
-        <StatRow big label="Pending criminal cases" value={String(last.a.cases.pending_count.value)} href={`${root}cases/`}>Self-declared in the {last.a.election_year} affidavit · {last.a.cases.convicted_count.value} convictions declared · a pending case is not a conviction</StatRow>
-      ) : <StatRow label="Pending criminal cases" value="Not yet researched" muted href={`${root}cases/`} />}
-      {!cur ? <StatRow label="Attendance" value="Not yet researched" muted href={`${root}parliament/`} /> : isNA(att) ? (
-        <StatRow big label="Attendance" value="Not applicable" href={`${root}parliament/`}>{att.reason}</StatRow>
-      ) : (
-        <StatRow big label="Attendance" value={formatPct(att.value)} href={`${root}parliament/`}>
-          <span class="cmps">
-            {has(cur.t.attendance_state_avg) && <Cmp v={att.value} avg={cur.t.attendance_state_avg.value} what="state" />}
-            {has(cur.t.attendance_national_avg) && <Cmp v={att.value} avg={cur.t.attendance_national_avg.value} what="national" />}
-          </span>
-        </StatRow>
-      )}
-      {els.length ? (
-        <StatRow big label="Elections won" value={`${won} of ${els.length}`} href={`${root}elections/`}>{years.join(", ")}</StatRow>
-      ) : <StatRow label="Elections won" value="Not yet researched" muted href={`${root}elections/`} />}
-      {mpSan ? (
-        <StatRow label="MPLADS works sanctioned" value={String(mpSan.num)} href={`${root}mplads/`}>{mpSan.amt != null && <>Amount {formatInrExact(mpSan.amt)}, as the portal states it</>}</StatRow>
-      ) : S.mplads?.works?.length ? (
-        <StatRow label="MPLADS works listed" value={String(S.mplads.works.length)} href={`${root}mplads/`}>On the MoSPI MPLADS portal</StatRow>
-      ) : <StatRow label="MPLADS works" value="Not yet researched" muted href={`${root}mplads/`} />}
+  <section class="who" aria-label="About">
+    <dl class="facts">
+      {dob && <div><dt>Born</dt><dd>{formatDate(dob.value)}</dd></div>}
+      {edu && <div><dt>Education</dt><dd>{edu.qualification}</dd></div>}
+      {occ && <div><dt>Occupation</dt><dd>{occ}</dd></div>}
+      {firstWin && <div><dt>First elected</dt><dd>{firstWin.v.year}, {HOUSE[firstWin.v.house]}</dd></div>}
+    </dl>
+    <div class="cov" title="How much netabook has checked so far. It says nothing about the MP.">
+      <span class="cov-bar" aria-hidden="true">{m.COV.map((c) => <i class={c.has ? "on" : ""}></i>)}</span>
+      <span>{m.covN} of {m.COV.length} sections researched · <a href={`${root}more/#notes`}>what is missing</a></span>
     </div>
-    <p class="note">{m.covN} of {m.COV.length} sections researched · <a href={`${root}more/#notes`}>Research notes</a></p>
-    <Sources entries={bk.list()} />
   </section>
+
+  <section class="ov" aria-label="The record at a glance">
+    <a class="card c-money" href={`${root}money/`}>
+      <span class="card-k">Money</span>
+      {last ? (
+        <>
+          <span class="card-v">{formatInr(last.a.assets.total.value)}</span>
+          <span class="card-s">Assets declared in {last.a.election_year} · liabilities {formatInr(last.a.liabilities.value)}</span>
+          <div class="mcols" role="img" aria-label={`Declared assets and liabilities: ${affs.map((x: any) => `${short(x.a)} assets ${formatInr(x.a.assets.total.value)}, liabilities ${formatInr(x.a.liabilities.value)}`).join("; ")}`}>
+            {affs.map((x: any) => (
+              <span class="mc" title={`${short(x.a)}: assets ${formatInr(x.a.assets.total.value)}, liabilities ${formatInr(x.a.liabilities.value)}`}>
+                <b style={`height:${pc(x.a.assets.total.value, aMax)}`}></b><i style={`height:${pc(x.a.liabilities.value, aMax)}`}></i>
+              </span>
+            ))}
+          </div>
+          <span class="mx" aria-hidden="true">{affs.map((x: any) => <span>{x.a.election_year}</span>)}</span>
+          <span class="lg"><span><i class="k"></i>Assets</span><span><i class="k tint"></i>Liabilities</span><span>{affs.length} affidavits, one scale</span></span>
+        </>
+      ) : <span class="card-nr">Not yet researched</span>}
+      <span class="card-go">Assets, income, education →</span>
+    </a>
+
+    <a class="card c-parl" href={`${root}parliament/`}>
+      <span class="card-k">In Parliament · {ord(B.lok_sabha)} Lok Sabha</span>
+      {!cur ? <span class="card-nr">Not yet researched</span> : isNA(att) ? (
+        <>
+          <span class="card-v">Not applicable</span>
+          <span class="card-s">{m.minister || minRole ? "Ministers do not sign the attendance register, ask questions or bring private bills." : att.reason}</span>
+          {minRole && <span class="minrole"><b>{minRole.value.role}</b>{minRole.value.body}</span>}
+        </>
+      ) : (
+        <>
+          <span class="card-v">{formatPct(att.value)}<small> attendance</small></span>
+          <div class="gauge" role="img" aria-label={`Attendance ${formatPct(att.value)}${has(T.attendance_state_avg) ? `; state average ${formatPct(T.attendance_state_avg.value)}` : ""}${has(T.attendance_national_avg) ? `; national average ${formatPct(T.attendance_national_avg.value)}` : ""}`}>
+            <b style={`width:${att.value}%`}></b>
+            {has(T.attendance_state_avg) && <i class="st" style={`left:${T.attendance_state_avg.value}%`}></i>}
+            {has(T.attendance_national_avg) && <i style={`left:${T.attendance_national_avg.value}%`}></i>}
+          </div>
+          <span class="cmps">
+            {has(T.attendance_state_avg) && <Cmp v={att.value} avg={T.attendance_state_avg.value} what="state" />}
+            {has(T.attendance_national_avg) && <Cmp v={att.value} avg={T.attendance_national_avg.value} what="national" />}
+          </span>
+        </>
+      )}
+      {cur && counts.some(([, v]) => has(v)) && (
+        <span class="trio">{counts.map(([l, v]) => <span><b>{has(v) ? formatCount(v.value) : "–"}</b>{l}</span>)}</span>
+      )}
+      <span class="card-go">Questions, debates, committees →</span>
+    </a>
+
+    <a class="card c-elec" href={`${root}elections/`}>
+      <span class="card-k">Elections</span>
+      {els.length ? (
+        <>
+          <span class="card-v">Won {won} of {els.length}</span>
+          <span class="card-s">{els[0].v.year} to {els[els.length - 1].v.year} · {[...new Set(els.map((x: any) => HOUSE[x.v.house]))].join(" and ")}</span>
+          <ol class="eld" aria-label="Every election contested, oldest first">
+            {els.map((x: any) => (
+              <li class={x.v.result === "won" ? "w" : "l"}>
+                <span class="d" aria-hidden="true"></span>
+                <span class="y">{x.v.year}</span>
+                <span class="vh">{HOUSE[x.v.house]}, {x.v.constituency}: {x.v.result}</span>
+              </li>
+            ))}
+          </ol>
+          <span class="lg"><span><i class="k round"></i>Won</span><span><i class="k round ring"></i>Lost</span></span>
+        </>
+      ) : <span class="card-nr">Not yet researched</span>}
+      <span class="card-go">Every contest and vote share →</span>
+    </a>
+
+    <a class="card c-mplads" href={`${root}mplads/`}>
+      <span class="card-k">MPLADS funds · this term</span>
+      {!S.mplads ? <span class="card-nr">Not yet researched</span> : (
+        <>
+          {terms.length ? (
+            <>
+              <span class="card-v">{formatInr((terms.find((t) => t.k === "spent") ?? terms[terms.length - 1]).x.amt)}<small> {terms.some((t) => t.k === "spent") ? "spent" : TL[terms[terms.length - 1].k].toLowerCase()}</small></span>
+              <div class="tbars" role="img" aria-label={terms.map((t) => `${TL[t.k]} ${formatInr(t.x.amt)}`).join("; ")}>
+                {terms.map((t) => <span class={`tb tb-${t.k}`}><span>{TL[t.k]}</span><span class="tt"><b style={`width:${pc(t.x.amt, tMax)}`}></b></span><span class="tv">{formatInr(t.x.amt)}</span></span>)}
+              </div>
+            </>
+          ) : <span class="card-v">{formatCount(works.length)}<small> works listed</small></span>}
+          {byStage.length > 0 && (
+            <>
+              <div class="stack" role="img" aria-label={`Works by stage: ${byStage.map((r) => `${r.n} ${r.l.toLowerCase()}`).join(", ")}`}>
+                {byStage.map((r) => <b class={`s-${r.s}`} style={`flex:${r.n}`}></b>)}
+              </div>
+              <span class="lg">{byStage.map((r) => <span><i class={`k s-${r.s}`}></i>{r.l} {r.n}</span>)}</span>
+            </>
+          )}
+        </>
+      )}
+      <span class="card-go">Every work and where it is →</span>
+    </a>
+
+    <a class="card c-cases" href={`${root}cases/`}>
+      <span class="card-k">Criminal cases · self-declared</span>
+      {last ? (
+        <>
+          <span class="card-v">{pending}<small> pending</small> · {convicted}<small> convicted</small></span>
+          {pending + convicted > 0 && (
+            <span class="units" aria-hidden="true">{Array.from({ length: Math.min(pending, 40) }, () => <i></i>)}{Array.from({ length: Math.min(convicted, 40) }, () => <i class="on"></i>)}{pending > 40 && <span>+{pending - 40}</span>}</span>
+          )}
+          <span class="card-s">From the {last.a.election_year} affidavit. A pending case is not a conviction.</span>
+        </>
+      ) : <span class="card-nr">Not yet researched</span>}
+      <span class="card-go">Each case as declared →</span>
+    </a>
+
+    <a class="card c-roles" href={`${root}more/`}>
+      <span class="card-k">Roles and the constituency</span>
+      <span class="card-v small">{m.role}</span>
+      <dl class="mini">
+        <div><dt>DISHA committees</dt><dd>{disha.length ? disha.map((d: any) => `${DR[d.role.value] ?? d.role.value}, ${d.district.value}`).join(" · ") : "Not yet researched"}</dd></div>
+        <div><dt>Adarsh Gram villages</dt><dd>{sagy ? (sagy.length ? `${sagy.length} adopted` : "None on the portal") : "Not yet researched"}</dd></div>
+        {committees.length > 0 && <div><dt>Parliamentary committees</dt><dd>{committees.length}</dd></div>}
+        <div><dt>Constituency</dt><dd>{B.constituency.name.value} (No. {B.constituency.number.value}){m.districts.length ? ` · ${m.districts.length} district${m.districts.length === 1 ? "" : "s"}` : ""}</dd></div>
+      </dl>
+      <span class="card-go">Promises, duties, public life →</span>
+    </a>
+  </section>
+
+  <Sources entries={bk.list()} />
 </Profile>
