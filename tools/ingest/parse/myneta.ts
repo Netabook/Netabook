@@ -8,6 +8,8 @@ export type ParsedCase = {
   heading: string;
   caseNumber?: string;
   fir?: string;
+  /** True when the table has a 'Case No.' column (it may still be empty for this row). */
+  caseNoColumn?: boolean;
   court?: string;
   sectionsText: string;
   otherDetails?: string;
@@ -186,6 +188,7 @@ export function parseCandidate(rawHtml: string): Candidate {
           serial: row[iSer < 0 ? 0 : iSer],
           heading,
           fir: iFir >= 0 ? row[iFir] || undefined : undefined,
+          caseNoColumn: iCase >= 0,
           caseNumber: iCase >= 0 ? row[iCase] || undefined : undefined,
           court: iCourt >= 0 ? row[iCourt] || undefined : undefined,
           sectionsText: iIpc >= 0 ? row[iIpc] : "",

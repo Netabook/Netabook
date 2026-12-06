@@ -57,11 +57,27 @@ export function movableBreakdown(rows: AssetRow[]): { cats: Partial<Record<MovCa
 
 function splitCaseNumber(c: ParsedCase): { caseNumber: string; dateNote?: string } | null {
   if (c.caseNumber) return { caseNumber: c.caseNumber };
+  // The page has a Case No. column that is empty for this row: the only identifier declared is the FIR; the
+  // 'Other Details' cell then holds other Acts, not a case number.
+  if (c.caseNoColumn && c.fir) return { caseNumber: `FIR ${c.fir}` };
+  if (c.caseNoColumn) return null;
   if (!c.otherDetails) return null;
   const parts = c.otherDetails.split(",").map((p) => p.trim()).filter(Boolean);
   const date = parts.find((p) => /^Date\b/i.test(p));
   const rest = parts.filter((p) => !/^Date\b/i.test(p));
   return rest.length ? { caseNumber: rest.join(", "), dateNote: date } : null;
+}
+
+/** Why a case row cannot be recorded; worded from what the page actually shows. */
+export function caseGapReason(c: ParsedCase, keys: string[], descs: Record<string, unknown>, heading = c.heading): string {
+  const why: string[] = [];
+  if (!c.caseNumber && !c.fir && (c.caseNoColumn || !c.otherDetails)) why.push("the row shows no case number and no FIR number");
+  if (!keys.length) why.push(`the 'IPC Sections Applicable' cell is empty${c.otherDetails ? `; the only sections declared are other Acts ('${collapse(c.otherDetails)}'), which have no description on the page` : ""}`);
+  else {
+    const missing = keys.filter((k) => !descs[k]);
+    if (missing.length) why.push(`the page gives no description for section(s) ${missing.join(", ")}`);
+  }
+  return `MyNeta lists a case under '${heading}' (sections: ${collapse(c.sectionsText || "none") }) but ${why.join("; ") || "it could not be read"}. Descriptions must come from India Code. Only the count is recorded.`;
 }
 
 export function buildCases(cand: Candidate, src: (loc: string) => Src, year: string, today: string, gaps: Gaps, label: string, url: string) {
@@ -74,8 +90,7 @@ export function buildCases(cand: Candidate, src: (loc: string) => Src, year: str
     const keys = c.sectionsText.split(/[\s,]+(?:and\s+)?/).map((s) => s.trim()).filter((s) => s && s.toLowerCase() !== "and");
     const secs = keys.map((k) => ({ k, d: cand.sectionDescriptions[k] }));
     if (!cn || !keys.length || secs.some((s) => !s.d)) {
-      gaps.add("affidavits", `${label} case ${c.serial}: sections and description`, [url, "https://www.indiacode.nic.in/"],
-        `MyNeta lists a case under '${c.heading}' (${collapse(c.otherDetails ?? c.sectionsText ?? "")}) without section descriptions that this tool can read (other Acts or no IPC/BNS text); descriptions must come from India Code. Only the count is recorded.`);
+      gaps.add("affidavits", `${label} case ${c.serial}: sections and description`, [url, "https://www.indiacode.nic.in/"], caseGapReason(c, keys, cand.sectionDescriptions));
       continue;
     }
     const dedupe = `${cn.caseNumber}|${c.court ?? ""}|${keys.join(",")}`;
@@ -86,6 +101,7 @@ export function buildCases(cand: Candidate, src: (loc: string) => Src, year: str
     if (cn.dateNote) noteBits.push(`Declared as '${cn.dateNote}'.`);
     if (c.chargesFramed === undefined) noteBits.push(`Listed by MyNeta under '${c.heading}'; charges framed not stated.`);
     else if (c.chargesFramed !== null) noteBits.push(`Charges framed: '${c.chargesFramed ? "Yes" : "No"}'.`);
+    if (c.otherDetails && (c.caseNumber || c.caseNoColumn)) noteBits.push(`Other Details / Other Acts as declared: '${c.otherDetails}'.`);
     noteBits.push("Descriptions are MyNeta's wording of the sections.");
     const value: Record<string, unknown> = { case_number: cn.caseNumber };
     if (c.court) value.court = c.court;

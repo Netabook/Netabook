@@ -85,6 +85,8 @@ export async function basicsStage(ctx: Ctx, shared: Shared, prs: PrsIndex, mp: M
   const earlier: Record<string, unknown>[] = prsTermPagesToOffices(terms, today, mp.sansadList.constName, roles.terms, displayName, code);
   for (const e of roles.earlier)
     earlier.push(fact({ office: e.office, from: e.from, to: e.to }, posSrc(e), e.to ?? e.from, today));
+  for (const e of roles.singleDate)
+    earlier.push(fact({ office: e.office, from: e.from }, posSrc(e), e.from, today, { note: `Sansad gives one date ('${collapse(e.period)}') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.` }));
   earlier.sort((a, b) => String((b.value as any).from).localeCompare(String((a.value as any).from)));
   // keep Sansad "elected to" rows after the PRS ones; offices newest first
   out.earlier_offices = earlier;
