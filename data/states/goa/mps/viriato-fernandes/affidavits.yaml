@@ -1,0 +1,398 @@
+affidavits:
+  - election_year: 2022
+    house: assembly
+    constituency: Dabolim
+    document:
+      name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+      url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+      tier: 2
+    education:
+      value:
+        qualification: Bachelor of Enginneering- Goa University 1992, Post Graduate Diploma in Business Administration in Operation 2015, Certificate if Contract Management of Southampton
+      source:
+        name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+        url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+        tier: 2
+        locator: Educational Details
+      as_of: "2022"
+      checked: 2026-12-05
+      note: "Declared: 'Bachelor of Enginneering- Goa University 1992, Post Graduate Diploma in Business Administration in Operation 2015, Certificate if Contract Management of Southampton'. MyNeta category: Graduate Professional."
+    occupation_self:
+      value: Retired Defence Officer
+      source:
+        name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+        url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+        tier: 2
+        locator: Self Profession
+      as_of: "2022"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Teaching
+      source:
+        name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+        url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2022"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Pension. Spouse: Salary. Dependent: NIL."
+      source:
+        name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+        url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2022"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 23839274
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+          url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2022"
+        checked: 2026-12-05
+      immovable:
+        value: 16904827
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+          url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2022"
+        checked: 2026-12-05
+      total:
+        value: 40744101
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+          url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2022"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 30000
+          bank_deposits: 3277940
+          investments: 16215918
+          vehicles: 1209176
+          jewellery: 1386240
+          other: 220000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+          url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2022"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Rows not mapped to a category and not included: (b) LIC or other insurance Policies: 15,00,000."
+    liabilities:
+      value: 990560
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+        url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2022"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+        url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2022"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2020-2021
+          self: 740310
+          spouse: 1100880
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+          url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2022"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 611880
+          spouse: 373140
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+          url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2022"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2018-2019
+          self: 583300
+          spouse: 711687
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+          url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2022"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2017-2018
+          self: 1815250
+          spouse: 426464
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+          url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2022"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          self: 2004410
+          spouse: 372024
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+          url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2022"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+          url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+          tier: 2
+          locator: "Crime-O-Meter: No criminal cases"
+        as_of: "2022"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+          url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+          tier: 2
+          locator: "Details of Criminal Cases: no criminal cases"
+        as_of: "2022"
+        checked: 2026-12-05
+      items: []
+  - election_year: 2024
+    house: lok_sabha
+    constituency: South Goa
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+      tier: 2
+    education:
+      value:
+        qualification: Bachelor of Engineering from Goa University in 1992, Post Graduate Diploma in Business Administration in Supply Chain Management
+        year: "2017"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'Bachelor of Engineering from Goa University in 1992, Post Graduate Diploma in Business Administration in Supply Chain Management in 2017'. MyNeta category: Graduate Professional."
+    occupation_self:
+      value: Retired Defence Officer
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Teaching
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Pension. Spouse: Salary. Dependent: Nil."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 17284830
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 52728999
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+    liabilities:
+      value: 379840
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2022-2023
+          self: 837170
+          spouse: 1971200
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 823040
+          spouse: 1091409
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 740310
+          spouse: 1100880
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 611880
+          spouse: 373140
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2018-2019
+          self: 633203
+          spouse: 711687
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: 171/2022
+            court: JMFC, F-Court Madgaon Goa
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "145"
+                description: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse
+              - act: Indian Penal Code
+                section: "341"
+                description: Punishment for wrongful restraint
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Captain Viriato Fernandes, South Goa"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3876
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '152/2020 Police Station Maina Curtorim'. Charges framed: 'Yes'; date on which charges were framed: 11 Aug 2023. Descriptions are MyNeta's wording of the sections."
+asset_change:
+  - value: 11984898
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2024 minus 2022)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total

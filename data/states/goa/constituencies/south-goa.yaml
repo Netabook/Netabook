@@ -1,0 +1,110 @@
+pc_id: south-goa
+state: goa
+number:
+  value: 2
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Goa parliamentary constituencies, entry 2 (PDF page 115)
+  as_of: "2008"
+  checked: 2026-12-06
+name:
+  value: South Goa
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Goa parliamentary constituencies, entry 2 (PDF page 115)
+  as_of: "2008"
+  checked: 2026-12-06
+reservation:
+  value: GEN
+  source:
+    name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S05-2 header 'South Goa-GEN'
+  as_of: 2024-06-04
+  checked: 2026-12-06
+assembly_segments:
+  value:
+    - number: 21
+      name: Ponda
+      district: North Goa
+    - number: 22
+      name: Shiroda
+      district: North Goa
+    - number: 23
+      name: Marcaim
+      district: North Goa
+    - number: 24
+      name: Mormugao
+      district: South Goa
+    - number: 25
+      name: Vasco-Da-Gama
+      district: South Goa
+    - number: 26
+      name: Dabolim
+      district: South Goa
+    - number: 27
+      name: Cortalim
+      district: South Goa
+    - number: 28
+      name: Nuvem
+      district: South Goa
+    - number: 29
+      name: Curtorim
+      district: South Goa
+    - number: 30
+      name: Fatorda
+      district: South Goa
+    - number: 31
+      name: Margao
+      district: South Goa
+    - number: 32
+      name: Benaulim
+      district: South Goa
+    - number: 33
+      name: Navelim
+      district: South Goa
+    - number: 34
+      name: Cuncolim
+      district: South Goa
+    - number: 35
+      name: Velim
+      district: South Goa
+    - number: 36
+      name: Quepem
+      district: South Goa
+    - number: 37
+      name: Curchorem
+      district: South Goa
+    - number: 38
+      name: Sanvordem
+      district: South Goa
+    - number: 39
+      name: Sanguem
+      district: South Goa
+    - number: 40
+      name: Canacona
+      district: South Goa
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: PC 2 entry (PDF page 115); segment districts from Table A (PDF pages 112, 113, 114)
+  as_of: "2008"
+  checked: 2026-12-06
+  note: Segment names as spelled in the 2008 order. Districts are the 2008 district names under which each segment is listed.
+districts:
+  value:
+    - North Goa
+    - South Goa
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: PC 2 entry (PDF page 115); segment districts from Table A (PDF pages 112, 113, 114)
+  as_of: "2008"
+  checked: 2026-12-06

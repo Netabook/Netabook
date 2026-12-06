@@ -1,0 +1,109 @@
+pc_id: north-goa
+state: goa
+number:
+  value: 1
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Goa parliamentary constituencies, entry 1 (PDF page 115)
+  as_of: "2008"
+  checked: 2026-12-05
+name:
+  value: North Goa
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Goa parliamentary constituencies, entry 1 (PDF page 115)
+  as_of: "2008"
+  checked: 2026-12-05
+reservation:
+  value: GEN
+  source:
+    name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S05-1 header 'North Goa-GEN'
+  as_of: 2024-06-04
+  checked: 2026-12-05
+assembly_segments:
+  value:
+    - number: 1
+      name: Mandrem
+      district: North Goa
+    - number: 2
+      name: Pernem (SC)
+      district: North Goa
+    - number: 3
+      name: Bicholim
+      district: North Goa
+    - number: 4
+      name: Tivim
+      district: North Goa
+    - number: 5
+      name: Mapusa
+      district: North Goa
+    - number: 6
+      name: Siolim
+      district: North Goa
+    - number: 7
+      name: Saligao
+      district: North Goa
+    - number: 8
+      name: Calangute
+      district: North Goa
+    - number: 9
+      name: Porvorim
+      district: North Goa
+    - number: 10
+      name: Aldona
+      district: North Goa
+    - number: 11
+      name: Panaji
+      district: North Goa
+    - number: 12
+      name: Taleigao
+      district: North Goa
+    - number: 13
+      name: St. Cruz
+      district: North Goa
+    - number: 14
+      name: St. Andre
+      district: North Goa
+    - number: 15
+      name: Cumbarjua
+      district: North Goa
+    - number: 16
+      name: Mayem
+      district: North Goa
+    - number: 17
+      name: Sanquelim
+      district: North Goa
+    - number: 18
+      name: Poriem
+      district: North Goa
+    - number: 19
+      name: Valpoi
+      district: North Goa
+    - number: 20
+      name: Priol
+      district: North Goa
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: PC 1 entry (PDF page 115); segment districts from Table A (PDF pages 111, 112)
+  as_of: "2008"
+  checked: 2026-12-05
+  note: Segment names as spelled in the 2008 order. Districts are the 2008 district names under which each segment is listed.
+districts:
+  value:
+    - North Goa
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: PC 1 entry (PDF page 115); segment districts from Table A (PDF pages 111, 112)
+  as_of: "2008"
+  checked: 2026-12-05

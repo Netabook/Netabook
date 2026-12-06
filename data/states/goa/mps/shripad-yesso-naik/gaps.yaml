@@ -1,0 +1,195 @@
+gaps:
+  - section: basics
+    item: "ministerial tenure end date: Union Minister of State, Ministry of Ports, Shipping and Waterways; and Union Minister of State, Ministry of Tourism"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: Sansad gives '7 July 2021 onwards' with no end date and a later ministerial entry exists; no end date is recorded.
+  - section: basics
+    item: "position not recorded: Member, Public Accounts Committee"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "Sansad prints the period as '2012-13', a two-year range with no start or end date; no from date is recorded."
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Tourism and Ministry of Urban Poverty Alleviation"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Tourism"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Committee on Papers Laid on the Table"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Standing Committee on Urban Development"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Rural Development"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Committee on Absences of Members from the Sittings of the House"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Committee on Delegated Legislation, Goa Legislative Assembly"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Leader, B.J.P. Legislature Party"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "Sansad prints the period as '1995-96', a two-year range with no start or end date; no from date is recorded."
+  - section: basics
+    item: "position not recorded: Member, Public Accounts Committee, Goa Legislative Assembly"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Goa Legislative Assembly"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "Sansad prints the period as '1994-99', a range of years with no start or end date; no from date is recorded."
+  - section: basics
+    item: name in Kannada or another regional language
+    looked_at:
+      - https://sansad.in/api_ls/member/273?locale=en
+    reason: Not shown on any page this tool reads (Sansad English profile).
+  - section: elections
+    item: votes, vote %, margin, turnout, electors, NOTA for elections before 2024
+    looked_at:
+      - https://old.eci.gov.in/
+      - https://results.eci.gov.in/
+    reason: ECI's earlier statistical reports are on old.eci.gov.in, whose page, fetched 2026-12-06, loads the site header and links no statistical report for these elections; results.eci.gov.in does not serve these years. The result (won/lost) from MyNeta is recorded.
+  - section: elections
+    item: Assembly or Council elections contested, if not linked by MyNeta
+    looked_at:
+      - https://www.myneta.info/
+    reason: Elections that MyNeta (ADR) links to the same person are recorded; an election MyNeta does not link would be missed, so absence is not confirmed.
+  - section: affidavits
+    item: Lok Sabha 2004 (Panaji) occupation (self)
+    looked_at:
+      - https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1024
+    reason: The MyNeta page shows no self profession; occupation_self is left out.
+  - section: affidavits
+    item: Lok Sabha 2004 (Panaji) income sources
+    looked_at:
+      - https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1024
+    reason: Not shown on this MyNeta page.
+  - section: affidavits
+    item: Lok Sabha 2009 (North Goa) occupation (self)
+    looked_at:
+      - https://www.myneta.info/ls2009/candidate.php?candidate_id=3207
+    reason: The MyNeta page shows no self profession; occupation_self is left out.
+  - section: affidavits
+    item: Lok Sabha 2009 (North Goa) income sources
+    looked_at:
+      - https://www.myneta.info/ls2009/candidate.php?candidate_id=3207
+    reason: Not shown on this MyNeta page.
+  - section: affidavits
+    item: Lok Sabha 2014 (North Goa) income sources
+    looked_at:
+      - https://www.myneta.info/ls2014/candidate.php?candidate_id=1979
+    reason: Not shown on this MyNeta page.
+  - section: affidavits
+    item: assets split by self / spouse / dependents (by_holder)
+    looked_at: []
+    reason: MyNeta shows movable assets in separate columns per holder but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded.
+  - section: affidavits
+    item: original ECI affidavit links
+    looked_at:
+      - https://affidavit.eci.gov.in/
+    reason: MyNeta pages do not link to the ECI affidavits; affidavit.eci.gov.in is not read by this tool.
+  - section: parliament
+    item: 13th Lok Sabha counts
+    looked_at:
+      - https://prsindia.org/mptrack/13-lok-sabha
+    reason: The PRS MP Track index page for this Lok Sabha loads but this MP's name does not appear on it; no PRS MP page for this term was found and no other source with counts was found.
+  - section: parliament
+    item: 14th Lok Sabha counts
+    looked_at:
+      - https://prsindia.org/mptrack/14-lok-sabha
+    reason: The PRS MP Track index page for this Lok Sabha loads but this MP's name does not appear on it; no PRS MP page for this term was found and no other source with counts was found.
+  - section: parliament
+    item: official (non-PRS) reason that attendance, debates, questions and private member bills do not apply
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/shripad-yesso-naik
+      - https://prsindia.org/mptrack/17-lok-sabha/shripad-yesso-naik
+      - https://prsindia.org/mptrack/16-lok-sabha/shripadyessonaik
+    reason: The reason recorded for the 16th, 17th and 18th Lok Sabha terms is PRS MP Track's own banner (tier 2); no Lok Sabha rule text was read.
+  - section: parliament
+    item: committee memberships of earlier terms and full lists for earlier terms
+    looked_at: []
+    reason: The brief requires counts for earlier Lok Sabhas and lists for the 18th Lok Sabha; lists for earlier terms are not recorded.
+  - section: mplads
+    item: work 204140 sanctioned amount
+    looked_at:
+      - https://mplads.mospi.gov.in/
+    reason: Sanctioned amount 590416.3 is not whole rupees; the work is not listed.
+  - section: mplads
+    item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+    looked_at:
+      - https://mplads.mospi.gov.in/
+      - https://mplads.gov.in/
+      - https://esakshi.mospi.gov.in/
+    reason: The MPLADS dashboard shows 18th Lok Sabha term-to-date totals (recorded as notes); the works reports carry no per-year released/unspent figures, no entitlement per year and no village or taluk field. Spent amounts per work are recorded only where the Works Completed report gives one amount. years is left empty.
+  - section: duties
+    item: DISHA district committee meetings held (per year, of 4 expected)
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      - https://erp.disha.gov.in/compliancepublic
+    reason: "Parked: the meeting data is per district per quarter, not per MP, and cannot be attributed to one MP (docs/parked.md item 2). meetings is left empty."
+  - section: duties
+    item: SAGY villages adopted (all phases)
+    looked_at:
+      - https://saanjhi.dord.gov.in/NationalReport.aspx
+    reason: The public SAGY portal lists gram panchayats by state, district and block but does not name the adopting MP; MP-wise data is behind logins (docs/parked.md item 13). Not recorded.
+  - section: promises
+    item: MP's own statements
+    looked_at:
+      - https://sansad.in/api_ls/member/273?locale=en
+    reason: "Official X and Facebook accounts are listed in basics.yaml (from Sansad), but no post text was read, so no quote is recorded."
+  - section: promises
+    item: party-manifesto items for North Goa, Goa or the MP's ministry
+    looked_at:
+      - https://www.bjp.org/
+    reason: "No BJP manifesto page was read for North Goa, Goa or the MP's ministries; promises.yaml is not written (see docs/parked.md item 4)."
+  - section: ministry
+    item: ministry commitments with official progress data (tenure written in ministry.yaml); PIB releases and annual reports
+    looked_at:
+      - https://sansad.in/api_ls/member/ministerHeld?mpCode=273&locale=en
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "PIB (pib.gov.in) is approved but no PIB release or report with commitments and progress data was read; no commitment is recorded."
+  - section: ministry
+    item: "ministry commitments with official progress data: powermin.gov.in"
+    looked_at:
+      - https://sansad.in/api_ls/member/ministerHeld?mpCode=273&locale=en
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "needs owner approval: powermin.gov.in"
+  - section: ministry
+    item: "ministry commitments with official progress data: mnre.gov.in"
+    looked_at:
+      - https://sansad.in/api_ls/member/ministerHeld?mpCode=273&locale=en
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "needs owner approval: mnre.gov.in"
+  - section: ministry
+    item: "ministry commitments with official progress data: petroleum.nic.in"
+    looked_at:
+      - https://sansad.in/api_ls/member/ministerHeld?mpCode=273&locale=en
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "needs owner approval: petroleum.nic.in"
+  - section: ministry
+    item: "ministry commitments with official progress data: tourism.gov.in"
+    looked_at:
+      - https://sansad.in/api_ls/member/ministerHeld?mpCode=273&locale=en
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    reason: "needs owner approval: tourism.gov.in"
