@@ -1,59 +1,186 @@
 ---
+/** Home: find your MP first, then a national frame (what netabook covers, as a tile map of states),
+ *  then a few plain facts about the published MPs, then the MPs by state.
+ *  No borders are drawn (tiles only), nothing is ranked, and party is never a colour. */
 import Base from "../layouts/Base.astro";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { loadState } from "../../lib/load-data.ts";
-const state = loadState(process.cwd(), "karnataka");
+import { model } from "../profile/model.ts";
+import { formatInr } from "../../lib/format.ts";
+import { TILES, PUBLISHED, SEATS_SOURCE, MAP_SOURCE } from "../home/states.ts";
+import GEO from "../home/india-states.json";
+import "../styles/home.css";
+
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-const SECTIONS = ["basics", "elections", "affidavits", "parliament", "mplads", "duties", "promises"] as const;
-const mps = [...state.mps].sort((a, b) => a.entry.pc_number - b.entry.pc_number);
+const root = process.cwd();
+const TOTAL = TILES.reduce((a, t) => a + t.seats, 0);
+
+/* research status per state: our research, not anything about the MPs */
+const status = (slug: string) => PUBLISHED.has(slug) ? "pub" : existsSync(join(root, "data", "states", slug, "roster.yaml")) ? "rev" : "none";
+const tiles = TILES.map((t) => ({ ...t, st: status(t.slug) }));
+const pubStates = tiles.filter((t) => t.st === "pub");
+const revStates = tiles.filter((t) => t.st === "rev");
+const revMps = revStates.reduce((a, t) => a + t.seats, 0);
+const geo = GEO as { viewBox: string; paths: Record<string, string>; markers: Record<string, [number, number]> };
+const bySlug = new Map(tiles.map((t) => [t.slug, t]));
+const stWord = (st: string) => st === "pub" ? "published" : st === "rev" ? "researched, in review" : "not started";
+const cols = Math.max(...TILES.map((t) => t.col)) + 1;
+const rows = Math.max(...TILES.map((t) => t.row)) + 1;
+
+/* published MPs, by state */
+const groups = pubStates.map((t) => {
+  const st = loadState(root, t.slug);
+  const mps = [...st.mps].sort((a, b) => a.entry.pc_number - b.entry.pc_number)
+    .map((mp) => ({ mp, m: mp.sections.basics ? model(mp, st) : null }));
+  return { t, mps };
+});
+const all = groups.flatMap((g) => g.mps.filter((x) => x.m).map((x) => ({ ...x, slug: g.t.slug })));
+const N = all.length;
+
+/* facts about the published MPs: counts and a median, each over all N, calculated by netabook */
+const assets = all.map((x) => ({ name: x.m!.name, v: x.m!.last?.a.assets.total.value as number | undefined })).filter((x) => x.v != null) as { name: string; v: number }[];
+const sorted = [...assets].sort((a, b) => a.v - b.v);
+const median = sorted.length ? (sorted.length % 2 ? sorted[(sorted.length - 1) / 2].v : (sorted[sorted.length / 2 - 1].v + sorted[sorted.length / 2].v) / 2) : null;
+const lo = Math.log10(Math.max(1, sorted[0]?.v ?? 1)), hi = Math.log10(sorted[sorted.length - 1]?.v ?? 10);
+const xPos = (v: number) => (hi > lo ? ((Math.log10(Math.max(1, v)) - lo) / (hi - lo)) * 100 : 50);
+const decades = [] as number[]; for (let e = Math.ceil(lo); e <= Math.floor(hi); e++) decades.push(e);
+const withCases = all.filter((x) => (x.m!.last?.a.cases.pending_count.value ?? 0) > 0).length;
+const lsWins = (x: any) => x.m!.els.filter((e: any) => e.v.house === "lok_sabha" && e.v.result === "won").length;
+const firstTime = all.filter((x) => lsWins(x) === 1).length;
+const ministers = all.filter((x) => x.m!.minister || x.mp.entry.union_minister).length;
+const dots = (k: number) => Array.from({ length: N }, (_, i) => i < k);
+const initials = (s: string) => s.split(/[\s.]+/).filter(Boolean).map((w, i, a) => (i === 0 || i === a.length - 1 ? w[0] : "")).join("").toUpperCase();
 ---
-<Base title="netabook — know your MP before you vote" description="Sourced, opinion-free profiles of Karnataka's 28 Lok Sabha MPs: affidavits, parliament record, MPLADS, promises and constituency data.">
-  <div class="reveal">
-    <section style="padding-block: clamp(2.5rem, 8vw, 5.5rem) 2.5rem; display:grid; gap:1.25rem; max-width:52rem">
-      <span class="kicker">Karnataka · 18th Lok Sabha · 28 constituencies</span>
-      <h1>Know your MP<br /><em>before you vote.</em></h1>
-      <p style="font-size:1.2rem; max-width:38rem">What they declared, how they used the role, what they promised and what the records show — every line linked to its official source. No opinions.</p>
+<Base title="netabook — know your MP before you vote" description={`Sourced, opinion-free profiles of Lok Sabha MPs: affidavits, parliament record, MPLADS and constituency data. ${N} of ${TOTAL} MPs published so far.`}>
+  <div class="home reveal">
+    <section class="hero">
+      <span class="kicker">18th Lok Sabha · {TOTAL} seats</span>
+      <h1>Know your MP <em>before you vote.</em></h1>
+      <p class="lede">What they declared, how they used the role and what the records show. Every line links to its official source. No opinions.</p>
+      <label class="find-l" for="q">Find your MP by name, constituency or party</label>
+      <input id="q" class="find" type="search" autocomplete="off" placeholder="e.g. Mysore, Dharwad, Tejasvi" />
     </section>
 
-    <section style="border-top:1px solid var(--ink); padding-top:1.5rem">
-      <label class="kicker" for="q">Find your MP — by name, constituency or party</label>
-      <input id="q" type="search" autocomplete="off" placeholder="e.g. Mysore, Dharwad, 24"
-        style="display:block; width:100%; margin:0.6rem 0 1.5rem; padding:0.85rem 1rem; font:400 1.25rem var(--body); background:transparent; border:0; border-bottom:2px solid var(--ink); border-radius:0; color:var(--ink)" />
-      <ol id="list" style="list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap:0 2rem">
-        {mps.map((m) => {
-          const B = m.sections.basics;
-          const done = SECTIONS.filter((k) => m.sections[k]).length;
-          // Unreviewed MPs show only the constituency: names and parties appear once sourced and reviewed.
-          const inner = (
-            <>
-              {B?.photo
-                ? <span style="width:2.6rem;aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:var(--surface-2);display:block"><img src={B.photo.image_url} width="300" height="400" alt={B.name.value} loading="lazy" decoding="async" referrerpolicy="no-referrer" style="width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block" /></span>
-                : <span aria-hidden="true" style="width:2.6rem;aspect-ratio:3/4;border-radius:8px;display:grid;place-items:center;background:var(--surface-2);color:var(--ink-3);font:700 0.8rem/1 var(--sans)">{B ? B.name.value.split(/[\s.]+/).filter(Boolean).map((w: string, i: number, a: string[]) => (i === 0 || i === a.length - 1 ? w[0] : "")).join("").toUpperCase() : String(m.entry.pc_number).padStart(2, "0")}</span>}
-              <span>
-                <span style="display:block; font:650 1.2rem/1.15 var(--sans); letter-spacing:-0.02em"><span class="num" style="color:var(--ink-3); font-weight:500; font-size:0.85rem; margin-right:0.35rem">{String(m.entry.pc_number).padStart(2, "0")}</span>{m.entry.constituency}</span>
-                {B && <span style="display:block">{B.name.value} · {B.party.value}</span>}
-                {B?.photo && <span style="display:block; font-size:0.68rem; color:var(--ink-3)">Photo: {B.photo.author}, {B.photo.license} via Wikimedia Commons</span>}
-                <span class="kicker" style="display:block; margin-top:0.3rem">{B ? `${done} of ${SECTIONS.length} sections researched` : "Not yet researched"}</span>
-              </span>
-            </>
-          );
-          const search = `${m.entry.constituency} ${m.entry.pc_number} ${B ? `${B.name.value} ${B.party.value}` : ""}`.toLowerCase();
-          const row = "display:grid; grid-template-columns:2.6rem 1fr; gap:0.85rem; align-items:center; padding:0.8rem 0; text-decoration:none";
-          return (
-            <li data-search={search} style="border-bottom:1px solid var(--rule)">
-              {B ? <a href={`${base}/karnataka/${m.entry.mp_id}/`} style={row}>{inner}</a> : <div style={row}>{inner}</div>}
-            </li>
-          );
+    <section class="glance" aria-labelledby="glance-h">
+      <div class="glance-head">
+        <h2 id="glance-h">India at a glance</h2>
+        <p class="big"><b>{N}</b> of {TOTAL} MPs published</p>
+        <div class="cov" role="img" aria-label={`${N} of ${TOTAL} seats published, ${revMps} researched and in review`}>
+          <i class="pub" style={`width:${(N / TOTAL) * 100}%`}></i><i class="rev" style={`width:${(revMps / TOTAL) * 100}%`}></i>
+        </div>
+        <p class="sub">{pubStates.map((t) => t.name).join(", ")} published. {revStates.length > 0 && <>{revStates.map((t) => t.name).join(" and ")} ({revMps} MPs) researched and in review.</>} <span class="sq-note">Each square is a state or union territory with its number of seats, placed roughly where it is.</span></p>
+        <p class="lg"><span><i class="k pub"></i>Published</span><span><i class="k rev"></i>Researched, in review</span><span><i class="k none"></i>Not started</span></p>
+      </div>
+      <figure class="imap" aria-label="Map of India's states and union territories, shaded by netabook's research status">
+        <svg viewBox={geo.viewBox} role="img">
+          <title>States shaded by research status</title>
+          {Object.entries(geo.paths).map(([slug, d]) => {
+            const t = bySlug.get(slug)!;
+            const lbl = `${t.name}: ${t.seats} seat${t.seats > 1 ? "s" : ""}, ${stWord(t.st)}`;
+            return t.st === "pub"
+              ? <a href={`#state-${slug}`} aria-label={lbl}><path class={`st ${t.st}`} d={d}><title>{lbl}</title></path></a>
+              : <path class={`st ${t.st}`} d={d}><title>{lbl}</title></path>;
+          })}
+          {Object.entries(geo.markers).map(([slug, [x, y]]) => {
+            const t = bySlug.get(slug)!;
+            return <circle class={`mk ${t.st}`} cx={x} cy={y} r="5"><title>{`${t.name}: ${t.seats} seat${t.seats > 1 ? "s" : ""}, ${stWord(t.st)}`}</title></circle>;
+          })}
+          {tiles.filter((t) => t.st !== "none" && geo.paths[t.slug]).map((t) => {
+            const m = geo.markers[t.slug];
+            const nums = m ? m : (() => { const n = geo.paths[t.slug].match(/-?\d+\.?\d*/g)!.map(Number); const xs = n.filter((_, i) => i % 2 === 0), ys = n.filter((_, i) => i % 2 === 1); return [(Math.min(...xs) + Math.max(...xs)) / 2, (Math.min(...ys) + Math.max(...ys)) / 2]; })();
+            return <text class="ml" x={nums[0] - (m ? 10 : 0)} y={nums[1]} text-anchor={m ? "end" : "middle"}>{t.name} · {t.seats}</text>;
+          })}
+        </svg>
+        <figcaption>State boundaries: <a href={MAP_SOURCE.url} target="_blank" rel="noopener noreferrer">{MAP_SOURCE.label}</a> ({MAP_SOURCE.licence}), simplified for the web. Its outline follows the Survey of India's official boundary. Small states and union territories are shown as dots.</figcaption>
+      </figure>
+      <div class="tiles" style={`--cols:${cols};--rows:${rows}`}>
+        {tiles.map((t) => {
+          const lbl = `${t.name}: ${t.seats} seat${t.seats > 1 ? "s" : ""}, ${t.st === "pub" ? "published" : t.st === "rev" ? "researched, in review" : "not started"}`;
+          const inner = <><b>{t.code}</b><span>{t.seats}</span></>;
+          const style = `grid-column:${t.col + 1};grid-row:${t.row + 1}`;
+          return t.st === "pub"
+            ? <a class={`tile ${t.st}`} style={style} href={`#state-${t.slug}`} aria-label={lbl} title={lbl}>{inner}</a>
+            : <span class={`tile ${t.st}`} style={style} role="img" aria-label={lbl} title={lbl}>{inner}</span>;
         })}
-      </ol>
-      <p class="muted" style="font-size:0.78rem; margin-top:0.75rem">Photos are freely licensed images shown from Wikimedia Commons; each profile links the file page and licence. MPs without one show initials.</p>
-      <p id="none" class="muted" hidden>No MP matches that search.</p>
+      </div>
+      <p class="src">Seats per state: <a href={SEATS_SOURCE.url} target="_blank" rel="noopener noreferrer">{SEATS_SOURCE.label}</a>, checked {SEATS_SOURCE.checked}.</p>
     </section>
+
+    {N > 0 && (
+      <section class="facts-h" aria-labelledby="facts-h">
+        <h2 id="facts-h">The {N} published MPs</h2>
+        <p class="note">Counted by netabook from each MP's own sourced record. These describe the published MPs only, not the whole Lok Sabha, and rank no one.</p>
+        <div class="fgrid">
+          {median != null && (
+            <div class="fact wide">
+              <span class="fk">Declared assets, latest affidavit</span>
+              <span class="fv">{formatInr(median)} <small>median</small></span>
+              <div class="strip" role="img" aria-label={`Each MP's declared assets on a log scale; median ${formatInr(median)}`}>
+                {decades.map((e) => <i class="tick" style={`left:${xPos(10 ** e)}%`}><em>{formatInr(10 ** e).replace('.00', '')}</em></i>)}
+                {sorted.map((x) => <b style={`left:${xPos(x.v)}%`} title={`${x.name}: ${formatInr(x.v)}`}></b>)}
+                <i class="med" style={`left:${xPos(median)}%`}></i>
+              </div>
+              <span class="fs">One dot per MP, on a log scale so small and large figures both show. Hover a dot for the name.</span>
+            </div>
+          )}
+          <div class="fact">
+            <span class="fk">Declared at least one pending criminal case</span>
+            <span class="fv">{withCases} <small>of {N}</small></span>
+            <span class="dots" aria-hidden="true">{dots(withCases).map((on) => <i class={on ? "on" : ""}></i>)}</span>
+            <span class="fs">From each MP's latest affidavit. A pending case is not a conviction.</span>
+          </div>
+          <div class="fact">
+            <span class="fk">First time in the Lok Sabha</span>
+            <span class="fv">{firstTime} <small>of {N}</small></span>
+            <span class="dots" aria-hidden="true">{dots(firstTime).map((on) => <i class={on ? "on" : ""}></i>)}</span>
+            <span class="fs">Won a Lok Sabha seat once, in 2024, per their election record.</span>
+          </div>
+          <div class="fact">
+            <span class="fk">Union ministers</span>
+            <span class="fv">{ministers} <small>of {N}</small></span>
+            <span class="dots" aria-hidden="true">{dots(ministers).map((on) => <i class={on ? "on" : ""}></i>)}</span>
+            <span class="fs">Ministers do not sign the attendance register, ask questions or bring private bills.</span>
+          </div>
+        </div>
+      </section>
+    )}
+
+    {groups.map((g) => (
+      <section class="state" id={`state-${g.t.slug}`}>
+        <h2>{g.t.name} <span>{g.t.seats} MPs</span></h2>
+        <ol class="mps list">
+          {g.mps.map(({ mp, m }) => {
+            const B = mp.sections.basics;
+            const search = `${mp.entry.constituency} ${mp.entry.pc_number} ${B ? `${B.name.value} ${B.party.value}` : ""}`.toLowerCase();
+            const inner = (
+              <>
+                {B?.photo
+                  ? <span class="ph"><img src={B.photo.image_url} width="300" height="400" alt={B.name.value} loading="lazy" decoding="async" referrerpolicy="no-referrer" /></span>
+                  : <span class="ph ini" aria-hidden="true">{B ? initials(B.name.value) : String(mp.entry.pc_number).padStart(2, "0")}</span>}
+                <span>
+                  <span class="pc"><span class="num">{String(mp.entry.pc_number).padStart(2, "0")}</span>{mp.entry.constituency}</span>
+                  {B && <span class="nm">{B.name.value} · {B.party.value}</span>}
+                  <span class="rs">{m ? `${m.covN} of ${m.COV.length} sections researched` : "Not yet researched"}</span>
+                </span>
+              </>
+            );
+            return <li data-search={search}>{B ? <a href={`${base}/${g.t.slug}/${mp.entry.mp_id}/`}>{inner}</a> : <div>{inner}</div>}</li>;
+          })}
+        </ol>
+      </section>
+    ))}
+    <p id="none" class="muted" hidden>No MP matches that search.</p>
+    <p class="muted foot">Photos are freely licensed images shown from Wikimedia Commons; each profile links the file page and licence. MPs without one show initials.</p>
   </div>
   <script is:inline>
-    const q = document.getElementById("q"), items = [...document.querySelectorAll("#list li")], none = document.getElementById("none");
+    const q = document.getElementById("q"), items = [...document.querySelectorAll(".list li")], none = document.getElementById("none");
+    const glance = document.querySelector(".glance"), facts = document.querySelector(".facts-h");
     q.addEventListener("input", () => {
       const t = q.value.trim().toLowerCase(); let n = 0;
       for (const li of items) { const show = !t || li.dataset.search.includes(t); li.hidden = !show; n += show; }
+      for (const s of document.querySelectorAll(".state")) s.hidden = ![...s.querySelectorAll("li")].some((li) => !li.hidden);
+      if (glance) glance.hidden = !!t; if (facts) facts.hidden = !!t;
       none.hidden = n > 0;
     });
   </script>
