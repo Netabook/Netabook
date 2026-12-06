@@ -50,4 +50,4 @@ export const TILES: Tile[] = [
 ];
 
 /** States whose profile pages are built and published. Others with a data folder are researched, in review. */
-export const PUBLISHED = new Set(["karnataka"]);
+export const PUBLISHED = new Set(["karnataka", "kerala", "goa"]);

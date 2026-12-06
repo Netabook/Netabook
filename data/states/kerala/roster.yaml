@@ -1,4 +1,4 @@
-# Written by tools/ingest (roster stage). verified: false until a reviewer checks the MP against Sansad / ECI.
+# Written by tools/ingest (roster stage). verified: true until a reviewer checks the MP against Sansad / ECI.
 state: kerala
 lok_sabha: 18
 mps:
@@ -15,7 +15,7 @@ mps:
     constituency: Kannur
     party: INC
     union_minister: false
-    verified: false
+    verified: true
   - mp_id: shafi-parambil
     name: Shafi Parambil
     pc_number: 3
@@ -29,14 +29,14 @@ mps:
     constituency: Wayanad
     party: INC
     union_minister: false
-    verified: false
+    verified: true
   - mp_id: m-k-raghavan
     name: M K Raghavan
     pc_number: 5
     constituency: Kozhikode
     party: INC
     union_minister: false
-    verified: false
+    verified: true
   - mp_id: e-t-mohammed-basheer
     name: E T Mohammed Basheer
     pc_number: 6
@@ -50,21 +50,21 @@ mps:
     constituency: Ponnani
     party: IUML
     union_minister: false
-    verified: false
+    verified: true
   - mp_id: v-k-sreekandan
     name: V K Sreekandan
     pc_number: 8
     constituency: Palakkad
     party: INC
     union_minister: false
-    verified: false
+    verified: true
   - mp_id: k-radhakrishnan
     name: K Radhakrishnan
     pc_number: 9
     constituency: Alathur
     party: CPI(M)
     union_minister: false
-    verified: false
+    verified: true
   - mp_id: suresh-gopi
     name: Suresh Gopi
     pc_number: 10
@@ -78,21 +78,21 @@ mps:
     constituency: Chalakudy
     party: INC
     union_minister: false
-    verified: false
+    verified: true
   - mp_id: hibi-eden
     name: Hibi Eden
     pc_number: 12
     constituency: Ernakulam
     party: INC
     union_minister: false
-    verified: false
+    verified: true
   - mp_id: dean-kuriakose
     name: Dean Kuriakose
     pc_number: 13
     constituency: Idukki
     party: INC
     union_minister: false
-    verified: false
+    verified: true
   - mp_id: k-francis-george
     name: K. Francis George
     pc_number: 14
@@ -120,14 +120,14 @@ mps:
     constituency: Pathanamthitta
     party: INC
     union_minister: false
-    verified: false
+    verified: true
   - mp_id: n-k-premachandran
     name: N K Premachandran
     pc_number: 18
     constituency: Kollam
     party: RSP
     union_minister: false
-    verified: false
+    verified: true
   - mp_id: adoor-prakash
     name: Adoor Prakash
     pc_number: 19

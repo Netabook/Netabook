@@ -8,13 +8,13 @@ import "../styles/profile.css";
 interface Props { m: Model; tab: Tab; title: string }
 const { m, tab, title } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-const root = `${base}/karnataka/${m.entry.mp_id}/`;
+const root = `${base}/${m.stateSlug}/${m.entry.mp_id}/`;
 const B = m.B;
 const photo = B.photo;
 const seat = B.constituency.name.value;
 const tabs = TABS;
 ---
-<Base title={`${title === "Overview" ? "" : `${title} · `}${m.name} — MP for ${seat} | netabook`} description={`Sourced record of ${m.name}, Lok Sabha MP for ${seat}, Karnataka: ${title.toLowerCase()}.`}>
+<Base title={`${title === "Overview" ? "" : `${title} · `}${m.name} — MP for ${seat} | netabook`} description={`Sourced record of ${m.name}, Lok Sabha MP for ${seat}, ${m.stateName}: ${title.toLowerCase()}.`}>
   <div class={`pf t-${tab || "overview"}`}>
     <header class="ph">
       {photo ? (

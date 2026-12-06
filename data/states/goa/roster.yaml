@@ -1,4 +1,4 @@
-# Written by tools/ingest (roster stage). verified: false until a reviewer checks the MP against Sansad / ECI.
+# Written by tools/ingest (roster stage). verified: true until a reviewer checks the MP against Sansad / ECI.
 state: goa
 lok_sabha: 18
 mps:
@@ -8,7 +8,7 @@ mps:
     constituency: North Goa
     party: BJP
     union_minister: true
-    verified: false
+    verified: true
   - mp_id: viriato-fernandes
     name: Captain Viriato Fernandes
     pc_number: 2

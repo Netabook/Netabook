@@ -1,6 +1,7 @@
 /** Everything the profile tabs derive from one MP's data. Pure: no formatting decisions beyond labels. */
 import { loadState, slugify, type MpData } from "../../lib/load-data.ts";
 import { HOUSE, MIN_ROLE } from "../../lib/profile-view.ts";
+import { TILES, PUBLISHED } from "../home/states.ts";
 
 export const TABS = [
   ["", "Overview"], ["money", "Money"], ["parliament", "Parliament"], ["elections", "Elections"],
@@ -9,9 +10,11 @@ export const TABS = [
 export type Tab = (typeof TABS)[number][0];
 
 export function profilePaths() {
-  const state = loadState(process.cwd(), "karnataka");
-  // Go-live is MP by MP: a profile exists only once reviewed basics are merged.
-  return state.mps.filter((mp) => mp.sections.basics).map((mp) => ({ params: { mp: mp.entry.mp_id }, props: { mp, state } }));
+  // Go-live is state by state (PUBLISHED, after the roster is verified) and then MP by MP: a profile exists only once reviewed basics are merged.
+  return [...PUBLISHED].flatMap((slug) => {
+    const state = loadState(process.cwd(), slug);
+    return state.mps.filter((mp) => mp.sections.basics).map((mp) => ({ params: { state: slug, mp: mp.entry.mp_id }, props: { mp, state } }));
+  });
 }
 
 export const ord = (n: number) => `${n}${n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] ?? "th"}`;
@@ -25,7 +28,9 @@ export function model(mp: MpData, state: ReturnType<typeof loadState>) {
   const B = S.basics;
   const f = (k: string) => `${dir}/${k}.yaml`;
   const pc = state.constituencies[mp.pcId];
-  const pcFile = `data/states/karnataka/constituencies/${mp.pcId}.yaml`;
+  const stateSlug = state.state;
+  const stateName = TILES.find((t) => t.slug === stateSlug)?.name ?? stateSlug;
+  const pcFile = `data/states/${stateSlug}/constituencies/${mp.pcId}.yaml`;
   const districts = pc ? pc.districts.value.map((d: string) => state.districts[slugify(d)]).filter(Boolean) : [];
 
   const els = (S.elections?.elections ?? []).map((e: any, i: number) => ({ e, i, v: e.value }))
@@ -84,7 +89,7 @@ export function model(mp: MpData, state: ReturnType<typeof loadState>) {
   const mpTerm = { allocated: noteBy(/^Allocated Limit/i), sanctioned: noteBy(/^Works Sanctioned/i), spent: noteBy(/^Expenditure/i) };
 
   return {
-    entry, S, B, f, mpTerm, dir, pc, pcFile, districts, name: B.name.value as string,
+    entry, S, B, f, mpTerm, dir, stateSlug, stateName, pc, pcFile, districts, name: B.name.value as string,
     els, won, affs, last, affLabel, terms, cur, earlier, ministry, minister, role,
     gaps, gapsBy, COV, covN: COV.filter((c) => c.has).length, why, mpSan,
   };

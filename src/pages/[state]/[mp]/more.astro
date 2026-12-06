@@ -73,7 +73,7 @@ const gapsBy = m.gapsBy;
       {B.name_kn && <StatRow label="Name in Kannada" value={B.name_kn.value} src={pid.name_kn} />}
       <StatRow label="Date of birth" value={B.date_of_birth ? formatDate(B.date_of_birth.value) : "Not yet researched"} src={pid.date_of_birth} muted={!B.date_of_birth} />
       <StatRow label="Gender" value={B.gender.value[0].toUpperCase() + B.gender.value.slice(1)} src={pid.gender} />
-      <StatRow label="Constituency" value={`${B.constituency.name.value}${B.constituency.number ? `, No. ${B.constituency.number.value}` : ""}`} src={pid["constituency.name"]}>{RES[B.constituency.reservation.value]} seat · Karnataka · {ord(B.lok_sabha)} Lok Sabha</StatRow>
+      <StatRow label="Constituency" value={`${B.constituency.name.value}${B.constituency.number ? `, No. ${B.constituency.number.value}` : ""}`} src={pid["constituency.name"]}>{RES[B.constituency.reservation.value]} seat · {m.stateName} · {ord(B.lok_sabha)} Lok Sabha</StatRow>
       <StatRow label="Party" value={B.party.value} src={pid.party} />
       <StatRow label="Official profile" value={host(B.official_profile.value)} src={pid.official_profile}><a href={B.official_profile.value} target="_blank" rel="noopener noreferrer">{B.official_profile.value}</a></StatRow>
       {B.contact?.email && <StatRow label="Email" value={B.contact.email.value} src={pid["contact.email"]} />}

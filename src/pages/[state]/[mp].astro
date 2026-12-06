@@ -13,7 +13,7 @@ export function getStaticPaths() { return profilePaths(); }
 const { mp, state } = Astro.props as any;
 const m = model(mp, state);
 const { B, f, last, cur, els, won, affs, S, mpTerm } = m;
-const root = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/karnataka/${m.entry.mp_id}/`;
+const root = `${import.meta.env.BASE_URL.replace(/\/$/, "")}/${m.stateSlug}/${m.entry.mp_id}/`;
 const bk = new Book("ov");
 const fa = f("affidavits");
 
@@ -151,8 +151,8 @@ const pc = (v: number, max: number) => `${Math.max(1.5, pctOf(v, max))}%`;
       {els.length ? (
         <>
           <span class="card-v">Won {won} of {els.length}</span>
-          <span class="card-s">{els[0].v.year} to {els[els.length - 1].v.year} · {[...new Set(els.map((x: any) => HOUSE[x.v.house]))].join(" and ")}</span>
-          <ol class="eld" aria-label="Every election contested, oldest first">
+          <span class="card-s">{els[0].v.year} to {els[els.length - 1].v.year} · {[...new Set(els.map((x: any) => HOUSE[x.v.house]))].join(" and ")} · contests found in official records so far</span>
+          <ol class="eld" aria-label="Every election on record, oldest first">
             {els.map((x: any) => (
               <li class={x.v.result === "won" ? "w" : "l"}>
                 <span class="d" aria-hidden="true"></span>
