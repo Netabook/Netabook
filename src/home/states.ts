@@ -4,6 +4,10 @@
  *  so nothing here is a map of India's borders. slug: the data/states/<slug> folder name. */
 export const SEATS_SOURCE = { url: "https://sansad.in/ls/members", label: "sansad.in, Lok Sabha members by state", checked: "2026-12-06" };
 
+/** Map shapes (src/home/india-states.json): DataMeet's States/Admin2 layer, projected (Lambert conformal conic) and simplified with mapshaper.
+ *  Its union matches DataMeet's Survey of India outline (Country/india-soi.geojson) within 0.06% of area; the differences are coastal. */
+export const MAP_SOURCE = { url: "https://github.com/datameet/maps/tree/master/States", label: "DataMeet India community", licence: "CC BY 4.0" };
+
 export type Tile = { code: string; name: string; slug: string; seats: number; col: number; row: number; ut?: boolean };
 
 export const TILES: Tile[] = [

@@ -8,7 +8,8 @@ import { join } from "node:path";
 import { loadState } from "../../lib/load-data.ts";
 import { model } from "../profile/model.ts";
 import { formatInr } from "../../lib/format.ts";
-import { TILES, PUBLISHED, SEATS_SOURCE } from "../home/states.ts";
+import { TILES, PUBLISHED, SEATS_SOURCE, MAP_SOURCE } from "../home/states.ts";
+import GEO from "../home/india-states.json";
 import "../styles/home.css";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
@@ -21,6 +22,9 @@ const tiles = TILES.map((t) => ({ ...t, st: status(t.slug) }));
 const pubStates = tiles.filter((t) => t.st === "pub");
 const revStates = tiles.filter((t) => t.st === "rev");
 const revMps = revStates.reduce((a, t) => a + t.seats, 0);
+const geo = GEO as { viewBox: string; paths: Record<string, string>; markers: Record<string, [number, number]> };
+const bySlug = new Map(tiles.map((t) => [t.slug, t]));
+const stWord = (st: string) => st === "pub" ? "published" : st === "rev" ? "researched, in review" : "not started";
 const cols = Math.max(...TILES.map((t) => t.col)) + 1;
 const rows = Math.max(...TILES.map((t) => t.row)) + 1;
 
@@ -65,9 +69,31 @@ const initials = (s: string) => s.split(/[\s.]+/).filter(Boolean).map((w, i, a) 
         <div class="cov" role="img" aria-label={`${N} of ${TOTAL} seats published, ${revMps} researched and in review`}>
           <i class="pub" style={`width:${(N / TOTAL) * 100}%`}></i><i class="rev" style={`width:${(revMps / TOTAL) * 100}%`}></i>
         </div>
-        <p class="sub">{pubStates.map((t) => t.name).join(", ")} published. {revStates.length > 0 && <>{revStates.map((t) => t.name).join(" and ")} ({revMps} MPs) researched and in review.</>} Each square is a state or union territory with its number of seats; squares are placed roughly where the state is and are not a map of borders.</p>
+        <p class="sub">{pubStates.map((t) => t.name).join(", ")} published. {revStates.length > 0 && <>{revStates.map((t) => t.name).join(" and ")} ({revMps} MPs) researched and in review.</>} <span class="sq-note">Each square is a state or union territory with its number of seats, placed roughly where it is.</span></p>
         <p class="lg"><span><i class="k pub"></i>Published</span><span><i class="k rev"></i>Researched, in review</span><span><i class="k none"></i>Not started</span></p>
       </div>
+      <figure class="imap" aria-label="Map of India's states and union territories, shaded by netabook's research status">
+        <svg viewBox={geo.viewBox} role="img">
+          <title>States shaded by research status</title>
+          {Object.entries(geo.paths).map(([slug, d]) => {
+            const t = bySlug.get(slug)!;
+            const lbl = `${t.name}: ${t.seats} seat${t.seats > 1 ? "s" : ""}, ${stWord(t.st)}`;
+            return t.st === "pub"
+              ? <a href={`#state-${slug}`} aria-label={lbl}><path class={`st ${t.st}`} d={d}><title>{lbl}</title></path></a>
+              : <path class={`st ${t.st}`} d={d}><title>{lbl}</title></path>;
+          })}
+          {Object.entries(geo.markers).map(([slug, [x, y]]) => {
+            const t = bySlug.get(slug)!;
+            return <circle class={`mk ${t.st}`} cx={x} cy={y} r="5"><title>{`${t.name}: ${t.seats} seat${t.seats > 1 ? "s" : ""}, ${stWord(t.st)}`}</title></circle>;
+          })}
+          {tiles.filter((t) => t.st !== "none" && geo.paths[t.slug]).map((t) => {
+            const m = geo.markers[t.slug];
+            const nums = m ? m : (() => { const n = geo.paths[t.slug].match(/-?\d+\.?\d*/g)!.map(Number); const xs = n.filter((_, i) => i % 2 === 0), ys = n.filter((_, i) => i % 2 === 1); return [(Math.min(...xs) + Math.max(...xs)) / 2, (Math.min(...ys) + Math.max(...ys)) / 2]; })();
+            return <text class="ml" x={nums[0] - (m ? 10 : 0)} y={nums[1]} text-anchor={m ? "end" : "middle"}>{t.name} · {t.seats}</text>;
+          })}
+        </svg>
+        <figcaption>State boundaries: <a href={MAP_SOURCE.url} target="_blank" rel="noopener noreferrer">{MAP_SOURCE.label}</a> ({MAP_SOURCE.licence}), simplified for the web. Its outline follows the Survey of India's official boundary. Small states and union territories are shown as dots.</figcaption>
+      </figure>
       <div class="tiles" style={`--cols:${cols};--rows:${rows}`}>
         {tiles.map((t) => {
           const lbl = `${t.name}: ${t.seats} seat${t.seats > 1 ? "s" : ""}, ${t.st === "pub" ? "published" : t.st === "rev" ? "researched, in review" : "not started"}`;

@@ -64,3 +64,17 @@ a.tile.pub:hover, a.tile.pub:focus-visible { outline: 2px solid var(--ink); outl
 .mps .nm { display: block; color: var(--ink-2); font-size: 0.92rem; }
 .mps .rs { display: block; font-size: 0.75rem; color: var(--ink-3); margin-top: 0.2rem; }
 .home .foot { font-size: 0.78rem; }
+
+/* map on wider screens, squares on phones (small states need a tap target) */
+.imap { display: none; margin: 0; }
+.imap svg { width: 100%; height: auto; max-height: 34rem; display: block; }
+.imap .st { fill: var(--none); stroke: var(--rule-2); stroke-width: 0.6; }
+.imap .st.rev { fill: var(--rev); }
+.imap .st.pub { fill: var(--pub); }
+.imap a:hover .st.pub, .imap a:focus-visible .st.pub { stroke: var(--ink); stroke-width: 1.5; }
+.imap .mk { fill: var(--none); stroke: var(--ink-3); stroke-width: 1; }
+.imap .mk.rev { fill: var(--rev); stroke: var(--accent); }
+.imap .mk.pub { fill: var(--pub); stroke: var(--surface); }
+.imap .ml { font: 600 11px var(--sans); fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; }
+.imap figcaption { font-size: 0.72rem; color: var(--ink-3); margin-top: 0.4rem; }
+@media (min-width: 700px) { .imap { display: block; } .glance .tiles, .glance .sq-note { display: none; } }
