@@ -1,0 +1,66 @@
+/* Home page. Status colours describe netabook's research only (published / in review / not started),
+   in the site accent; never a party, never good or bad. */
+.home { --pub: var(--accent); --rev: color-mix(in oklab, var(--accent) 32%, var(--surface)); --none: var(--surface); display: grid; gap: clamp(2rem, 6vw, 3.5rem); padding-bottom: 3rem; }
+.home h2 { font: 650 1.35rem/1.2 var(--sans); letter-spacing: -0.02em; margin: 0; }
+
+.hero { padding-top: clamp(2rem, 7vw, 4.5rem); display: grid; gap: 0.9rem; max-width: 46rem; }
+.hero .lede { font-size: 1.15rem; color: var(--ink-2); margin: 0; max-width: 38rem; }
+.find-l { margin-top: 0.8rem; font-size: 0.85rem; color: var(--ink-2); }
+.find { width: 100%; padding: 0.9rem 1.1rem; font: 400 1.15rem var(--sans); color: var(--ink); background: var(--surface); border: 1px solid var(--rule-2); border-radius: 12px; box-shadow: var(--shadow); }
+.find:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+.glance { background: var(--surface); border-radius: 20px; box-shadow: var(--shadow); padding: clamp(1.1rem, 4vw, 2rem); display: grid; gap: 1.5rem; }
+@media (min-width: 860px) { .glance { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: start; } .glance .src { grid-column: 1 / -1; } }
+.glance-head { display: grid; gap: 0.7rem; align-content: start; }
+.big { margin: 0.3rem 0 0; font-size: 1.05rem; color: var(--ink-2); }
+.big b { font-size: 2.6rem; font-weight: 650; color: var(--ink); letter-spacing: -0.03em; margin-right: 0.25rem; }
+.cov { display: flex; height: 10px; border-radius: 6px; background: var(--surface-2); overflow: hidden; gap: 2px; }
+.cov i { display: block; height: 100%; }
+.cov .pub { background: var(--pub); } .cov .rev { background: var(--rev); }
+.glance .sub { margin: 0; font-size: 0.9rem; color: var(--ink-2); }
+.glance .lg { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; margin: 0; font-size: 0.82rem; color: var(--ink-2); }
+.lg .k { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 3px; margin-right: 0.35rem; vertical-align: -0.1rem; }
+.k.pub { background: var(--pub); } .k.rev { background: var(--rev); } .k.none { background: var(--none); border: 1px solid var(--rule-2); }
+.glance .src { margin: 0; font-size: 0.75rem; color: var(--ink-3); }
+
+.tiles { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); grid-template-rows: repeat(var(--rows), auto); gap: 4px; max-width: 30rem; width: 100%; justify-self: center; }
+.tile { aspect-ratio: 1; border-radius: 8px; display: grid; place-content: center; text-align: center; line-height: 1.05; font-size: clamp(0.62rem, 2.6vw, 0.8rem); text-decoration: none; color: var(--ink-2); background: var(--none); border: 1px solid var(--rule); }
+.tile b { font-weight: 650; font-size: 1.05em; }
+.tile span { font-size: 0.9em; opacity: 0.8; }
+.tile.rev { background: var(--rev); border-color: transparent; color: var(--ink); }
+.tile.pub { background: var(--pub); border-color: transparent; color: #fff; }
+a.tile.pub:hover, a.tile.pub:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+.facts-h { display: grid; gap: 0.8rem; }
+.facts-h .note { margin: 0; color: var(--ink-2); font-size: 0.9rem; max-width: 44rem; }
+.fgrid { display: grid; gap: 0.9rem; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .fgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .fact.wide { grid-column: 1 / -1; } }
+.fact { background: var(--surface); border-radius: 14px; box-shadow: var(--shadow); padding: 1.1rem 1.2rem; display: grid; gap: 0.55rem; align-content: start; }
+.fk { font-size: 0.85rem; color: var(--ink-2); }
+.fv { font: 650 1.8rem/1 var(--sans); letter-spacing: -0.02em; }
+.fv small { font-size: 0.9rem; font-weight: 400; color: var(--ink-2); letter-spacing: 0; }
+.fs { font-size: 0.78rem; color: var(--ink-3); }
+.dots { display: flex; flex-wrap: wrap; gap: 4px; }
+.dots i { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid var(--accent); }
+.dots i.on { background: var(--accent); }
+.strip { position: relative; height: 3.2rem; margin: 0.4rem 0.4rem 0; border-bottom: 1px solid var(--rule-2); }
+.strip b { position: absolute; bottom: 6px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: color-mix(in oklab, var(--accent) 55%, transparent); border: 1.5px solid var(--surface); }
+.strip b:hover { background: var(--accent); z-index: 1; }
+.strip .med { position: absolute; bottom: 0; top: 0; width: 2px; margin-left: -1px; background: var(--ink); }
+.strip .tick { position: absolute; bottom: -0.35rem; width: 1px; height: calc(100% + 0.35rem); background: var(--grid); font-style: normal; }
+.strip .tick em { position: absolute; top: calc(100% + 0.25rem); left: 0; transform: translateX(-50%); font-size: 0.68rem; font-style: normal; color: var(--ink-3); white-space: nowrap; }
+.fact.wide .fs { margin-top: 1.7rem; }
+
+.state { display: grid; gap: 0.6rem; scroll-margin-top: 1rem; }
+.state h2 span { font-size: 0.85rem; font-weight: 400; color: var(--ink-3); margin-left: 0.4rem; }
+.mps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0 2rem; }
+.mps li { border-bottom: 1px solid var(--rule); }
+.mps a, .mps li > div { display: grid; grid-template-columns: 2.6rem 1fr; gap: 0.85rem; align-items: center; padding: 0.8rem 0; text-decoration: none; color: inherit; }
+.mps .ph { width: 2.6rem; aspect-ratio: 3 / 4; border-radius: 8px; overflow: hidden; background: var(--surface-2); display: block; }
+.mps .ph img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; display: block; }
+.mps .ph.ini { display: grid; place-items: center; color: var(--ink-3); font: 700 0.8rem/1 var(--sans); }
+.mps .pc { display: block; font: 650 1.1rem/1.15 var(--sans); letter-spacing: -0.02em; }
+.mps .pc .num { color: var(--ink-3); font-weight: 500; font-size: 0.8rem; margin-right: 0.35rem; }
+.mps .nm { display: block; color: var(--ink-2); font-size: 0.92rem; }
+.mps .rs { display: block; font-size: 0.75rem; color: var(--ink-3); margin-top: 0.2rem; }
+.home .foot { font-size: 0.78rem; }
