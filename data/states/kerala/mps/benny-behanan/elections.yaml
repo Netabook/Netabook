@@ -1,0 +1,64 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Chalakudy
+      party: INC
+      result: won
+      votes: 394171
+      vote_pct: 41.79
+      margin: 63754
+      position: 1
+      turnout_pct: 72.72
+      electors: 1311257
+      nota_votes: 8063
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-11 (Kerala, Chalakudy-GEN): Electors Total, Polling Percentage, NOTA, Result Winner, Margin"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: Votes (394171) and vote share over total valid votes polled (41.79%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls), row Kerala / Chalakudy / BENNY BEHANAN. Position 1 = 'Winner' row in Report 32.
+  - value:
+      year: 2019
+      house: lok_sabha
+      constituency: Chalakudy
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2019"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."
+  - value:
+      year: 2011
+      house: assembly
+      constituency: Thrikkakara
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+      url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2011"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."
+  - value:
+      year: 2004
+      house: lok_sabha
+      constituency: Idukki
+      party: INC
+      result: lost
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2004 affidavit: Benny Behanan, Idukki"
+      url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1877
+      tier: 2
+      locator: "Candidate header: (no Winner mark)"
+    as_of: "2004"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."

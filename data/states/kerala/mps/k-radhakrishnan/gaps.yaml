@@ -1,0 +1,97 @@
+gaps:
+  - section: basics
+    item: name in Kannada or another regional language
+    looked_at:
+      - https://sansad.in/api_ls/member/5812?locale=en
+    reason: The Sansad English member profile (member/5812?locale=en) has no field for a name in a regional language; no other approved page was checked for it.
+  - section: basics
+    item: photo
+    looked_at:
+      - https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=K+Radhakrishnan+Indian+politician+Lok+Sabha&srlimit=3&format=json
+      - https://www.wikidata.org/wiki/Special:EntityData/Q6323866.json
+      - https://www.wikidata.org/wiki/Special:EntityData/Q15472832.json
+      - https://www.wikidata.org/wiki/Special:EntityData/Q65042773.json
+    reason: "No usable free-licence portrait with a verified identity: K. Radhakrishnan (politician) (Q6323866): date of birth mismatch: Wikidata 1964-05-24 vs Sansad 1963-05-24; C. P. Radhakrishnan (Q15472832): name mismatch: Wikidata 'C. P. Radhakrishnan' vs Sansad 'K Radhakrishnan'; 2024 Indian general election (Q65042773): not a human (P31 lacks Q5). Initials are shown instead. A human must also check that any image is a portrait."
+  - section: elections
+    item: votes, vote %, margin, turnout, electors, NOTA for elections before 2024
+    looked_at:
+      - https://old.eci.gov.in/
+      - https://results.eci.gov.in/
+    reason: ECI's earlier statistical reports are on old.eci.gov.in, which refuses the connection; results.eci.gov.in does not serve these years. Only the result (won/lost) from MyNeta is recorded.
+  - section: elections
+    item: Assembly or Council elections contested, if not linked by MyNeta
+    looked_at:
+      - https://www.myneta.info/
+    reason: Only elections that MyNeta (ADR) links to the same person are recorded; an election MyNeta does not link would be missed, so absence is not confirmed.
+  - section: affidavits
+    item: Kerala 2011 (Chelakkara) income sources
+    looked_at:
+      - https://www.myneta.info/kerala2011/candidate.php?candidate_id=152
+    reason: Not shown on this MyNeta page.
+  - section: affidavits
+    item: Kerala 2021 (Chelakkara) income-tax return amounts shown as Rs 0
+    looked_at:
+      - https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+    reason: MyNeta shows 'Rs 0' for self 2018-2019, self 2017-2018, self 2016-2017, self 2015-2016; it is not clear whether declared as zero or left blank, so these values are not recorded.
+  - section: affidavits
+    item: Kerala 2021 (Chelakkara) and Lok Sabha 2024 (Alathur) movable assets total and movable category breakdown (cash, bank deposits, investments, jewellery, other)
+    looked_at:
+      - https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+    reason: "The 'Details of Movable Assets' table is not in the page as served on 2026-12-05 for either affidavit; only the total assets (Rs 34,97,780 and Rs 40,14,637), the immovable total and the liabilities are shown. Movable values are therefore not recorded, and are not derived by subtraction."
+  - section: affidavits
+    item: assets split by self / spouse / dependents (by_holder)
+    looked_at: []
+    reason: MyNeta shows movable assets in separate columns per holder but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded.
+  - section: affidavits
+    item: original ECI affidavit links
+    looked_at:
+      - https://affidavit.eci.gov.in/
+    reason: The MyNeta candidate pages for Kerala 2011, Kerala 2021 and Lok Sabha 2024 carry no link to the ECI affidavit; affidavit.eci.gov.in was not searched for these filings.
+  - section: parliament
+    item: question count difference
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+      - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+    reason: "PRS reports 143 questions and the Sansad search returns 142. Matching the two lists by date and title, the one question on the PRS list and not in the Sansad search results is 'Operational Closed Fertilizer Plants' (19.12.2025, Unstarred, Chemicals and Fertilizers). It is not recorded, as no Sansad page for it was found; the 142 listed come from Sansad."
+  - section: parliament
+    item: list of debates from sansad.in
+    looked_at:
+      - https://sansad.in/api_ls/debate/participation?mpsno=5812&loksabha=18&house=LS
+    reason: Sansad reports debate participation counts but no per-debate list endpoint was found; the debates listed come from PRS MP Track.
+  - section: parliament
+    item: bills list for the 18th Lok Sabha (terms[0].bills is empty)
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+    reason: "PRS MP Track shows Private Member's Bills: 0 for this MP, so the list is empty. This covers private member bills only; no page listing other bills for this MP was read."
+  - section: parliament
+    item: committee memberships of earlier terms and full lists for earlier terms
+    looked_at: []
+    reason: Only counts are required for earlier Lok Sabhas; lists are recorded for the 18th only.
+  - section: mplads
+    item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+    looked_at:
+      - https://mplads.mospi.gov.in/
+      - https://mplads.gov.in/
+      - https://esakshi.mospi.gov.in/
+    reason: The MPLADS dashboard shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works reports carry no per-year released/unspent figures, no entitlement per year and no village or taluk field. Spent amounts per work are recorded only where the Works Completed report gives one amount. years is left empty.
+  - section: duties
+    item: DISHA district committee meetings held (per year, of 4 expected)
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      - https://erp.disha.gov.in/compliancepublic
+    reason: "Parked: the meeting data is per district per quarter, not per MP, and cannot be attributed to one MP (docs/parked.md item 2). meetings is left empty."
+  - section: duties
+    item: SAGY villages adopted (all phases)
+    looked_at:
+      - https://saanjhi.dord.gov.in/NationalReport.aspx
+    reason: The public SAGY portal lists gram panchayats by state, district and block but does not name the adopting MP; MP-wise data is behind logins (docs/parked.md item 13). Not recorded.
+  - section: promises
+    item: MP's own statements
+    looked_at:
+      - https://facebook.com/kradhakrishnanofficial
+    reason: "No quote recorded: the official Facebook account listed in basics.yaml (from Sansad) was fetched on 2026-12-05 and returned a page with the title 'K.Radhakrishnan'; no dated post text was read from it, and a tier 3 quote needs a quote read from a post."
+  - section: promises
+    item: party-manifesto items for Alathur, Kerala or the MP's ministry
+    looked_at: []
+    reason: "needs owner approval: cpim.org (the MP's party is the Communist Party of India (Marxist); no CPI(M) domain is on sources/approved.yaml)"

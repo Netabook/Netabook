@@ -1,0 +1,431 @@
+mp_id: kodikunnil-suresh
+name:
+  value: Kodikunnil Suresh
+  source:
+    name: Sansad, Lok Sabha member biography (Kodikunnil Suresh)
+    url: https://sansad.in/api_ls/member/477?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: Sansad lists the member as 'Shri Kodikunnil Suresh'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Suresh&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1962-06-04
+  source:
+    name: Sansad, Lok Sabha member biography (Kodikunnil Suresh)
+    url: https://sansad.in/api_ls/member/477?locale=en
+    tier: 1
+    locator: "Date of birth: 04-Jun-1962"
+  as_of: 1962-06-04
+  checked: 2026-12-05
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Kodikunnil Suresh)
+    url: https://sansad.in/api_ls/member/477?locale=en
+    tier: 1
+    locator: "Party: Indian National Congress (INC)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Mavelikkara
+    source:
+      name: Sansad, Lok Sabha member biography (Kodikunnil Suresh)
+      url: https://sansad.in/api_ls/member/477?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 16
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-16 (State code S11 Kerala, PC 16); header 'Mavelikkara-SC'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: SC
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-16 header 'Constituency Name & Code: Mavelikkara-SC'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: Sansad members list also shows categoryCode '(SC)' for this member.
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/477?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/477?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+official_accounts:
+  - value: https://x.com/kodikunnilmp
+    source:
+      name: Sansad, Lok Sabha member biography (Kodikunnil Suresh)
+      url: https://sansad.in/api_ls/member/477?locale=en
+      tier: 1
+      locator: X/Twitter field
+    as_of: 2024-06
+    checked: 2026-12-05
+  - value: https://facebook.com/kodikunnilMP
+    source:
+      name: Sansad, Lok Sabha member biography (Kodikunnil Suresh)
+      url: https://sansad.in/api_ls/member/477?locale=en
+      tier: 1
+      locator: Facebook field
+    as_of: 2024-06
+    checked: 2026-12-05
+earlier_offices:
+  - value:
+      office: Member of Parliament, 17th Lok Sabha (Mavelikkara)
+      from: 2019-05-23
+      to: 2024-06-05
+    source:
+      name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Suresh Kodikunnil"
+      url: https://prsindia.org/mptrack/17-lok-sabha/suresh-kodikunnil
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2024-06-05
+    checked: 2026-12-05
+  - value:
+      office: Member, National Monitoring Committee for the Education of Scheduled Castes, Scheduled Tribes and Persons with Disabilities
+      from: 2018-12-17
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, National Monitoring Committee for the Education of Scheduled Castes, Scheduled Tribes and Persons with Disabilities', period '17 Dec. 2018'"
+    as_of: 2018-12-17
+    checked: 2026-12-05
+    note: Sansad gives one date ('17 Dec. 2018') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member, National Monitoring Committee for the Education of Scheduled Castes, Scheduled Tribes and Persons With Disabilities
+      from: 2015-05-25
+      to: 2019-05-25
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, National Monitoring Committee for the Education of Scheduled Castes, Scheduled Tribes and Persons With Disabilities', period '25 May 2015 - 25 May 2019'"
+    as_of: 2019-05-25
+    checked: 2026-12-05
+  - value:
+      office: Member, Committee on Petitions
+      from: 2014-09-01
+      to: 2019-05-25
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Petitions', period '1 Sep. 2014 - 25 May 2019'"
+    as_of: 2019-05-25
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 16th Lok Sabha (Mavelikkara)
+      from: 2014-05-18
+      to: 2019-05-20
+    source:
+      name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Suresh Kodikunnil"
+      url: https://prsindia.org/mptrack/16-lok-sabha/sureshkodikunnil
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2019-05-20
+    checked: 2026-12-05
+  - value:
+      office: Union Minister of State, Labour and Employment
+      from: 2012-10-28
+      to: "2014"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Union Minister of State, Labour and Employment', period '28 Oct. 2012 - 2014'"
+    as_of: "2014"
+    checked: 2026-12-05
+  - value:
+      office: Chairman, Committee on Salaries and Allowances of Members of Parliament
+      from: "2011"
+      to: "2012"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Chairman, Committee on Salaries and Allowances of Members of Parliament', period '2011 - 2012'"
+    as_of: "2012"
+    checked: 2026-12-05
+  - value:
+      office: Member, Committee on the Welfare of Scheduled Castes and Scheduled Tribes
+      from: 2010-05-01
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on the Welfare of Scheduled Castes and Scheduled Tribes', period '1 May 2010'"
+    as_of: 2010-05-01
+    checked: 2026-12-05
+    note: Sansad gives one date ('1 May 2010') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member, Joint Committee on Salaries and Allowances of Members of Parliament
+      from: 2009-09-23
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Joint Committee on Salaries and Allowances of Members of Parliament', period '23 Sep. 2009'"
+    as_of: 2009-09-23
+    checked: 2026-12-05
+    note: Sansad gives one date ('23 Sep. 2009') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member, Standing Committee on Rural Development
+      from: 2009-08-31
+      to: "2012"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Rural Development', period '31 Aug. 2009 - 2012'"
+    as_of: "2012"
+    checked: 2026-12-05
+  - value:
+      office: Member, Committee on the Welfare of Scheduled Castes and Scheduled Tribes (2009-2010)
+      from: 2009-08-06
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on the Welfare of Scheduled Castes and Scheduled Tribes (2009-2010)', period '6 Aug. 2009'"
+    as_of: 2009-08-06
+    checked: 2026-12-05
+    note: Sansad gives one date ('6 Aug. 2009') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member, Consultative Committee, Ministry of Railways
+      from: "2009"
+      to: "2012"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Consultative Committee, Ministry of Railways', period '2009 - 2012'"
+    as_of: "2012"
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 13th Lok Sabha
+      from: "1999"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Elected to 13th Lok Sabha', period '1999'"
+    as_of: "1999"
+    checked: 2026-12-05
+    note: Sansad gives the year only.
+  - value:
+      office: Member, Standing Committee on Food, Civil Supplies and Public Distribution
+      from: "1999"
+      to: "2000"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Food, Civil Supplies and Public Distribution', period '1999-2000'"
+    as_of: "2000"
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 11th Lok Sabha
+      from: "1996"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Elected to 11th Lok Sabha', period '1996'"
+    as_of: "1996"
+    checked: 2026-12-05
+    note: Sansad gives the year only.
+  - value:
+      office: Member of Parliament, 10th Lok Sabha
+      from: "1991"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Elected to 10th Lok Sabha', period '1991'"
+    as_of: "1991"
+    checked: 2026-12-05
+    note: Sansad gives the year only.
+  - value:
+      office: Member of Parliament, 9th Lok Sabha
+      from: "1989"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Elected to 9th Lok Sabha', period '1989'"
+    as_of: "1989"
+    checked: 2026-12-05
+    note: Sansad gives the year only.
+current_roles:
+  - value:
+      role: President
+      body: India– Qatar Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'President, India– Qatar Parliamentary Friendship Group', period '25 Feb 2026 Onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member of committee on Agriculture
+      body: Animal Husbandry and Food Processing
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member of committee on Agriculture, Animal Husbandry and Food Processing', period '26 Sept, 2024 onwards'"
+    as_of: 2024-09-26
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Public Undertakings
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Public Undertakings', period '14-Aug-2024 -'"
+    as_of: 2024-08-14
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Business Advisory Committee
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Business Advisory Committee', period '18-Jul-2024 -'"
+    as_of: 2024-07-18
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: House Committee
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, House Committee', period '04-Jul-2024 -'"
+    as_of: 2024-07-04
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Joint Committee on the Multi-State Co-operative Societies (Amendment) Bill
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Joint Committee on the Multi-State Co-operative Societies (Amendment) Bill', period '21 Dec. 2022 onwards'"
+    as_of: 2022-12-21
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: General Purposes Committee, Lok Sabha
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, General Purposes Committee, Lok Sabha', period '21 Nov. 2019 onwards'"
+    as_of: 2019-11-21
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee of Privileges
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee of Privileges', period '09 Oct. 2019 onwards'"
+    as_of: 2019-10-09
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Standing Committee on Railways
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Railways', period '13 Sept. 2019 onwards'"
+    as_of: 2019-09-13
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Panel of Chairpersons, Lok Sabha
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Panel of Chairpersons, Lok Sabha', period '25 June 2019 onwards'"
+    as_of: 2019-06-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Secretary
+      body: Congress Parliamentary Party (CPP)
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+      tier: 1
+      locator: "Positions held: 'Secretary, Congress Parliamentary Party (CPP)', period '2009 onwards'"
+    as_of: "2009"
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: kodikunnil.suresh@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Kodikunnil Suresh)
+      url: https://sansad.in/api_ls/member/477?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad also lists kodikunnilsuresh@yahoo.com.
+  address:
+    value: 24, G.R.G. Road, New Delhi NCT of Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (Kodikunnil Suresh)
+      url: https://sansad.in/api_ls/member/477?locale=en
+      tier: 1
+      locator: Present address
+    as_of: 2026-12-05
+    checked: 2026-12-05
+photo:
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/%E0%B4%95%E0%B5%8A%E0%B4%9F%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%81%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B4%BF%E0%B5%BD_%E0%B4%B8%E0%B5%81%E0%B4%B0%E0%B5%87%E0%B4%B7%E0%B5%8D.jpg/500px-%E0%B4%95%E0%B5%8A%E0%B4%9F%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%81%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B4%BF%E0%B5%BD_%E0%B4%B8%E0%B5%81%E0%B4%B0%E0%B5%87%E0%B4%B7%E0%B5%8D.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%8A%E0%B4%9F%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%81%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B4%BF%E0%B5%BD_%E0%B4%B8%E0%B5%81%E0%B4%B0%E0%B5%87%E0%B4%B7%E0%B5%8D.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  author: Kiran Gopi at ml.wikipedia
+  checked: 2026-12-05

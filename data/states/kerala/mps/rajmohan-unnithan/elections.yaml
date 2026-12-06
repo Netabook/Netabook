@@ -1,0 +1,50 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Kasaragod
+      party: INC
+      result: won
+      votes: 490659
+      vote_pct: 44.39
+      margin: 100649
+      position: 1
+      turnout_pct: 76.76
+      electors: 1455530
+      nota_votes: 7112
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-1 (Kerala, Kasaragod-GEN): Electors Total 1455530; POLLING PERCENTAGE 76.76; Votes Polled for 'NOTA'(Including Postal) 7112; Winner row (INC, RAJMOHAN UNNITHAN) 490659; Margin 100649"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: "Read in the downloaded ECI xls files on 2026-12-05. Report 32 (source above) gives each value in the locator. Cross-check in Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls), row Kerala / Kasaragod / RAJMOHAN UNNITHAN: total votes 490659, % of votes polled over total valid votes 44.39, total electors 1455530; NOTA row total votes 7112. vote_pct is the Report 33 column 'over total valid votes'. Position 1 = 'Winner' row in Report 32."
+  - value:
+      year: 2019
+      house: lok_sabha
+      constituency: Kasaragod
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2019"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."
+  - value:
+      year: 2016
+      house: assembly
+      constituency: Kundara
+      party: INC
+      result: lost
+    source:
+      name: "MyNeta (ADR), Kerala 2016: List of Candidates, Kundara"
+      url: https://www.myneta.info/kerala2016/index.php?action=show_candidates&constituency_id=123
+      tier: 2
+      locator: "List of Candidates - KUNDARA: row 1 J.mercy Kutty Amma (CPI(M)) is marked Winner; row 4 Rajmohan Unnithan (INC) has no Winner mark"
+    as_of: "2016"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."

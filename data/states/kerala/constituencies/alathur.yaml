@@ -1,0 +1,71 @@
+pc_id: alathur
+state: kerala
+number:
+  value: 9
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Kerala parliamentary constituencies, entry '9-Alathur (SC)' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Alathur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Kerala parliamentary constituencies, entry '9-Alathur (SC)' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: SC
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S11-9 header 'Alathur -SC'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 57
+    name: Tarur (SC)
+    district: Palakkad
+  - number: 58
+    name: Chittur
+    district: Palakkad
+  - number: 59
+    name: Nemmara
+    district: Palakkad
+  - number: 60
+    name: Alathur
+    district: Palakkad
+  - number: 61
+    name: Chelakkara (SC)
+    district: Thrissur
+  - number: 62
+    name: Kunnamkulam
+    district: Thrissur
+  - number: 65
+    name: Wadakkanchery
+    district: Thrissur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "PC 9 entry (PDF page 224): '57-Tarur (SC), 58- Chittur, 59- Nemmara, 60- Alathur, 61- Chelakkara (SC), 62- Kunnamkulam & 65- Wadakkanchery'; 57-60 listed under '6 – District : Palakkad' (PDF pages 214-215), 61, 62 and 65 under '7 – District : Thrissur' (PDF page 215)"
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order; '(SC)' marks a seat reserved for Scheduled Castes. District names are those in the 2008 order.
+districts:
+  value:
+  - Palakkad
+  - Thrissur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Assembly constituencies 57-60 under '6 – District : Palakkad'; 61, 62, 65 under '7 – District : Thrissur' (PDF pages 214-215)"
+  as_of: '2008'
+  checked: '2026-12-05'

@@ -1,0 +1,214 @@
+gaps:
+  - section: basics
+    item: "position not recorded: Member, National Shipping Board"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Health and Family Welfare"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Standing Committee on Labour"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Committee on Members of Parliament Local Area Development Scheme"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Standing Committee on Transport, Tourism and Culture"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Committee on Estimates"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Committee on Papers Laid on the Table"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Human Resource Development"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Standing Committee on Petroleum and Fertilizers"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Railway Convention Committee"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, A.I.C.C."
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, P.C.C., Kerala"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: General Secretary, I.Y.C."
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Executive Member, C.P.P."
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '1996': only a year is given, which could mean a start year or the whole tenure, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Committee on the Welfare of Scheduled Castes and Scheduled Tribes"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Estimates Committee"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Standing Committee on Communications"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Communications"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '1991-96': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Labour and Welfare"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: "Sansad period '1989-91': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: name in Kannada or another regional language
+    looked_at:
+      - https://sansad.in/api_ls/member/477?locale=en
+    reason: Not shown on any page this tool reads (Sansad English profile).
+  - section: elections
+    item: votes, vote %, margin, turnout, electors, NOTA for elections before 2024
+    looked_at:
+      - https://old.eci.gov.in/
+      - https://results.eci.gov.in/
+    reason: ECI's earlier statistical reports are on old.eci.gov.in, which refuses the connection; results.eci.gov.in does not serve these years. Only the result (won/lost) from MyNeta is recorded.
+  - section: elections
+    item: Elections contested before 2019 (Lok Sabha, Assembly or Council), if not linked by MyNeta
+    looked_at:
+      - https://www.myneta.info/
+    reason: MyNeta's 'Other Elections' table for this candidate lists only Lok Sabha 2019 and 2024. Sansad lists him as Member of the 16th, 13th, 11th, 10th and 9th Lok Sabha, but no election-result page linking him to those contests was found on an approved source, so those elections are not recorded; absence of others is not confirmed.
+  - section: affidavits
+    item: Lok Sabha 2019 (Mavelikkara) income-tax return amounts shown as Rs 0
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+    reason: MyNeta shows 'Rs 0' for spouse 2018-2019, spouse 2017-2018; it is not clear whether declared as zero or left blank, so these values are not recorded.
+  - section: affidavits
+    item: Lok Sabha 2024 (Mavelikkara) income sources
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+    reason: Not shown on this MyNeta page.
+  - section: affidavits
+    item: "Lok Sabha 2024 (Mavelikkara) case 1: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (serial 1; FIR No. 1650/23; Trivandrum Mucium Police Station; no case number, court or sections shown) but the 'IPC Sections Applicable' cell is empty. Descriptions must come from India Code. Only the count is recorded; this case is not in the items list."
+  - section: affidavits
+    item: assets split by self / spouse / dependents (by_holder)
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+    reason: MyNeta shows movable assets in separate columns per holder but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded.
+  - section: affidavits
+    item: original ECI affidavit links
+    looked_at:
+      - https://affidavit.eci.gov.in/
+    reason: MyNeta pages do not link to the ECI affidavits; affidavit.eci.gov.in is not read by this tool.
+  - section: parliament
+    item: 9th Lok Sabha counts
+    looked_at:
+      - https://prsindia.org/mptrack/9-lok-sabha
+    reason: PRS MP Track has no pages before the 15th Lok Sabha; no other source with counts was found.
+  - section: parliament
+    item: 10th Lok Sabha counts
+    looked_at:
+      - https://prsindia.org/mptrack/10-lok-sabha
+    reason: PRS MP Track has no pages before the 15th Lok Sabha; no other source with counts was found.
+  - section: parliament
+    item: 11th Lok Sabha counts
+    looked_at:
+      - https://prsindia.org/mptrack/11-lok-sabha
+    reason: PRS MP Track has no pages before the 15th Lok Sabha; no other source with counts was found.
+  - section: parliament
+    item: 13th Lok Sabha counts
+    looked_at:
+      - https://prsindia.org/mptrack/13-lok-sabha
+    reason: PRS MP Track has no pages before the 15th Lok Sabha; no other source with counts was found.
+  - section: parliament
+    item: question count difference
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+      - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+    reason: PRS reports 156 questions and the Sansad search returns 154; the 154 listed come from Sansad. The two lists were not reconciled.
+  - section: parliament
+    item: debate titles with a corrupted character
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+    reason: The PRS page itself serves a replacement character (U+FFFD) inside 2 debate title(s), e.g. 'Supplementary Demands for Grants � Second Batch for 2025-26'; the title is recorded as served, and the intended character (probably a dash) was not guessed.
+  - section: parliament
+    item: list of debates from sansad.in
+    looked_at:
+      - https://sansad.in/api_ls/debate/participation?mpsno=477&loksabha=18&house=LS
+    reason: Sansad reports debate participation counts but no per-debate list endpoint was found; the debates listed come from PRS MP Track.
+  - section: parliament
+    item: committee memberships of earlier terms and full lists for earlier terms
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+    reason: The brief asks for full lists for the 18th Lok Sabha only; earlier terms carry counts only. The Sansad positions page was read; entries without a readable period are logged as separate basics gaps.
+  - section: mplads
+    item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+    looked_at:
+      - https://mplads.mospi.gov.in/
+      - https://mplads.gov.in/
+      - https://esakshi.mospi.gov.in/
+    reason: The MPLADS dashboard shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works reports carry no per-year released/unspent figures, no entitlement per year and no village or taluk field. Spent amounts per work are recorded only where the Works Completed report gives one amount. years is left empty.
+  - section: duties
+    item: DISHA district committee meetings held (per year, of 4 expected)
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      - https://erp.disha.gov.in/compliancepublic
+    reason: "Parked: the meeting data is per district per quarter, not per MP, and cannot be attributed to one MP (docs/parked.md item 2). meetings is left empty."
+  - section: duties
+    item: SAGY villages adopted (all phases)
+    looked_at:
+      - https://saanjhi.dord.gov.in/NationalReport.aspx
+    reason: The public SAGY portal lists gram panchayats by state, district and block but does not name the adopting MP; MP-wise data is behind logins (docs/parked.md item 13). Not recorded.
+  - section: duties
+    item: DISHA Alappuzha, Kollam and Kottayam district committees, listed as Special Invitee
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+    reason: The list shows Kodikunnil Suresh (constituency Mavelikkara) as 'Special Invitee' for Alappuzha (row 1), Kollam (row 6) and Kottayam (row 7) in the Kerala section (PDF page 10). The schema role values are chair, co_chair, member only, so it is not recorded as a role. He is not listed as Chairperson or Co-Chairperson of any district.
+  - section: promises
+    item: MP's own statements
+    looked_at:
+      - https://x.com/kodikunnilmp
+      - https://facebook.com/kodikunnilMP
+    reason: "The two accounts are listed in basics.yaml (from the Sansad profile). Their posts were not read in this pass (not fetched), so no quote was taken and promises.yaml was not written."
+  - section: promises
+    item: party-manifesto items for Mavelikkara, Keralam or the MP's ministry
+    looked_at:
+      - https://inc.in/
+    reason: "The inc.in home page links an INC manifesto (2024, 54 pages). The manifesto PDF itself was not opened and read page by page for items on Mavelikkara, Keralam or the MP's ministry, so no item with a page number was recorded. promises.yaml not written."

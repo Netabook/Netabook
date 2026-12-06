@@ -1,0 +1,204 @@
+mp_id: k-francis-george
+name:
+  value: K. Francis George
+  source:
+    name: Sansad, Lok Sabha member biography (K. Francis George)
+    url: https://sansad.in/api_ls/member/138?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: "Sansad lists the member as 'Adv K. Francis George'; ECI (2024 Statistical Report 33) and MyNeta (Lok Sabha 2024 and Lok Sabha 2009 pages) list him as 'ADV K FRANCIS GEORGE' and 'Adv. K Francis George'; MyNeta also lists 'K. FRANCIS GEORGE' (Lok Sabha 2004) and 'K FRANCIS GEORGE' (Kerala 2016)."
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=George&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1955-05-29
+  source:
+    name: Sansad, Lok Sabha member biography (K. Francis George)
+    url: https://sansad.in/api_ls/member/138?locale=en
+    tier: 1
+    locator: "Date of birth: 29-May-1955"
+  as_of: 1955-05-29
+  checked: 2026-12-05
+party:
+  value: Kerala Congress
+  source:
+    name: Sansad, Lok Sabha member biography (K. Francis George)
+    url: https://sansad.in/api_ls/member/138?locale=en
+    tier: 1
+    locator: "Party: Kerala Congress (KEC)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Kottayam
+    source:
+      name: Sansad, Lok Sabha member biography (K. Francis George)
+      url: https://sansad.in/api_ls/member/138?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 14
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-14 (State code S11 Kerala, PC 14); header 'Kottayam-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-14 header 'Constituency Name & Code: Kottayam-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/138?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/138?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+official_accounts:
+  - value: https://facebook.com/voteforkfrancisgeorge
+    source:
+      name: Sansad, Lok Sabha member biography (K. Francis George)
+      url: https://sansad.in/api_ls/member/138?locale=en
+      tier: 1
+      locator: Facebook field
+    as_of: 2024-06
+    checked: 2026-12-05
+earlier_offices:
+  - value:
+      office: Chairperson, Committee on Public Undertakings
+      from: 2008-05-01
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K. Francis George)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=138&locale=en
+      tier: 1
+      locator: "Positions held: 'Chairperson, Committee on Public Undertakings', period '1 May 2008'"
+    as_of: 2008-05-01
+    checked: 2026-12-05
+    note: Sansad gives one date ('1 May 2008') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member of Parliament, 14th Lok Sabha
+      from: 2004-05
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K. Francis George)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=138&locale=en
+      tier: 1
+      locator: "Positions held: 'Re-elected to 14th Lok Sabha( 2nd term)', period 'May,2004'"
+    as_of: 2004-05
+    checked: 2026-12-05
+  - value:
+      office: Member, Committee on Industry
+      from: "2002"
+      to: "2004"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K. Francis George)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=138&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Industry', period '2002-2004'"
+    as_of: "2004"
+    checked: 2026-12-05
+  - value:
+      office: Member, Committee on Defence
+      from: "2001"
+      to: "2002"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K. Francis George)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=138&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Defence', period '2001-2002'"
+    as_of: "2002"
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 13th Lok Sabha
+      from: 1999-10
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K. Francis George)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=138&locale=en
+      tier: 1
+      locator: "Positions held: 'Elected to 13th Lok Sabha', period '1999-10'"
+    as_of: 1999-10
+    checked: 2026-12-05
+  - value:
+      office: Member, Committee on External Affairs
+      from: "1999"
+      to: "2000"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K. Francis George)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=138&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on External Affairs', period '1999-2000'"
+    as_of: "2000"
+    checked: 2026-12-05
+current_roles:
+  - value:
+      role: Member
+      body: India-Argentina Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K. Francis George)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=138&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, India-Argentina Parliamentary Friendship Group', period '25 Feb 2026 onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Science and Technology, Environment, Forests and Climate Change
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K. Francis George)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=138&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Science and Technology, Environment, Forests and Climate Change', period '26-Sep-2024 onwards'"
+    as_of: 2024-09-26
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Human Resource Development
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K. Francis George)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=138&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Human Resource Development', period '5 Aug. 2007 onwards'"
+    as_of: 2007-08-05
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: francis.george@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (K. Francis George)
+      url: https://sansad.in/api_ls/member/138?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad also lists kfrancisgeorge@gmail.com.
+  address:
+    value: 701, Saraswati, Dr. B.D. Marg, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (K. Francis George)
+      url: https://sansad.in/api_ls/member/138?locale=en
+      tier: 1
+      locator: Present address
+    as_of: 2026-12-05
+    checked: 2026-12-05

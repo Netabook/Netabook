@@ -1,0 +1,166 @@
+mp_id: dean-kuriakose
+name:
+  value: Dean Kuriakose
+  source:
+    name: Sansad, Lok Sabha member biography (Dean Kuriakose)
+    url: https://sansad.in/api_ls/member/5126?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: "Sansad lists the member as 'Adv Dean Kuriakose'; MyNeta (2024 affidavit) lists 'Adv. Dean Kuriakose' and its 2019 page lists 'Dean Kuriakose'. ECI's 2024 statistical report row reads 'ADV. DEAN KURIAKOSE'. Recorded without the honorific 'Adv'."
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Kuriakose&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1981-06-27
+  source:
+    name: Sansad, Lok Sabha member biography (Dean Kuriakose)
+    url: https://sansad.in/api_ls/member/5126?locale=en
+    tier: 1
+    locator: "Date of birth: 27-Jun-1981"
+  as_of: 1981-06-27
+  checked: 2026-12-05
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Dean Kuriakose)
+    url: https://sansad.in/api_ls/member/5126?locale=en
+    tier: 1
+    locator: "Party: Indian National Congress (INC)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Idukki
+    source:
+      name: Sansad, Lok Sabha member biography (Dean Kuriakose)
+      url: https://sansad.in/api_ls/member/5126?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 13
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-13 (State code S11 Kerala, PC 13); header 'Idukki-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-13 header 'Constituency Name & Code: Idukki-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5126?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5126?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+official_accounts:
+  - value: https://twitter.com/DeanKuriakose
+    source:
+      name: Sansad, Lok Sabha member biography (Dean Kuriakose)
+      url: https://sansad.in/api_ls/member/5126?locale=en
+      tier: 1
+      locator: X/Twitter field
+    as_of: 2024-06
+    checked: 2026-12-05
+  - value: https://facebook.com/DeankuriakoseINC
+    source:
+      name: Sansad, Lok Sabha member biography (Dean Kuriakose)
+      url: https://sansad.in/api_ls/member/5126?locale=en
+      tier: 1
+      locator: Facebook field
+    as_of: 2024-06
+    checked: 2026-12-05
+earlier_offices:
+  - value:
+      office: Member of Parliament, 17th Lok Sabha (Idukki)
+      from: 2019-05-23
+      to: 2024-06-05
+    source:
+      name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Dean Kuriakose"
+      url: https://prsindia.org/mptrack/17-lok-sabha/dean-kuriakose
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2024-06-05
+    checked: 2026-12-05
+current_roles:
+  - value:
+      role: Member
+      body: India– Saudi Arabia Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Dean Kuriakose)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5126&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, India– Saudi Arabia Parliamentary Friendship Group', period '25 Feb 2026 Onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Education, Women, Children, Youth and Sports
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Dean Kuriakose)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5126&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Education, Women, Children, Youth and Sports', period '26-Sep-2024 onwards'"
+    as_of: 2024-09-26
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Standing Committee on Labour, Textiles and Skill Development
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Dean Kuriakose)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5126&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Labour, Textiles and Skill Development', period '13 Sept. 2019 onwards'"
+    as_of: 2019-09-13
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: dean.kuriakose@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Dean Kuriakose)
+      url: https://sansad.in/api_ls/member/5126?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad also lists deankuriakosemp@gmail.com.
+  address:
+    value: Flat no. 2002, Tower 4 Hooghly, Baba Kharak Singh Marg, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (Dean Kuriakose)
+      url: https://sansad.in/api_ls/member/5126?locale=en
+      tier: 1
+      locator: Present address
+    as_of: 2026-12-05
+    checked: 2026-12-05
+photo:
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Youth_Congress_Kerala-_Dean_Kuryakose_MP_%28cropped%29.JPG/500px-Youth_Congress_Kerala-_Dean_Kuryakose_MP_%28cropped%29.JPG
+  file_page: https://commons.wikimedia.org/wiki/File:Youth_Congress_Kerala-_Dean_Kuryakose_MP_(cropped).JPG
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  author: Mpptma
+  checked: 2026-12-05

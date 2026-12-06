@@ -1,0 +1,280 @@
+affidavits:
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Wayanad
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+        Bye Election On 13-11-2024"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+      tier: 2
+    education:
+      value:
+        qualification: Post Graduate Diploma in Buddhist Studies from University of
+          Sunderland UK in 2010, BA Hons - Psychology from Jesus and Mary
+          College, University of Delhi in 1993
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+          Bye Election On 13-11-2024"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared as written on MyNeta. MyNeta category: Graduate. Wayanad
+        bye-election, 13-11-2024."
+    occupation_self:
+      value: General Secretary - Indian National Congress
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+          Bye Election On 13-11-2024"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Business
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+          Bye Election On 13-11-2024"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Rental Income, Interest from Banks, Income from Investment and
+        Other Income. Spouse: Rental Income, Business Income, Interest,
+        Investment and Other Income. Dependent: Not Applicable."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+          Bye Election On 13-11-2024"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 421626121
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+            Bye Election On 13-11-2024"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: Gross Total Value as per affidavit. MyNeta's own 'Totals (Calculated as
+          Sum of Values)' row shows Rs 42,16,26,120.
+      immovable:
+        value: 353851231
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+            Bye Election On 13-11-2024"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per
+            Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 775477352
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+            Bye Election On 13-11-2024"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 270084
+          bank_deposits: 5618381
+          investments: 32482498
+          vehicles: 6672400
+          jewellery: 14534646
+          other: 5820122
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+            Bye Election On 13-11-2024"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on
+          MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments:
+          row iii (bonds, debentures, shares); Vehicles: motor vehicles;
+          Jewellery: jewellery row; Other: other assets. Rows not mapped to a
+          category and not included: (a) NSS, Postal Savings etc: 17,38,265; (b)
+          LIC or other insurance Policies: 6,00,000; Personal loans/advance
+          given: 35,38,89,724."
+    liabilities:
+      value: 101905374
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+          Bye Election On 13-11-2024"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+          Bye Election On 13-11-2024"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per
+          affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2023-2024
+          self: 4639100
+          spouse: 1509220
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+            Bye Election On 13-11-2024"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2022-2023
+          self: 4721820
+          spouse: 935530
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+            Bye Election On 13-11-2024"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 4556940
+          spouse: 903810
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+            Bye Election On 13-11-2024"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 1989420
+          spouse: 1138710
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+            Bye Election On 13-11-2024"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 6931660
+          spouse: 5558000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+            Bye Election On 13-11-2024"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 3
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+            Bye Election On 13-11-2024"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+            Bye Election On 13-11-2024"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: FIR 0384/2023, PS Sayogitaganj Indore, Madhya Pradesh, Dated-
+              12/08/2023
+            sections:
+              - act: Indian Penal Code
+                section: "420"
+                description: Cheating and dishonestly inducing delivery of property
+              - act: Indian Penal Code
+                section: "469"
+                description: Forgery for purpose of harming reputation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+              Bye Election On 13-11-2024"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '0384/2023, PS Sayogitaganj Indore, Madhya Pradesh,
+            Dated- 12/08/2023'. Charges framed: 'No'. Descriptions are MyNeta's
+            wording of the sections."
+        - value:
+            case_number: FIR 155/2020, PS Gautam Buddha Nagar, Uttar Pradesh, Dated-
+              01/10/2020
+            sections:
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to
+                  life
+              - act: Indian Penal Code
+                section: "270"
+                description: Malignant act likely to spread infection of disease dangerous to
+                  life
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Priyanka Gandhi Vadra, Wayanad :
+              Bye Election On 13-11-2024"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '155/2020, PS Gautam Buddha Nagar, Uttar Pradesh,
+            Dated- 01/10/2020'. Charges framed: 'No'. Descriptions are MyNeta's
+            wording of the sections."

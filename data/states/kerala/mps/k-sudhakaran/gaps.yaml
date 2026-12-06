@@ -1,0 +1,108 @@
+gaps:
+  - section: basics
+    item: official X/Twitter and Facebook accounts
+    looked_at:
+      - https://sansad.in/api_ls/member/4558?locale=en
+    reason: Sansad's social fields are blank and no other tier 1/2 page names an account, so official_accounts is not listed.
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Youth Affairs and Sports"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4558&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: name in Kannada or another regional language
+    looked_at:
+      - https://sansad.in/api_ls/member/4558?locale=en
+    reason: Not shown on any page this tool reads (Sansad English profile).
+  - section: basics
+    item: photo
+    looked_at:
+      - https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=K+Sudhakaran+Indian+politician+Lok+Sabha&srlimit=3&format=json
+      - https://www.wikidata.org/wiki/Special:EntityData/Q6324044.json
+      - https://www.wikidata.org/wiki/Special:EntityData/Q65042773.json
+      - https://www.wikidata.org/wiki/Special:EntityData/Q123022160.json
+    reason: "No usable free-licence portrait with a verified identity: K. Sudhakaran (Q6324044): date of birth mismatch: Wikidata 1948-06-07 vs Sansad 1948-05-11; 2024 Indian general election (Q65042773): not a human (P31 lacks Q5); List of members of the 18th Lok Sabha (Q123022160): not a human (P31 lacks Q5). Initials are shown instead. A human must also check that any image is a portrait."
+  - section: elections
+    item: votes, vote %, margin, turnout, electors, NOTA for elections before 2024
+    looked_at:
+      - https://old.eci.gov.in/
+      - https://results.eci.gov.in/
+      - https://www.eci.gov.in/eci-backend/public/all_files/GE-2019-statistical-report/33-Constituency-Wise-Detailed-Result.xls
+    reason: old.eci.gov.in serves only a landing page that links to www.eci.gov.in, results.eci.gov.in does not serve these years, and the 2019 statistical report file path returns 404. Only the result (won/lost) from MyNeta or PRS is recorded for 2019 and 2009.
+  - section: elections
+    item: Kerala 2016 Udma assembly election result (K Sudhakaran as candidate)
+    looked_at:
+      - https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+    reason: The MyNeta page shows the affidavit but states no result (no Winner marker, no result text); a result inferred from a missing marker is not recorded, so the contest is not listed.
+  - section: elections
+    item: vote % for Lok Sabha 2024 Kannur (49.15 over total valid votes)
+    looked_at:
+      - https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls
+    reason: The vote share is in ECI Statistical Report 33 (row Kerala / Kannur / K. SUDHAKARAN) but not in Report 32, which is the source of the election fact; a fact carries one source, so vote_pct is not recorded on it.
+  - section: elections
+    item: Lok Sabha 2014 and Kerala Legislative Assembly elections 1992 to 2011 (Sansad lists four assembly terms, 1992-2009)
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4558&locale=en
+    reason: MyNeta links only the 2019 Lok Sabha and 2016 Kerala assembly affidavits to this person, and Sansad gives the assembly terms only as '1992 - 2009' without election years or constituencies. No other approved page read names these elections, so they are not recorded; absence of other contests is not confirmed.
+  - section: affidavits
+    item: Kerala 2016 (Udma) income sources
+    looked_at:
+      - https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+    reason: Not shown on this MyNeta page.
+  - section: affidavits
+    item: Kerala 2016 (Udma) income-tax return amounts shown as Rs 0
+    looked_at:
+      - https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+    reason: MyNeta shows 'Rs 0' for spouse 2015-2016; it is not clear whether declared as zero or left blank, so these values are not recorded.
+  - section: affidavits
+    item: assets split by self / spouse / dependents (by_holder)
+    looked_at: []
+    reason: MyNeta shows movable assets in separate columns per holder but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded.
+  - section: affidavits
+    item: original ECI affidavit links
+    looked_at:
+      - https://affidavit.eci.gov.in/
+    reason: MyNeta pages do not link to the ECI affidavits; affidavit.eci.gov.in is not read by this tool.
+  - section: parliament
+    item: question count difference
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/kumbakudi-sudhakaran
+      - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4558
+    reason: "PRS lists 150 questions and the Sansad search returns 148. The 148 from Sansad are listed, plus the 2 PRS rows that Sansad does not return (28 Jul 2025 'Staffing, Funding and Access'; 19 Dec 2025 'Nutritional Intake in Women'), recorded with PRS as source and without question numbers. Sansad spelling is kept for the other 148 rows."
+  - section: parliament
+    item: list of debates from sansad.in
+    looked_at:
+      - https://sansad.in/api_ls/debate/participation?mpsno=4558&loksabha=18&house=LS
+    reason: Sansad reports debate participation counts but no per-debate list endpoint was found; the debates listed come from PRS MP Track.
+  - section: parliament
+    item: committee memberships of earlier terms and full lists for earlier terms
+    looked_at: []
+    reason: Only counts are required for earlier Lok Sabhas; lists are recorded for the 18th only.
+  - section: mplads
+    item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+    looked_at:
+      - https://mplads.mospi.gov.in/
+      - https://mplads.gov.in/
+      - https://esakshi.mospi.gov.in/
+    reason: The MPLADS dashboard shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works reports carry no per-year released/unspent figures, no entitlement per year and no village or taluk field. Spent amounts per work are recorded only where the Works Completed report gives one amount. years is left empty.
+  - section: duties
+    item: DISHA district committee meetings held (per year, of 4 expected)
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      - https://erp.disha.gov.in/compliancepublic
+    reason: "Parked: the meeting data is per district per quarter, not per MP, and cannot be attributed to one MP (docs/parked.md item 2). meetings is left empty."
+  - section: duties
+    item: SAGY villages adopted (all phases)
+    looked_at:
+      - https://saanjhi.dord.gov.in/NationalReport.aspx
+    reason: The public SAGY portal lists gram panchayats by state, district and block but does not name the adopting MP; MP-wise data is behind logins (docs/parked.md item 13). Not recorded.
+  - section: promises
+    item: MP's own statements
+    looked_at: []
+    reason: "No official X or Facebook account is recorded for this MP (see the basics gap for official_accounts), so no tier 3 quote can be sourced; a quote must be read from a post on a listed account."
+  - section: promises
+    item: party-manifesto items for Kannur, Kerala or the MP's ministry
+    looked_at:
+      - https://manifesto.inc.in/assets/Congress-Manifesto-English-2024-Dyoxp_4E.pdf
+    reason: "The INC 2024 manifesto PDF on inc.in (48 pages) was searched for 'Kerala', 'Kannur', 'Cannanore' and 'Malabar' and none appears. The MP holds no ministry. No manifesto item is recorded; promises.yaml is not written."

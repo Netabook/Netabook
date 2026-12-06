@@ -1,0 +1,143 @@
+gaps:
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Home Affairs"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Labour and Employment"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: name in Kannada or another regional language
+    looked_at:
+      - https://sansad.in/api_ls/member/3754?locale=en
+    reason: Not shown on any page this tool reads (Sansad English profile).
+  - section: elections
+    item: votes, vote %, margin, turnout, electors, NOTA for elections before 2024
+    looked_at:
+      - https://old.eci.gov.in/files/category/1359-general-election-2019-excluding-vellore-pc/
+      - https://old.eci.gov.in/files/category/97-general-election-2014/
+      - https://old.eci.gov.in/files/file/10929-33constituency-wise-detailed-result/
+      - https://old.eci.gov.in/files/file/2785-constituency-wise-detailed-result/
+      - https://results.eci.gov.in/
+    reason: The old.eci.gov.in file pages for the 2019 and 2014 statistical reports load, but their download links returned an HTML page instead of the spreadsheet, so the figures could not be read; results.eci.gov.in does not serve these years. Only the result (won/lost) from MyNeta is recorded.
+  - section: elections
+    item: Assembly or Council elections contested, if not linked by MyNeta
+    looked_at:
+      - https://www.myneta.info/
+    reason: Only elections that MyNeta (ADR) links to the same person are recorded; an election MyNeta does not link would be missed, so absence is not confirmed.
+  - section: affidavits
+    item: Lok Sabha 2014 (Kollam) income sources
+    looked_at:
+      - https://www.myneta.info/ls2014/candidate.php?candidate_id=14
+    reason: Not shown on this MyNeta page.
+  - section: affidavits
+    item: assets split by self / spouse / dependents (by_holder)
+    looked_at:
+      - https://www.myneta.info/ls2014/candidate.php?candidate_id=14
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+    reason: MyNeta shows movable assets in separate columns per holder but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded.
+  - section: affidavits
+    item: original ECI affidavit links
+    looked_at:
+      - https://affidavit.eci.gov.in/
+    reason: MyNeta pages do not link to the ECI affidavits; affidavit.eci.gov.in is not read by this tool.
+  - section: parliament
+    item: 11th Lok Sabha counts
+    looked_at:
+      - https://prsindia.org/mptrack/11-lok-sabha
+    reason: PRS MP Track has no pages before the 15th Lok Sabha; no other source with counts was found.
+  - section: parliament
+    item: 12th Lok Sabha counts
+    looked_at:
+      - https://prsindia.org/mptrack/12-lok-sabha
+    reason: PRS MP Track has no pages before the 15th Lok Sabha; no other source with counts was found.
+  - section: parliament
+    item: question count difference
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/n-k-premachandran
+      - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=3754
+    reason: PRS reports 117 questions and the Sansad search returns 115; the 115 listed come from Sansad. The two lists were not reconciled.
+  - section: parliament
+    item: debate titles with a corrupted character
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/n-k-premachandran
+    reason: The PRS page itself serves a replacement character (U+FFFD) inside 5 debate title(s), e.g. 'Supplementary Demands for Grants � Second Batch for 2025-26'; the title is recorded as served, and the intended character (probably a dash) was not guessed.
+  - section: parliament
+    item: list of debates from sansad.in
+    looked_at:
+      - https://sansad.in/api_ls/debate/participation?mpsno=3754&loksabha=18&house=LS
+    reason: Sansad reports debate participation counts but no per-debate list endpoint was found; the debates listed come from PRS MP Track.
+  - section: parliament
+    item: committee memberships of earlier terms and full lists for earlier terms
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      - https://prsindia.org/mptrack/17-lok-sabha/nkpremachandran
+      - https://prsindia.org/mptrack/16-lok-sabha/nkpremachandran
+    reason: Only counts are required for earlier Lok Sabhas; lists are recorded for the 18th only.
+  - section: mplads
+    item: work 135019 sanctioned amount
+    looked_at:
+      - https://mplads.mospi.gov.in/
+    reason: Sanctioned amount 2479478.34 is not whole rupees; the work is not listed.
+  - section: mplads
+    item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+    looked_at:
+      - https://mplads.mospi.gov.in/
+      - https://mplads.gov.in/
+      - https://esakshi.mospi.gov.in/
+    reason: The MPLADS dashboard shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works reports carry no per-year released/unspent figures, no entitlement per year and no village or taluk field. Spent amounts per work are recorded only where the Works Completed report gives one amount. years is left empty.
+  - section: duties
+    item: DISHA district committee meetings held (per year, of 4 expected)
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      - https://erp.disha.gov.in/compliancepublic
+    reason: "Parked: the meeting data is per district per quarter, not per MP, and cannot be attributed to one MP (docs/parked.md item 2). meetings is left empty."
+  - section: duties
+    item: SAGY villages adopted (all phases)
+    looked_at:
+      - https://saanjhi.dord.gov.in/NationalReport.aspx
+    reason: The public SAGY portal lists gram panchayats by state, district and block but does not name the adopting MP; MP-wise data is behind logins (docs/parked.md item 13). Not recorded.
+  - section: promises
+    item: MP's own statements
+    looked_at:
+      - https://www.facebook.com/nkpremachandran/
+      - https://x.com/nkpremachandran
+    reason: "Not researched to the point of a quotable post: the Facebook account (listed in basics.yaml official_accounts from the Sansad profile) and the X handle were fetched without a login and returned a page shell (title only); no post text was read, so no quote is recorded. The Sansad profile lists no X account."
+  - section: promises
+    item: party-manifesto items for Kollam, Keralam or the MP's ministry
+    looked_at:
+      - https://sansad.in/api_ls/member/3754?locale=en
+    reason: "Not researched: the MP's party (RSP) has no domain on sources/approved.yaml, so no manifesto page can be used. needs owner approval: RSP party site. promises.yaml not written."
+  - section: affidavits
+    item: "Lok Sabha 2024 (Kollam) case 3 (CC 876/2023): description of section 294(b)"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+      - https://www.indiacode.nic.in/handle/123456789/2263?view_type=browse
+    reason: "MyNeta's sections column for this pending case reads '120b, 294b , 451, 465, 468, 471, 506, 34'. The page gives descriptions for 120B, 451, 465, 468, 471, 506 and 34 (recorded) but none for 294b, and indiacode.nic.in returned HTTP 403 (indiacode.gov.in did not connect), so no description from India Code could be read. Section 294b is left out of the recorded sections."
+  - section: affidavits
+    item: "Lok Sabha 2024 (Kollam) case 5 (CC 305/2020): sections 39 and 121"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+    reason: "MyNeta's IPC column for this case lists '39' and '121'; the 2019 affidavit lists the same FIR (110/2017) with 'Section 39 r/w 121 K.P.Act'. They are not recorded as IPC sections."
+  - section: elections
+    item: "Lok Sabha 1996 and 1998 elections (Sansad: 'Elected to 11th Lok Sabha', 'Elected to 12th Lok Sabha')"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+    reason: "Sansad gives only the years 1996 and 1998 and 'Elected'. It gives no constituency or party for these elections, which the elections schema requires, and no other approved page read here covers them (MyNeta pages start at 2004 for this MP). Not recorded as elections."
+  - section: affidavits
+    item: "assets.movable and assets.breakdown (cash, bank deposits, vehicles, jewellery) for 2014, 2019, 2024"
+    looked_at:
+      - https://www.myneta.info/ls2014/candidate.php?candidate_id=14
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+    reason: "Re-fetched on 2026-12-05: the 'Details of Movable Assets' table is not in the page HTML (script-generated) and the movable total and category figures appear nowhere on the pages in any number format. The earlier values came from the ingest tool and were removed."
+  - section: mplads
+    item: "dashboard tile figures (notes) and per-work figures not re-read"
+    looked_at:
+      - https://mplads.mospi.gov.in/
+    reason: "The dashboard is script-rendered; its static HTML contains none of the tile figures or work amounts, so they could not be re-read here. They were read by the ingest tool from the portal reports and are recorded as served (tile text includes paise; numeric work amounts are whole rupees)."

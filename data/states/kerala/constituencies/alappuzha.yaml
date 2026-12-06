@@ -1,0 +1,71 @@
+pc_id: alappuzha
+state: kerala
+number:
+  value: 15
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Kerala parliamentary constituencies table, entry '15- Alappuzha' (PDF page 225)"
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Alappuzha
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Kerala parliamentary constituencies table, entry '15- Alappuzha' (PDF page 225)"
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: "Sheet S11-15 header 'Alappuzha-GEN'"
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 102
+    name: Aroor
+    district: Alappuzha
+  - number: 103
+    name: Cherthala
+    district: Alappuzha
+  - number: 104
+    name: Alappuzha
+    district: Alappuzha
+  - number: 105
+    name: Ambalappuzha
+    district: Alappuzha
+  - number: 107
+    name: Haripad
+    district: Alappuzha
+  - number: 108
+    name: Kayamkulam
+    district: Alappuzha
+  - number: 116
+    name: Karunagappally
+    district: Kollam
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "PC 15 entry (PDF page 225): '102- Aroor, 103- Cherthala, 104- Alappuzha 105- Ambalappuzha, 107- Haripad, 108- Kayamkulam and 116-Karunagappally'; districts from Table A: 102-105 under '11 - District : Alappuzha' (PDF page 219), 107 and 108 under the same heading (PDF page 220), 116 under '13 - District : Kollam' (PDF page 221)"
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. District names are those in the 2008 order.
+districts:
+  value:
+  - Alappuzha
+  - Kollam
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Table A (PDF pages 219-221), districts under which assembly constituencies 102, 103, 104, 105, 107, 108 and 116 are listed
+  as_of: '2008'
+  checked: '2026-12-05'

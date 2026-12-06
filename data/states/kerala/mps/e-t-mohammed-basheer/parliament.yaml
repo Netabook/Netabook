@@ -1,0 +1,2265 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      value: 90
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2024-06-24 to 2026-12-03."
+    attendance_state_avg:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      value: 42
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 35, national average 21.7.
+    questions_count:
+      value: 113
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 141, national average 120.
+    private_bills_count:
+      value: 3
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 1.4, national average 0.4.
+    questions:
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Education
+          subject: Multilingual Assessments in Design Education
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU111_kozf5m.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 111.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Parliamentary Affairs
+          subject: Delaying of Annual Reports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU316_hUxmMx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 316.
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Progress and Welfare of Tribal Population
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU601_AyhHUv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 601.
+      - value:
+          date: 2024-07-26
+          type: starred
+          ministry: External Affairs
+          subject: Indian Community Welfare Fund
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS63_XD98X0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 63, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Law and Justice
+          subject: Pending Cases in Courts
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU911_Mwxz3l.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 911.
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Education
+          subject: Credibility of All India Level Exams
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1061_tHmLGn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 1061.
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Finance
+          subject: Education Loan
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1126_iGF2mz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 1126, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Effects of Water Resources Depletion on Agriculture
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1316_sKXTU2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1316.
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Earth Sciences
+          subject: Conversion of Sea Water to Portable Water
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1532_sbue1r.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1532.
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Atomic Energy
+          subject: Enhancement of ElectricityPower Generation Through Nuclear Energy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1559_kKTw7x.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1559, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Coal
+          subject: Self sufficent in Coal Production
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1598_W1BaJj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1598, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Tourism
+          subject: Visa on Arrival
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2084_DKs8fo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2084, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Gym Equipments in Public Park
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2254_IYmUMo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2254.
+      - value:
+          date: 2024-08-06
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: New Initiatives to Support Farmers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2460_7AgQm0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-08-06
+        checked: 2026-12-05
+        note: Question No. 2460.
+      - value:
+          date: 2024-08-08
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Support to SMEs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2923_8D4mu8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-08-08
+        checked: 2026-12-05
+        note: Question No. 2923.
+      - value:
+          date: 2024-11-25
+          type: unstarred
+          ministry: Culture
+          subject: Promotion of Regional Languages
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU108_002bSP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 108.
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Information and Broadcasting
+          subject: Strengthening of Public Broadcasting Services
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU427_s4nRTl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 427.
+      - value:
+          date: 2024-11-28
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Vocational Training for Tribal Youth and Women
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU646_d3kl49.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 646.
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Ayush
+          subject: Research and Development Projects under AYUSH
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU852_dqs1wA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 852, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Measure for Stabilizing Fertilizer Prices
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU853_AUGU0Q.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 853.
+      - value:
+          date: 2024-12-02
+          type: starred
+          ministry: Youth Affairs and Sports
+          subject: Prevention of Doping in Indian Sports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS90_FmCqVL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 90.
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Legal Guarantee of MSP
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1356_cHA4Ew.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1356.
+      - value:
+          date: 2024-12-05
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Achievements made under Jal Jeevan Mission
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1801_D70ela.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-05
+        checked: 2026-12-05
+        note: Question No. 1801.
+      - value:
+          date: 2024-12-06
+          type: unstarred
+          ministry: Ayush
+          subject: Integration of AYUSH Practices
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1896_yn6zvd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-06
+        checked: 2026-12-05
+        note: Question No. 1896.
+      - value:
+          date: 2024-12-06
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Child Welfare and Protection
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2008_GSzqg7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-06
+        checked: 2026-12-05
+        note: Question No. 2008, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-09
+          type: unstarred
+          ministry: Skill Development and Entrepreneurship
+          subject: Digital Skill Training
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2234_fqaOkw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-09
+        checked: 2026-12-05
+        note: Question No. 2234.
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Sustainable Fishing Practices
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2423_58PYNo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2423.
+      - value:
+          date: 2024-12-11
+          type: starred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Jan Poshan Kendra
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS229_aFd8Ss.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 229.
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Educational Scholarship Schemes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2590_ol1Z4J.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2590, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-12
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Promotion of Self-employment and Entrepreneurship in Tribal Areas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2943_AMzQkN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-12
+        checked: 2026-12-05
+        note: Question No. 2943.
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: External Affairs
+          subject: Seizure of Passports by Emigration Department
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3091_Zj3URZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 3091.
+      - value:
+          date: 2024-12-16
+          type: unstarred
+          ministry: Education
+          subject: Revision of B.Ed Courses
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3394_uIkCNm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-16
+        checked: 2026-12-05
+        note: Question No. 3394.
+      - value:
+          date: 2024-12-17
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: New Bilateral Agreements
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3646_ThfdwB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-17
+        checked: 2026-12-05
+        note: Question No. 3646.
+      - value:
+          date: 2024-12-18
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Efficiency of the Public Distribution System
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3844_2LLwX3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-18
+        checked: 2026-12-05
+        note: Question No. 3844.
+      - value:
+          date: 2024-12-19
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Startups and Small Enterprises in the Field of Biofuel Production
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4133_imyXo0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-19
+        checked: 2026-12-05
+        note: Question No. 4133.
+      - value:
+          date: 2024-12-20
+          type: starred
+          ministry: Health and Family Welfare
+          subject: Setting up of CGHS Centre in Malabar Region
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS375_oFVL58.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2024-12-20
+        checked: 2026-12-05
+        note: Question No. 375.
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Progress in achieving Climate Goals
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU134_F1dfZb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 134, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Education
+          subject: Outcomes of RTE Act
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU157_mvGQZA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 157.
+      - value:
+          date: 2025-02-04
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Climate-resilient Agriculture Practices
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU364_Mb0sDk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-02-04
+        checked: 2026-12-05
+        note: Question No. 364.
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Pedestrian Facilities on National Highways
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU590_WmxtxO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 590.
+      - value:
+          date: 2025-02-07
+          type: unstarred
+          ministry: External Affairs
+          subject: Indians in Qatar Jails
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU877_pcqqC5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-02-07
+        checked: 2026-12-05
+        note: Question No. 877.
+      - value:
+          date: 2025-02-10
+          type: unstarred
+          ministry: Culture
+          subject: Preservation of Indigenous Languages and Cultural Heritage
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU984_nhCqMr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-02-10
+        checked: 2026-12-05
+        note: Question No. 984.
+      - value:
+          date: 2025-02-11
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Vaccination Targets for Livestock
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1198_blhOKF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-02-11
+        checked: 2026-12-05
+        note: Question No. 1198.
+      - value:
+          date: 2025-02-13
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Housing Support to the Homeless Population
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1601_Ex1g5y.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-02-13
+        checked: 2026-12-05
+        note: Question No. 1601.
+      - value:
+          date: 2025-03-10
+          type: unstarred
+          ministry: Education
+          subject: Students Pursuing Study in Foreign Countries
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1730_aC8dIP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-03-10
+        checked: 2026-12-05
+        note: Question No. 1730.
+      - value:
+          date: 2025-03-11
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: National Action Plan for Mechanised Sanitation Ecosystem Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1931_q8NRNy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-03-11
+        checked: 2026-12-05
+        note: Question No. 1931.
+      - value:
+          date: 2025-03-13
+          type: unstarred
+          ministry: Civil Aviation
+          subject: UDAN Yatri Cafe
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2488_9BEsje.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-03-13
+        checked: 2026-12-05
+        note: Question No. 2488.
+      - value:
+          date: 2025-03-17
+          type: unstarred
+          ministry: Skill Development and Entrepreneurship
+          subject: New AI and Digital Learning Institutes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2748_0eg8Dq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-03-17
+        checked: 2026-12-05
+        note: Question No. 2748.
+      - value:
+          date: 2025-03-18
+          type: unstarred
+          ministry: Rural Development
+          subject: Rural Roads Infrastructure under PMGSY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2766_AJ1L5l.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-03-18
+        checked: 2026-12-05
+        note: Question No. 2766, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-18
+          type: unstarred
+          ministry: Home Affairs
+          subject: Enemy Properties in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2916_PSeGUH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-03-18
+        checked: 2026-12-05
+        note: Question No. 2916.
+      - value:
+          date: 2025-03-21
+          type: unstarred
+          ministry: External Affairs
+          subject: Deportation of Indians from US
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3589_B6cEJm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-03-21
+        checked: 2026-12-05
+        note: Question No. 3589.
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Wildlife Attack
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3698_eUyCpc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3698.
+      - value:
+          date: 2025-03-25
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Under-utilisation of funds
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4075_FMda1a.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-03-25
+        checked: 2026-12-05
+        note: Question No. 4075.
+      - value:
+          date: 2025-03-26
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Promoting Climate-Resilient Crops under PDS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4213_uglNWZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-03-26
+        checked: 2026-12-05
+        note: Question No. 4213.
+      - value:
+          date: 2025-04-01
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Increasing use of Narcotic and Psychotropic Drugs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4984_tBykTJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-04-01
+        checked: 2026-12-05
+        note: Question No. 4984.
+      - value:
+          date: 2025-04-02
+          type: unstarred
+          ministry: Communication
+          subject: Pay Fixation of re-employed Ex-servicemen
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5106_qW29Cv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-04-02
+        checked: 2026-12-05
+        note: Question No. 5106.
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Education
+          subject: Significant Gaps in Implementation of NEP
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU191_idv7mQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 191.
+      - value:
+          date: 2025-07-22
+          type: unstarred
+          ministry: Rural Development
+          subject: Loss due to NMMS APP under MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU372_SHZJY8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-07-22
+        checked: 2026-12-05
+        note: Question No. 372, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-24
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Scientific Study to Prevent Road Damages
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU858_cyWNrU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-07-24
+        checked: 2026-12-05
+        note: Question No. 858.
+      - value:
+          date: 2025-07-25
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: RAN Umbrella Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1098_j5U7KQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-07-25
+        checked: 2026-12-05
+        note: Question No. 1098.
+      - value:
+          date: 2025-07-28
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Pradhan Mantri Shram Yogi Maandhan and e-Shram
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1308_asAIzT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-07-28
+        checked: 2026-12-05
+        note: Question No. 1308.
+      - value:
+          date: 2025-07-29
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Penalization of Errant FMFO Units
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1443_sRnWWU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-07-29
+        checked: 2026-12-05
+        note: Question No. 1443.
+      - value:
+          date: 2025-07-30
+          type: starred
+          ministry: Railways
+          subject: Additional General Coach in Train
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS143_54wc1e.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-07-30
+        checked: 2026-12-05
+        note: Question No. 143.
+      - value:
+          date: 2025-07-31
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Mission Amrit Sarovar–Jal Dharohar Sanrakshan Programme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1970_nV6MIR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-07-31
+        checked: 2026-12-05
+        note: Question No. 1970.
+      - value:
+          date: 2025-08-01
+          type: starred
+          ministry: Health and Family Welfare
+          subject: Benefits under Ayushman Card
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS192_QRJ02a.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-08-01
+        checked: 2026-12-05
+        note: Question No. 192.
+      - value:
+          date: 2025-08-04
+          type: unstarred
+          ministry: Skill Development and Entrepreneurship
+          subject: Support to Youth Organisations for Skill Building
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2426_lzMyYB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-08-04
+        checked: 2026-12-05
+        note: Question No. 2426.
+      - value:
+          date: 2025-08-05
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Persons with Disabilities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2743_NRcgHy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-08-05
+        checked: 2026-12-05
+        note: Question No. 2743.
+      - value:
+          date: 2025-08-07
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Collapse of Buildings and Bridges
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3121_3Gv9zl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-08-07
+        checked: 2026-12-05
+        note: Question No. 3121.
+      - value:
+          date: 2025-08-08
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: AIIMS in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3330_7P90tL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-08-08
+        checked: 2026-12-05
+        note: Question No. 3330, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-08-08
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Cases of Dog Bites in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3422_4Uns5J.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-08-08
+        checked: 2026-12-05
+        note: Question No. 3422.
+      - value:
+          date: 2025-08-11
+          type: unstarred
+          ministry: Education
+          subject: Grant of Loan from HEFA
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3460_DSKnnz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-08-11
+        checked: 2026-12-05
+        note: Question No. 3460, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-08-12
+          type: unstarred
+          ministry: Rural Development
+          subject: Pension under NSAP
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3681_DNEmdV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-08-12
+        checked: 2026-12-05
+        note: Question No. 3681.
+      - value:
+          date: 2025-08-18
+          type: unstarred
+          ministry: Culture
+          subject: Digital Preservation and Promotion of Indian Art, Culture and Heritage
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3959_6Lf8MZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-08-18
+        checked: 2026-12-05
+        note: Question No. 3959.
+      - value:
+          date: 2025-08-19
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Implementation of Garima Grehs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4151_fq0zUf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-08-19
+        checked: 2026-12-05
+        note: Question No. 4151.
+      - value:
+          date: 2025-08-21
+          type: starred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Integration of MSMEs with Global Value Chains
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS417_qenq4w.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-08-21
+        checked: 2026-12-05
+        note: Question No. 417, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-01
+          type: unstarred
+          ministry: Tourism
+          subject: Development of Tourist Destinations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU153_vX0DyU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-12-01
+        checked: 2026-12-05
+        note: Question No. 153, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-01
+          type: unstarred
+          ministry: Finance
+          subject: Inflation and Unemployment
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU213_QOHV5R.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-12-01
+        checked: 2026-12-05
+        note: Question No. 213.
+      - value:
+          date: 2025-12-09
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Implementation of Legally Guaranteed MSP
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1600_tdoq1L.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-12-09
+        checked: 2026-12-05
+        note: Question No. 1600.
+      - value:
+          date: 2025-12-10
+          type: starred
+          ministry: Minority Affairs
+          subject: PM-Vikas Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS154_LkTw8L.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-12-10
+        checked: 2026-12-05
+        note: Question No. 154.
+      - value:
+          date: 2025-12-12
+          type: unstarred
+          ministry: Ayush
+          subject: Pharmacovigilance System for AYUSH Drugs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2226_AlB3Bv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-12-12
+        checked: 2026-12-05
+        note: Question No. 2226, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-16
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Support to Farmers affected by Climate-related Events
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2753_qXrq08.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-12-16
+        checked: 2026-12-05
+        note: Question No. 2753.
+      - value:
+          date: 2025-12-18
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: PM-JANMAN Scheme for PVTGs in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3209_TkOc7Y.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2025-12-18
+        checked: 2026-12-05
+        note: Question No. 3209.
+      - value:
+          date: 2026-01-29
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Assessment of overall Development of Tribals
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU165_sC6ETu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-01-29
+        checked: 2026-12-05
+        note: Question No. 165.
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Finance
+          subject: Unemployment and Inflation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU403_8BKitJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 403.
+      - value:
+          date: 2026-02-03
+          type: starred
+          ministry: Agriculture and Farmers Welfare
+          subject: Outstanding Farm Debt
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS47_xQd6ax.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-02-03
+        checked: 2026-12-05
+        note: Question No. 47.
+      - value:
+          date: 2026-02-03
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Implementation and Progress of the Production Linked Incentive (PLI) Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU601_tMrlXC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-02-03
+        checked: 2026-12-05
+        note: Question No. 601, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-02-04
+          type: unstarred
+          ministry: Communications
+          subject: Persistent Issues of Slow Mobile Data Speeds, Frequent Call Drops
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU894_t6sgAW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-02-04
+        checked: 2026-12-05
+        note: Question No. 894.
+      - value:
+          date: 2026-02-05
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Vacancy in Civil Aviation Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1133_Idknuz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-02-05
+        checked: 2026-12-05
+        note: Question No. 1133.
+      - value:
+          date: 2026-02-06
+          type: unstarred
+          ministry: Women and Child Development
+          subject: POSHAN Abhiyaan
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1377_2lNUSt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-02-06
+        checked: 2026-12-05
+        note: Question No. 1377.
+      - value:
+          date: 2026-02-09
+          type: unstarred
+          ministry: Finance
+          subject: Digital Payment Ecosystem
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1593_YxOIQ0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-02-09
+        checked: 2026-12-05
+        note: Question No. 1593.
+      - value:
+          date: 2026-02-10
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: New Farming Techniques and Digital Services
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1834_0NeS7G.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-02-10
+        checked: 2026-12-05
+        note: Question No. 1834.
+      - value:
+          date: 2026-02-12
+          type: starred
+          ministry: Housing and Urban Affairs
+          subject: Utilization of Funds under the Smart Cities Mission
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS189_fmfDeE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-02-12
+        checked: 2026-12-05
+        note: Question No. 189.
+      - value:
+          date: 2026-02-13
+          type: unstarred
+          ministry: Ayush
+          subject: Integration of AYUSH systems
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2305_5ITNvF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-02-13
+        checked: 2026-12-05
+        note: Question No. 2305.
+      - value:
+          date: 2026-03-09
+          type: unstarred
+          ministry: Finance
+          subject: Borrowing cuts on Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2735_hCzlNw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-03-09
+        checked: 2026-12-05
+        note: Question No. 2735.
+      - value:
+          date: 2026-03-11
+          type: unstarred
+          ministry: Communications
+          subject: Construction of Head Post Office Buildings in Malappuram District, Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3190_7jT1tt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-03-11
+        checked: 2026-12-05
+        note: Question No. 3190.
+      - value:
+          date: 2026-03-12
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Prices of Petrol, Diesel and LPG
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3433_fhovaO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-03-12
+        checked: 2026-12-05
+        note: Question No. 3433.
+      - value:
+          date: 2026-03-13
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Burden of Diabetes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3639_jrbeEN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-03-13
+        checked: 2026-12-05
+        note: Question No. 3639.
+      - value:
+          date: 2026-03-16
+          type: unstarred
+          ministry: Finance
+          subject: National R&D Expenditure and Intellectual Property Reforms
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3884_zzlEgx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-03-16
+        checked: 2026-12-05
+        note: Question No. 3884.
+      - value:
+          date: 2026-03-19
+          type: starred
+          ministry: Food Processing Industries
+          subject: Agro-Processing Clusters
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS392_8JS49y.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-03-19
+        checked: 2026-12-05
+        note: Question No. 392.
+      - value:
+          date: 2026-03-23
+          type: unstarred
+          ministry: Education
+          subject: Teacher Eligibility Test (TET)
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5011_ka49fk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 5011, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-03-27
+          type: unstarred
+          ministry: Law and Justice
+          subject: Vacancies in Subordinate Judiciary
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5722_5rroXr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-03-27
+        checked: 2026-12-05
+        note: Question No. 5722.
+      - value:
+          date: 2026-03-30
+          type: unstarred
+          ministry: Finance
+          subject: Stay Duration of NRI in the Country
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5921_6chsH2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-03-30
+        checked: 2026-12-05
+        note: Question No. 5921.
+      - value:
+          date: 2026-04-01
+          type: unstarred
+          ministry: Communications
+          subject: Review of Internal Controls in POSB Operations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6167_AEhbRs.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-04-01
+        checked: 2026-12-05
+        note: Question No. 6167.
+      - value:
+          date: 2026-04-02
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Annual Escalation of Toll Rates
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6402_wPEKEs.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-04-02
+        checked: 2026-12-05
+        note: Question No. 6402.
+      - value:
+          date: 2026-07-20
+          type: unstarred
+          ministry: Education
+          subject: Implementation of New Examination Scheme of CBSE
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU174_SD4CDn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-07-20
+        checked: 2026-12-05
+        note: Question No. 174.
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Cooperation
+          subject: Implementation of National Cooperation Policy, 2025
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU427_jBlRKs.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 427.
+      - value:
+          date: 2026-07-22
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Pax Silica Alliance
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU669_AArvdY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-07-22
+        checked: 2026-12-05
+        note: Question No. 669.
+      - value:
+          date: 2026-07-23
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Employment Opportunities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU913_UskpuB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-07-23
+        checked: 2026-12-05
+        note: Question No. 913.
+      - value:
+          date: 2026-07-24
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Mandatory Front-of-Package Warning Labels
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1098_S04hfi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-07-24
+        checked: 2026-12-05
+        note: Question No. 1098.
+      - value:
+          date: 2026-07-29
+          type: unstarred
+          ministry: Coal
+          subject: Coal Exchange Rules
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1821_rA3Hj0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-07-29
+        checked: 2026-12-05
+        note: Question No. 1821.
+      - value:
+          date: 2026-08-06
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: National Highway-66 in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3214_3vDWav.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-08-06
+        checked: 2026-12-05
+        note: Question No. 3214.
+      - value:
+          date: 2026-08-10
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Safety and Protection of Contractual Workers in Hazardous Industries
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3670_L92uh8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-08-10
+        checked: 2026-12-05
+        note: Question No. 3670.
+      - value:
+          date: 2026-08-12
+          type: starred
+          ministry: Minority Affairs
+          subject: Technical and Operational Difficulties in UMEED Portal
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS349_1xmEIq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: E T Mohammed Basheer, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4561
+          tier: 1
+        as_of: 2026-08-12
+        checked: 2026-12-05
+        note: Question No. 349.
+    debates:
+      - value:
+          date: 2024-07-01
+          title: Motion of Thanks on the President's Address
+          type: Motion of Thanks on the President's Address
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2024-07-01
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-01
+          title: Regarding need to appoint an independent commission to re-write school text books
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2024-07-01
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-26
+          title: Regarding enactment of exclusive legislation to prevent mob lynching
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2024-07-26
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-30
+          title: Regarding Landslide incident in Wayanad District, Kerala
+          type: Submissions by Members
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2024-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-31
+          title: Discussion on the Demand for Grant No. 85 under the control of the Ministry of Railways
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2024-07-31
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-05
+          title: Discussion on the Demands for Grants Nos. 43 and 44 under the control of the Ministry of Fisheries, Animal Husbandry and Dairying
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2024-08-05
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-08
+          title: Opposed the introduction of The Waqf (Amendment) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2024-08-08
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-03
+          title: Urge to govt to take immediate and effective steps to preserve the secular character of our country and ensure the safety and dignity of all communities
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2024-12-03
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-03
+          title: The Banking Laws (Amendment) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2024-12-03
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-11
+          title: Regarding reported non-implementation of reservation policy in recruitment of faculties in Central Educational Institutions in the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2024-12-11
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-13
+          title: Discussion on the glorious journey of 75 years of the Constitution of India
+          type: LS - Short Duration Discussions (Rule-193)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2024-12-13
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-17
+          title: Opposed the introduction of the (i) The Constitution (One Hundred and Twenty-Ninth Amendment) Bill, 2024 and (ii) The Union Territories Laws (Amendment) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2024-12-17
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-03
+          title: Motion of Thanks on the President's Address
+          type: Motion of Thanks on the President's Address
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-02-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-10
+          title: Regarding alleged adverse impact of new education policy
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-02-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-10
+          title: Urge upon to govt to take immediate steps to ensure that the anganwadi Workers, ANM Workers, ASHA Workers, and resource persons working under SERP & MEPMA schemes are provided fair wages in accordance with the minimun wages act
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-02-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-11
+          title: Request to govt take a decision to reopen the Maulana Azad Education Foundation
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: Request for Uniform Remuneration, Retirement Benefits, and Resolution of ASHA Workers' Agitation
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-11
+          title: Regarding need to ensure Nehru Yuva Kendra as a platform for youth empowerment and social harmony
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-03-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-12
+          title: The Oilfields (Regulation and Development) Amendment Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-03-12
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-12
+          title: Request to Protect Autonomy and Academic Freedom in Higher Education Sector
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-03-12
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-19
+          title: Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-03-19
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-21
+          title: Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers Welfare
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-03-21
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-24
+          title: The Finance Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-03-24
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: Regarding need to establish proposed Equal Opportunity Commission in the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: The Boilers Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-01
+          title: Regarding recent revision of text books
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-04-01
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-02
+          title: (i) The Waqf (Amendment) Bill, 2025 and (ii) The Mussalman Wakf (Repeal) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-04-02
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-03
+          title: The Protection of Interests in Aircraft Objects Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-04-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-29
+          title: Discussion on India's strong, successful and decisive 'Operation Sindoor' in response to terrorist attack in Pahalgam
+          type: LS - Short Duration Discussions (Rule-193)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-07-29
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-11
+          title: Regarding need for an inclusive Education System in the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-08-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-04
+          title: The Health Security Se National Security Cess Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-12-04
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-08
+          title: Discussion on the 150th Anniversary of the National Song �Vande Mataram�
+          type: LS - Short Duration Discussions (Rule-193)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-12-08
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-15
+          title: Regarding need to ensure strict adherence to Constitutional Provisions to safeguard the rights of minority community in the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-12-15
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-15
+          title: Supplementary Demands for Grants � First Batch for 2025-26
+          type: Demands for Grants
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-12-15
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-16
+          title: The Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2025-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-02
+          title: Regarding need to review the decision to the proposed closure of Manjeri Bazar Post Office and Vakkethodi post office in Malapuram district, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2026-02-02
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-12
+          title: The Industrial Relations Code (Amendment) Bill, 2026
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2026-02-12
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-11
+          title: Regarding need to conduct a feasibility study for establishment of a 100 bedded Employees' State Insurance (ESI) hospital in Malappuram district, Keral
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2026-03-11
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-11
+          title: Resolution regarding Removal of Speaker
+          type: Other
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2026-03-11
+        checked: 2026-12-05
+      - value:
+          date: 2026-04-16
+          title: The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The Delimitation Bill, 2026.
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2026-04-16
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-28
+          title: The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2026-07-28
+        checked: 2026-12-05
+      - value:
+          date: 2026-11-30
+          title: The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Debates (Participated in 42 Debates)
+        as_of: 2026-11-30
+        checked: 2026-12-05
+    bills:
+      - value:
+          title: The Aligarh Muslim University (Amendment) Bill, 2024 (Amendment of Section 12)
+          introduced: 2025-12-05
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2025-12-05
+        checked: 2026-12-05
+      - value:
+          title: The Prevention of Torture Bill, 2024
+          introduced: 2025-12-05
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2025-12-05
+        checked: 2026-12-05
+      - value:
+          title: The National Green Tribunal (Amendment) Bill, 2024 (Amendment of Section 15, etc.)
+          introduced: 2025-12-05
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: E T Mohammed Basheer"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2025-12-05
+        checked: 2026-12-05
+    committees:
+      - value:
+          committee: Joint Committee on the Foreign Contribution (Regulation) Amendment Bill, 2026
+          role: Member
+          from: 2026-09-03
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+          tier: 1
+          locator: "'Member, Joint Committee on the Foreign Contribution (Regulation) Amendment Bill, 2026', period '03 Sep 2026 onwards'"
+        as_of: 2026-09-03
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: India– Madagascar Parliamentary Friendship Group
+          role: Member
+          from: 2026-02-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+          tier: 1
+          locator: "'Member, India– Madagascar Parliamentary Friendship Group', period '25 Feb 2026 Onwards'"
+        as_of: 2026-02-25
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Joint Committee on the Viksit Bharat Shiksha Adhishthan Bill, 2025
+          role: Member
+          from: 2026-02-10
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+          tier: 1
+          locator: "'Member, Joint Committee on the Viksit Bharat Shiksha Adhishthan Bill, 2025', period '10-Feb-2026 -'"
+        as_of: 2026-02-10
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on Social Justice and Empowerment
+          role: Member
+          from: 2024-09-26
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+          tier: 1
+          locator: "'Member, Committee on Social Justice and Empowerment', period '26-Sep-2024 onwards'"
+        as_of: 2024-09-26
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+  - lok_sabha: 17
+    attendance_pct:
+      value: 94
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/17-lok-sabha/e-t-mohammed-basheer
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2019-06-01 to 2024-02-10."
+    attendance_state_avg:
+      value: 83
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/17-lok-sabha/e-t-mohammed-basheer
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 79
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/17-lok-sabha/e-t-mohammed-basheer
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    debates_count:
+      value: 102
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/17-lok-sabha/e-t-mohammed-basheer
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 78.5, national average 46.7.
+    questions_count:
+      value: 224
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/17-lok-sabha/e-t-mohammed-basheer
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 275, national average 210.
+    private_bills_count:
+      value: 5
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/17-lok-sabha/e-t-mohammed-basheer
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 4.8, national average 1.5.
+  - lok_sabha: 16
+    attendance_pct:
+      value: 82
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/16-lok-sabha/etmohammedbasheer
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2014-06-01 to 2019-02-13."
+    attendance_state_avg:
+      value: 77
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/16-lok-sabha/etmohammedbasheer
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2019-02-13
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 80
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/16-lok-sabha/etmohammedbasheer
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2019-02-13
+      checked: 2026-12-05
+    debates_count:
+      value: 92
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/16-lok-sabha/etmohammedbasheer
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 142.5, national average 67.1.
+    questions_count:
+      value: 319
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/16-lok-sabha/etmohammedbasheer
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 424, national average 293.
+    private_bills_count:
+      value: 4
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/16-lok-sabha/etmohammedbasheer
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 4.7, national average 2.3.
+  - lok_sabha: 15
+    attendance_pct:
+      value: 76
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/15-lok-sabha/etmohammedbasheer
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2009-06-03 to 2014-02-21."
+    attendance_state_avg:
+      value: 79
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/15-lok-sabha/etmohammedbasheer
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2014-02-21
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 76
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/15-lok-sabha/etmohammedbasheer
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2014-02-21
+      checked: 2026-12-05
+    debates_count:
+      value: 53
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/15-lok-sabha/etmohammedbasheer
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 69.4, national average 37.9.
+    questions_count:
+      value: 158
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/15-lok-sabha/etmohammedbasheer
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 416, national average 300.
+    private_bills_count:
+      value: 0
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: E. T. Mohammed Basheer"
+        url: https://prsindia.org/mptrack/15-lok-sabha/etmohammedbasheer
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 1.5, national average 0.8.

@@ -1,0 +1,623 @@
+affidavits:
+  - election_year: 2006
+    house: assembly
+    constituency: Tirur
+    document:
+      name: "MyNeta (ADR), Kerala 2006 affidavit: E T Mohammed Basheer, Tirur"
+      url: https://www.myneta.info/ker2006/candidate.php?candidate_id=66
+      tier: 2
+    education:
+      value:
+        qualification: BOARD OF SECONDARY EXAMINATION KERALA
+      source:
+        name: "MyNeta (ADR), Kerala 2006 affidavit: E T Mohammed Basheer, Tirur"
+        url: https://www.myneta.info/ker2006/candidate.php?candidate_id=66
+        tier: 2
+        locator: Educational Details
+      as_of: "2006"
+      checked: 2026-12-05
+      note: "Declared: 'BOARD OF SECONDARY EXAMINATION KERALA'. MyNeta category: 10th Pass."
+    assets:
+      movable:
+        value: 500384
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2006 affidavit: E T Mohammed Basheer, Tirur"
+          url: https://www.myneta.info/ker2006/candidate.php?candidate_id=66
+          tier: 2
+          locator: "Details of Movable Assets: Totals"
+        as_of: "2006"
+        checked: 2026-12-05
+        note: MyNeta shows no affidavit gross-total row for this table; the figure recorded is MyNeta's 'Totals'.
+      immovable:
+        value: 0
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2006 affidavit: E T Mohammed Basheer, Tirur"
+          url: https://www.myneta.info/ker2006/candidate.php?candidate_id=66
+          tier: 2
+          locator: "Details of Immovable Assets: Totals"
+        as_of: "2006"
+        checked: 2026-12-05
+      total:
+        value: 500384
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2006 affidavit: E T Mohammed Basheer, Tirur"
+          url: https://www.myneta.info/ker2006/candidate.php?candidate_id=66
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2006"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 100000
+          bank_deposits: 326913
+          investments: 43971
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2006 affidavit: E T Mohammed Basheer, Tirur"
+          url: https://www.myneta.info/ker2006/candidate.php?candidate_id=66
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2006"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': vehicles, other. Jewellery row ('40 GRAM') is listed with 'Rs 0' and '0*(Value Not Given)', so no jewellery amount is recorded. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 29,500."
+    liabilities:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2006 affidavit: E T Mohammed Basheer, Tirur"
+        url: https://www.myneta.info/ker2006/candidate.php?candidate_id=66
+        tier: 2
+        locator: "Details of Liabilities: Assets & Liabilities box"
+      as_of: "2006"
+      checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2006 affidavit: E T Mohammed Basheer, Tirur"
+          url: https://www.myneta.info/ker2006/candidate.php?candidate_id=66
+          tier: 2
+          locator: "Crime-O-Meter: No criminal cases"
+        as_of: "2006"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2006 affidavit: E T Mohammed Basheer, Tirur"
+          url: https://www.myneta.info/ker2006/candidate.php?candidate_id=66
+          tier: 2
+          locator: "Details of Criminal Cases: no criminal cases"
+        as_of: "2006"
+        checked: 2026-12-05
+      items: []
+  - election_year: 2009
+    house: lok_sabha
+    constituency: Ponnani
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2009 affidavit: E T Mohammed Basheer, Ponnani"
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1505
+      tier: 2
+    education:
+      value:
+        qualification: SSLC in 1964 from Board of Secondary Examination,Kerala
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2009 affidavit: E T Mohammed Basheer, Ponnani"
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1505
+        tier: 2
+        locator: Educational Details
+      as_of: "2009"
+      checked: 2026-12-05
+      note: "Declared: 'SSLC in 1964 from Board of Secondary Examination,Kerala'. MyNeta category: 10th Pass."
+    assets:
+      movable:
+        value: 305855
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2009 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1505
+          tier: 2
+          locator: "Details of Movable Assets: Totals"
+        as_of: "2009"
+        checked: 2026-12-05
+        note: MyNeta shows no affidavit gross-total row for this table; the figure recorded is MyNeta's 'Totals'.
+      immovable:
+        value: 300000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2009 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1505
+          tier: 2
+          locator: "Details of Immovable Assets: Totals"
+        as_of: "2009"
+        checked: 2026-12-05
+      total:
+        value: 605855
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2009 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1505
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2009"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 15000
+          bank_deposits: 276855
+          investments: 4000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2009 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1505
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2009"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': other. Vehicles row ('FORD CAR') and jewellery row ('80 GMS GOLD') are listed with 'Rs 0' and '0*(Value Not Given)', so no vehicles or jewellery amount is recorded. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 10,000."
+    liabilities:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2009 affidavit: E T Mohammed Basheer, Ponnani"
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1505
+        tier: 2
+        locator: "Details of Liabilities: Assets & Liabilities box"
+      as_of: "2009"
+      checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2009 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1505
+          tier: 2
+          locator: "Crime-O-Meter: No criminal cases"
+        as_of: "2009"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2009 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1505
+          tier: 2
+          locator: "Details of Criminal Cases: no criminal cases"
+        as_of: "2009"
+        checked: 2026-12-05
+      items: []
+  - election_year: 2014
+    house: lok_sabha
+    constituency: Ponnani
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2014 affidavit: E T Mohammed Basheer, Ponnani"
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=273
+      tier: 2
+    education:
+      value:
+        qualification: SSLC, 1964, Imbichihaji highschool , Palayam
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: E T Mohammed Basheer, Ponnani"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=273
+        tier: 2
+        locator: Educational Details
+      as_of: "2014"
+      checked: 2026-12-05
+      note: "Declared: 'SSLC, 1964, Imbichihaji highschool , Palayam'. MyNeta category: 10th Pass."
+    occupation_self:
+      value: Member Of Parliament
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: E T Mohammed Basheer, Ponnani"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=273
+        tier: 2
+        locator: Self Profession
+      as_of: "2014"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Housewife
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: E T Mohammed Basheer, Ponnani"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=273
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2014"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 9712000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=273
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2014"
+        checked: 2026-12-05
+      total:
+        value: 13216259
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=273
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2014"
+        checked: 2026-12-05
+    liabilities:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: E T Mohammed Basheer, Ponnani"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=273
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2014"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: E T Mohammed Basheer, Ponnani"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=273
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2014"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2012-2013
+          self: 719989
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=273
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2014"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=273
+          tier: 2
+          locator: "Crime-O-Meter: No criminal cases"
+        as_of: "2014"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=273
+          tier: 2
+          locator: "Details of Criminal Cases: no criminal cases"
+        as_of: "2014"
+        checked: 2026-12-05
+      items: []
+  - election_year: 2019
+    house: lok_sabha
+    constituency: Ponnani
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: E T Mohammed Basheer, Ponnani"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9238
+      tier: 2
+    education:
+      value:
+        qualification: SSLC 1964, Imbichi Naji High School Chaliyam
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: E T Mohammed Basheer, Ponnani"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9238
+        tier: 2
+        locator: Educational Details
+      as_of: "2019"
+      checked: 2026-12-05
+      note: "Declared: 'SSLC 1964, Imbichi Naji High School Chaliyam'. MyNeta category: 10th Pass."
+    occupation_self:
+      value: Member of Parliament
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: E T Mohammed Basheer, Ponnani"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9238
+        tier: 2
+        locator: Self Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: House Wife
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: E T Mohammed Basheer, Ponnani"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9238
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Member of Parliament. Spouse: House wife. Dependent: NIL."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: E T Mohammed Basheer, Ponnani"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9238
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2019"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 0
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9238
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      total:
+        value: 8103274
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9238
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2019"
+        checked: 2026-12-05
+    liabilities:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: E T Mohammed Basheer, Ponnani"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9238
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: E T Mohammed Basheer, Ponnani"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9238
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2018-2019
+          self: 712900
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9238
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9238
+          tier: 2
+          locator: "Crime-O-Meter: No criminal cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: E T Mohammed Basheer, Ponnani"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9238
+          tier: 2
+          locator: "Details of Criminal Cases: no criminal cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      items: []
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Malappuram
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+      tier: 2
+    education:
+      value:
+        qualification: SSLC Passed In 1964 from Imbichi Haji High School Chaliyam
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'SSLC Passed In 1964 from Imbichi Haji High School Chaliyam'. MyNeta category: 10th Pass."
+    occupation_self:
+      value: Parliment Member
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: House Wife
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Remuneration of Parliament Member. Spouse: House Wife. Dependent: No."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 11617980
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 20252293
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+    liabilities:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2023-2024
+          self: 1278680
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2022-2023
+          self: 1204370
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 871610
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 1231880
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 1264599
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: FIR 425/2021, Harbour Police Station,, Kochi-682003
+            court: Special ACJM (MPs MLAs) Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: E T Mohammed Basheer, Malappuram"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '425/2021, Harbour Police Station,, Kochi-682003'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Section 4(2)(e) R/W 5 Kerala Epidemic Diseases Ordinance 2020'. Descriptions are MyNeta's wording of the sections."
+asset_change:
+  - value: 105471
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2009 minus 2006)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total
+  - value: 12610404
+    derived: true
+    formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2014 minus 2009)
+    inputs:
+      - affidavits[2].assets.total
+      - affidavits[1].assets.total
+  - value: -5112985
+    derived: true
+    formula: affidavits[3].assets.total - affidavits[2].assets.total (rupees, 2019 minus 2014)
+    inputs:
+      - affidavits[3].assets.total
+      - affidavits[2].assets.total
+  - value: 12149019
+    derived: true
+    formula: affidavits[4].assets.total - affidavits[3].assets.total (rupees, 2024 minus 2019)
+    inputs:
+      - affidavits[4].assets.total
+      - affidavits[3].assets.total

@@ -1,0 +1,1425 @@
+affidavits:
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Vadakara
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+      tier: 2
+    education:
+      value:
+        qualification: MBA. WestFort.College, Thrissur, Calicut University - 2009 ,BBA Govt. College, Pattambi, Calicut University -
+        year: "2005"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'MBA. WestFort.College, Thrissur, Calicut University - 2009 ,BBA Govt. College, Pattambi, Calicut University - 2005'. MyNeta category: Post Graduate."
+    occupation_self:
+      value: Social Work , MLA
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Advocate
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: MLA - Salary and Allowances. Spouse: NIL. Dependent: NA."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 4100000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 9934524
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+    liabilities:
+      value: 1500000
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2022-2023
+          self: 897326
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 855432
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 682800
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 905894
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 39
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Pending (serial numbers 1 to 39)"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "The page's Crime-O-Meter shows 'Number of Criminal Cases: 47', which covers the 39 pending and 8 convicted case rows listed. 38 of the 39 pending cases are recorded below; pending case 38 is in gaps.yaml."
+      convicted_count:
+        value: 8
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Convicted"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CC.1699/2020
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "353"
+                description: Assault or criminal force to deter public servant from discharge of his duty
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '874/2020, TVPM City Cantonment'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.39, 121 KP ACT KEDO, 4(2) (j) KEDO (5) 2020'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1761/2020
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '914/2020, TVPM City Cantonment'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.39, 121 KP ACT KEDO, 4(2) (a) , 4(2) (e) KEDO 4(2)(j)'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1637/2020
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 3"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '868/2020, TVPM City Cantonment'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.117(E),39, 121 KP ACT KEDO 2020 4(2)(a), 4(2)(e), COVID 19 ADDL. REGULATION 2020, 3(i)'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1796/2020
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 4"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1077/2020, TVPM City Cantonment'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.39, 121, JKP Act KEDO 2020, 4(2)(a), 4(2)(e) 4 (2)(j), KEDO 2020(5)'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1403/2023
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 5"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '20/2021 ,TVPM City Cantonment'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.117(e) 77B , 39, 121 KP ACT KEDO 2020 4(2)(a), 4(2)(e) 4 (2)(j), KEDO 2020(5)'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1582/2016
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 6"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1133/2016, TVPM City Cantonment'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.39, 121 KP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 444/2020
+            court: JFCM III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "353"
+                description: Assault or criminal force to deter public servant from discharge of his duty
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 7"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '2108/19, TVPM City Museum'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.39, 121 KP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1632/2020
+            court: JFCM III
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 8"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '01/2021, TVPM City Museum'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.39, 121 KP Act , KEDO 2020,4 (2) (e), KEDO 2020 (5)'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: ST 2884/2023
+            court: JFCM III
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 9"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '808/2020, TVPM City Museum'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'KEDO 2020,4(2)(e), KEDO 2020 (5)'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 676/2021
+            court: JFCM III
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 10"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '707/2020, TVPM City Museum'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.31, 121 KP Act , KEDO 2020,4 (2) (e), KEDO 2020 (5)'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1648/2020
+            court: JFCM III
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 11"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '715/2020, TVPM City Museum'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.,39, 121 KP Act 2011, Sec. 4(2)(e), 5 Kerala Epidemic Diseases Ordinance 2020,'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1282/2022
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 12"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1104/2022, TVPM City Cantonment'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec. 39, 121 KP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 385/2023
+            court: JFCM III
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 13"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '214/2023, TVPM City Museum'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec. 39, 121 KP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 107/2024
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 14"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '32/2024, TVPM City Cantonment'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec. 39, 121 KP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 222/2022
+            court: CJM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 15"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '132/2022, TVPM City Museum'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: FIR 1372/2023, TVPM City Cantonment
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "332"
+                description: Voluntarily causing hurt to deter public servant from his duty
+              - act: Indian Penal Code
+                section: "333"
+                description: Voluntarily causing grievous hurt to deter public servant from his duty
+              - act: Indian Penal Code
+                section: "353"
+                description: Assault or criminal force to deter public servant from discharge of his duty
+              - act: Indian Penal Code
+                section: "326"
+                description: Voluntarily causing grievous hurt by dangerous weapons or means
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 16"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1372/2023, TVPM City Cantonment'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Sec. 77B, 39, 121 KP Act, Sec. 3(2) e Of PDPP Act, Under Investigation'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 472/2023
+            court: JFCM III,
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "332"
+                description: Voluntarily causing hurt to deter public servant from his duty
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 17"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1099/2022, TVPM City Museum'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec. 117 E, 39, 121 KP Act, Sec.3(2) e Of PDPP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: FIR 1374/2023, TVPM City Cantonment
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "353"
+                description: Assault or criminal force to deter public servant from discharge of his duty
+              - act: Indian Penal Code
+                section: "332"
+                description: Voluntarily causing hurt to deter public servant from his duty
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 18"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1374/2023, TVPM City Cantonment'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Sec.117 E, 39, 121 KP Act, Sec.3(2) e Of PDPP Act, Under Investigation'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 126/2023
+            court: JFCM III
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "332"
+                description: Voluntarily causing hurt to deter public servant from his duty
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 19"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1181/2022, TVPM City Museum'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.117 E, 39, 121 KP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1098/2022
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "353"
+                description: Assault or criminal force to deter public servant from discharge of his duty
+              - act: Indian Penal Code
+                section: "332"
+                description: Voluntarily causing hurt to deter public servant from his duty
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 20"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '680/2022, TVPM City Cantonment'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.77B , 39, 121 KP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: FIR 1373/2023, TVPM City Cantonment
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "323"
+                description: Punishment for voluntarily causing hurt
+              - act: Indian Penal Code
+                section: "353"
+                description: Assault or criminal force to deter public servant from discharge of his duty
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 21"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1373/2023, TVPM City Cantonment'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Sec.3(2) e Of PD PP Act, Under Investigation'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 107/2024
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 22"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '32/2024,TVPM City Cantonment'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.39, 121 KP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 73/2013
+            court: JFCM V
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "382"
+                description: Theft after preparation made for causing death, hurt or restraint in order to the committing of the theft
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 23"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '464/2010,TVPM City Museum'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 492/2023
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "285"
+                description: Negligent conduct with respect to fire or combustible matter
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 24"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '353/2023, TVPM City Museum'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.39, 121 KP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 77/2023 PT
+            court: 1- Addl. Chief Judicial Magistrate
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 25"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '686/2022, Kochi City Central PS'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 70/2022
+            court: ACJMC EKM(Special Court MP/MLA PT
+            sections:
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "144"
+                description: Joining unlawful assembly armed with deadly weapon
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 26"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '940/2020, Kochi City Hill Palace PS'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Section 4(2)(j) 4 (2)(e), KEDO, Next Hg Date 20.03.2024'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 516/2023
+            court: JFCM Kalamassery, Transfer to MP/MLA Court EKM) on 12-01-2024
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "506"
+                description: Punishment for criminal intimidation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 27"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr 420/2023, Kochi City Kalamassery'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Section 117E KP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 72/2023
+            court: ADDL.CJM EKM ( MP, MLA Court)
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 28"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1164/2020, EKM RL Aluwa'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'KEDO'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 92/2023
+            court: JFCM III Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "144"
+                description: Joining unlawful assembly armed with deadly weapon
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 29"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '569/2022,Palakkad town south'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.4, 6 KPWRAP Act, Next Purpose: for appearance of the accused Next Hearing Date 25-04-2024'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1400/2020
+            court: JFCM III Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 30"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '950/2020 ,Palakkad Town South'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Repeat NBW against all accused Issue 82 and 83 Cr.P.C against all accused. Next Purpose: NBW and 82 83 Steps Next Hearing Date 19-03-2024'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 613/2022
+            court: JFCM I Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 31"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '445/2022, Palakkad Kasaba'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Next hearing date 16-03-2024'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1934/2023
+            court: JFCM I Malappuram
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "145"
+                description: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 32"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '647/2021, Malappuram'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.4 (2) (e), 5 of KEDO Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 330/2022
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 33"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '320/2022, TVPM City Cantonment'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.117 (E) , 39 R/W 121 KP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 260/2022
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 34"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '245/2022, TVPM City Cantonment'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec. 39 R/W 121 KP Act and Sec. 4(2)(e), 5 Of KEDO Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1307/2021
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 35"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1383/2021, TVPM City Cantonment'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.4 (2) (e), 5 Of KEDO Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 513/2021
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 36"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '20/2021, TVPM City Cantonment'. Charges framed: 'Yes'. Other Details / Other Acts as declared: '117E, 77B, 39, R/W 121'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: ST 2922/2021
+            court: JFMC III, TVPM
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 37"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '808/2020, TVPM City Museum'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 97/23, Changed to 496/23
+            court: JFCM III
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 39"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1075/2022, Town South Palakkad'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 735/10
+            court: JFCM I Thrissur
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: Fined Rs.600
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: CC 506/2019
+            court: JFCM III Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "145"
+                description: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: Fined
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Other Details / Other Acts as declared: 'Sec. 4, 6 KPWRAP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 93/2021
+            court: ACJM Thalassery PT- CC
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "145"
+                description: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: Fined Rs.500
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 3"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Other Details / Other Acts as declared: 'Sec.118(e) Of KP Act, 4(2)(a) r/w 5 of KEDO 2020'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 892/21
+            court: JFCM Taliparamba
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "145"
+                description: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: Fined Rs. 800
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 4"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Other Details / Other Acts as declared: 'Sec.4(2)(e) (j) r/w 3(e) Of KEDO Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 655/2020
+            court: JFCM III, Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "336"
+                description: Act endangering life or personal safety of others
+              - act: Indian Penal Code
+                section: "337"
+                description: Causing hurt by act endangering life or personal safety of others
+              - act: Indian Penal Code
+                section: "338"
+                description: Causing grievous hurt by act endangering life or personal safety of others
+              - act: Indian Penal Code
+                section: "34"
+                description: Acts done by several persons in furtherance of common intention
+            charges_framed: null
+            status: convicted
+            sentence: Fined
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 6"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: CC 103/2019
+            court: JFCM II, Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: Fined RS 2000
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 7"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: CC 1039/23
+            court: JFCM II, Hosdurg
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: Fined
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shafi Parambil, Vadakara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 8"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Other Details / Other Acts as declared: 'Section 4(2)(e) r/w 3(b) of Kerala Epidemic Diseases Ordinance 2020'. Descriptions are MyNeta's wording of the sections."

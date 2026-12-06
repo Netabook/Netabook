@@ -1,0 +1,71 @@
+pc_id: pathanamthitta
+state: kerala
+number:
+  value: 17
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Kerala parliamentary constituencies table, entry 17 (PDF page 225)'
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Pathanamthitta
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Kerala parliamentary constituencies table, entry 17 (PDF page 225)'
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S11-17 header 'Pathanamthitta-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 100
+    name: Kanjirappally
+    district: Kottayam
+  - number: 101
+    name: Poonjar
+    district: Kottayam
+  - number: 111
+    name: Thiruvalla
+    district: Pathanamthitta
+  - number: 112
+    name: Ranni
+    district: Pathanamthitta
+  - number: 113
+    name: Aranmula
+    district: Pathanamthitta
+  - number: 114
+    name: Konni
+    district: Pathanamthitta
+  - number: 115
+    name: Adoor (SC)
+    district: Pathanamthitta
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "PC 17 entry (PDF page 225); assembly constituencies 100-101 under '10 – District : Kottayam' (PDF pages 218-219) and 111-115 under '12 – District : Pathanamthitta' (PDF page 220)"
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. District names are the 2008 district names.
+districts:
+  value:
+  - Kottayam
+  - Pathanamthitta
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Assembly constituencies 100-101 under '10 – District : Kottayam'; 111-115 under '12 – District : Pathanamthitta'"
+  as_of: '2008'
+  checked: '2026-12-05'

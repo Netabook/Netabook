@@ -1,0 +1,296 @@
+gaps:
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Rural Development, Ministry of Panchayati Raj"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=5126&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: name in Kannada or another regional language
+    looked_at:
+      - https://sansad.in/api_ls/member/5126?locale=en
+    reason: Not shown on any page this tool reads (Sansad English profile).
+  - section: elections
+    item: votes, vote %, margin, turnout, electors, NOTA for elections before 2024
+    looked_at:
+      - https://old.eci.gov.in/
+      - https://results.eci.gov.in/
+    reason: ECI's earlier statistical reports are on old.eci.gov.in, which refuses the connection; results.eci.gov.in does not serve these years. Only the result (won/lost) from MyNeta is recorded.
+  - section: elections
+    item: Assembly or Council elections contested, if not linked by MyNeta
+    looked_at:
+      - https://www.myneta.info/
+    reason: Only elections that MyNeta (ADR) links to the same person are recorded; an election MyNeta does not link would be missed, so absence is not confirmed.
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 5: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: none) but the 'IPC Sections Applicable' cell is empty; the only sections declared are other Acts ('Sec. 151 CrPC'), which have no description on the page. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 9: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 143, 147, 148, 283, 323, 506(i), 188, 149) but the page gives no description for section(s) 506(i). Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 24: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 341, 323, 325, 294B, 506(i)) but the page gives no description for section(s) 294B, 506(i). Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 26: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 143, 147, 447, 506(i), 188, 149) but the page gives no description for section(s) 506(i). Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 27: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 143, 147, 283, 294B, 506(i), 149) but the page gives no description for section(s) 294B, 506(i). Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 31: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: none) but the 'IPC Sections Applicable' cell is empty; the only sections declared are other Acts ('u/s 3 (1), of PDPP Act'), which have no description on the page. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 34: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 143, 283, 294B, 506(i), 149) but the page gives no description for section(s) 294B, 506(i). Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 36: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: none) but the 'IPC Sections Applicable' cell is empty; the only sections declared are other Acts ('U/s 147, 174(A) Railway Act'), which have no description on the page. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 45: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 143, 147., 153, 283, 149) but the page gives no description for section(s) 147.. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 54: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 143, 147, 283, 341, 323, 294B, 506(i), 427, 149) but the page gives no description for section(s) 294B, 506(i). Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 67: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: none) but the 'IPC Sections Applicable' cell is empty; the only sections declared are other Acts ('U/s 151 Cr PC'), which have no description on the page. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 68: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: none) but the 'IPC Sections Applicable' cell is empty; the only sections declared are other Acts ('U/s 117(e)KP Act'), which have no description on the page. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 76: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: none) but the 'IPC Sections Applicable' cell is empty; the only sections declared are other Acts ('u/s 151 Cr PC'), which have no description on the page. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 78: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: none) but the 'IPC Sections Applicable' cell is empty; the only sections declared are other Acts ('u/s 151 Cr PC'), which have no description on the page. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 82: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 143, 147, 188, 283, 506(i), 149) but the page gives no description for section(s) 506(i). Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 87: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: none) but the 'IPC Sections Applicable' cell is empty; the only sections declared are other Acts ('u/s 151 CrPC'), which have no description on the page. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 89: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 341, 294B, 34) but the page gives no description for section(s) 294B. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 92: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: none) but the 'IPC Sections Applicable' cell is empty; the only sections declared are other Acts ('u/s 3(i), 4 of PDPP Act'), which have no description on the page. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 113: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: none) but the 'IPC Sections Applicable' cell is empty; the only sections declared are other Acts ('u/s 3,2(e) of PDPP Act'), which have no description on the page. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 151: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 451, 294B, 34) but the page gives no description for section(s) 294B. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 152: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 141, 147, 149, 323, 294B, 427, 341 451, 34) but the page gives no description for section(s) 294B. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 177: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: none) but the 'IPC Sections Applicable' cell is empty; the only sections declared are other Acts ('Section 3(2)(e) of PDPP Act'), which have no description on the page. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2019 (Idukki) case 178: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: none) but the 'IPC Sections Applicable' cell is empty; the only sections declared are other Acts ('Section 3(2)(e) of PDPP Act'), which have no description on the page. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2024 (Idukki) case 10: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2275
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 143, 147, 447, 506(i), 188, 149) but the page gives no description for section(s) 506(i). Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2024 (Idukki) case 11: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2275
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 143, 147, 283, 506(i), 149) but the page gives no description for section(s) 506(i). Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2024 (Idukki) case 34: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2275
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: none) but the 'IPC Sections Applicable' cell is empty; the only sections declared are other Acts ('Section 3(2)(e) of PDPP Act'), which have no description on the page. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2024 (Idukki) case 35: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2275
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: none) but the 'IPC Sections Applicable' cell is empty; the only sections declared are other Acts ('Section 3(2)(e) of PDPP Act'), which have no description on the page. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2024 (Idukki) case 49: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2275
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 341, 323, 325, 294b, 506(i)) but the page gives no description for section(s) 294b, 506(i). Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2024 (Idukki) case 50: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2275
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 143, 283, 294b, 506(i),149) but the page gives no description for section(s) 294b, 506(i). Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2024 (Idukki) case 52: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2275
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 341, 294b, 506(1)) but the page gives no description for section(s) 294b, 506(1). Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2024 (Idukki) case 60: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2275
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 143, 147, 148, 506(ii), 353, 332, 149) but the page gives no description for section(s) 506(ii). Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2024 (Idukki) case 67: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2275
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (sections: 143, 147, 148, 323, 506, 294b, 427, 448, 149) but the page gives no description for section(s) 294b. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2024 (Idukki) case 4: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2275
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Convicted' (sections: none) but the 'IPC Sections Applicable' cell is empty; the only sections declared are other Acts ('Section 3(i), 4 of PDPP Act'), which have no description on the page. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2024 (Idukki) case 15: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2275
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a case under 'Cases where Convicted' (sections: 143, 147, 188, 283, 149) but the row shows no case number and no FIR number. Descriptions must come from India Code; indiacode.nic.in returned HTTP 403 and indiacode.gov.in failed TLS (unrecognized name) on 2026-12-05, so no description is recorded. Only the count is recorded."
+  - section: affidavits
+    item: assets split by self / spouse / dependents (by_holder)
+    looked_at: []
+    reason: MyNeta shows movable assets in separate columns per holder but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded.
+  - section: affidavits
+    item: original ECI affidavit links
+    looked_at:
+      - https://affidavit.eci.gov.in/
+    reason: MyNeta pages do not link to the ECI affidavits; affidavit.eci.gov.in is not read by this tool.
+  - section: parliament
+    item: question count difference
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/dean-kuriakose
+      - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5126
+    reason: PRS reports 170 questions and the Sansad search returns 164; the 164 listed come from Sansad. The two lists were not reconciled.
+  - section: parliament
+    item: debate titles with a corrupted character
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/dean-kuriakose
+    reason: The PRS page itself serves a replacement character (U+FFFD) inside 3 debate title(s), e.g. 'Regarding need to review decision to do away with the �Registered Post� system in the country'; the title is recorded as served, and the intended character (probably a dash) was not guessed.
+  - section: parliament
+    item: list of debates from sansad.in
+    looked_at:
+      - https://sansad.in/api_ls/debate/participation?mpsno=5126&loksabha=18&house=LS
+    reason: Sansad reports debate participation counts but no per-debate list endpoint was found; the debates listed come from PRS MP Track.
+  - section: parliament
+    item: committee memberships of earlier terms and full lists for earlier terms
+    looked_at: []
+    reason: Only counts are required for earlier Lok Sabhas; lists are recorded for the 18th only.
+  - section: mplads
+    item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+    looked_at:
+      - https://mplads.mospi.gov.in/
+      - https://mplads.gov.in/
+      - https://esakshi.mospi.gov.in/
+    reason: The MPLADS dashboard shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works reports carry no per-year released/unspent figures, no entitlement per year and no village or taluk field. Spent amounts per work are recorded only where the Works Completed report gives one amount. years is left empty.
+  - section: duties
+    item: DISHA district committee meetings held (per year, of 4 expected)
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      - https://erp.disha.gov.in/compliancepublic
+    reason: "Parked: the meeting data is per district per quarter, not per MP, and cannot be attributed to one MP (docs/parked.md item 2). meetings is left empty."
+  - section: duties
+    item: SAGY villages adopted (all phases)
+    looked_at:
+      - https://saanjhi.dord.gov.in/NationalReport.aspx
+    reason: The public SAGY portal lists gram panchayats by state, district and block but does not name the adopting MP; MP-wise data is behind logins (docs/parked.md item 13). Not recorded.
+  - section: duties
+    item: DISHA chair / co-chair roles
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+    reason: No row with constituency 'Idukki' and a name matching 'Dean Kuriakose' was found in the Keralam section of the DISHA list.
+  - section: constituency
+    item: assembly segments and districts
+    looked_at:
+      - https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    reason: The ECI Delimitation Order text for Keralam could not be parsed into a PC 13 'Idukki' entry (this tool reads the 'Table A / Table B' layout; 0 constituencies were parsed). The constituency file is not written.
+  - section: promises
+    item: MP's own statements
+    looked_at: []
+    reason: "Not produced by the ingest tool: tier 3 quotes need an official X/Facebook account listed in basics.yaml and a quote read from the post (see docs/research/mp-worker-brief.md)."
+  - section: promises
+    item: party-manifesto items for Idukki, Keralam or the MP's ministry
+    looked_at: []
+    reason: "Not produced by the ingest tool: needs the MP's own party site on the approved list and a page-level read of the manifesto; promises.yaml not written."
+  - section: elections
+    item: "vote % for Lok Sabha 2024 (Idukki)"
+    looked_at:
+      - https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls
+    reason: "Shown only in ECI Statistical Report 33 (Kerala / Idukki / ADV. DEAN KURIAKOSE: 52.02 over total valid votes). The election record takes one source (Report 32, which has the other fields), so the figure is not recorded here."

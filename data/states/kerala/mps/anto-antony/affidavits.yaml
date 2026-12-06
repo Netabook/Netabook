@@ -1,0 +1,580 @@
+affidavits:
+  - election_year: 2019
+    house: lok_sabha
+    constituency: Pathanamthitta
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+      tier: 2
+    education:
+      value:
+        qualification: Bachelor of Arts Degree. Kerala University .
+        year: "1978"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+        tier: 2
+        locator: Educational Details
+      as_of: "2019"
+      checked: 2026-12-05
+      note: "Declared: 'Bachelor of Arts Degree. Kerala University .1978'. MyNeta category: Graduate."
+    occupation_self:
+      value: Politician
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+        tier: 2
+        locator: Self Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: House wife
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Salary. Spouse: Tuition Fees. Dependent: NIL."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2019"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 4530159
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      immovable:
+        value: 1545984
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      total:
+        value: 6076143
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2019"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 90000
+          bank_deposits: 418310
+          investments: 45075
+          vehicles: 3000000
+          jewellery: 654000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2019"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 1,60,000; (b) LIC or other insurance Policies: 1,52,769."
+    liabilities:
+      value: 7723227
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2018-2019
+          self: 603343
+          spouse: 315801
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2017-2018
+          self: 604715
+          spouse: 309580
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          self: 602063
+          spouse: 278236
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2015-2016
+          self: 604202
+          spouse: 273548
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2014-2015
+          self: 601590
+          spouse: 223540
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: S.T.360/2019
+            court: Gram Nyayalay, Ranni
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '0295/18, Pamba Police Station Pathanamthitta District, Kerala'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Pathanamthitta
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+      tier: 2
+    education:
+      value:
+        qualification: Bachelor of Arts, Kerala University -
+        year: "1978"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'Bachelor of Arts, Kerala University - 1978'. MyNeta category: Graduate."
+    occupation_self:
+      value: Politician
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: House Wife
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Salary. Spouse: Tution Fees. Dependent: NA."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 3480983.28
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: Movable (3480983.28) plus immovable (8990873) does not equal the declared total (12471856); each figure is recorded as shown on the page.
+      immovable:
+        value: 8990873
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 12471856
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 90000
+          bank_deposits: 238205.3
+          investments: 45075
+          vehicles: 2500000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': jewellery, other. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 4,90,000; (b) LIC or other insurance Policies: 1,17,703."
+    liabilities:
+      value: 15673065.26
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2023-2024
+          self: 949190
+          spouse: 478530
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2022-2023
+          self: 988800
+          spouse: 410640
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 687640
+          spouse: 392460
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 1200000
+          spouse: 386680
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 1152359
+          spouse: 315605
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Pending: No Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      convicted_count:
+        value: 5
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Convicted"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CC951/2023
+            court: JFMC 1 Pathanamthitta
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+            charges_framed: null
+            status: convicted
+            sentence: Fined Rs 1400
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Other Details / Other Acts as declared: '118(e) KP Act 4(2),3(e), KEDO2020'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 950/2023
+            court: JFMC 1 Pathanamthitta
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+            charges_framed: null
+            status: convicted
+            sentence: Fined Rs 1500
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Other Details / Other Acts as declared: '118(e) KP Act 4(2),3(e), KEDO2020'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC946/2023
+            court: JFMC 1 Pathanamthitta
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+            charges_framed: null
+            status: convicted
+            sentence: Fined Rs 1400
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 3"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Other Details / Other Acts as declared: '118(e) KP Act 4(2),(a),5 KEDO2020'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 665/2021
+            court: JFMC 1 Pathanamthitta
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "145"
+                description: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "297"
+                description: Trespassing on burial places, etc.
+            charges_framed: null
+            status: convicted
+            sentence: Fined Rs 1400
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 4"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Other Details / Other Acts as declared: '118(e) KP Act 4(2),(a),5 KEDO2020'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1306/2021
+            court: JFMC 1 Pathanamthitta
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+            charges_framed: null
+            status: convicted
+            sentence: Fined Rs 2350
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Anto Antony, Pathanamthitta"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2309
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 5"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Other Details / Other Acts as declared: '118(e) KP Act 4(2),(a),5 KEDO2020'. Descriptions are MyNeta's wording of the sections."
+asset_change:
+  - value: 6395713
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2024 minus 2019)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total

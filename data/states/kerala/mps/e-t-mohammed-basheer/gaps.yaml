@@ -1,0 +1,174 @@
+gaps:
+  - section: basics
+    item: official X/Twitter and Facebook accounts
+    looked_at:
+      - https://sansad.in/api_ls/member/4561?locale=en
+    reason: Sansad's social fields are blank and no other tier 1/2 page names an account, so official_accounts is not listed.
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Social Justice & Empowerment"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Minority Affairs"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Hajj Committee of India Member, Central Wakf Council"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: "Sansad period '2013': a year alone is given, which could mean a start year or the whole tenure, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Standing Committee on Home Affairs"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Standing Committee on Human Resource Development"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: "Sansad period '2012': a year alone is given, which could mean a start year or the whole tenure, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: National Secretary, Indian Union Muslim League"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: "Sansad period '2011': a year alone is given, which could mean a start year or the whole tenure, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Chairman, Global Islamic Foundation for the Blind Pulikkal, Malappuram, Kerala"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Chairman, CH Centre, Thiruvananthapuram"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Political Affairs Committee of the Indian Union Muslim League"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Secretary, Indian Muslim League, Kerala State Committee"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: "Sansad period '2006': a year alone is given, which could mean a start year or the whole tenure, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Persons with Disabilities Act; Monitoring Committee (representing Kerala Legislature)"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Governing Council Kerala Agricultural University, (representing Kerala Legislature)"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Minister, Education, Government of Kerala"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: "Sansad period '1991-1996 & 2004-2006': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Kerala Legislative Assembly (four terms)"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: "Sansad period '1985 and 1991-2006': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: name in Kannada or another regional language
+    looked_at:
+      - https://sansad.in/api_ls/member/4561?locale=en
+    reason: Not shown on any page this tool reads (Sansad English profile).
+  - section: elections
+    item: votes, vote %, margin, turnout, electors, NOTA for elections before 2024 (2006 Assembly; 2009, 2014, 2019 Lok Sabha)
+    looked_at:
+      - https://old.eci.gov.in/
+      - https://results.eci.gov.in/
+    reason: ECI's earlier statistical reports are on old.eci.gov.in, which refuses the connection; results.eci.gov.in does not serve these years. The result (won/lost) from MyNeta is recorded.
+  - section: elections
+    item: Assembly elections of 1985 and 1991-2001 (Sansad lists Member, Kerala Legislative Assembly, four terms, '1985 and 1991-2006')
+    looked_at:
+      - https://www.myneta.info/
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: MyNeta (ADR) links one Assembly election to this person (Kerala 2006, Tirur), and that page is recorded. MyNeta has no page for the earlier Assembly elections, and Sansad gives no constituency or result for them, so they are not recorded.
+  - section: affidavits
+    item: assets split by self / spouse / dependents (by_holder)
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+    reason: MyNeta shows movable assets in separate columns per holder but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded.
+  - section: affidavits
+    item: original ECI affidavit links
+    looked_at:
+      - https://affidavit.eci.gov.in/
+    reason: MyNeta pages do not link to the ECI affidavits; affidavit.eci.gov.in is not read by this tool.
+  - section: parliament
+    item: debate titles with a corrupted character
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/e-t-mohammed-basheer
+    reason: The PRS page itself serves a replacement character (U+FFFD) inside 2 debate title(s), e.g. 'Supplementary Demands for Grants � First Batch for 2025-26'; the title is recorded as served, and the intended character (probably a dash) was not guessed.
+  - section: parliament
+    item: list of debates from sansad.in
+    looked_at:
+      - https://sansad.in/api_ls/debate/participation?mpsno=4561&loksabha=18&house=LS
+    reason: Sansad reports debate participation counts but no per-debate list endpoint was found; the debates listed come from PRS MP Track.
+  - section: parliament
+    item: committee memberships of earlier terms and full lists for earlier terms
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+    reason: Per the brief, committee lists are recorded for the 18th Lok Sabha and counts for earlier terms; earlier-term lists are not recorded.
+  - section: mplads
+    item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+    looked_at:
+      - https://mplads.mospi.gov.in/
+      - https://mplads.gov.in/
+      - https://esakshi.mospi.gov.in/
+    reason: The MPLADS dashboard shows 18th Lok Sabha term-to-date totals (recorded as notes) and the works reports carry no per-year released/unspent figures, no entitlement per year and no village or taluk field. Spent amounts per work are recorded where the Works Completed report gives one amount. years is left empty.
+  - section: duties
+    item: DISHA district committee meetings held (per year, of 4 expected)
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      - https://erp.disha.gov.in/compliancepublic
+    reason: "Parked: the meeting data is per district per quarter, not per MP, and cannot be attributed to one MP (docs/parked.md item 2). meetings is left empty."
+  - section: duties
+    item: SAGY villages adopted (all phases)
+    looked_at:
+      - https://saanjhi.dord.gov.in/NationalReport.aspx
+    reason: The public SAGY portal lists gram panchayats by state, district and block but does not name the adopting MP; MP-wise data is behind logins (docs/parked.md item 13). Not recorded.
+  - section: promises
+    item: MP's own statements
+    looked_at:
+      - https://sansad.in/api_ls/member/4561?locale=en
+    reason: "No official X/Facebook account is named on an approved page (Sansad social fields are blank), and tier 3 quotes need an account listed in basics.yaml; no quote recorded."
+  - section: promises
+    item: party-manifesto items for Malappuram, Keralam or the MP's ministry
+    looked_at:
+      - https://sansad.in/api_ls/member/4561?locale=en
+    reason: "needs owner approval: the party's own manifesto site (not on sources/approved.yaml); promises.yaml not written."
+  - section: affidavits
+    item: Kerala 2006 (Tirur) occupation (self) and income sources
+    looked_at:
+      - https://www.myneta.info/ker2006/candidate.php?candidate_id=66
+    reason: The MyNeta page shows no self profession and no sources-of-income section; occupation_self and income_sources are left out.
+  - section: affidavits
+    item: Lok Sabha 2009 (Ponnani) occupation (self) and income sources
+    looked_at:
+      - https://www.myneta.info/ls2009/candidate.php?candidate_id=1505
+    reason: The MyNeta page shows no self profession and no sources-of-income section; occupation_self and income_sources are left out.
+  - section: affidavits
+    item: Lok Sabha 2014 (Ponnani) income sources
+    looked_at:
+      - https://www.myneta.info/ls2014/candidate.php?candidate_id=273
+    reason: The MyNeta page shows no sources-of-income section; income_sources is left out.
+  - section: affidavits
+    item: Lok Sabha 2009 (Ponnani) and Kerala 2006 (Tirur) motor vehicle and jewellery values
+    looked_at:
+      - https://www.myneta.info/ls2009/candidate.php?candidate_id=1505
+      - https://www.myneta.info/ker2006/candidate.php?candidate_id=66
+    reason: The MyNeta pages list a car (2009) and jewellery (2009, 2006) with value shown as 'Rs 0' and '0*(Value Not Given)'; no declared value exists to record, so vehicles and jewellery are left out of the breakdown for those years.
+  - section: affidavits
+    item: movable assets total and category breakdown (cash, bank deposits, investments, vehicles) for Lok Sabha 2014, 2019 and 2024
+    looked_at:
+      - https://www.myneta.info/ls2014/candidate.php?candidate_id=273
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9238
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2303
+    reason: The 'Details of Movable Assets' table could not be read on the fetched MyNeta pages (the heading 'Data Readability Report of Movable Assets' appears with no rows), so the movable values were removed; the page's total and immovable figures are recorded.

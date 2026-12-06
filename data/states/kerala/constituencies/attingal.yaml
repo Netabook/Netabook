@@ -1,0 +1,70 @@
+pc_id: attingal
+state: kerala
+number:
+  value: 19
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Kerala parliamentary constituencies table, entry 19 (PDF page 225)'
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Attingal
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Kerala parliamentary constituencies table, entry 19 (PDF page 225)'
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S11-19 header 'Attingal-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 127
+    name: Varkala
+    district: Thiruvananthapuram
+  - number: 128
+    name: Attingal (SC)
+    district: Thiruvananthapuram
+  - number: 129
+    name: Chirayinkeezhu (SC)
+    district: Thiruvananthapuram
+  - number: 130
+    name: Nedumangad
+    district: Thiruvananthapuram
+  - number: 131
+    name: Vamanapuram
+    district: Thiruvananthapuram
+  - number: 136
+    name: Aruvikkara
+    district: Thiruvananthapuram
+  - number: 138
+    name: Kattakkada
+    district: Thiruvananthapuram
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "PC 19 entry (PDF page 225); assembly constituencies 127-131, 136 and 138 under '14 – District : Thiruvananthapuram' (PDF pages 222-223)"
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. District names are the 2008 district names.
+districts:
+  value:
+  - Thiruvananthapuram
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "PC 19 entry (PDF page 225); assembly constituencies 127-131, 136 and 138 under '14 – District : Thiruvananthapuram' (PDF pages 222-223)"
+  as_of: '2008'
+  checked: '2026-12-05'

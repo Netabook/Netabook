@@ -1,0 +1,70 @@
+pc_id: kollam
+state: kerala
+number:
+  value: 18
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Parliamentary Constituencies of Kerala, entry '18-Kollam' (PDF page 225)"
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Kollam
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Parliamentary Constituencies of Kerala, entry '18-Kollam' (PDF page 225)"
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S11-18 header 'Kollam-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 117
+    name: Chavara
+    district: Kollam
+  - number: 121
+    name: Punalur
+    district: Kollam
+  - number: 122
+    name: Chadayamangalam
+    district: Kollam
+  - number: 123
+    name: Kundara
+    district: Kollam
+  - number: 124
+    name: Kollam
+    district: Kollam
+  - number: 125
+    name: Eravipuram
+    district: Kollam
+  - number: 126
+    name: Chathannoor
+    district: Kollam
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "PC 18 entry in Part B (PDF page 225): 117, 121, 122, 123, 124, 125 and 126; assembly constituencies 117 to 126 under '13 – District : Kollam' (PDF page 221)"
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. District names are the 2008 district names.
+districts:
+  value:
+  - Kollam
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Assembly constituencies 117, 121, 122, 123, 124, 125, 126 under '13 – District : Kollam' (PDF page 221)"
+  as_of: '2008'
+  checked: '2026-12-05'

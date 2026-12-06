@@ -1,0 +1,235 @@
+mp_id: m-p-abdussamad-samadani
+name:
+  value: M P Abdussamad Samadani
+  source:
+    name: Sansad, Lok Sabha member biography (M P Abdussamad Samadani)
+    url: https://sansad.in/api_ls/member/5532?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: "Sansad lists the member as 'Dr. M P Abdussamad Samadani'; ECI Report 33 lists 'DR. M.P ABDUSSAMAD SAMADANI'; MyNeta 2024 lists 'Dr. M.P Abdussamad Samadani' (2019 record: 'Abdussamad Samadani'). The netabook roster form 'M P Abdussamad Samadani' is kept."
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Samadani&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1959-01-01
+  source:
+    name: Sansad, Lok Sabha member biography (M P Abdussamad Samadani)
+    url: https://sansad.in/api_ls/member/5532?locale=en
+    tier: 1
+    locator: "Date of birth: 01-Jan-1959"
+  as_of: 1959-01-01
+  checked: 2026-12-05
+party:
+  value: "Indian Union Muslim League "
+  source:
+    name: Sansad, Lok Sabha member biography (M P Abdussamad Samadani)
+    url: https://sansad.in/api_ls/member/5532?locale=en
+    tier: 1
+    locator: "Party: Indian Union Muslim League  (IUML)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Ponnani
+    source:
+      name: Sansad, Lok Sabha member biography (M P Abdussamad Samadani)
+      url: https://sansad.in/api_ls/member/5532?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 7
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-7 (State code S11 Kerala, PC 7); header 'Ponnani-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-7 header 'Constituency Name & Code: Ponnani-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5532?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5532?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+official_accounts:
+  - value: https://facebook.com/mpsamadani
+    source:
+      name: Sansad, Lok Sabha member biography (M P Abdussamad Samadani)
+      url: https://sansad.in/api_ls/member/5532?locale=en
+      tier: 1
+      locator: Facebook field
+    as_of: 2024-06
+    checked: 2026-12-05
+earlier_offices:
+  - value:
+      office: Member, Committee on Transport, Tourism and Culture
+      from: 2024-09-26
+      to: 2026-09-25
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (M P Abdussamad Samadani)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5532&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Transport, Tourism and Culture', period '26-Sep-2024 - 25-Sep-2026'"
+    as_of: 2026-09-25
+    checked: 2026-12-05
+  - value:
+      office: Member, Standing Committee on Science & Technology, Environment and Forests and Climate Change
+      from: 2021-09-13
+      to: "2024"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (M P Abdussamad Samadani)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5532&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Science & Technology, Environment and Forests and Climate Change', period '13 Sept. 2021 - 2024'"
+    as_of: "2024"
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 17th Lok Sabha (Ponnani)
+      from: 2021-07-19
+      to: 2024-06-05
+    source:
+      name: "PRS Legislative Research, MP Track, 17th Lok Sabha: M.P. Abdussamad Samadani"
+      url: https://prsindia.org/mptrack/17-lok-sabha/mp-abdussamad-samadani
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2024-06-05
+    checked: 2026-12-05
+  - value:
+      office: Elected to Lok Sabha in a bye-election
+      from: 2021-05
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (M P Abdussamad Samadani)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5532&locale=en
+      tier: 1
+      locator: "Positions held: 'Elected to Lok Sabha in a bye-election', period 'May 2021'"
+    as_of: 2021-05
+    checked: 2026-12-05
+    note: Sansad gives one date ('May 2021') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member, Kerala Legislative Assembly
+      from: "2011"
+      to: "2016"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (M P Abdussamad Samadani)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5532&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Kerala Legislative Assembly', period '2011-2016'"
+    as_of: "2016"
+    checked: 2026-12-05
+  - value:
+      office: Convenor, Sub-Committee of HRD, Standing Committees on Universities & Higher Education
+      from: 2002-01-01
+      to: "2004"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (M P Abdussamad Samadani)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5532&locale=en
+      tier: 1
+      locator: "Positions held: 'Convenor, Sub-Committee of HRD, Standing Committees on Universities & Higher Education', period '01-Jan-2002 - 2004'"
+    as_of: "2004"
+    checked: 2026-12-05
+  - value:
+      office: Member, Standing Committee on Defence
+      from: "1995"
+      to: "1996"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (M P Abdussamad Samadani)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5532&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Defence', period '1995 - 1996'"
+    as_of: "1996"
+    checked: 2026-12-05
+  - value:
+      office: Member, Rajya Sabha (Two Terms)
+      from: "1994"
+      to: "2006"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (M P Abdussamad Samadani)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5532&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Rajya Sabha (Two Terms)', period '1994-2006'"
+    as_of: "2006"
+    checked: 2026-12-05
+  - value:
+      office: Member, Zila Parishad in Kerala
+      from: "1991"
+      to: "1994"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (M P Abdussamad Samadani)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5532&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Zila Parishad in Kerala', period '1991-1994'"
+    as_of: "1994"
+    checked: 2026-12-05
+current_roles:
+  - value:
+      role: Member
+      body: Committee on Communications and Information Technology
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (M P Abdussamad Samadani)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5532&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Communications and Information Technology', period '26 Sep 2026 onwards'"
+    as_of: 2026-09-26
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: India-Algeria Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (M P Abdussamad Samadani)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5532&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, India-Algeria Parliamentary Friendship Group', period '25 Feb 2026 onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: samadani@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (M P Abdussamad Samadani)
+      url: https://sansad.in/api_ls/member/5532?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad also lists mpsamadani@gmail.com.
+  address:
+    value: 1202 Ganga Dr. B.D. Marg New Delhi NCT of Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (M P Abdussamad Samadani)
+      url: https://sansad.in/api_ls/member/5532?locale=en
+      tier: 1
+      locator: Present address
+    as_of: 2026-12-05
+    checked: 2026-12-05
+photo:
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Mp_abdussamad_samadani.jpg/500px-Mp_abdussamad_samadani.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:Mp_abdussamad_samadani.jpg
+  license: CC BY-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-sa/4.0
+  author: DigitalJimshad
+  checked: 2026-12-05

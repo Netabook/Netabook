@@ -1,0 +1,301 @@
+mp_id: n-k-premachandran
+name:
+  value: N K Premachandran
+  source:
+    name: Sansad, Lok Sabha member biography (N K Premachandran)
+    url: https://sansad.in/api_ls/member/3754?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: "Sansad lists the member as 'Shri N K Premachandran'. ECI (General Election 2024, Statistical Report 33) and MyNeta (2024 affidavit) spell the name 'N K PREMACHANDRAN'; MyNeta's 2019 page spells it 'Premachandran N K' and its 2014 page 'N.K.PREMACHANDRAN'. The Sansad form, which differs from ECI only in letter case, is kept."
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Premachandran&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1960-05-25
+  source:
+    name: Sansad, Lok Sabha member biography (N K Premachandran)
+    url: https://sansad.in/api_ls/member/3754?locale=en
+    tier: 1
+    locator: "Date of birth: 25-May-1960"
+  as_of: 1960-05-25
+  checked: 2026-12-05
+party:
+  value: Revolutionary Socialist Party
+  source:
+    name: Sansad, Lok Sabha member biography (N K Premachandran)
+    url: https://sansad.in/api_ls/member/3754?locale=en
+    tier: 1
+    locator: "Party: Revolutionary Socialist Party (RSP)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Kollam
+    source:
+      name: Sansad, Lok Sabha member biography (N K Premachandran)
+      url: https://sansad.in/api_ls/member/3754?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 18
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-18 (State code S11 Kerala, PC 18); header 'Kollam-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-18 header 'Constituency Name & Code: Kollam-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/3754?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/3754?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+official_accounts:
+  - value: https://www.facebook.com/nkpremachandran/
+    source:
+      name: Sansad, Lok Sabha member biography (N K Premachandran)
+      url: https://sansad.in/api_ls/member/3754?locale=en
+      tier: 1
+      locator: Facebook field
+    as_of: 2024-06
+    checked: 2026-12-05
+earlier_offices:
+  - value:
+      office: Member of Parliament, 17th Lok Sabha (Kollam)
+      from: 2019-05-23
+      to: 2024-06-05
+    source:
+      name: "PRS Legislative Research, MP Track, 17th Lok Sabha: N.K.Premachandran"
+      url: https://prsindia.org/mptrack/17-lok-sabha/nkpremachandran
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2024-06-05
+    checked: 2026-12-05
+  - value:
+      office: Member, Joint Committee on Food Management in Parliament House Complex
+      from: 2014-09-15
+      to: 2019-05-25
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (N K Premachandran)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Joint Committee on Food Management in Parliament House Complex', period '15 Sep. 2014 - 25 May 2019'"
+    as_of: 2019-05-25
+    checked: 2026-12-05
+  - value:
+      office: Member, Standing Committee on Human Resource Development
+      from: 2014-09-01
+      to: 2019-05-25
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (N K Premachandran)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Human Resource Development', period '1 Sep. 2014 - 25 May 2019'"
+    as_of: 2019-05-25
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 16th Lok Sabha (Kollam)
+      from: 2014-05-18
+      to: 2019-05-20
+    source:
+      name: "PRS Legislative Research, MP Track, 16th Lok Sabha: N.K.Premachandran"
+      url: https://prsindia.org/mptrack/16-lok-sabha/nkpremachandran
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2019-05-20
+    checked: 2026-12-05
+  - value:
+      office: Cabinet Minister, Water Resources, Govt. of Kerala
+      from: "2006"
+      to: "2011"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (N K Premachandran)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      tier: 1
+      locator: "Positions held: 'Cabinet Minister, Water Resources, Govt. of Kerala', period '2006 - 2011'"
+    as_of: "2011"
+    checked: 2026-12-05
+  - value:
+      office: Member, Kerala Legislative Assembly
+      from: "2006"
+      to: "2011"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (N K Premachandran)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Kerala Legislative Assembly', period '2006 - 2011'"
+    as_of: "2011"
+    checked: 2026-12-05
+  - value:
+      office: Member, Rajya Sabha
+      from: "2000"
+      to: "2006"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (N K Premachandran)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Rajya Sabha', period '2000 - 2006'"
+    as_of: "2006"
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 12th Lok Sabha
+      from: "1998"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (N K Premachandran)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      tier: 1
+      locator: "Positions held: 'Elected to 12th Lok Sabha', period '1998'"
+    as_of: "1998"
+    checked: 2026-12-05
+    note: Sansad gives the year only.
+  - value:
+      office: Member of Parliament, 11th Lok Sabha
+      from: "1996"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (N K Premachandran)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      tier: 1
+      locator: "Positions held: 'Elected to 11th Lok Sabha', period '1996'"
+    as_of: "1996"
+    checked: 2026-12-05
+    note: Sansad gives the year only.
+current_roles:
+  - value:
+      role: President
+      body: India– Madagascar Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (N K Premachandran)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      tier: 1
+      locator: "Positions held: 'President, India– Madagascar Parliamentary Friendship Group', period '25 Feb 2026 Onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: The Select Committee on the Jan Vishwas (Amendment Of Provisions) Bill,2025
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (N K Premachandran)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, The Select Committee on the Jan Vishwas (Amendment Of Provisions) Bill,2025', period '01-Oct-2025 -'"
+    as_of: 2025-10-01
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Subordinate Legislation
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (N K Premachandran)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Subordinate Legislation', period '14-May-2025 -'"
+    as_of: 2025-05-14
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Finance
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (N K Premachandran)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Finance', period '26-Sep-2024 onwards'"
+    as_of: 2024-09-26
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Standing Committee on External Affairs
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (N K Premachandran)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on External Affairs', period '13 Sept. 2020 onwards'"
+    as_of: 2020-09-13
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: General Purposes Committee, Lok Sabha
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (N K Premachandran)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, General Purposes Committee, Lok Sabha', period '21 Nov. 2019 onwards'"
+    as_of: 2019-11-21
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Standing Committee on Chemicals & Fertilisers
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (N K Premachandran)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Chemicals & Fertilisers', period '13 Sept. 2019 onwards'"
+    as_of: 2019-09-13
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Panel of Chairpersons, Lok Sabha
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (N K Premachandran)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=3754&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Panel of Chairpersons, Lok Sabha', period '3 July 2019 onwards'"
+    as_of: 2019-07-03
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: nk.premachandran@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (N K Premachandran)
+      url: https://sansad.in/api_ls/member/3754?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad also lists nkprem07@gmail.com.
+  address:
+    value: "40,  Canning Lane, New Delhi NCT of Delhi"
+    source:
+      name: Sansad, Lok Sabha member biography (N K Premachandran)
+      url: https://sansad.in/api_ls/member/3754?locale=en
+      tier: 1
+      locator: "Present address (presentFaddr, copied as served; presentLaddr is '110001')"
+    as_of: 2026-12-05
+    checked: 2026-12-05
+photo:
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/NK_PREMACHANDRAN.rotated.rotated.jpg/500px-NK_PREMACHANDRAN.rotated.rotated.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:NK_PREMACHANDRAN.rotated.rotated.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  author: Fotokannan
+  checked: 2026-12-05

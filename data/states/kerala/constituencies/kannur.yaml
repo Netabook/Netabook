@@ -1,0 +1,70 @@
+pc_id: kannur
+state: kerala
+number:
+  value: 2
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Parliamentary Constituencies of Kerala, entry '2 –Kannur' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Kannur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Parliamentary Constituencies of Kerala, entry '2 –Kannur' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S11-2 header 'Kannur-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 8
+    name: Taliparamba
+    district: Kannur
+  - number: 9
+    name: Irikkur
+    district: Kannur
+  - number: 10
+    name: Azhikode
+    district: Kannur
+  - number: 11
+    name: Kannur
+    district: Kannur
+  - number: 12
+    name: Dharmadam
+    district: Kannur
+  - number: 15
+    name: Mattannur
+    district: Kannur
+  - number: 16
+    name: Peravoor
+    district: Kannur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "PC 2 entry in Part B (PDF page 224): 8, 9, 10, 11, 12, 15 and 16; assembly constituency 8 under '2 – District : Kannur' (PDF page 210) and 9, 10, 11, 12, 15, 16 (PDF page 211)"
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. District names are the 2008 district names.
+districts:
+  value:
+  - Kannur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Assembly constituencies 8, 9, 10, 11, 12, 15, 16 under '2 – District : Kannur' (PDF pages 210-211)"
+  as_of: '2008'
+  checked: '2026-12-05'

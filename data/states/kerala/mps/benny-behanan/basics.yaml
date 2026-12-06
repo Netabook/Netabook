@@ -1,0 +1,206 @@
+mp_id: benny-behanan
+name:
+  value: Benny Behanan
+  source:
+    name: Sansad, Lok Sabha member biography (Benny Behanan)
+    url: https://sansad.in/api_ls/member/5124?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: "Sansad lists the member as 'Shri Benny Behanan'. ECI (2024 statistical reports, in capitals) and MyNeta (ADR) give the same spelling, 'Benny Behanan'."
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Behanan&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1952-08-22
+  source:
+    name: Sansad, Lok Sabha member biography (Benny Behanan)
+    url: https://sansad.in/api_ls/member/5124?locale=en
+    tier: 1
+    locator: "Date of birth: 22-Aug-1952"
+  as_of: 1952-08-22
+  checked: 2026-12-05
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Benny Behanan)
+    url: https://sansad.in/api_ls/member/5124?locale=en
+    tier: 1
+    locator: "Party: Indian National Congress (INC)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Chalakudy
+    source:
+      name: Sansad, Lok Sabha member biography (Benny Behanan)
+      url: https://sansad.in/api_ls/member/5124?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 11
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-11 (State code S11 Kerala, PC 11); header 'Chalakudy-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-11 header 'Constituency Name & Code: Chalakudy-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5124?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5124?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+official_accounts:
+  - value: https://facebook.com/BennyBehananMP
+    source:
+      name: Sansad, Lok Sabha member biography (Benny Behanan)
+      url: https://sansad.in/api_ls/member/5124?locale=en
+      tier: 1
+      locator: Facebook field
+    as_of: 2024-06
+    checked: 2026-12-05
+earlier_offices:
+  - value:
+      office: Member of Parliament, 17th Lok Sabha (Chalakudy)
+      from: 2019-05-23
+      to: 2024-06-05
+    source:
+      name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Benny Behanan"
+      url: https://prsindia.org/mptrack/17-lok-sabha/benny-behanan
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2024-06-05
+    checked: 2026-12-05
+  - value:
+      office: Member, District Council
+      from: "1991"
+      to: "1993"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Benny Behanan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5124&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, District Council', period '1991-1993'"
+    as_of: "1993"
+    checked: 2026-12-05
+  - value:
+      office: Member, Kerala Legislative Assembly
+      from: "1982"
+      to: "1987"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Benny Behanan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5124&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Kerala Legislative Assembly (Two Terms)', period '1982-1987, 2011-2016'"
+    as_of: "1987"
+    checked: 2026-12-05
+  - value:
+      office: Member, Kerala Legislative Assembly
+      from: "2011"
+      to: "2016"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Benny Behanan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5124&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Kerala Legislative Assembly (Two Terms)', period '1982-1987, 2011-2016'"
+    as_of: "2016"
+    checked: 2026-12-05
+current_roles:
+  - value:
+      role: Member
+      body: Brazil Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Benny Behanan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5124&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Brazil Parliamentary Friendship Group', period '25 Feb 2026 onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: the Joint Committee on Offices of Profit (Eighteenth Lok Sabha)
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Benny Behanan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5124&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, the Joint Committee on Offices of Profit (Eighteenth Lok Sabha)', period '08-Oct-2024 onwards'"
+    as_of: 2024-10-08
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: committee on Petroleum and Natural Gas
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Benny Behanan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5124&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, committee on Petroleum and Natural Gas', period '26-Sep-2024 onwards'"
+    as_of: 2024-09-26
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Standing Committee on Housing and Urban Affairs
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Benny Behanan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5124&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Housing and Urban Affairs', period '13 Sept. 2019 onwards'"
+    as_of: 2019-09-13
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Joint Committee on Offices of Profit
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Benny Behanan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5124&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Joint Committee on Offices of Profit', period '16 Sept. 2019 onwards'"
+    as_of: 2019-09-16
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: benny.behanan@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Benny Behanan)
+      url: https://sansad.in/api_ls/member/5124?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad also lists bennybehananinc@gmail.com.
+  address:
+    value: Flat No.1102, 11th Floor, Kosi Block, BKS Marg, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (Benny Behanan)
+      url: https://sansad.in/api_ls/member/5124?locale=en
+      tier: 1
+      locator: Present address
+    as_of: 2026-12-05
+    checked: 2026-12-05

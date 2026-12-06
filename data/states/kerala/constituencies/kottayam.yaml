@@ -1,0 +1,71 @@
+pc_id: kottayam
+state: kerala
+number:
+  value: 14
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Parliamentary Constituencies of Kerala, entry '14- Kottayam' (PDF page 225)"
+  as_of: '2008'
+  checked: '2026-12-06'
+name:
+  value: Kottayam
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Parliamentary Constituencies of Kerala, entry '14- Kottayam' (PDF page 225)"
+  as_of: '2008'
+  checked: '2026-12-06'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S11-14 header 'Kottayam-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-06'
+assembly_segments:
+  value:
+  - number: 85
+    name: Piravom
+    district: Ernakulam
+  - number: 93
+    name: Pala
+    district: Kottayam
+  - number: 94
+    name: Kaduthuruthy
+    district: Kottayam
+  - number: 95
+    name: Vaikom (SC)
+    district: Kottayam
+  - number: 96
+    name: Ettumanoor
+    district: Kottayam
+  - number: 97
+    name: Kottayam
+    district: Kottayam
+  - number: 98
+    name: Puthuppally
+    district: Kottayam
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "PC 14 entry in Part B (PDF page 225): '85-Piravom, 93- Pala, 94- Kaduthuruthy 95-,Vaikom (SC), 96- Ettumanoor, 97- Kottayam and 98- Puthuppally'; 85 listed under '8 – District : Ernakulam' (PDF page 217); 93-97 under '10 – District : Kottayam' (PDF page 218); 98 under the same district heading (PDF page 219)"
+  as_of: '2008'
+  checked: '2026-12-06'
+  note: "Segment names as spelled in the 2008 order; '(SC)' marks a seat reserved for Scheduled Castes. District names are the 2008 district names."
+districts:
+  value:
+  - Ernakulam
+  - Kottayam
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Assembly constituency 85 under '8 – District : Ernakulam' (PDF page 217); 93-98 under '10 – District : Kottayam' (PDF pages 218-219)"
+  as_of: '2008'
+  checked: '2026-12-06'

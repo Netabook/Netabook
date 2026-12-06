@@ -1,0 +1,2680 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      value: 86
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2024-06-24 to 2026-12-03."
+    attendance_state_avg:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      value: 33
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 35, national average 21.7.
+    questions_count:
+      value: 165
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 141, national average 120. Sansad questions search returns 163 questions for this member in the 18th Lok Sabha; those 163 are listed below.
+    private_bills_count:
+      value: 3
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 1.4, national average 0.4.
+    questions:
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Finance
+          subject: Unprecedented Fall of Stock Prices
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU26_hwkW5f.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 26, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Education
+          subject: Revision of NCERT Textbook
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU56_I8j3Di.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 56, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Education
+          subject: Disaffiliation of Schools by CBSE
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU76_aI4P8a.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 76.
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Finance
+          subject: Centrally Sponsored Schemes for Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU217_Rzxr6b.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 217.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Railways
+          subject: Loco Pilots of Southern Railways
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU337_5MZiXU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 337.
+      - value:
+          date: 2024-07-25
+          type: starred
+          ministry: Jal Shakti
+          subject: Delay of JJM Works in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS50_NvCaXn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 50.
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Cancellations of Flights at Kerala Airports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU622_rW5am9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 622.
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Power
+          subject: Soaring Electricity Demand in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU685_g3dU69.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 685.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Sickle Cell Anaemia Diseaese
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU711_u2TFja.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 711.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Outbreaks of Hepatitis A in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU849_JNlS2K.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 849.
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Culture
+          subject: Rock Carving in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU979_BU6mh2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 979.
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Education
+          subject: Multilingual Education
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1146_LK228b.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 1146.
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Help to Fishermen
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1184_zqjLBg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1184.
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Indian Patent Office
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1355_VFVc0D.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1355.
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Railways
+          subject: Ernakulam-Shoranur Third Track
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1498_R4pE0G.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1498.
+      - value:
+          date: 2024-08-01
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Shortage of Pilots
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1684_wM53N9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 1684.
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: External Affairs
+          subject: Rescue of Indian Workers in Italy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1906_PudkAG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 1906, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: External Affairs
+          subject: Rescue of victims of online recruitment frauds
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2048_yJhZLM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 2048.
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Tourism
+          subject: Domestic Tourist Arrival in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2151_d0rmbP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2151.
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Education
+          subject: Revision of NCERT Textbooks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2286_L2n51g.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2286, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-08-07
+          type: unstarred
+          ministry: Railways
+          subject: No Development in Palakkad Division
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2616_dj4G0h.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-08-07
+        checked: 2026-12-05
+        note: Question No. 2616.
+      - value:
+          date: 2024-08-08
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Safety Protocol
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2887_ORPUcS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-08-08
+        checked: 2026-12-05
+        note: Question No. 2887.
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Death in Attapadi in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2997_4vxnwp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 2997.
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Cases of Lung Cancer
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3158_QnYEEt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 3158.
+      - value:
+          date: 2024-11-25
+          type: starred
+          ministry: Environment, Forest and Climate Change
+          subject: Demarcation of Ecological Sensitive Areas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS7_28qRjl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 7.
+      - value:
+          date: 2024-11-25
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Final Notification on Western Ghats
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU155_OwtVCD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 155, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-11-25
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Discussions with Trade Unions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU160_j65Phw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 160.
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Information and Broadcasting
+          subject: E-auction for Private FM Channels
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU329_qhN26E.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 329.
+      - value:
+          date: 2024-11-28
+          type: unstarred
+          ministry: Power
+          subject: Electricity Supply in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU537_0RGYxS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 537.
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: External Affairs
+          subject: Repatriation of Indians by United States
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU763_iu8KMz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 763.
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Draft Notification on ESA
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1004_vpnxpf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 1004.
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Finance
+          subject: Shortage of Staff in SBI
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1111_VNRqT6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 1111, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Centralized Database for Rubber Plantations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1215_FQ7sGy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1215.
+      - value:
+          date: 2024-12-04
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Buying of Rice by States directly from FCI
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1454_PEBLDB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-04
+        checked: 2026-12-05
+        note: Question No. 1454.
+      - value:
+          date: 2024-12-05
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: National Urban Digital Mission
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1727_sZnzGN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-05
+        checked: 2026-12-05
+        note: Question No. 1727.
+      - value:
+          date: 2024-12-06
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Reduction in Price of Cancer Drugs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1952_mtQhcK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-06
+        checked: 2026-12-05
+        note: Question No. 1952.
+      - value:
+          date: 2024-12-09
+          type: unstarred
+          ministry: Education
+          subject: Reforms in Entrance Examinations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2103_U3MFpp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-09
+        checked: 2026-12-05
+        note: Question No. 2103, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Heavy Industries
+          subject: Phase-III of FAME Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2448_7DstiP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2448, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Rural Development
+          subject: Self-surveys under PMAY-G
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2449_Q9DGLW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2449.
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Railways
+          subject: Master Clock System
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2551_DZTnhb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2551.
+      - value:
+          date: 2024-12-12
+          type: unstarred
+          ministry: Power
+          subject: Additional Demand of Power
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2851_fC6RhQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-12
+        checked: 2026-12-05
+        note: Question No. 2851.
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: Ayush
+          subject: Propagation of Ayurveda
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3064_CqeFfL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 3064.
+      - value:
+          date: 2024-12-16
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Change in Unemployment Rate
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3330_SRtiWk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-16
+        checked: 2026-12-05
+        note: Question No. 3330.
+      - value:
+          date: 2024-12-17
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Widening Trade Deficit
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3467_ATgoFJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-17
+        checked: 2026-12-05
+        note: Question No. 3467.
+      - value:
+          date: 2024-12-18
+          type: unstarred
+          ministry: Railways
+          subject: Railway Protection Force
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3806_qPQRs3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-18
+        checked: 2026-12-05
+        note: Question No. 3806.
+      - value:
+          date: 2024-12-19
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Fire Accidents at Airports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3996_pLQGL1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2024-12-19
+        checked: 2026-12-05
+        note: Question No. 3996.
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Status of ESI Hospitals in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU122_9r00dQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 122.
+      - value:
+          date: 2025-02-04
+          type: unstarred
+          ministry: Home Affairs
+          subject: Linking of Police Stations with CCTNS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU344_CuJUHn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-02-04
+        checked: 2026-12-05
+        note: Question No. 344.
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Power
+          subject: Additional Allocation of Power to Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU504_AZbdUo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 504.
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Power
+          subject: Funds for Hydro Electric Projects
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU689_4L6xWC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 689.
+      - value:
+          date: 2025-02-07
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Shortage of Hepatitis B Vaccine
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU780_ICEMZq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-02-07
+        checked: 2026-12-05
+        note: Question No. 780.
+      - value:
+          date: 2025-02-10
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Up-gradation of EPFO Portal
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU998_wJlT82.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-02-10
+        checked: 2026-12-05
+        note: Question No. 998.
+      - value:
+          date: 2025-02-11
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Assessment of Crop Losses through Satellite
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1213_TGEWQ3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-02-11
+        checked: 2026-12-05
+        note: Question No. 1213.
+      - value:
+          date: 2025-02-13
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: PM-JANMAN for PVTGs in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1400_R3MmdH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-02-13
+        checked: 2026-12-05
+        note: Question No. 1400, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-10
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Building Cess Collection
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1729_yd4dc5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-03-10
+        checked: 2026-12-05
+        note: Question No. 1729.
+      - value:
+          date: 2025-03-11
+          type: unstarred
+          ministry: Home Affairs
+          subject: Vibrant Village Programme (VVP)
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2002_hIWys6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-03-11
+        checked: 2026-12-05
+        note: Question No. 2002.
+      - value:
+          date: 2025-03-12
+          type: unstarred
+          ministry: Railways
+          subject: Concession to different Categories
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2243_NZs1CJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-03-12
+        checked: 2026-12-05
+        note: Question No. 2243, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-03-13
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Allowing Free Passage at Toll Plaza
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2439_Ma0j3y.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-03-13
+        checked: 2026-12-05
+        note: Question No. 2439, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-17
+          type: unstarred
+          ministry: Education
+          subject: Substantial Reforms under NAAC
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2568_eb6EE8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-03-17
+        checked: 2026-12-05
+        note: Question No. 2568.
+      - value:
+          date: 2025-03-18
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: GM Rubber Plants
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2910_c9FllS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-03-18
+        checked: 2026-12-05
+        note: Question No. 2910.
+      - value:
+          date: 2025-03-19
+          type: unstarred
+          ministry: Earth Sciences
+          subject: Lightning Strikes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3136_S16eJ4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-03-19
+        checked: 2026-12-05
+        note: Question No. 3136.
+      - value:
+          date: 2025-03-20
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Tap Water Connections under JJM in Palakkad
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3260_XR5Aai.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-03-20
+        checked: 2026-12-05
+        note: Question No. 3260.
+      - value:
+          date: 2025-03-21
+          type: unstarred
+          ministry: Law and Justice
+          subject: Advocates Act,1961
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3487_OQY1OO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-03-21
+        checked: 2026-12-05
+        note: Question No. 3487.
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Finance
+          subject: Share of Federal Tax Rates for States
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3738_r4a89z.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3738, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-25
+          type: starred
+          ministry: Rural Development
+          subject: Payment of Wages under MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS350_K1EnJ2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-03-25
+        checked: 2026-12-05
+        note: Question No. 350.
+      - value:
+          date: 2025-03-26
+          type: unstarred
+          ministry: Railways
+          subject: Pitline in Palakkad Town Railway Station
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4349_Ods1dV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-03-26
+        checked: 2026-12-05
+        note: Question No. 4349.
+      - value:
+          date: 2025-03-27
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Supply of LPG in Udayamperoor, Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4422_NDjGYG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-03-27
+        checked: 2026-12-05
+        note: Question No. 4422.
+      - value:
+          date: 2025-03-28
+          type: unstarred
+          ministry: External Affairs
+          subject: Defacement of Hindu Temples in USA
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4734_qNRNSX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 4734.
+      - value:
+          date: 2025-04-01
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Seed Quality Assurance System
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4900_23N4qb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-04-01
+        checked: 2026-12-05
+        note: Question No. 4900.
+      - value:
+          date: 2025-04-02
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Vacancies in Consumer Commissions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5127_wWSJjJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-04-02
+        checked: 2026-12-05
+        note: Question No. 5127.
+      - value:
+          date: 2025-04-03
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Safety Clearance for Ground Handlers at Airport
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5398_nOuLDj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-04-03
+        checked: 2026-12-05
+        note: Question No. 5398.
+      - value:
+          date: 2025-04-04
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Allowance to ASHA Workers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5583_XQpeZo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-04-04
+        checked: 2026-12-05
+        note: Question No. 5583, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-04-04
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Demand for Urea
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5745_mbHZ9y.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-04-04
+        checked: 2026-12-05
+        note: Question No. 5745.
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Amendment in Wildlife Protection Act, 1972
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU34_ninmjc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 34, asked jointly with 6 other member(s).
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Indian Labour Conference
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU74_DkCzqb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 74.
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Culture
+          subject: Upkeep of Delisted Monuments
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU220_8k4cAi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 220, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-22
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Centres for Senior Citizens
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU331_2oIPG6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-07-22
+        checked: 2026-12-05
+        note: Question No. 331.
+      - value:
+          date: 2025-07-23
+          type: unstarred
+          ministry: Earth Sciences
+          subject: Bharat Forecast System
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU549_UG0XKN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-07-23
+        checked: 2026-12-05
+        note: Question No. 549.
+      - value:
+          date: 2025-07-24
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Palakkad-Kozhikode National Greenfield Highway Project
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU782_uYblSq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-07-24
+        checked: 2026-12-05
+        note: Question No. 782.
+      - value:
+          date: 2025-07-25
+          type: unstarred
+          ministry: External Affairs
+          subject: Indian Citizens Imprisoned in Foreign Jails
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1147_O0feQc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-07-25
+        checked: 2026-12-05
+        note: Question No. 1147, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-07-28
+          type: unstarred
+          ministry: Tourism
+          subject: Lapses in SDS Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1247_u6ywuK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-07-28
+        checked: 2026-12-05
+        note: Question No. 1247.
+      - value:
+          date: 2025-07-29
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Tariff Hike
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1419_9z2nBh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-07-29
+        checked: 2026-12-05
+        note: Question No. 1419.
+      - value:
+          date: 2025-07-30
+          type: unstarred
+          ministry: Statistics and Programme Implementation
+          subject: Revamp PLFS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1658_IbKxA2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-07-30
+        checked: 2026-12-05
+        note: Question No. 1658.
+      - value:
+          date: 2025-07-31
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Deep Potholes on NH-966
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1936_18XoRT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-07-31
+        checked: 2026-12-05
+        note: Question No. 1936.
+      - value:
+          date: 2025-08-01
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Use of Non-Permitted Fruit Ripening Agent and Synthetic Coating
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2225_EbKcke.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-08-01
+        checked: 2026-12-05
+        note: Question No. 2225.
+      - value:
+          date: 2025-08-04
+          type: unstarred
+          ministry: Culture
+          subject: Digitization of Manuscripts under NMM
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2376_BW2hD8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-08-04
+        checked: 2026-12-05
+        note: Question No. 2376.
+      - value:
+          date: 2025-08-05
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Rubber Consumption
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2649_SW0uyn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-08-05
+        checked: 2026-12-05
+        note: Question No. 2649.
+      - value:
+          date: 2025-08-06
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Padho Pardesh and Pre-Matric Schemes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2918_I5dPyn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-08-06
+        checked: 2026-12-05
+        note: Question No. 2918.
+      - value:
+          date: 2025-08-07
+          type: unstarred
+          ministry: Power
+          subject: Demand of Electricity
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3163_R1Ssav.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-08-07
+        checked: 2026-12-05
+        note: Question No. 3163.
+      - value:
+          date: 2025-08-08
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Setting up of National Tribal Health and Research Institute
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3356_VfWQjZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-08-08
+        checked: 2026-12-05
+        note: Question No. 3356.
+      - value:
+          date: 2025-08-11
+          type: unstarred
+          ministry: Finance
+          subject: Income Tax Returns via AI Tools
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3622_OaiOhh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-08-11
+        checked: 2026-12-05
+        note: Question No. 3622.
+      - value:
+          date: 2025-08-12
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Trade Agreements
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3815_MjgDN6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-08-12
+        checked: 2026-12-05
+        note: Question No. 3815.
+      - value:
+          date: 2025-08-18
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: New Rules under the Environment Protection Act
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3941_VnjN8t.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-08-18
+        checked: 2026-12-05
+        note: Question No. 3941.
+      - value:
+          date: 2025-08-19
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Remission of Duties and Taxes on Exported Products
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4288_TI9MRU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-08-19
+        checked: 2026-12-05
+        note: Question No. 4288.
+      - value:
+          date: 2025-08-20
+          type: unstarred
+          ministry: Communications
+          subject: New National Telecom Policy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4424_b3VWgu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-08-20
+        checked: 2026-12-05
+        note: Question No. 4424, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-08-21
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Show Cause Notice to Air India
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4745_TZ2cSR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-08-21
+        checked: 2026-12-05
+        note: Question No. 4745.
+      - value:
+          date: 2025-12-01
+          type: unstarred
+          ministry: Finance
+          subject: Acquisition of Banks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU92_0evl62.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-01
+        checked: 2026-12-05
+        note: Question No. 92.
+      - value:
+          date: 2025-12-02
+          type: starred
+          ministry: Agriculture and Farmers Welfare
+          subject: Issues faced by Paddy Farmers in Palakkad
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS21_NZAkKm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-02
+        checked: 2026-12-05
+        note: Question No. 21.
+      - value:
+          date: 2025-12-03
+          type: unstarred
+          ministry: Railways
+          subject: Train Stoppage across Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU567_An5n4H.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-03
+        checked: 2026-12-05
+        note: Question No. 567.
+      - value:
+          date: 2025-12-04
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: LPG Connections under PMUY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU738_QOPtj9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-04
+        checked: 2026-12-05
+        note: Question No. 738.
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Setting up of AIIMS in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU983_zmS24h.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 983, asked jointly with 5 other member(s).
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Import of Fertilizers from China
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1000_fHHjAd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 1000.
+      - value:
+          date: 2025-12-08
+          type: unstarred
+          ministry: Finance
+          subject: Circulation of Currency Note of Rs. 2000
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1273_wnOFA5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-08
+        checked: 2026-12-05
+        note: Question No. 1273.
+      - value:
+          date: 2025-12-09
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Trade Deficit
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1509_hM0Mti.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-09
+        checked: 2026-12-05
+        note: Question No. 1509.
+      - value:
+          date: 2025-12-09
+          type: unstarred
+          ministry: Rural Development
+          subject: Deletion of MGNREGS Workers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1603_kvJW5S.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-09
+        checked: 2026-12-05
+        note: Question No. 1603, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-12-10
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Setting up of Electronics Component Manufacturing Plants in Palakkad
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1702_14j9nn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-10
+        checked: 2026-12-05
+        note: Question No. 1702.
+      - value:
+          date: 2025-12-11
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Condition of Highways in Disaster Prone Areas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS173_RZo5tm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-11
+        checked: 2026-12-05
+        note: Question No. 173.
+      - value:
+          date: 2025-12-12
+          type: starred
+          ministry: Health and Family Welfare
+          subject: Cases of Leptospirosis in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS184_YBS9WI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-12
+        checked: 2026-12-05
+        note: Question No. 184.
+      - value:
+          date: 2025-12-15
+          type: starred
+          ministry: Finance
+          subject: Revenue Loss to States due to GST Rationalisation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS216_lSIhAU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-15
+        checked: 2026-12-05
+        note: Question No. 216, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-15
+          type: unstarred
+          ministry: Finance
+          subject: Depreciation Value of Indian Rupee
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2507_KmnW2C.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-15
+        checked: 2026-12-05
+        note: Question No. 2507, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-12-16
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Trade Deficit with China
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2537_Hf9gva.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-16
+        checked: 2026-12-05
+        note: Question No. 2537.
+      - value:
+          date: 2025-12-17
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Extra Grain Rice to Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2778_5dVzTD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-17
+        checked: 2026-12-05
+        note: Question No. 2778.
+      - value:
+          date: 2025-12-18
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Tribal Vision-2030 Declaration
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3069_ib2iTH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2025-12-18
+        checked: 2026-12-05
+        note: Question No. 3069.
+      - value:
+          date: 2026-01-29
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Upgradation of State Roads in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS8_wIGbiu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-01-29
+        checked: 2026-12-05
+        note: Question No. 8.
+      - value:
+          date: 2026-01-29
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Deployment of Advanced Sensors and Data Acquisition Systems on NHs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU223_aN4gL9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-01-29
+        checked: 2026-12-05
+        note: Question No. 223.
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Rules for Labour Codes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU319_XE9uXH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 319.
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Performance of the National Clean Air Programme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU386_8WtxTW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 386, asked jointly with 3 other member(s).
+      - value:
+          date: 2026-02-03
+          type: unstarred
+          ministry: Textiles
+          subject: Production Linked Incentive Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU622_UvMHhk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-02-03
+        checked: 2026-12-05
+        note: Question No. 622.
+      - value:
+          date: 2026-02-04
+          type: unstarred
+          ministry: Railways
+          subject: Revision of Passenger Fares
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU718_8KIszg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-02-04
+        checked: 2026-12-05
+        note: Question No. 718, asked jointly with 7 other member(s).
+      - value:
+          date: 2026-02-04
+          type: unstarred
+          ministry: New and Renewable Energy
+          subject: Addition of Renewable Energy Capacity
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU824_UIzGSR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-02-04
+        checked: 2026-12-05
+        note: Question No. 824.
+      - value:
+          date: 2026-02-05
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Tribal Freedom Fighter Museums
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1068_kcaFck.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-02-05
+        checked: 2026-12-05
+        note: Question No. 1068.
+      - value:
+          date: 2026-02-06
+          type: unstarred
+          ministry: Ayush
+          subject: Integration of Traditional and Modern Medicine
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1197_4ZIqjH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-02-06
+        checked: 2026-12-05
+        note: Question No. 1197.
+      - value:
+          date: 2026-02-09
+          type: unstarred
+          ministry: Tourism
+          subject: Decline in Foreign Tourist Arrivals
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1421_ihXagF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-02-09
+        checked: 2026-12-05
+        note: Question No. 1421.
+      - value:
+          date: 2026-02-10
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Registered Startups
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1639_F6ww1y.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-02-10
+        checked: 2026-12-05
+        note: Question No. 1639.
+      - value:
+          date: 2026-02-11
+          type: unstarred
+          ministry: Communications
+          subject: De-licensed Half Spectrum
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1981_BdbcLv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-02-11
+        checked: 2026-12-05
+        note: Question No. 1981.
+      - value:
+          date: 2026-02-12
+          type: starred
+          ministry: Civil Aviation
+          subject: Aviation Safety Risks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS183_gKObhC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-02-12
+        checked: 2026-12-05
+        note: Question No. 183.
+      - value:
+          date: 2026-02-13
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Malaria Eradication Programme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2358_l6ts1C.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-02-13
+        checked: 2026-12-05
+        note: Question No. 2358.
+      - value:
+          date: 2026-03-09
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Green Skill Development Programme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2638_cjkYtE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-09
+        checked: 2026-12-05
+        note: Question No. 2638.
+      - value:
+          date: 2026-03-10
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Trade Agreements
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2765_CUAvmx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-10
+        checked: 2026-12-05
+        note: Question No. 2765.
+      - value:
+          date: 2026-03-11
+          type: unstarred
+          ministry: Railways
+          subject: Funding for Angamaly-Erumely Sabari Railway Projects
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3140_FqXLu6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-11
+        checked: 2026-12-05
+        note: Question No. 3140.
+      - value:
+          date: 2026-03-12
+          type: unstarred
+          ministry: Power
+          subject: Power Generation Capacity from various Sources
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3232_kb2LV3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-12
+        checked: 2026-12-05
+        note: Question No. 3232.
+      - value:
+          date: 2026-03-13
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Secure AI and Open Data Platform in Health Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3527_x1If8X.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-13
+        checked: 2026-12-05
+        note: Question No. 3527, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-16
+          type: unstarred
+          ministry: Education
+          subject: Mandatory First Board Examination For Class Ten Students
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3713_3voSlN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-16
+        checked: 2026-12-05
+        note: Question No. 3713.
+      - value:
+          date: 2026-03-17
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Promoting Crop Diversification
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3924_l9wrV9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-17
+        checked: 2026-12-05
+        note: Question No. 3924.
+      - value:
+          date: 2026-03-18
+          type: unstarred
+          ministry: Earth Sciences
+          subject: Automatic Weather Stations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4256_wAsheS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-18
+        checked: 2026-12-05
+        note: Question No. 4256.
+      - value:
+          date: 2026-03-19
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: National Highways Work in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4557_2QImSQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-19
+        checked: 2026-12-05
+        note: Question No. 4557.
+      - value:
+          date: 2026-03-20
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Production Unit of IMPC
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4680_88oKUO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-20
+        checked: 2026-12-05
+        note: Question No. 4680.
+      - value:
+          date: 2026-03-23
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Check on Man-Animal Conflict
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4919_czOedQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 4919, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-23
+          type: unstarred
+          ministry: Education
+          subject: Replacement of UGC and AICTE
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4933_j9iaQh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 4933.
+      - value:
+          date: 2026-03-24
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: School for Children with Special Needs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5067_WCFwMC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-24
+        checked: 2026-12-05
+        note: Question No. 5067.
+      - value:
+          date: 2026-03-25
+          type: unstarred
+          ministry: Railways
+          subject: Amrit Bharat Trains Schedule under Southern Railway
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5419_O45j3z.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-25
+        checked: 2026-12-05
+        note: Question No. 5419.
+      - value:
+          date: 2026-03-27
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Impact of the Kerala Clinical Establishments Act, 2018
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5547_5QCPUh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-27
+        checked: 2026-12-05
+        note: Question No. 5547.
+      - value:
+          date: 2026-03-30
+          type: unstarred
+          ministry: Finance
+          subject: Adoption of Indian Accounting Standards w.e.f. 01.04.2026
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5845_qnZvAW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-03-30
+        checked: 2026-12-05
+        note: Question No. 5845.
+      - value:
+          date: 2026-04-01
+          type: unstarred
+          ministry: Information and Broadcasting
+          subject: Misinformation on Social Media
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6139_TmPmGG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-04-01
+        checked: 2026-12-05
+        note: Question No. 6139.
+      - value:
+          date: 2026-04-02
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Shortcomings under Jal Jeevan Mission 2.0
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6352_gtbeG2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-04-02
+        checked: 2026-12-05
+        note: Question No. 6352.
+      - value:
+          date: 2026-07-20
+          type: unstarred
+          ministry: Tourism
+          subject: Funds for Onam Festival
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU24_Uq4nFe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-07-20
+        checked: 2026-12-05
+        note: Question No. 24.
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Initiatives for Sugarcane Cultivation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU370_KY0Gxj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 370.
+      - value:
+          date: 2026-07-22
+          type: unstarred
+          ministry: Earth Sciences
+          subject: India's Rainfall Deficit
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU512_hEU8hc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-07-22
+        checked: 2026-12-05
+        note: Question No. 512.
+      - value:
+          date: 2026-07-23
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Additional payment for Haj Pilgrims
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU795_hWbIM9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-07-23
+        checked: 2026-12-05
+        note: Question No. 795.
+      - value:
+          date: 2026-07-24
+          type: starred
+          ministry: Health and Family Welfare
+          subject: Setting up of AIIMS in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS96_KkBBu1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-07-24
+        checked: 2026-12-05
+        note: Question No. 96, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-27
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Launching an e-Portal for Old EPF Accounts
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1272_X4A01f.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-07-27
+        checked: 2026-12-05
+        note: Question No. 1272.
+      - value:
+          date: 2026-07-28
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Community Certificates for DNTs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1452_3tOz1S.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-07-28
+        checked: 2026-12-05
+        note: Question No. 1452.
+      - value:
+          date: 2026-07-29
+          type: unstarred
+          ministry: Mines
+          subject: Incentive Scheme for Quicker Operationalisation of Mines
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1704_HtwtTZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-07-29
+        checked: 2026-12-05
+        note: Question No. 1704.
+      - value:
+          date: 2026-07-30
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Construction of Greenfield Highway
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS162_rqivBO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-07-30
+        checked: 2026-12-05
+        note: Question No. 162.
+      - value:
+          date: 2026-07-31
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Ethyl Alcohol in Drugs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2151_c0WtRe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-07-31
+        checked: 2026-12-05
+        note: Question No. 2151.
+      - value:
+          date: 2026-08-03
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Ragularization of Status by exempted Provident Fund Trusts
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2401_OXlxp6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-08-03
+        checked: 2026-12-05
+        note: Question No. 2401.
+      - value:
+          date: 2026-08-04
+          type: unstarred
+          ministry: Home Affairs
+          subject: Additional Land Ports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2618_cEaYzc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-08-04
+        checked: 2026-12-05
+        note: Question No. 2618.
+      - value:
+          date: 2026-08-05
+          type: starred
+          ministry: Railways
+          subject: Fire Incidents and Rail Safety Measures
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS258_H2BHc2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-08-05
+        checked: 2026-12-05
+        note: Question No. 258.
+      - value:
+          date: 2026-08-06
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Addressing Recommendations of Tribal Communities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3064_HuNHEo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-08-06
+        checked: 2026-12-05
+        note: Question No. 3064.
+      - value:
+          date: 2026-08-07
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Indian Seafarers in Conflict Zones
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3247_EfNVkN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-08-07
+        checked: 2026-12-05
+        note: Question No. 3247.
+      - value:
+          date: 2026-08-10
+          type: unstarred
+          ministry: Education
+          subject: Grant of Deemed University Status to NCERT
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3607_4WYJDx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-08-10
+        checked: 2026-12-05
+        note: Question No. 3607.
+      - value:
+          date: 2026-08-11
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Advances in Agriculture Technology
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3837_wKsJBd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-08-11
+        checked: 2026-12-05
+        note: Question No. 3837.
+      - value:
+          date: 2026-08-12
+          type: unstarred
+          ministry: Railways
+          subject: Development of High Speed Trains
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4025_ArGedu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: V K Sreekandan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+          tier: 1
+        as_of: 2026-08-12
+        checked: 2026-12-05
+        note: Question No. 4025.
+    debates:
+      - value:
+          date: 2024-07-02
+          title: Motion of Thanks on the President's Address
+          type: Motion of Thanks on the President's Address
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2024-07-02
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-22
+          title: Demand to withdraw the proposed bifurcation plan of Palakkad Railway division
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2024-07-22
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-22
+          title: Regarding need to fill up the vacancies of Loco Pilots in various Railway Zones
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2024-07-22
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-30
+          title: (i) General Discussion on the Budget�2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2024-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-31
+          title: Discussion on the Demand for Grant No. 85 under the control of the Ministry of Railways
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2024-07-31
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-01
+          title: Regarding establishment of a National Institute of Virology in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2024-08-01
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-06
+          title: Regarding need to expedite approval for establishment of integrated Manufacturing Cluster (IMC) at Palakkad in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2024-08-06
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-08
+          title: Urge upon to govt. should declare wayand tragedy as a national disaster
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2024-08-08
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-11
+          title: Regarding need to set up CGHS Wellness Centre in Palakkad, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2024-12-11
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-17
+          title: Regarding need to address the situation arising out of repeated accidents on NH 966 at Panayampadam curve near Kalladikode in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2024-12-17
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-04
+          title: Motion of Thanks on the President's Address
+          type: Motion of Thanks on the President's Address
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-02-04
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-10
+          title: Urge upon to govt to release the central share of the Indira Gandhi National Old Age Pension Scheme, the Indira Gandhi National Widow PensionScheme, and the Indira Gandhi National Disability Pension Scheme to the State of Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-02-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-10
+          title: Regarding need to impress upon the Govt. of Kerala to review the decision to set up Brewery Project at Elappally in Palakkad, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-02-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-11
+          title: Discussion on The Union Budget � 2025-2026
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: Request for Central Intervention to Fulfill Genuine Demands of ASHA Workers in Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-17
+          title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-03-17
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-19
+          title: Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-03-19
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-21
+          title: Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers Welfare
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-03-21
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: Request for Discussion on Judicial Accountability and Transparency Following Alleged Incident Involving Delhi High Court Judge
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-27
+          title: Request for Fair Wages, Job Recognition, and Social Security for Anganwadi Workers in Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-03-27
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-03
+          title: Request for Stringent Measures to Combat Drug Menace and Safeguard the Youth of Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-04-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-25
+          title: Regarding need to expedite completion of work to widen the stretch of NH No. 966 between Olavakkode and Thanavu in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-07-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Regarding the issue of atrocities on minorities in Durg, Chhattisgarh
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Arrest of Nuns in Durg, Chhattisgarh
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Demand to waive loans for the flood and landslide victims of Wayanad
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-04
+          title: Regarding need for upgradation and modernization of Kanjikode railway station in Palakkad, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-08-04
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-12
+          title: Regarding need to ensure payment of Minimum Support Price (MSP) guaranteed to farmers under Paddy Procurement Policy in Kerala especially in Palakkad district
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-08-12
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-21
+          title: Regarding need to do away with the hidden charges imposed by Banks on account holders
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-08-21
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-17
+          title: "The Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin): VB - G RAM G Bill, 2025"
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2025-12-17
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-06
+          title: Regarding need for construction of a rail over bridge at the level crossing near Lakkidi Railway Station under Palakkad division, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2026-02-06
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-12
+          title: Regarding need for upgradation of Palakkad Town Railway Station in Kerala into a Terminal before commissioning of Pitline work project therein
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2026-02-12
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-22
+          title: Regarding need for establishment of AIIMS in Palakkad, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2026-07-22
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-27
+          title: Regarding need to establish an Office of Regional Provident Fund Commissioner at Palakkad, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Debates (Participated in 33 Debates)
+        as_of: 2026-07-27
+        checked: 2026-12-05
+    bills:
+      - value:
+          title: The Victims of Natural Lightning Disaster (Compensation) Bill, 2024
+          introduced: 2024-08-09
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2024-08-09
+        checked: 2026-12-05
+      - value:
+          title: The High Court of Kerala (Establishment of a Permanent Bench at Palakkad) Bill, 2024
+          introduced: 2024-08-09
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2024-08-09
+        checked: 2026-12-05
+      - value:
+          title: The All India Institute of Medical Sciences (Amendment) Bill, 2024 (Insertion of new section 3A)
+          introduced: 2024-08-09
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: V K Sreekandan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2024-08-09
+        checked: 2026-12-05
+    committees:
+      - value:
+          committee: Austria Parliamentary Friendship Group
+          role: Member
+          from: 2026-02-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (V K Sreekandan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5128&locale=en
+          tier: 1
+          locator: "'Member, Austria Parliamentary Friendship Group', period '25 Feb 2026 onwards'"
+        as_of: 2026-02-25
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on Absence of Members from the Sittings of the House
+          role: Member
+          from: 2025-02-24
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (V K Sreekandan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5128&locale=en
+          tier: 1
+          locator: "'Member, Committee on Absence of Members from the Sittings of the House', period '24-Feb-2025 -'"
+        as_of: 2025-02-24
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on Labour, Textiles and Skill Development
+          role: Member
+          from: 2024-09-26
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (V K Sreekandan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5128&locale=en
+          tier: 1
+          locator: "'Member, Committee on Labour, Textiles and Skill Development', period '26-Sep-2024 onwards'"
+        as_of: 2024-09-26
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+  - lok_sabha: 17
+    attendance_pct:
+      value: 93
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: V.K. Sreekandan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/vk-sreekandan
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2019-06-01 to 2024-02-10."
+    attendance_state_avg:
+      value: 83
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: V.K. Sreekandan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/vk-sreekandan
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 79
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: V.K. Sreekandan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/vk-sreekandan
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    debates_count:
+      value: 63
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: V.K. Sreekandan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/vk-sreekandan
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 78.5, national average 46.7.
+    questions_count:
+      value: 294
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: V.K. Sreekandan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/vk-sreekandan
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 275, national average 210.
+    private_bills_count:
+      value: 9
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: V.K. Sreekandan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/vk-sreekandan
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 4.8, national average 1.5.

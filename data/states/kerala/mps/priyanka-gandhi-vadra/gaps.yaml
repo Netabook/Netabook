@@ -1,0 +1,139 @@
+gaps:
+  - section: basics
+    item: name in Kannada or another regional language
+    looked_at:
+      - https://sansad.in/api_ls/member/5836?locale=en
+    reason: Not shown on any page this tool reads (Sansad English profile).
+  - section: elections
+    item: Assembly or Council elections contested, if not linked by MyNeta
+    looked_at:
+      - https://www.myneta.info/
+    reason: Only elections that MyNeta (ADR) links to the same person are recorded;
+      an election MyNeta does not link would be missed, so absence is not
+      confirmed. MyNeta's search for 'Priyanka Gandhi' lists this person only
+      for Lok Sabha 2024 (Wayanad bye-election).
+  - section: parliament
+    item: question count difference
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/priyanka-gandhi-vadra
+      - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5836
+    reason: PRS reports 47 questions and the Sansad search returns 45; the 45 listed
+      come from Sansad. The two lists were not reconciled.
+  - section: parliament
+    item: debate titles with a corrupted character
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/priyanka-gandhi-vadra
+    reason: "The PRS page itself serves a replacement character (U+FFFD) inside 2
+      debate title(s), e.g. 'Opposed the introduction of The Viksit Bharat �
+      Guarantee for Rozgar and Ajeevika Mission (Gramin): VB � G RAM G ( ??????
+      ???? - ?? ??? ??) Bill, 2025'; the title is recorded as served, and the
+      intended character (probably a dash) was not guessed."
+  - section: parliament
+    item: list of debates from sansad.in
+    looked_at:
+      - https://sansad.in/api_ls/debate/participation?mpsno=5836&loksabha=18&house=LS
+    reason: Sansad reports debate participation counts but no per-debate list
+      endpoint was found; the debates listed come from PRS MP Track.
+  - section: parliament
+    item: committee memberships of earlier terms and full lists for earlier terms
+    looked_at: []
+    reason: Only counts are required for earlier Lok Sabhas; lists are recorded for
+      the 18th only.
+  - section: mplads
+    item: entitlement per year; released, sanctioned, spent and unspent per
+      financial year; village or taluk per work; spent amount for works not yet
+      completed
+    looked_at:
+      - https://mplads.mospi.gov.in/
+      - https://mplads.gov.in/
+      - https://esakshi.mospi.gov.in/
+    reason: The MPLADS dashboard shows 18th Lok Sabha term-to-date totals only
+      (recorded as notes) and the works reports carry no per-year
+      released/unspent figures, no entitlement per year and no village or taluk
+      field. Spent amounts per work are recorded only where the Works Completed
+      report gives one amount. years is left empty.
+  - section: duties
+    item: DISHA district committee meetings held (per year, of 4 expected)
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      - https://erp.disha.gov.in/compliancepublic
+    reason: "Parked: the meeting data is per district per quarter, not per MP, and
+      cannot be attributed to one MP (docs/parked.md item 2). meetings is left
+      empty."
+  - section: duties
+    item: SAGY villages adopted (all phases)
+    looked_at:
+      - https://saanjhi.dord.gov.in/NationalReport.aspx
+    reason: The public SAGY portal lists gram panchayats by state, district and
+      block but does not name the adopting MP; MP-wise data is behind logins
+      (docs/parked.md item 13). Not recorded.
+  - section: promises
+    item: MP's own statements
+    looked_at: []
+    reason: "Not produced by the ingest tool: tier 3 quotes need an official
+      X/Facebook account listed in basics.yaml and a quote read from the post
+      (see docs/research/mp-worker-brief.md)."
+  - section: promises
+    item: party-manifesto items for Wayanad, Keralam or the MP's ministry
+    looked_at: []
+    reason: "Not produced by the ingest tool: needs the MP's own party site on the
+      approved list and a page-level read of the manifesto; promises.yaml not
+      written."
+  - section: elections
+    item: "Wayanad bye-election 13-11-2024: votes, vote share, margin, turnout,
+      electors, NOTA"
+    looked_at:
+      - https://www.eci.gov.in/
+      - https://results.eci.gov.in/
+      - https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    reason: The 2024 general-election report (Report 32) lists Wayanad's
+      general-election winner as Rahul Gandhi and does not cover the
+      bye-election. No ECI bye-election result page could be read from this
+      environment (eci.gov.in serves a script-only page; the results.eci.gov.in
+      addresses tried returned 404). Only the won result from MyNeta is
+      recorded.
+  - section: affidavits
+    item: "Lok Sabha 2024 (Wayanad bye-election) case 3: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+      - https://indiacode.gov.in/
+    reason: MyNeta lists a third pending case (FIR 04/RBL/2019-20, Forest Officer
+      Raebareli, Uttar Pradesh, dated 02/05/2019) whose declared sections are
+      'Section 9 & 51 of The Wildlife (Protection) Act 1972', with no IPC
+      sections and no description on the page. India Code could not be read from
+      this environment (indiacode.gov.in is a script-driven page;
+      indiacode.nic.in times out), so the case item is not written; only the
+      pending count of 3 is recorded.
+  - section: affidavits
+    item: description of IPC sections 420, 469, 188, 269, 270 from India Code
+    looked_at:
+      - https://indiacode.gov.in/
+      - https://www.indiacode.nic.in/handle/123456789/2263
+    reason: India Code could not be read from this environment (indiacode.gov.in is
+      a script-driven page; indiacode.nic.in times out). The descriptions
+      recorded for the two cases are the wording of the MyNeta page itself, as
+      noted on each case.
+  - section: affidavits
+    item: assets split by self / spouse / dependents (by_holder)
+    looked_at: []
+    reason: MyNeta shows movable and immovable assets in separate columns per holder
+      but no declared holder-wise total of all assets; forming one would require
+      adding values (docs/parked.md item 7).
+  - section: affidavits
+    item: original ECI affidavit link and filing date
+    looked_at:
+      - https://affidavit.eci.gov.in/
+    reason: The MyNeta page does not link to the ECI affidavit or give a filing
+      date. affidavit.eci.gov.in is a subdomain of the approved domain
+      eci.gov.in and loads, but candidate affidavits are reached only through
+      a POST filter form (election type, election, state, constituency, phase)
+      with no per-candidate address, and the affidavit link and filing date
+      were not found from this environment.
+  - section: affidavits
+    item: income tax dues, liabilities detail
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+    reason: The page shows income tax dues in dispute (assessment years 2010-11 to
+      2020-21 and a penalty) that are not part of the declared liabilities
+      total; the schema has no field for them, so only the declared totals are
+      recorded.

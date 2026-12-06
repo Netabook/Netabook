@@ -1,0 +1,103 @@
+gaps:
+  - section: basics
+    item: official X/Twitter and Facebook accounts
+    looked_at:
+      - https://sansad.in/api_ls/member/5128?locale=en
+    reason: Sansad's social fields are blank and no other tier 1/2 page names an account, so official_accounts is not listed.
+  - section: basics
+    item: "position not recorded: Municipal Councillor, Shoranur"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=5128&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Environment, Forest & Climate Change"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=5128&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: name in Kannada or another regional language
+    looked_at:
+      - https://sansad.in/api_ls/member/5128?locale=en
+    reason: Not shown on any page this tool reads (Sansad English profile).
+  - section: basics
+    item: photo
+    looked_at:
+      - https://sansad.in/api_ls/member/5128?locale=en
+    reason: "needs owner approval: en.wikipedia.org, www.wikidata.org (a free-licence portrait and identity check would need these domains, which are not in sources/approved.yaml). Initials are shown instead."
+  - section: elections
+    item: votes, vote %, margin, turnout, electors, NOTA for elections before 2024
+    looked_at:
+      - https://old.eci.gov.in/
+      - https://results.eci.gov.in/
+    reason: ECI's earlier statistical reports are on old.eci.gov.in, which refuses the connection; results.eci.gov.in does not serve these years. Only the result (won/lost) from MyNeta is recorded.
+  - section: elections
+    item: Assembly or Council elections contested, if not linked by MyNeta
+    looked_at:
+      - https://www.myneta.info/
+    reason: Only elections that MyNeta (ADR) links to the same person are recorded; an election MyNeta does not link would be missed, so absence is not confirmed.
+  - section: affidavits
+    item: "Lok Sabha 2019 (Palakkad) case 5: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+      - https://www.indiacode.nic.in/
+    reason: "MyNeta lists a fifth pending case (serial 5, FIR 247/2017 Nenmara Police Station, ST 1820/2017, JFCM 1 Alathur; sections 143, 147, 283, 506(1), 149) but its page gives no description for section 506(1). The India Code section page for IPC 506 could not be fetched (indiacode.nic.in/handle and show-data requests timed out), so the description was not sourced. The case is counted in pending_count (5) but not listed in items."
+  - section: affidavits
+    item: assets split by self / spouse / dependents (by_holder)
+    looked_at: []
+    reason: MyNeta shows movable assets in separate columns per holder but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded.
+  - section: affidavits
+    item: original ECI affidavit links
+    looked_at:
+      - https://affidavit.eci.gov.in/
+    reason: MyNeta pages do not link to the ECI affidavits; affidavit.eci.gov.in is not read by this tool.
+  - section: parliament
+    item: question count difference
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+      - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5128
+    reason: PRS reports 165 questions and the Sansad search returns 163; the 163 listed come from Sansad. The two lists were not reconciled.
+  - section: parliament
+    item: debate titles with a corrupted character
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/v-k-sreekandan
+    reason: The PRS page itself serves a replacement character (U+FFFD) inside 2 debate title(s), e.g. 'Discussion on The Union Budget � 2025-2026'; the title is recorded as served, and the intended character (probably a dash) was not guessed.
+  - section: parliament
+    item: list of debates from sansad.in
+    looked_at:
+      - https://sansad.in/api_ls/debate/participation?mpsno=5128&loksabha=18&house=LS
+    reason: Sansad reports debate participation counts but no per-debate list endpoint was found; the debates listed come from PRS MP Track.
+  - section: parliament
+    item: committee memberships of earlier terms and full lists for earlier terms
+    looked_at: []
+    reason: Only counts are required for earlier Lok Sabhas; lists are recorded for the 18th only.
+  - section: mplads
+    item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+    looked_at:
+      - https://mplads.mospi.gov.in/
+      - https://mplads.gov.in/
+      - https://esakshi.mospi.gov.in/
+    reason: The MPLADS dashboard shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works reports carry no per-year released/unspent figures, no entitlement per year and no village or taluk field. Spent amounts per work are recorded only where the Works Completed report gives one amount. years is left empty.
+  - section: duties
+    item: DISHA district committee meetings held (per year, of 4 expected)
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      - https://erp.disha.gov.in/compliancepublic
+    reason: "Parked: the meeting data is per district per quarter, not per MP, and cannot be attributed to one MP (docs/parked.md item 2). meetings is left empty."
+  - section: duties
+    item: SAGY villages adopted (all phases)
+    looked_at:
+      - https://saanjhi.dord.gov.in/NationalReport.aspx
+    reason: The public SAGY portal lists gram panchayats by state, district and block but does not name the adopting MP; MP-wise data is behind logins (docs/parked.md item 13). Not recorded.
+  - section: constituency
+    item: assembly segments and districts
+    looked_at:
+      - https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    reason: The ECI Delimitation Order text for Keralam could not be parsed into a PC 8 'Palakkad' entry (this tool reads the 'Table A / Table B' layout; 0 constituencies were parsed). The constituency file is not written.
+  - section: promises
+    item: MP's own statements
+    looked_at: []
+    reason: "Not produced by the ingest tool: tier 3 quotes need an official X/Facebook account listed in basics.yaml and a quote read from the post (see docs/research/mp-worker-brief.md)."
+  - section: promises
+    item: party-manifesto items for Palakkad, Keralam or the MP's ministry
+    looked_at: []
+    reason: "Not produced by the ingest tool: needs the MP's own party site on the approved list and a page-level read of the manifesto; promises.yaml not written."

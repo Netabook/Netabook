@@ -1,0 +1,2766 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2024-06-24 to 2026-12-03."
+    attendance_state_avg:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      value: 30
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 35, national average 21.7.
+    questions_count:
+      value: 173
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 141, national average 120.
+    private_bills_count:
+      value: 2
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 1.4, national average 0.4.
+    questions:
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Finance
+          subject: Loan amount under Kisan Credit Cards
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU9_PeOYrG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 9, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Education
+          subject: Paper Leaks in India in Last 10 Years & Judicial Enquiry in NEET
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU10_3ev8MA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 10, asked jointly with 30 other member(s).
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: E-Sports in India
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU113_jKPmLU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 113.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Railways
+          subject: Passenger and Freight Train Accidents
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU325_6xOky7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 325.
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Technical fault in Flights
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU493_JhwrMr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 493, asked jointly with 7 other member(s).
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Delay in Completion of Highway Projects
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU554_DEw2Li.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 554, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Reduction in Flight Services
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU598_xrqT2q.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 598.
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Implementation of PM JANMAN
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU654_I1rcAJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 654, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-07-26
+          type: starred
+          ministry: External Affairs
+          subject: Attacks on Indian Students
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS75_NsOdMM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 75, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Maritime Safety and Security
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU844_okZrJl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 844.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Mental Health care infrastructure
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU859_rG522D.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 859, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Tourism
+          subject: Employment Creation at Tourist Destinations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU938_PikwWs.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 938, asked jointly with 7 other member(s).
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Education
+          subject: Admission in Indian Universities and HEIs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1043_PuuYui.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 1043.
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Promoting the Use of Advanced Agricultural Technologies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1157_SsF6Lr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1157, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Implementation of PM-KISAN Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1266_Ern2gS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1266, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Mines
+          subject: Import of Minerals
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1558_t0YPKj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1558, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Communication
+          subject: Implementation of 5G Technology
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1574_jl9nRf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1574, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-08-01
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: New Highways in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1809_NlhcIV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 1809.
+      - value:
+          date: 2024-08-01
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Tender for the Procurement of e-Buses under PM-eBus Sewa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1816_VjlWNh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 1816, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-08-02
+          type: starred
+          ministry: Health and Family Welfare
+          subject: Coverage of Transgender Beneficiaries under Ayushman Bharat
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS173_fn196o.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 173, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Audit of One Stop Centres
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1880_9MOjet.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 1880, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Protocols for Survivors of Sexual Violence
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2034_hxJTvG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 2034, asked jointly with 6 other member(s).
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Status of Unemployment
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2264_tYrf1l.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2264, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-06
+          type: starred
+          ministry: Rural Development
+          subject: Rice Distribution as Part of Payment under MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS217_8QyWKt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-08-06
+        checked: 2026-12-05
+        note: Question No. 217, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-06
+          type: unstarred
+          ministry: Rural Development
+          subject: Deletion of Job Cards under MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2497_Yfkrcm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-08-06
+        checked: 2026-12-05
+        note: Question No. 2497, asked jointly with 7 other member(s).
+      - value:
+          date: 2024-08-07
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Fair Price Shops
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2609_lAWn7E.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-08-07
+        checked: 2026-12-05
+        note: Question No. 2609.
+      - value:
+          date: 2024-08-07
+          type: unstarred
+          ministry: Communication
+          subject: Internet Shutdown
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2739_sDP7PH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-08-07
+        checked: 2026-12-05
+        note: Question No. 2739, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-08-08
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Tribal Development in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2933_3WAozW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-08-08
+        checked: 2026-12-05
+        note: Question No. 2933.
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Measures for Protection of Women and Children
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3117_HQI3Wo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 3117.
+      - value:
+          date: 2024-11-25
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Waste Leakage into Rivers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU129_u9mTHf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 129.
+      - value:
+          date: 2024-11-25
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Human-Animal Conflicts
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU193_WZ4mWU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 193, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Communication
+          subject: BharatNet Project
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU320_ylPg42.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 320, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Minority Affairs
+          subject: PM New 15-Point Programme for Welfare of Minorities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU324_nDM7pY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 324, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Railways
+          subject: Status of National Rail Plan, 2030
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU396_ShPZRe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 396, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-11-28
+          type: unstarred
+          ministry: Food Processing Industries
+          subject: Pradhan Mantri Kisan Sampada Yojana
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU500_76F7Dz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 500, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-28
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Air Traffic Congestion
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU552_dHZYiZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 552, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Jan Aushadhi Kendras
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU780_7MKnIx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 780, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Women and Child Development
+          subject: One Stop Centres for Women
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU863_VjNvoT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 863, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Empanelled Hospitals under AB-PMJAY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU872_oE6Mp2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 872, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Deteriorating Air Quality
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU963_fvYvJV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 963, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Finance
+          subject: Status of Cybersecurity Frameworks in Banking Sector/PSBs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1038_LssVoh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 1038, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Education
+          subject: Schools Identified for PM SHRI Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1065_JaRP1o.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 1065, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Infrastructural Support for Fisheries
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1355_iVER3u.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1355.
+      - value:
+          date: 2024-12-04
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Cases of Misinformation and Fake News
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1536_K1IUkQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-04
+        checked: 2026-12-05
+        note: Question No. 1536, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-04
+          type: unstarred
+          ministry: Railways
+          subject: Major Railway Accidents in the Country
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1605_mWR1Fz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-04
+        checked: 2026-12-05
+        note: Question No. 1605, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-05
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Urban Infrastructure Projects under SCM and AMRUT
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1626_J45PTj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-05
+        checked: 2026-12-05
+        note: Question No. 1626, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-05
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Interconnected Disaster Risks Report, 2023
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1797_JUkRVJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-05
+        checked: 2026-12-05
+        note: Question No. 1797.
+      - value:
+          date: 2024-12-06
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Rising Diabetes Cases
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1991_sC5b0k.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-06
+        checked: 2026-12-05
+        note: Question No. 1991, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-09
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Astro Turf Stadiums
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2227_WtGsc6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-09
+        checked: 2026-12-05
+        note: Question No. 2227, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Rural Development
+          subject: Demand for Work under MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2350_eDf2gV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2350, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Rural Development
+          subject: Central-State Coordination under PMGSY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2488_NVXLa8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2488.
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Planning
+          subject: "'Viksit Bharat 2047'"
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2559_C1w8UC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2559, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Railways
+          subject: Initiatives of operation 'Meri Saheli'
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2702_KSsdtY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2702.
+      - value:
+          date: 2024-12-12
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Reduction in Budgetary Allocation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2972_7rdBiU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-12
+        checked: 2026-12-05
+        note: Question No. 2972.
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Vacancy in National Medical Commission
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3162_AHNbpd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 3162.
+      - value:
+          date: 2024-12-16
+          type: unstarred
+          ministry: Education
+          subject: Internationalisation of Higher Education
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3388_R5rzyn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-16
+        checked: 2026-12-05
+        note: Question No. 3388.
+      - value:
+          date: 2024-12-17
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Doubling the income of Farmers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3644_wjk4Vw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-17
+        checked: 2026-12-05
+        note: Question No. 3644, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-18
+          type: unstarred
+          ministry: Railways
+          subject: Reasons for Train Derailment
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3854_miPrYZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-18
+        checked: 2026-12-05
+        note: Question No. 3854, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-19
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Overworked Pilots and Flight Crews
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4140_SRouGc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-19
+        checked: 2026-12-05
+        note: Question No. 4140.
+      - value:
+          date: 2024-12-20
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Mental Healthcare Infrastructure and Services
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4290_2fN0re.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2024-12-20
+        checked: 2026-12-05
+        note: Question No. 4290.
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Increasing Pollution in Delhi
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU166_aqwvHW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 166, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-02-04
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Climate-resilient Crop Varieties
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU377_xxlcLK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-02-04
+        checked: 2026-12-05
+        note: Question No. 377.
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: New Projects/Schemes for Tribal Communities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU635_gQlqnl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 635.
+      - value:
+          date: 2025-02-07
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: eSanjeevani Services
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU888_lKLbqu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-02-07
+        checked: 2026-12-05
+        note: Question No. 888.
+      - value:
+          date: 2025-02-10
+          type: unstarred
+          ministry: Education
+          subject: KVs in underserved Districts
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1141_jhKElb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-02-10
+        checked: 2026-12-05
+        note: Question No. 1141.
+      - value:
+          date: 2025-02-13
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Enhancing Petrochemical Production in Petroleum and Natural Gas Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1562_kzvft2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-02-13
+        checked: 2026-12-05
+        note: Question No. 1562.
+      - value:
+          date: 2025-03-10
+          type: unstarred
+          ministry: Tourism
+          subject: Tourism Development in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1795_NyaqV9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-10
+        checked: 2026-12-05
+        note: Question No. 1795.
+      - value:
+          date: 2025-03-11
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Social Security Schemes for the Elderly
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2039_OH5YsZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-11
+        checked: 2026-12-05
+        note: Question No. 2039.
+      - value:
+          date: 2025-03-12
+          type: unstarred
+          ministry: Railways
+          subject: Angamaly Sabarimala Railway Project
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2259_0ua2As.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-12
+        checked: 2026-12-05
+        note: Question No. 2259.
+      - value:
+          date: 2025-03-17
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Sports University
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2707_FY9rUT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-17
+        checked: 2026-12-05
+        note: Question No. 2707.
+      - value:
+          date: 2025-03-18
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Financial Assistance for Organic Farming
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2941_Uau0Uy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-18
+        checked: 2026-12-05
+        note: Question No. 2941.
+      - value:
+          date: 2025-03-19
+          type: unstarred
+          ministry: Communication
+          subject: Revival and Restructuring of BSNL
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3042_UUMENo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-19
+        checked: 2026-12-05
+        note: Question No. 3042, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-03-19
+          type: unstarred
+          ministry: Railways
+          subject: Dedicated Freight Corridors for Network Efficiency
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3060_ZqRkjl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-19
+        checked: 2026-12-05
+        note: Question No. 3060, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-03-19
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Electronics Manufacturing Expansion
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3218_PYWWtD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-19
+        checked: 2026-12-05
+        note: Question No. 3218.
+      - value:
+          date: 2025-03-21
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Fertilizer Production Units
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3655_6VoMW3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-21
+        checked: 2026-12-05
+        note: Question No. 3655.
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Management of e-Waste
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3684_MX4rjJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3684, asked jointly with 5 other member(s).
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Finance
+          subject: Urban Infrastructure Development Fund (UIDF)
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3685_bzm3wO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3685, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Finance
+          subject: Impact of Rising Household Debt and Borrowing Trends
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3760_fsUKY0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3760, asked jointly with 4 other member(s).
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Education
+          subject: Institutes of Eminence
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3779_hWNs4Y.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3779, asked jointly with 4 other member(s).
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Tourism
+          subject: Promotion of Sustainable Tourism in Ecologically Sensitive Areas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3903_e5NAFg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3903, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-25
+          type: starred
+          ministry: Agriculture and Farmers Welfare
+          subject: Disbursal of Funds under PM-KISAN Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS358_s811bR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-25
+        checked: 2026-12-05
+        note: Question No. 358.
+      - value:
+          date: 2025-03-26
+          type: unstarred
+          ministry: Railways
+          subject: Electrification Project in Railways
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4263_tURex1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-26
+        checked: 2026-12-05
+        note: Question No. 4263, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-26
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Cybersecurity Threats and National Preparedness
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4291_IMqxzO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-26
+        checked: 2026-12-05
+        note: Question No. 4291, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-03-27
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Regional Air Connectivity under UDAN Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4382_Wzl24z.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-27
+        checked: 2026-12-05
+        note: Question No. 4382, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-28
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Maternal Healthcare Access in Punjab
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4641_aKLbaA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 4641, asked jointly with 4 other member(s).
+      - value:
+          date: 2025-03-28
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Upgradation of Government Hospitals in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4820_dDzCZx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 4820.
+      - value:
+          date: 2025-04-01
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Progress on Natural and Organic Farming Initiatives
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5002_NayuG8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-04-01
+        checked: 2026-12-05
+        note: Question No. 5002, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-04-02
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Safety and Quality Concerns in Spice Exports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5213_BCZmzT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-04-02
+        checked: 2026-12-05
+        note: Question No. 5213.
+      - value:
+          date: 2025-04-03
+          type: starred
+          ministry: Jal Shakti
+          subject: Budgetary Allocation for Jal Jeevan Mission
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS480_naGHlL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-04-03
+        checked: 2026-12-05
+        note: Question No. 480, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-21
+          type: starred
+          ministry: Environment, Forest and Climate Change
+          subject: Compensation for Loss due to Wildlife Attacks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS13_k7BAyl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 13.
+      - value:
+          date: 2025-07-22
+          type: unstarred
+          ministry: Home Affairs
+          subject: Rise in Hybrid Cannabis Smuggling
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU405_pLgWRr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-07-22
+        checked: 2026-12-05
+        note: Question No. 405.
+      - value:
+          date: 2025-07-23
+          type: unstarred
+          ministry: Railways
+          subject: Angamali-Erumeli-Sabari Railway Line
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU639_IQpAqv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-07-23
+        checked: 2026-12-05
+        note: Question No. 639, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-07-24
+          type: starred
+          ministry: Tribal Affairs
+          subject: Implementation of Forest Rights Act, 2006
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS73_2vbM8t.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-07-24
+        checked: 2026-12-05
+        note: Question No. 73, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-25
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Capsizing of MSC Elsa 3
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU974_wm57Jq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-07-25
+        checked: 2026-12-05
+        note: Question No. 974, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-07-25
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Vessel Related Accidents
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1111_c3X9IO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-07-25
+        checked: 2026-12-05
+        note: Question No. 1111.
+      - value:
+          date: 2025-07-28
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Companies Penalised for non-Compliance of CSR
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1196_PzSibm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-07-28
+        checked: 2026-12-05
+        note: Question No. 1196, asked jointly with 7 other member(s).
+      - value:
+          date: 2025-07-28
+          type: unstarred
+          ministry: Tourism
+          subject: Evaluation of Infrastructure Deficiencies in Tourist Circuits
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1343_heADKU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-07-28
+        checked: 2026-12-05
+        note: Question No. 1343.
+      - value:
+          date: 2025-07-29
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Kochi-Bengaluru Industrial Corridor
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1604_8jyHVA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-07-29
+        checked: 2026-12-05
+        note: Question No. 1604.
+      - value:
+          date: 2025-07-30
+          type: unstarred
+          ministry: Railways
+          subject: Increase in Railway Fare and Amenities to passengers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1673_N3TDLf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-07-30
+        checked: 2026-12-05
+        note: Question No. 1673, asked jointly with 11 other member(s).
+      - value:
+          date: 2025-07-31
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Audit of Newly Constructed NHs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2000_RZMuxr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-07-31
+        checked: 2026-12-05
+        note: Question No. 2000.
+      - value:
+          date: 2025-08-01
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Nirbhaya Fund
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2180_a1bmtP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-01
+        checked: 2026-12-05
+        note: Question No. 2180, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-08-01
+          type: unstarred
+          ministry: External Affairs
+          subject: Evacuation of Indians from War Zones Abroad
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2300_jOOFBy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-01
+        checked: 2026-12-05
+        note: Question No. 2300.
+      - value:
+          date: 2025-08-04
+          type: unstarred
+          ministry: Finance
+          subject: Loans Written-off by PSBs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2379_eG1N18.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-04
+        checked: 2026-12-05
+        note: Question No. 2379, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-08-06
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Beneficiaries under Scholarship Schemes for Minority Students
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2838_5Zo6Zd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-06
+        checked: 2026-12-05
+        note: Question No. 2838, asked jointly with 4 other member(s).
+      - value:
+          date: 2025-08-06
+          type: unstarred
+          ministry: Communication
+          subject: BharatNet Phase-II and Phase-III Projects
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2856_coSHka.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-06
+        checked: 2026-12-05
+        note: Question No. 2856, asked jointly with 5 other member(s).
+      - value:
+          date: 2025-08-06
+          type: unstarred
+          ministry: Minority Affairs
+          subject: PM-VIKAS Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2916_WeGdyN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-06
+        checked: 2026-12-05
+        note: Question No. 2916, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-08-07
+          type: starred
+          ministry: Jal Shakti
+          subject: Complaints under JJM
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS269_vJ56Sl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-07
+        checked: 2026-12-05
+        note: Question No. 269, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-08-07
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Damages to New Roads, Bridges and Expressways
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3095_l6NtfH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-07
+        checked: 2026-12-05
+        note: Question No. 3095, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-08-08
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Healthcare Facilities in Prisons
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3273_3gOfRP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-08
+        checked: 2026-12-05
+        note: Question No. 3273, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-08-08
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Skilled Birth Attendants in Arogya Mandirs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3443_QySYpq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-08
+        checked: 2026-12-05
+        note: Question No. 3443, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-08-11
+          type: unstarred
+          ministry: Education
+          subject: Delay in Conducting NEET and UGC NET
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3678_zu6tLg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-11
+        checked: 2026-12-05
+        note: Question No. 3678.
+      - value:
+          date: 2025-08-12
+          type: starred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Coastal Erosion in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS331_3ATIOS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-12
+        checked: 2026-12-05
+        note: Question No. 331.
+      - value:
+          date: 2025-08-18
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Mental Health and Youth Well-being
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3942_bitOYm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-18
+        checked: 2026-12-05
+        note: Question No. 3942, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-08-18
+          type: unstarred
+          ministry: Tourism
+          subject: Expansion of Tourism Infrastructure
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4121_acpy03.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-18
+        checked: 2026-12-05
+        note: Question No. 4121.
+      - value:
+          date: 2025-08-19
+          type: starred
+          ministry: Rural Development
+          subject: Digital Infrastructure in Rural Areas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS365_a8pxwr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-19
+        checked: 2026-12-05
+        note: Question No. 365.
+      - value:
+          date: 2025-08-20
+          type: unstarred
+          ministry: Communications
+          subject: Mobile and Internet Connectivity in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4560_lwfjmQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-08-20
+        checked: 2026-12-05
+        note: Question No. 4560.
+      - value:
+          date: 2025-12-01
+          type: starred
+          ministry: Labour and Employment
+          subject: Enrolment under EPF
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS7_XJdYDT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-12-01
+        checked: 2026-12-05
+        note: Question No. 7, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-03
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: DPDP Rules
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU550_7EmWej.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-12-03
+        checked: 2026-12-05
+        note: Question No. 550, asked jointly with 4 other member(s).
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Schemes for Safety of Women
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1025_0KrRbp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 1025, asked jointly with 4 other member(s).
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: Ayush
+          subject: Vacancy in AYUSH Institutions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1047_lLBw3p.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 1047, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Obstruction in Ship Movement near Ports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1125_M5nWDs.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 1125.
+      - value:
+          date: 2025-12-08
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Unspent CSR funds
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1156_59r3WX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-12-08
+        checked: 2026-12-05
+        note: Question No. 1156, asked jointly with 8 other member(s).
+      - value:
+          date: 2025-12-15
+          type: starred
+          ministry: Finance
+          subject: Loan Moratorium Provided by Commercial Banks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS219_8iZy5M.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-12-15
+        checked: 2026-12-05
+        note: Question No. 219.
+      - value:
+          date: 2025-12-16
+          type: unstarred
+          ministry: Rural Development
+          subject: Incomplete Houses under PMAY-G
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2728_mRvO5I.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-12-16
+        checked: 2026-12-05
+        note: Question No. 2728.
+      - value:
+          date: 2025-12-17
+          type: unstarred
+          ministry: Communications
+          subject: Bharatnet Phase-II
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2970_eRaVtO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-12-17
+        checked: 2026-12-05
+        note: Question No. 2970.
+      - value:
+          date: 2025-12-18
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Highway Projects in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS279_0Gemvd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-12-18
+        checked: 2026-12-05
+        note: Question No. 279, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-18
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Delay in National Highway Projects
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3150_qX7Dbi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2025-12-18
+        checked: 2026-12-05
+        note: Question No. 3150, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-01-29
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Structural Issues on NH-66 in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS6_a1wd5z.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-01-29
+        checked: 2026-12-05
+        note: Question No. 6.
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Welfare of Informal and Gig Workers in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU343_UetvMW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 343.
+      - value:
+          date: 2026-02-04
+          type: unstarred
+          ministry: Railways
+          subject: Revision of Passenger Fares
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU718_8KIszg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-02-04
+        checked: 2026-12-05
+        note: Question No. 718, asked jointly with 7 other member(s).
+      - value:
+          date: 2026-02-04
+          type: unstarred
+          ministry: Minority Affairs
+          subject: UMEED Portal
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU842_oQSHHh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-02-04
+        checked: 2026-12-05
+        note: Question No. 842, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-02-05
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Angamaly-Kundannoor Bypass in Ernakulam
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS82_OFGds5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-02-05
+        checked: 2026-12-05
+        note: Question No. 82.
+      - value:
+          date: 2026-02-06
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Shortage of Medical Staffs in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1368_qK28g4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-02-06
+        checked: 2026-12-05
+        note: Question No. 1368.
+      - value:
+          date: 2026-02-09
+          type: unstarred
+          ministry: Education
+          subject: Functional Computer Labs and Internet in Government Schools
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1561_jT0cpg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-02-09
+        checked: 2026-12-05
+        note: Question No. 1561, asked jointly with 4 other member(s).
+      - value:
+          date: 2026-02-11
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Delay in Disbursal of Scholarships
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1991_2aA91Z.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-02-11
+        checked: 2026-12-05
+        note: Question No. 1991.
+      - value:
+          date: 2026-02-12
+          type: unstarred
+          ministry: Food Processing Industries
+          subject: Food Processing Units and Projects in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2248_7RLG4h.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-02-12
+        checked: 2026-12-05
+        note: Question No. 2248.
+      - value:
+          date: 2026-02-13
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Malnutrition, Infant Mortality and Maternal Mortality among Tribal
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2478_keTjIv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-02-13
+        checked: 2026-12-05
+        note: Question No. 2478.
+      - value:
+          date: 2026-03-10
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Impact of India-US Trade Deal
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2964_wvL19B.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-03-10
+        checked: 2026-12-05
+        note: Question No. 2964.
+      - value:
+          date: 2026-03-12
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Livelihood Issues among Scheduled Tribes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3424_BJS3mb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-03-12
+        checked: 2026-12-05
+        note: Question No. 3424.
+      - value:
+          date: 2026-03-13
+          type: unstarred
+          ministry: Ayush
+          subject: Promotion of Ayurveda
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3493_lFZfxo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-03-13
+        checked: 2026-12-05
+        note: Question No. 3493, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-13
+          type: unstarred
+          ministry: Ayush
+          subject: Infrastructure Gap in AYUSH Hospitals
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3641_3aVcQo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-03-13
+        checked: 2026-12-05
+        note: Question No. 3641.
+      - value:
+          date: 2026-03-16
+          type: unstarred
+          ministry: Education
+          subject: Vacant Teaching and Non-Teaching Posts in Central Universities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3742_KUsF22.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-03-16
+        checked: 2026-12-05
+        note: Question No. 3742, asked jointly with 3 other member(s).
+      - value:
+          date: 2026-03-16
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Status of Employment in the Country
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3907_412tMA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-03-16
+        checked: 2026-12-05
+        note: Question No. 3907.
+      - value:
+          date: 2026-03-18
+          type: unstarred
+          ministry: Communications
+          subject: Anti-Spam Framework
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4249_w7m7rE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-03-18
+        checked: 2026-12-05
+        note: Question No. 4249, asked jointly with 5 other member(s).
+      - value:
+          date: 2026-03-19
+          type: starred
+          ministry: Civil Aviation
+          subject: Modernisation of Airport Infrastructure in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS399_bnMG7b.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-03-19
+        checked: 2026-12-05
+        note: Question No. 399, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-19
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Long-pending Litigation Cases Involving Oil PSUs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4470_cNSnCd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-03-19
+        checked: 2026-12-05
+        note: Question No. 4470, asked jointly with 5 other member(s).
+      - value:
+          date: 2026-03-23
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Labour Codes Implementation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4899_48fSuF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 4899, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-23
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Inoperative Accounts under EPFO
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5050_rLwnHy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 5050.
+      - value:
+          date: 2026-03-24
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Underutilisation of Schemes for Persons with Disabilities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5172_wSQrmO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-03-24
+        checked: 2026-12-05
+        note: Question No. 5172, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-27
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Status of LaQshya Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5723_QlOtig.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-03-27
+        checked: 2026-12-05
+        note: Question No. 5723.
+      - value:
+          date: 2026-03-30
+          type: unstarred
+          ministry: Finance
+          subject: PAN-Aadhaar Linking
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5763_THqrcv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-03-30
+        checked: 2026-12-05
+        note: Question No. 5763, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-03-30
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Challenges Faced by Sportspersons
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5955_XzzkfX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-03-30
+        checked: 2026-12-05
+        note: Question No. 5955.
+      - value:
+          date: 2026-04-01
+          type: unstarred
+          ministry: Railways
+          subject: Revenue from Advertisements
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6022_0o3ZOV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-04-01
+        checked: 2026-12-05
+        note: Question No. 6022, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-04-01
+          type: unstarred
+          ministry: Railways
+          subject: Status of Railway Level Crossings in Amethi District
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6104_z0Kb3w.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-04-01
+        checked: 2026-12-05
+        note: Question No. 6104, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-04-01
+          type: unstarred
+          ministry: Railways
+          subject: Aluva Railway Station, Kerala under ABSS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6148_K3leuW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-04-01
+        checked: 2026-12-05
+        note: Question No. 6148.
+      - value:
+          date: 2026-04-02
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Maintenance and Repair of National Highways
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6221_e6hJPz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-04-02
+        checked: 2026-12-05
+        note: Question No. 6221, asked jointly with 3 other member(s).
+      - value:
+          date: 2026-07-20
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Status of Employment
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU177_0Zfvpu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-07-20
+        checked: 2026-12-05
+        note: Question No. 177, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Rural Development
+          subject: Launching of VB-GRAM-G
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU235_VhS58F.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 235, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Post-Matric Scholarship for SC, OBC and EWS Students
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU336_UuZtfg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 336, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Beneficiaries under PM-KISAN
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU448_DBxjVV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 448, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-22
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: NFSA and PMGKAY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU622_hCCp2I.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-07-22
+        checked: 2026-12-05
+        note: Question No. 622, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-22
+          type: unstarred
+          ministry: Railways
+          subject: Number of Railway Accidents during 2023
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU670_KfpvRw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-07-22
+        checked: 2026-12-05
+        note: Question No. 670, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-23
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Impact of Ethanol-Blended Petrol on Vehicle Performance
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU776_Hq45XQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-07-23
+        checked: 2026-12-05
+        note: Question No. 776, asked jointly with 10 other member(s).
+      - value:
+          date: 2026-07-23
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: National Highway Projects
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU843_Phz3XH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-07-23
+        checked: 2026-12-05
+        note: Question No. 843, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-07-23
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Increase in Road Accidents and Fatalities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU914_XKgSoy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-07-23
+        checked: 2026-12-05
+        note: Question No. 914.
+      - value:
+          date: 2026-07-24
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Enrolment of Nurses and Midwives
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1138_TmyJq8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-07-24
+        checked: 2026-12-05
+        note: Question No. 1138.
+      - value:
+          date: 2026-07-29
+          type: unstarred
+          ministry: Railways
+          subject: Number of Railway Station for Redevelopment under ABSS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1654_NABbYF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-07-29
+        checked: 2026-12-05
+        note: Question No. 1654, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-07-29
+          type: unstarred
+          ministry: Minority Affairs
+          subject: UMEED Portal
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1828_jhWLIH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-07-29
+        checked: 2026-12-05
+        note: Question No. 1828.
+      - value:
+          date: 2026-07-31
+          type: starred
+          ministry: Health and Family Welfare
+          subject: Ebola Virus Outbreak
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS184_g6Bt0J.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-07-31
+        checked: 2026-12-05
+        note: Question No. 184, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-03
+          type: unstarred
+          ministry: Tourism
+          subject: Promotion of Medical and Wellness Tourism
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2508_O0lRIh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-08-03
+        checked: 2026-12-05
+        note: Question No. 2508, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-05
+          type: starred
+          ministry: Railways
+          subject: Complaints of Food Quality in Trains
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS256_V14ahv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-08-05
+        checked: 2026-12-05
+        note: Question No. 256, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-11
+          type: starred
+          ministry: Rural Development
+          subject: Houses for Landless under PMAY-G
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS335_lWPl58.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-08-11
+        checked: 2026-12-05
+        note: Question No. 335, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-11
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Posts Reserved for Divyangjans
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3846_DJxWOK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Benny Behanan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5124
+          tier: 1
+        as_of: 2026-08-11
+        checked: 2026-12-05
+        note: Question No. 3846, asked jointly with 1 other member(s).
+    debates:
+      - value:
+          date: 2024-07-22
+          title: Demand for a comprehensive package for the flood relief in Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2024-07-22
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-25
+          title: Regarding need to provide stoppage of trains at Angamaly railway station in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2024-07-25
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-05
+          title: Discussion on the Demands for Grants Nos. 43 and 44 under the control of the Ministry of Fisheries, Animal Husbandry and Dairying
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2024-08-05
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-11
+          title: Regarding need to provide compensation for acquisition of land for Angamali-Erumeli Sabari Railway Line Project in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2024-12-11
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-14
+          title: Discussion on the glorious journey of 75 years of the Constitution of India
+          type: LS - Short Duration Discussions (Rule-193)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2024-12-14
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Demand for a Kendriya Vidyalaya in Chalakudy, Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Demand to raise the amount of MPLAD
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Demand for the enhancement of the minimum pension under EPFO
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-06
+          title: Regarding need to increase allocation under MPLAD Scheme
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-02-06
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-07
+          title: Discussion on The Union Budget � 2025-2026
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-02-07
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-11
+          title: Request for Metro Rail Extension to Kochi International Airport and Angamaly
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-13
+          title: Regarding need to expedite implementation of Jal Jeevan Mission in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-02-13
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: Regarding need to establish an ESI hospital in Perumbavoor in Chalakudy Parliamentary Constituency, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-01
+          title: Regarding hardships faced by fishermen community
+          type: LS - Calling Attention (Rule-197)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-04-01
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-03
+          title: Urgent Need for National Action Against Rising Drug Abuse and Youth Violence in India
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-04-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-23
+          title: Regarding need for re-approval of proposed Global City Project at Ayyampuzha in Angamaly, Kerala under National Industrial Corridor Development and Implementation Trust (NICDIT)
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-07-23
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Demand to extend Kochi Metro to Cochin International Airport
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Regarding the issue of atrocities on minorities in Durg, Chhattisgarh
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Regarding need to ensure availability of WHO standard vaccines and medically guided protocols to address rising rabies deaths due to stray dog menace in Kerala and other parts of country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Arrest of Nuns in Durg, Chhattisgarh
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-18
+          title: Regarding need to rename International Container Transshipment Terminal (ICTT) at Vallarpadam, Kochi and NH 966A in the name of Dr. Manmohan Singh, former Prime Minister
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-08-18
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-02
+          title: Regarding need for re-issuance of 3D notification for 44.7 km Angamaly-Kundannoor stretch of NH-544 and integrate it with NH-66 in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-12-02
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-17
+          title: "The Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin): VB - G RAM G Bill, 2025"
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-12-17
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-17
+          title: Regarding need to review Survey Nos. 881 and 882 which classified the land of Chaukka Desam, Kodassry village and Chalakudy Taluk in Kerala as Reserve Forest
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2025-12-17
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-09
+          title: Regarding need to include Kalady-MalayattoorAthirappilly-Kodungalloor-Azheekode-Muziris-Thirumoozhikulam Integrated Tourism Circuit under PRASHAD/Swadesh Darshan
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2026-02-09
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-09
+          title: Regarding need to review the decision to exclude Aluva Railway Station in Ernakulam district, Kerala from Amrit Bharat Station Scheme
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2026-03-09
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-16
+          title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+          type: Demands for Grants
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2026-03-16
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-21
+          title: Regarding need to amend bail provisions under the NDPS Act to make the law more effective and equitable
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2026-07-21
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-31
+          title: Regarding need to provide financial assistance to establish an Advance Forensic Science Laboratory in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2026-07-31
+        checked: 2026-12-05
+      - value:
+          date: 2026-08-06
+          title: Regarding situation arising out of Ethanolblended petrol in country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Debates (Participated in 30 Debates)
+        as_of: 2026-08-06
+        checked: 2026-12-05
+    bills:
+      - value:
+          title: The Promotion of Rational Thought Bill, 2024
+          introduced: 2024-07-26
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2024-07-26
+        checked: 2026-12-05
+      - value:
+          title: The Autism Spectrum Disorders (Recognition and Treatment) Bill, 2024
+          introduced: 2024-07-26
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Benny Behanan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2024-07-26
+        checked: 2026-12-05
+    committees:
+      - value:
+          committee: Brazil Parliamentary Friendship Group
+          role: Member
+          from: 2026-02-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Benny Behanan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5124&locale=en
+          tier: 1
+          locator: "'Member, Brazil Parliamentary Friendship Group', period '25 Feb 2026 onwards'"
+        as_of: 2026-02-25
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: the Joint Committee on Offices of Profit (Eighteenth Lok Sabha)
+          role: Member
+          from: 2024-10-08
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Benny Behanan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5124&locale=en
+          tier: 1
+          locator: "'Member, the Joint Committee on Offices of Profit (Eighteenth Lok Sabha)', period '08-Oct-2024 onwards'"
+        as_of: 2024-10-08
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: committee on Petroleum and Natural Gas
+          role: Member
+          from: 2024-09-26
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Benny Behanan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5124&locale=en
+          tier: 1
+          locator: "'Member, committee on Petroleum and Natural Gas', period '26-Sep-2024 onwards'"
+        as_of: 2024-09-26
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+  - lok_sabha: 17
+    attendance_pct:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Benny Behanan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/benny-behanan
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2019-06-01 to 2024-02-10."
+    attendance_state_avg:
+      value: 83
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Benny Behanan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/benny-behanan
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 79
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Benny Behanan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/benny-behanan
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    debates_count:
+      value: 69
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Benny Behanan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/benny-behanan
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 78.5, national average 46.7.
+    questions_count:
+      value: 343
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Benny Behanan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/benny-behanan
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 275, national average 210.
+    private_bills_count:
+      value: 3
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Benny Behanan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/benny-behanan
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 4.8, national average 1.5.

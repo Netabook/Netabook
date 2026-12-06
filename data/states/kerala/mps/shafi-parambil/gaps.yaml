@@ -1,0 +1,105 @@
+gaps:
+  - section: basics
+    item: official X/Twitter and Facebook accounts
+    looked_at:
+      - https://sansad.in/api_ls/member/5698?locale=en
+    reason: Sansad's social fields are blank and no other tier 1/2 page names an account, so official_accounts is not listed.
+  - section: basics
+    item: "position not recorded: Political Affairs Committee Member INC Kerala"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=5698&locale=en
+    reason: "Sansad period '01-Jan-2024 -': no role/body separator, so term and dates are unknown."
+  - section: basics
+    item: name in Malayalam or another regional language
+    looked_at:
+      - https://sansad.in/api_ls/member/5698?locale=en
+    reason: Not shown on any page this tool reads (Sansad English profile).
+  - section: elections
+    item: Assembly election 2021 (Palakkad), result
+    looked_at:
+      - https://www.myneta.info/kerala2021/index.php?action=show_winners&sort=default
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=5698&locale=en
+    reason: Sansad lists 'MLA, Palakkad Assembly, Kerala' for 01-Jun-2021 to 2024, but no Palakkad row naming Shafi Parambil was found on the MyNeta Kerala 2021 winners page read here, and no ECI result page was read. The 2021 election is not recorded.
+  - section: elections
+    item: votes, vote share, margin, turnout, electors, NOTA for Kerala Assembly 2011 and 2016 (Palakkad) and for Assembly elections lost, if any
+    looked_at:
+      - https://www.myneta.info/kerala2011/candidate.php?candidate_id=218
+      - https://www.myneta.info/kerala2016/candidate.php?candidate_id=127
+    reason: MyNeta candidate pages show result and party only. old.eci.gov.in and the ECI Assembly statistical reports were not read. The elections checked are those MyNeta links to this person; other contested elections are not ruled out.
+  - section: elections
+    item: affidavits for Kerala Assembly 2011 and 2016
+    looked_at:
+      - https://www.myneta.info/kerala2011/candidate.php?candidate_id=218
+      - https://www.myneta.info/kerala2016/candidate.php?candidate_id=127
+    reason: Affidavit details for the 2011 and 2016 Assembly elections were not recorded in this pass; the Lok Sabha 2024 affidavit is the one in affidavits.yaml.
+  - section: affidavits
+    item: "Lok Sabha 2024 (Vadakara) pending case 38: description of section 506(1)"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+      - https://indiacode.gov.in/
+    reason: "MyNeta lists pending case 38 (CC 78/2023, ADDL.CJM EKM) with IPC sections 143, 147, 506(1), 149. The page gives no description for '506(1)' (its summary lists '506' only), and indiacode.gov.in (the approved India Code domain) did not respond from this tool on 2026-12-05; indiacode.nic.in only redirects to it. The case is not recorded until the description can be read from India Code."
+  - section: affidavits
+    item: "Lok Sabha 2024 (Vadakara) convicted case 5 (459/2020, JFCM I Tirur)"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+      - https://indiacode.gov.in/
+    reason: "MyNeta lists convicted case 5 with no IPC section; the single section declared is 'Sec.3(b) Of KEDO' (Kerala Epidemic Diseases Ordinance), for which the page gives no description. The case schema needs at least one section with a description; no approved source read here describes it. Counted in convicted_count (8); the case item is not recorded."
+  - section: affidavits
+    item: assets split by self / spouse / dependents (by_holder)
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+    reason: MyNeta shows movable assets in separate columns per holder but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded.
+  - section: affidavits
+    item: "movable assets total and breakdown (cash, bank deposits, vehicles, jewellery)"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3121
+    reason: "The fetched MyNeta page (2026-12-05) has no readable 'Details of Movable Assets' table: the section is served as script-obfuscated content and none of the figures could be read from the page text. The movable total and category breakdown are not recorded. The total (99,34,524) and immovable (41,00,000) are printed on the page and are recorded."
+  - section: affidavits
+    item: original ECI affidavit links
+    looked_at:
+      - https://affidavit.eci.gov.in/
+    reason: MyNeta pages do not link to the ECI affidavits; affidavit.eci.gov.in is not read by this tool.
+  - section: parliament
+    item: question count difference
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+      - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+    reason: "PRS reports 147 questions (data to 03-12-2026) and the Sansad member search returns 145. Two PRS rows have no match in the Sansad list: 13.08.2026 'Expansion of City Gas Distribution Network in Kerala' (Unstarred, Petroleum and Natural Gas) and 19.12.2025 'Regulation of Foreign Recruitment Agencies' (Unstarred, External Affairs). They are not listed because their Sansad question documents were not found. PRS titles the 03.12.2024 question 'Implementation of MGNREGS 3'; Sansad titles it 'Implementation of MGNREGS' (Q. 1156), recorded as Sansad gives it."
+  - section: parliament
+    item: debate titles with a corrupted character
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+    reason: The PRS page itself serves a replacement character (U+FFFD) inside 3 debate title(s), e.g. 'Regarding problems being faced by the pensioners covered under the Employees� Pension Scheme, 1995 in the country'; the title is recorded as served, and the intended character (probably a dash) was not guessed.
+  - section: parliament
+    item: list of debates from sansad.in
+    looked_at:
+      - https://sansad.in/api_ls/debate/participation?mpsno=5698&loksabha=18&house=LS
+    reason: Sansad reports debate participation counts but no per-debate list endpoint was found; the debates listed come from PRS MP Track.
+  - section: mplads
+    item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+    looked_at:
+      - https://mplads.mospi.gov.in/
+      - https://mplads.gov.in/
+      - https://esakshi.mospi.gov.in/
+    reason: The MPLADS dashboard shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works reports carry no per-year released/unspent figures, no entitlement per year and no village or taluk field. Spent amounts per work are recorded where the Works Completed report gives one amount. years is left empty.
+  - section: duties
+    item: DISHA district committee meetings held (per year, of 4 expected)
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      - https://erp.disha.gov.in/compliancepublic
+    reason: "Parked: the meeting data is per district per quarter, not per MP, and cannot be attributed to one MP (docs/parked.md item 2). meetings is left empty."
+  - section: duties
+    item: SAGY villages adopted (all phases)
+    looked_at:
+      - https://saanjhi.dord.gov.in/NationalReport.aspx
+    reason: The public SAGY portal lists gram panchayats by state, district and block but does not name the adopting MP; MP-wise data is behind logins (docs/parked.md item 13). Not recorded.
+  - section: promises
+    item: MP's own statements
+    looked_at:
+      - https://sansad.in/api_ls/member/5698?locale=en
+    reason: "Tier 3 quotes are allowed from an official X or Facebook account listed in basics.yaml. The Sansad profile's social fields are blank and no account is listed, so no post was read and no quote is recorded."
+  - section: promises
+    item: party-manifesto items for Vadakara, Keralam or the MP's ministry
+    looked_at:
+      - https://sansad.in/api_ls/member/5698?locale=en
+    reason: "The approved list has inc.in (tier 3, Indian National Congress), the MP's party per Sansad. No inc.in manifesto page was read in this pass, so no manifesto item with a page-level locator is recorded and promises.yaml is not written."

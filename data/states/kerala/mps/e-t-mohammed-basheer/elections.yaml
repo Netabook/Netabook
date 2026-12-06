@@ -1,0 +1,78 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Malappuram
+      party: IUML
+      result: won
+      votes: 644006
+      vote_pct: 59.72
+      margin: 300118
+      position: 1
+      turnout_pct: 73.44
+      electors: 1480714
+      nota_votes: 6766
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-6 (Kerala, Malappuram-GEN): Electors Total, Polling Percentage, NOTA, Result Winner, Margin"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: Votes (644006) and vote share over total valid votes polled (59.72%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls), row Kerala / Malappuram / E.T. MOHAMMED BASHEER. Position 1 = 'Winner' row in Report 32.
+  - value:
+      year: 2019
+      house: lok_sabha
+      constituency: Ponnani
+      party: IUML
+      result: won
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: E T Mohammed Basheer, Ponnani"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9238
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2019"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."
+  - value:
+      year: 2014
+      house: lok_sabha
+      constituency: Ponnani
+      party: IUML
+      result: won
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2014 affidavit: E T Mohammed Basheer, Ponnani"
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=273
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2014"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."
+  - value:
+      year: 2009
+      house: lok_sabha
+      constituency: Ponnani
+      party: MUL
+      result: won
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2009 affidavit: E T Mohammed Basheer, Ponnani"
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1505
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2009"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."
+  - value:
+      year: 2006
+      house: assembly
+      constituency: Tirur
+      party: MUL
+      result: lost
+    source:
+      name: "MyNeta (ADR), Kerala 2006 affidavit: E T Mohammed Basheer, Tirur"
+      url: https://www.myneta.info/ker2006/candidate.php?candidate_id=66
+      tier: 2
+      locator: "Candidate header: (no Winner mark)"
+    as_of: "2006"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."

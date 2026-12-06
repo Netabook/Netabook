@@ -1,0 +1,77 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Pathanamthitta
+      party: INC
+      result: won
+      margin: 66119
+      position: 1
+      turnout_pct: 64.27
+      electors: 1433956
+      nota_votes: 8411
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-17 (Kerala, Pathanamthitta-GEN): Electors Total, Polling Percentage, NOTA, Result Winner, Margin"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: Position 1 = 'Winner' row in Report 32. Votes and vote share for this election are in the next entry, from Statistical Report 33.
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Pathanamthitta
+      party: INC
+      result: won
+      votes: 367623
+      vote_pct: 40.35
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 33: Constituency Wise Detailed Result"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls
+      tier: 1
+      locator: "Row Kerala / Pathanamthitta / ANTO ANTONY: Total Votes (367623) and % of Votes Polled to Total Valid Votes (40.35)"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  - value:
+      year: 2019
+      house: lok_sabha
+      constituency: Pathanamthitta
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Anto Antony, Pathanamthitta"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9088
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2019"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."
+  - value:
+      year: 2014
+      house: lok_sabha
+      constituency: Pathanamthitta
+      party: INC
+      result: won
+    source:
+      name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Anto Antony"
+      url: https://prsindia.org/mptrack/16-lok-sabha/antoantony
+      tier: 2
+      locator: "Constituency: Pathanamthitta; Party: Indian National Congress; Nature of membership: Elected; Start of Term: 18-05-2014"
+    as_of: 2014-05-18
+    checked: 2026-12-05
+    note: "Result recorded from PRS, which lists him as elected member for Pathanamthitta in the 16th Lok Sabha. Votes, vote share, margin, turnout, electors and NOTA not recorded (see gaps.yaml)."
+  - value:
+      year: 2009
+      house: lok_sabha
+      constituency: Pathanamthitta
+      party: INC
+      result: won
+    source:
+      name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Anto Antony"
+      url: https://prsindia.org/mptrack/15-lok-sabha/antoantony
+      tier: 2
+      locator: "Constituency: Pathanamthitta; Party: Indian National Congress; Nature of membership: Elected; Start of Term: 18-May-09"
+    as_of: 2009-05-18
+    checked: 2026-12-05
+    note: "Result recorded from PRS, which lists him as elected member for Pathanamthitta in the 15th Lok Sabha. Votes, vote share, margin, turnout, electors and NOTA not recorded (see gaps.yaml)."

@@ -1,0 +1,71 @@
+pc_id: kasaragod
+state: kerala
+number:
+  value: 1
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Kerala parliamentary constituencies, entry '1- Kasaragod' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Kasaragod
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Kerala parliamentary constituencies, entry '1- Kasaragod' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S11-1 header 'Kasaragod-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 1
+    name: Manjeshwar
+    district: Kasaragod
+  - number: 2
+    name: Kasaragod
+    district: Kasaragod
+  - number: 3
+    name: Udma
+    district: Kasaragod
+  - number: 4
+    name: Kanhangad
+    district: Kasaragod
+  - number: 5
+    name: Trikaripur
+    district: Kasaragod
+  - number: 6
+    name: Payyannur
+    district: Kannur
+  - number: 7
+    name: Kalliasseri
+    district: Kannur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "PC 1 entry (PDF page 224): '1-Manjeshwar, 2- Kasaragod, 3-Udma, 4-Kanhangad, 5- Trikaripur, 6-Payyannur and 7- Kalliasseri'; 1-5 listed under '1 – District : Kasaragod' and 6-7 under '2 – District : Kannur' (PDF page 210)"
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. District names are those in the 2008 order.
+districts:
+  value:
+  - Kasaragod
+  - Kannur
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Assembly constituencies 1-5 under '1 – District : Kasaragod'; 6-7 under '2 – District : Kannur' (PDF page 210)"
+  as_of: '2008'
+  checked: '2026-12-05'

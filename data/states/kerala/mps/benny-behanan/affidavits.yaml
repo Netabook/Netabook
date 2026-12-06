@@ -1,0 +1,826 @@
+affidavits:
+  - election_year: 2004
+    house: lok_sabha
+    constituency: Idukki
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2004 affidavit: Benny Behanan, Idukki"
+      url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1877
+      tier: 2
+    education:
+      value:
+        qualification: B.com
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2004 affidavit: Benny Behanan, Idukki"
+        url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1877
+        tier: 2
+        locator: Educational Details
+      as_of: "2004"
+      checked: 2026-12-05
+      note: "Declared: 'B.com'. MyNeta category: Graduate."
+    assets:
+      immovable:
+        value: 2350000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2004 affidavit: Benny Behanan, Idukki"
+          url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1877
+          tier: 2
+          locator: "Details of Immovable Assets: Totals"
+        as_of: "2004"
+        checked: 2026-12-05
+      total:
+        value: 2957408
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2004 affidavit: Benny Behanan, Idukki"
+          url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1877
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2004"
+        checked: 2026-12-05
+    liabilities:
+      value: 172481
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2004 affidavit: Benny Behanan, Idukki"
+        url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1877
+        tier: 2
+        locator: "Details of Liabilities: Assets & Liabilities box"
+      as_of: "2004"
+      checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2004 affidavit: Benny Behanan, Idukki"
+          url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1877
+          tier: 2
+          locator: "Crime-O-Meter: No criminal cases"
+        as_of: "2004"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2004 affidavit: Benny Behanan, Idukki"
+          url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1877
+          tier: 2
+          locator: "Details of Criminal Cases: no criminal cases"
+        as_of: "2004"
+        checked: 2026-12-05
+      items: []
+  - election_year: 2011
+    house: assembly
+    constituency: Thrikkakara
+    document:
+      name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+      url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+      tier: 2
+    education:
+      value:
+        qualification: B.Com
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+        tier: 2
+        locator: Educational Details
+      as_of: "2011"
+      checked: 2026-12-05
+      note: "Declared: 'B.Com'. MyNeta category: Graduate."
+    occupation_self:
+      value: social worker
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+        tier: 2
+        locator: Self Profession
+      as_of: "2011"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: housewife
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2011"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 1859708
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2011"
+        checked: 2026-12-05
+      immovable:
+        value: 3000000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2011"
+        checked: 2026-12-05
+      total:
+        value: 4859708
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2011"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 12000
+          bank_deposits: 248208
+          vehicles: 600000
+          jewellery: 644000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2011"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 75,000; (b) LIC or other insurance Policies: 2,90,000."
+    liabilities:
+      value: 1000000
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+        tier: 2
+        locator: "Assets & Liabilities: Liabilities; Details of Liabilities: Loans from Banks / FIs, Totals Rs 10,00,000"
+      as_of: "2011"
+      checked: 2026-12-05
+      note: "MyNeta's Liabilities figure is Rs 10,00,000 (SBT-housing loan 1,00,000; Federal-agritural loan 9,00,000). The 'Grand Total of Liabilities (as per affidavit)' row on the page shows Nil."
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2011"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2009-2010
+          self: 52230
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2011"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 3
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2011"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2011"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CC 173/2008, Judicial First Class Magistrate, Kollam, dated. 18/12/2008(Publishing news item in Veekshanam Daily of which the candidate is the Editor Printer and Publishers)
+            sections:
+              - act: Indian Penal Code
+                section: "499"
+                description: Defamation
+              - act: Indian Penal Code
+                section: "500"
+                description: Punishment for Defamation
+              - act: Indian Penal Code
+                section: "501"
+                description: Printing or engraving matter known to be defamatory
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 1"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: CC 2949/2008, Chief Judicial Magistrate Kollam, Dated. 10/09/2007 (Blocking Public road as part of Public agitation)
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 2"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections. The 2011 MyNeta page shows 'Punishment' for section 143; the description recorded is MyNeta's wording for section 143 on its Lok Sabha 2019 and 2024 pages for this MP.
+        - value:
+            case_number: CC 111/2008, Chief Judicial Magistrate, Trivandrum, Dated. 18/09/2008, (Publishing New item in Veekshanam daily)
+            sections:
+              - act: Indian Penal Code
+                section: "500"
+                description: Punishment for Defamation
+              - act: Indian Penal Code
+                section: "34"
+                description: Acts done by several persons in furtherance of common intention
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Benny Behanan, Thrikkakara"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 3"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+  - election_year: 2019
+    house: lok_sabha
+    constituency: Chalakudy
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+      tier: 2
+    education:
+      value:
+        qualification: B.Com from Sree Sankara College,Kalady/Kerala university in 1971-72
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+        tier: 2
+        locator: Educational Details
+      as_of: "2019"
+      checked: 2026-12-05
+      note: "Declared: 'B.Com from Sree Sankara College,Kalady/Kerala university in 1971-72'. MyNeta category: Graduate."
+    occupation_self:
+      value: Social  work
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+        tier: 2
+        locator: Self Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: House wife
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: MLA Pension, Bank and Treasury Account Interest and also Agriculture Income. Spouse: Interest from Deposits and Agriculture Income. Dependent: Not Applicable."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2019"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 15426300
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      total:
+        value: 20461931
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2019"
+        checked: 2026-12-05
+    liabilities:
+      value: 915938
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2017-2018
+          self: 175420
+          spouse: 68220
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          self: 22291
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2015-2016
+          self: 279620
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2014-2015
+          self: 276370
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2013-2014
+          self: 15000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 4
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CC.360/19
+            court: (Gramanayalay Ranni) JFMC Ranni
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '295/18, Pampa Police Station'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC.534/19
+            court: Addl. CJM Court, EKM for the cases against MPs & MLAs in the State of Kerala
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1927/2018, Aluva East Police Station, Aluva'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC.139/2019
+            court: Spl. Addl. CJM Court, EKM for the cases against MPs MLAs in the State of Kerala
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 3"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '2670/17, Aluva East Police Station, Aluva'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 62 & 63 Metro Act.'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: FIR 54/2017, Aluva Police Station
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Benny Behanan, Chalakudy"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 4"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '54/2017, Aluva Police Station'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Chalakudy
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+      tier: 2
+    education:
+      value:
+        qualification: B.Com From Sreesankara College, Kalady, Kerala University, 1971-
+        year: "1972"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'B.Com From Sreesankara College, Kalady, Kerala University, 1971-1972'. MyNeta category: Graduate."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: House wife
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: MP Salary and Allowance, Bank & Treasury Account Interest and also Agriculture Income. Spouse: Interest from deposits and agricultural Income. Dependent: Professional Income."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 17602209
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      immovable:
+        value: 17418000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 35020209
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 75000
+          bank_deposits: 10361119
+          vehicles: 3650000
+          jewellery: 3212000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 3,04,000."
+    liabilities:
+      value: 7893411
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2022-2023
+          self: 1301720
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 1261980
+          spouse: 41680
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 896490
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 922580
+          spouse: 24688
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2018-2019
+          self: 261490
+          spouse: 69280
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 4
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Pending (serial 1 to 4)"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "MyNeta's Crime-O-Meter shows 5 criminal cases in total: 4 under 'Cases where Pending' and 1 under 'Cases where Convicted'."
+      convicted_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Convicted"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: FIR 948/2023, Central Police Station, Kochi city
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '948/2023, Central Police Station, Kochi city'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC.68/2023
+            court: ACJM, (MP/MLA) Court, Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '2077/2021, Aluva East Police Station, Ernakulam Rural'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section- 4(2)(a) 4(2) (e) 5 of Kerala Epidemic Disease Ordinance 2020'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC.13/2021
+            court: ACJM, Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: Fined Rs.600
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Benny Behanan, Chalakudy"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+asset_change:
+  - value: 1902300
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2011 minus 2004)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total
+  - value: 15602223
+    derived: true
+    formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2019 minus 2011)
+    inputs:
+      - affidavits[2].assets.total
+      - affidavits[1].assets.total
+  - value: 14558278
+    derived: true
+    formula: affidavits[3].assets.total - affidavits[2].assets.total (rupees, 2024 minus 2019)
+    inputs:
+      - affidavits[3].assets.total
+      - affidavits[2].assets.total

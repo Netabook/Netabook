@@ -1,0 +1,104 @@
+gaps:
+  - section: basics
+    item: "position not recorded: Member of Parliament"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=5552&locale=en
+    reason: "Sansad's positionHeld lists 'Member of Parliament' with an empty period, so no dates are recorded for that row. A separate row, 'Elected to 18th Lok Sabha', has period 'June 2024'; that is recorded as lok_sabha: 18 in basics.yaml."
+  - section: basics
+    item: name in Kannada or another regional language
+    looked_at:
+      - https://sansad.in/api_ls/member/5552?locale=en
+    reason: Not shown on any page this tool reads (Sansad English profile).
+  - section: basics
+    item: photo
+    looked_at:
+      - https://sansad.in/api_ls/member/5552?locale=en
+    reason: "needs owner approval: commons.wikimedia.org (photo source). No photo is recorded; initials are shown instead."
+  - section: elections
+    item: votes, vote %, margin, turnout, electors, NOTA for elections before 2024
+    looked_at:
+      - https://old.eci.gov.in/files/file/13539-33-constituency-wise-detailed-result/
+      - https://old.eci.gov.in/files/file/13541-32-constituency-data-summary-report/
+      - https://old.eci.gov.in/files/file/13827-kerala-general-legislative-election-2021/
+      - https://results.eci.gov.in/
+    reason: ECI's 2019 Lok Sabha statistical reports 32 and 33 are listed on old.eci.gov.in (file pages 13541 and 13539), but the download link returned an HTML page instead of the report file, so no figure could be read. The 2021 Kerala Legislative Assembly report is listed at file page 13827 and its download was not fetched. The 2019 and 2021 elections are not recorded (see the next entry).
+  - section: elections
+    item: result (won/lost) for the 2019 Lok Sabha and 2021 Kerala Assembly elections (Thrissur)
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+      - https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+    reason: Neither MyNeta page states a result; the 2024 page marks '(Winner)' and these two pages carry no such mark. Absence of a mark is not a stated result, so the two elections are not recorded.
+  - section: elections
+    item: Assembly or Council elections contested, if not linked by MyNeta
+    looked_at:
+      - https://www.myneta.info/
+    reason: Elections that MyNeta (ADR) links to the same person are recorded; an election MyNeta does not link would be missed, so absence is not confirmed.
+  - section: affidavits
+    item: Lok Sabha 2019 (Thrissur) income-tax return amounts shown as Rs 0
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+    reason: MyNeta shows 'Rs 0' for spouse 2016-2017; it is not clear whether declared as zero or left blank, so these values are not recorded.
+  - section: affidavits
+    item: "Lok Sabha 2024 (Thrissur) case 2: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+      - https://www.indiacode.gov.in/
+    reason: "MyNeta lists a case under 'Cases where Pending' (FIR 1277/23, Nadakavu Police Station Kozhikode; CC. 207/2024; charges framed: No) with 'IPC Sections Applicable' 354, 119A. The page describes 354 (Assault or criminal force to woman with intent to outrage her modesty) but gives no description for 119A and names no Act for it; no approved page that describes 119A was read (indiacode.gov.in did not respond). Every section of a recorded case needs a description, so only the count is recorded."
+  - section: affidavits
+    item: "Lok Sabha 2024 (Thrissur) case 4: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+    reason: "MyNeta lists a case under 'Cases where Pending' (FIR CBCU-II EKM CR327/CR/STATS/TVPM/2017 CBCID/2017; CC. 291/2020; ACJM Special Court for Cases related to MPs/MLAs; charges framed: Yes) with an empty 'IPC Sections Applicable' cell; the only section declared is 'Section 40, r/w 177 MV Act' (Other Details / Other Acts), which the page does not describe. Every section of a recorded case needs a description, so only the count is recorded."
+  - section: affidavits
+    item: assets split by self / spouse / dependents (by_holder)
+    looked_at: []
+    reason: MyNeta shows movable assets in separate columns per holder but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded.
+  - section: affidavits
+    item: original ECI affidavit links
+    looked_at:
+      - https://affidavit.eci.gov.in/
+    reason: MyNeta pages do not link to the ECI affidavits. affidavit.eci.gov.in responds but is a script-rendered portal; no affidavit URL for this candidate was read from it.
+  - section: parliament
+    item: official (non-PRS) reason that attendance, questions and private member bills do not apply
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/suresh-gopi
+    reason: The reason is PRS MP Track's own banner (tier 2); no Lok Sabha rule text was read.
+  - section: parliament
+    item: committee memberships of earlier terms and full lists for earlier terms
+    looked_at: []
+    reason: Counts are required for earlier Lok Sabhas; lists are recorded for the 18th Lok Sabha.
+  - section: mplads
+    item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+    looked_at:
+      - https://mplads.mospi.gov.in/
+      - https://mplads.gov.in/
+      - https://esakshi.mospi.gov.in/
+    reason: The MPLADS dashboard shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works reports carry no per-year released/unspent figures, no entitlement per year and no village or taluk field. Spent amounts per work are recorded only where the Works Completed report gives one amount. years is left empty.
+  - section: duties
+    item: DISHA district committee meetings held (per year, of 4 expected)
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      - https://erp.disha.gov.in/compliancepublic
+    reason: "Parked: the meeting data is per district per quarter, not per MP, and cannot be attributed to one MP (docs/parked.md item 2). meetings is left empty."
+  - section: duties
+    item: SAGY villages adopted (all phases)
+    looked_at:
+      - https://saanjhi.dord.gov.in/NationalReport.aspx
+    reason: The public SAGY portal lists gram panchayats by state, district and block but does not name the adopting MP; MP-wise data is behind logins (docs/parked.md item 13). Not recorded.
+  - section: promises
+    item: MP's own statements
+    looked_at:
+      - https://x.com/thesureshgopi
+      - https://www.facebook.com/ActorSureshGopi/
+    reason: "Accounts are listed in basics.yaml (from Sansad), but no post was read from them, so no quote is recorded."
+  - section: promises
+    item: party-manifesto items for Thrissur, Keralam or the MP's ministry
+    looked_at:
+      - https://www.bjp.org/
+    reason: "bjp.org is approved for manifesto items; no page-level manifesto read for Thrissur, Keralam or the MP's ministries was done, so no item is recorded."
+  - section: ministry
+    item: ministry commitments with official progress data (tenure written in ministry.yaml)
+    looked_at:
+      - https://sansad.in/api_ls/member/ministerHeld?mpCode=5552&locale=en
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=5552&locale=en
+    reason: "No page on an approved domain was read that gives commitments with official progress data. pib.gov.in is approved but was not searched for this."

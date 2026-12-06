@@ -1,0 +1,151 @@
+gaps:
+  - section: basics
+    item: "ministerial tenure end date: Minister of State for Power"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+    reason: Sansad gives '01-May-2011 -' with no end date and a later ministerial entry exists; no end date is recorded.
+  - section: basics
+    item: "position not recorded: Elected to Rajya Sabha"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+    reason: "Sansad period 'Jun-20': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Human Resource Development"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Deputy Whip, Congress Parliamentary Party (Lok Sabha)"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Standing Committee on Transport, Tourism and Culture"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Agriculture"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Member, Railway Convention Committee"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+    reason: "Sansad period '': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: "position not recorded: Cabinet Minister, Govt. of Kerala"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+    reason: "Sansad period '2004-06': period could not be read, so term and dates are unknown."
+  - section: basics
+    item: name in Kannada or another regional language
+    looked_at:
+      - https://sansad.in/api_ls/member/4567?locale=en
+    reason: Not shown on any page this tool reads (Sansad English profile).
+  - section: affidavits
+    item: assets split by self / spouse / dependents (by_holder)
+    looked_at: []
+    reason: MyNeta shows movable assets in separate columns per holder but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded.
+  - section: affidavits
+    item: original ECI affidavit links
+    looked_at:
+      - https://affidavit.eci.gov.in/
+    reason: MyNeta pages do not link to the ECI affidavits; affidavit.eci.gov.in is not read by this tool.
+  - section: parliament
+    item: question count difference
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+      - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+    reason: PRS reports 153 questions and the Sansad search returns 152; the 152 listed come from Sansad. The two lists were not reconciled.
+  - section: parliament
+    item: debate titles with a corrupted character
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+    reason: "The PRS page itself serves a replacement character (U+FFFD) inside 2 debate title(s), e.g. 'Opposed the introduction of The Viksit Bharat � Guarantee for Rozgar and Ajeevika Mission (Gramin): VB � G RAM G ( ?????? ???? - ?? ??? ??) Bill, 2025'; the title is recorded as served, and the intended character (probably a dash) was not guessed."
+  - section: parliament
+    item: list of debates from sansad.in
+    looked_at:
+      - https://sansad.in/api_ls/debate/participation?mpsno=4567&loksabha=18&house=LS
+    reason: Sansad reports debate participation counts but no per-debate list endpoint was found; the debates listed come from PRS MP Track.
+  - section: parliament
+    item: committee memberships of earlier terms and full lists for earlier terms
+    looked_at: []
+    reason: Only counts are required for earlier Lok Sabhas; lists are recorded for the 18th only.
+  - section: mplads
+    item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+    looked_at:
+      - https://mplads.mospi.gov.in/
+      - https://mplads.gov.in/
+      - https://esakshi.mospi.gov.in/
+    reason: The MPLADS dashboard shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works reports carry no per-year released/unspent figures, no entitlement per year and no village or taluk field. Spent amounts per work are recorded only where the Works Completed report gives one amount. years is left empty.
+  - section: duties
+    item: DISHA district committee meetings held (per year, of 4 expected)
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      - https://erp.disha.gov.in/compliancepublic
+    reason: "Parked: the meeting data is per district per quarter, not per MP, and cannot be attributed to one MP (docs/parked.md item 2). meetings is left empty."
+  - section: duties
+    item: SAGY villages adopted (all phases)
+    looked_at:
+      - https://saanjhi.dord.gov.in/NationalReport.aspx
+    reason: The public SAGY portal lists gram panchayats by state, district and block but does not name the adopting MP, so no MP-wise adoption can be read from it (docs/parked.md item 13). Not recorded.
+  - section: promises
+    item: MP's own statements
+    looked_at: []
+    reason: "Not produced by the ingest tool: tier 3 quotes need an official X/Facebook account listed in basics.yaml and a quote read from the post (see docs/research/mp-worker-brief.md)."
+  - section: promises
+    item: party-manifesto items for Alappuzha, Keralam or the MP's ministry
+    looked_at: []
+    reason: "Not produced by the ingest tool: needs the MP's own party site on the approved list and a page-level read of the manifesto; promises.yaml not written."
+  - section: elections
+    item: Assembly elections 1996 and 2001 (Sansad lists 'MLA, Kerala' 1996-2009)
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      - https://www.myneta.info/compare_profile.php?group_id=sewaLjCHJVnjcoJUvArP
+    reason: MyNeta links this person to Lok Sabha 2024, Lok Sabha 2014, Lok Sabha 2009, Kerala 2006 and Union Council of Ministers 2011 only; no approved source read states a result for the 1996 or 2001 Assembly elections, so they are not recorded.
+  - section: elections
+    item: "Rajya Sabha election (Sansad: 'Elected to Rajya Sabha', period 'Jun-20')"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+    reason: Sansad gives only the entry 'Elected to Rajya Sabha' with period 'Jun-20'; no state, date or result is stated, and the elections schema has no Rajya Sabha house. Not recorded.
+  - section: elections
+    item: result detail (votes, vote share, margin, turnout, electors, NOTA) for Lok Sabha 2014 and 2009 and Kerala Assembly 2006
+    looked_at:
+      - https://www.myneta.info/ls2014/candidate.php?candidate_id=327
+      - https://www.myneta.info/ls2009/candidate.php?candidate_id=1600
+      - https://www.myneta.info/ker2006/candidate.php?candidate_id=195
+    reason: MyNeta labels the candidate 'Winner' and gives no vote counts; ECI detailed results for these elections are not read (docs/parked.md item 6). Only the result is recorded.
+  - section: affidavits
+    item: Kerala Assembly 2006 affidavit (MyNeta)
+    looked_at:
+      - https://www.myneta.info/ker2006/candidate.php?candidate_id=195
+    reason: MyNeta marks the movable, immovable and criminal-case sections of this affidavit 'Bad Scan' and its assets headline (Rs 7,41,002) differs from the sum of its own movable total (Rs 4,41,001.50) and immovable total (Rs 3,00,000); the affidavit is not recorded.
+  - section: affidavits
+    item: Union Council of Ministers 2011 declaration (MyNeta)
+    looked_at:
+      - https://www.myneta.info/unionministers2011/candidate.php?candidate_id=72
+    reason: A declaration by a Union minister, not an election affidavit; the affidavits schema holds election affidavits for the lok_sabha, assembly and council houses only. Not recorded.
+  - section: affidavits
+    item: occupation_self and occupation_spouse for Lok Sabha 2009; income_sources for Lok Sabha 2014 and 2009; ITR income for Lok Sabha 2009; government dues total for Lok Sabha 2009
+    looked_at:
+      - https://www.myneta.info/ls2009/candidate.php?candidate_id=1600
+      - https://www.myneta.info/ls2014/candidate.php?candidate_id=327
+    reason: "The MyNeta pages do not show these items (2009: no profession, income-source or ITR table, and PAN given 'N'; 2014: no sources-of-income table)."
+  - section: affidavits
+    item: movable assets total for Lok Sabha 2014
+    looked_at:
+      - https://www.myneta.info/ls2014/candidate.php?candidate_id=327
+    reason: MyNeta shows 'Gross Total Value (as per Affidavit)' as 0 for movable assets, while 'Totals (Calculated as Sum of Values)' is calculated by MyNeta; no movable total is recorded. The assets headline (Rs 1,28,56,075) and immovable total (Rs 87,00,000) are recorded.
+  - section: affidavits
+    item: IPC section descriptions from India Code (Lok Sabha 2024 case)
+    looked_at:
+      - https://www.indiacode.nic.in/
+      - https://www.indiacode.gov.in/
+    reason: India Code section text was not retrieved (indiacode.gov.in did not respond; indiacode.nic.in returned only its landing page). The descriptions recorded are MyNeta's wording of each section.
+  - section: parliament
+    item: participation after 13 Dec 2010 in the 15th Lok Sabha
+    looked_at:
+      - https://prsindia.org/mptrack/15-lok-sabha/kcvenugopal
+    reason: "PRS: the MP was appointed a minister in Jan, 2011 and participation and attendance details are available only till 13 Dec 2010. The 15th Lok Sabha counts are as PRS reports them."

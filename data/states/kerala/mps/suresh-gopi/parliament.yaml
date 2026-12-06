@@ -1,0 +1,42 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Suresh Gopi"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-gopi
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; Attendance"
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Suresh Gopi"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-gopi
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; No. of Debates"
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    questions_count:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Suresh Gopi"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-gopi
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; No. of Questions"
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    private_bills_count:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Suresh Gopi"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-gopi
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; Private Member's Bills"
+      as_of: 2026-12-03
+      checked: 2026-12-05

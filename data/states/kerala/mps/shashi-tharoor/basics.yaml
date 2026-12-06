@@ -1,0 +1,278 @@
+mp_id: shashi-tharoor
+name:
+  value: Shashi Tharoor
+  source:
+    name: Sansad, Lok Sabha member biography (Shashi Tharoor)
+    url: https://sansad.in/api_ls/member/4569?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: Sansad lists the member as 'Dr. Shashi Tharoor'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Tharoor&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1956-03-09
+  source:
+    name: Sansad, Lok Sabha member biography (Shashi Tharoor)
+    url: https://sansad.in/api_ls/member/4569?locale=en
+    tier: 1
+    locator: "Date of birth: 09-Mar-1956"
+  as_of: 1956-03-09
+  checked: 2026-12-05
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Shashi Tharoor)
+    url: https://sansad.in/api_ls/member/4569?locale=en
+    tier: 1
+    locator: "Party: Indian National Congress (INC)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Thiruvananthapuram
+    source:
+      name: Sansad, Lok Sabha member biography (Shashi Tharoor)
+      url: https://sansad.in/api_ls/member/4569?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 20
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-20 (State code S11 Kerala, PC 20); header 'Thiruvananthapuram-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-20 header 'Constituency Name & Code: Thiruvananthapuram-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/4569?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/4569?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+official_accounts:
+  - value: https://facebook.com/ShashiTharoor
+    source:
+      name: Sansad, Lok Sabha member biography (Shashi Tharoor)
+      url: https://sansad.in/api_ls/member/4569?locale=en
+      tier: 1
+      locator: Facebook field
+    as_of: 2024-06
+    checked: 2026-12-05
+  - value: https://x.com/ShashiTharoor
+    source:
+      name: Sansad, Lok Sabha member biography (Shashi Tharoor)
+      url: https://sansad.in/api_ls/member/4569?locale=en
+      tier: 1
+      locator: twitter field
+    as_of: 2024-06
+    checked: 2026-12-05
+    note: Sansad lists the twitter field as the handle '@ShashiTharoor'; the URL is built from that handle.
+earlier_offices:
+  - value:
+      office: Chairperson, Standing Committee on Communications and Information Technology
+      from: 2019-09-13
+      to: 2022-09-12
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shashi Tharoor)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4569&locale=en
+      tier: 1
+      locator: "Positions held: 'Chairperson, Standing Committee on Communications and Information Technology', period '13 Sept. 2019 - 12 Sept. 2022'"
+    as_of: 2022-09-12
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 17th Lok Sabha (Thiruvananthapuram)
+      from: 2019-05-23
+      to: 2024-06-05
+    source:
+      name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Shashi Tharoor"
+      url: https://prsindia.org/mptrack/17-lok-sabha/shashi-tharoor
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2024-06-05
+    checked: 2026-12-05
+  - value:
+      office: Member, General Purposes Committee
+      from: 2015-01-29
+      to: 2019-05-25
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shashi Tharoor)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4569&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, General Purposes Committee', period '29 Jan. 2015- 25 May 2019'"
+    as_of: 2019-05-25
+    checked: 2026-12-05
+  - value:
+      office: Chairperson, Standing Committee on External Affairs
+      from: 2014-09-01
+      to: 2019-05-25
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shashi Tharoor)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4569&locale=en
+      tier: 1
+      locator: "Positions held: 'Chairperson, Standing Committee on External Affairs', period '1 Sep. 2014 - 25 May 2019'"
+    as_of: 2019-05-25
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 16th Lok Sabha (Thiruvananthapuram)
+      from: 2014-05-18
+      to: 2019-05-20
+    source:
+      name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Shashi Tharoor"
+      url: https://prsindia.org/mptrack/16-lok-sabha/shashitharoor
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2019-05-20
+    checked: 2026-12-05
+  - value:
+      office: Union Minister of State, Human Resource Development
+      from: 2012-10-28
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shashi Tharoor)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4569&locale=en
+      tier: 1
+      locator: "Positions held: 'Union Minister of State, Human Resource Development', period '28 Oct. 2012'"
+    as_of: 2012-10-28
+    checked: 2026-12-05
+    note: Sansad gives one date ('28 Oct. 2012') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member, Consultative Committee, Ministry of Defence
+      from: 2010-05-04
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shashi Tharoor)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4569&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Consultative Committee, Ministry of Defence', period '4 May 2010'"
+    as_of: 2010-05-04
+    checked: 2026-12-05
+    note: Sansad gives one date ('4 May 2010') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member, Standing Committee on External Affairs
+      from: 2010-04-30
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shashi Tharoor)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4569&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on External Affairs', period '30 Apr. 2010'"
+    as_of: 2010-04-30
+    checked: 2026-12-05
+    note: Sansad gives one date ('30 Apr. 2010') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Union Minister of State, External Affairs
+      from: 2009-05-23
+      to: 2010-04-18
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shashi Tharoor)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4569&locale=en
+      tier: 1
+      locator: "Positions held: 'Union Minister of State, External Affairs', period '23 May 2009 - 18 Apr. 2010'"
+    as_of: 2010-04-18
+    checked: 2026-12-05
+current_roles:
+  - value:
+      role: President
+      body: India-France Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shashi Tharoor)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4569&locale=en
+      tier: 1
+      locator: "Positions held: 'President, India-France Parliamentary Friendship Group', period '25 Feb 2026 onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Chairperson
+      body: Committee on External Affairs
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shashi Tharoor)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4569&locale=en
+      tier: 1
+      locator: "Positions held: 'Chairperson of the Committee on External Affairs', period '26-Sep-2024 onwards'"
+    as_of: 2024-09-26
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Chairperson
+      body: Standing Committee on Chemicals and Fertilizers
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shashi Tharoor)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4569&locale=en
+      tier: 1
+      locator: "Positions held: 'Chairperson, Standing Committee on Chemicals and Fertilizers', period '13 Sept. 2022 onwards'"
+    as_of: 2022-09-13
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Standing Committee on Communications and Information Technology
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shashi Tharoor)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4569&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Communications and Information Technology', period '13 Sept. 2022 onwards'"
+    as_of: 2022-09-13
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: General Purposes Committee, Lok Sabha
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shashi Tharoor)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4569&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, General Purposes Committee, Lok Sabha', period '21 Nov. 2019 onwards'"
+    as_of: 2019-11-21
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: office@tharoor.in
+    source:
+      name: Sansad, Lok Sabha member biography (Shashi Tharoor)
+      url: https://sansad.in/api_ls/member/4569?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad also lists shashi.tharoor@nic.in. Sansad gives no date for this field; as_of is the date it was read.
+  address:
+    value: 97, Lodhi Estate New Delhi NCT of Delhi 110003
+    source:
+      name: Sansad, Lok Sabha member biography (Shashi Tharoor)
+      url: https://sansad.in/api_ls/member/4569?locale=en
+      tier: 1
+      locator: Present address
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad gives no date for this field; as_of is the date it was read.
+photo:
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sasi_tharoor2.JPG/500px-Sasi_tharoor2.JPG
+  file_page: https://commons.wikimedia.org/wiki/File:Sasi_tharoor2.JPG
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  author: Fotokannan
+  checked: 2026-12-05

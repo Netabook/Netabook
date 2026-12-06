@@ -1,0 +1,670 @@
+affidavits:
+  - election_year: 2019
+    house: lok_sabha
+    constituency: Thrissur
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+      tier: 2
+    education:
+      value:
+        qualification: MA english from Kerala University, Fathima Matha National College, Kollam
+        year: "1982"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+        tier: 2
+        locator: Educational Details
+      as_of: "2019"
+      checked: 2026-12-05
+      note: "Declared: 'MA english from Kerala University, Fathima Matha National College, Kollam in 1982'. MyNeta category: Post Graduate."
+    occupation_self:
+      value: Flim artist
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+        tier: 2
+        locator: Self Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Play back singer
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Flim artist,member of parliament. Spouse: play back singer. Dependent: NIL."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2019"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 31577152.06
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+        note: Movable (31577152.06) plus immovable (69957018) does not equal the declared total (101534170); each figure is recorded as shown on the page.
+      immovable:
+        value: 69957018
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      total:
+        value: 101534170
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2019"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 40000
+          bank_deposits: 2242259.06
+          investments: 795000
+          vehicles: 13593945
+          jewellery: 5829024
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2019"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 2,30,000; (b) LIC or other insurance Policies: 75,00,000; Personal loans/advance given: 13,61,924."
+    liabilities:
+      value: 6124303
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2017-2018
+          self: 8191240
+          spouse: 5680
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          self: 8863760
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2015-2016
+          self: 19893240
+          spouse: 67840
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2014-2015
+          self: 23981620
+          spouse: 5047280
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2013-2014
+          self: 1361010
+          spouse: 344870
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: FIR 327/CR/STATS/TVPM, CBCID Thiruvananthapuram
+            sections:
+              - act: Indian Penal Code
+                section: "420"
+                description: Cheating and dishonestly inducing delivery of property
+              - act: Indian Penal Code
+                section: "468"
+                description: Forgery for purpose of cheating
+              - act: Indian Penal Code
+                section: "471"
+                description: Using as genuine a forged document or electronic record
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Suresh Gopi, Thrissur"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9161
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '327/CR/STATS/TVPM, CBCID Thiruvananthapuram'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+  - election_year: 2021
+    house: assembly
+    constituency: Thrissur
+    document:
+      name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+      url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+      tier: 2
+    education:
+      value:
+        qualification: M.A English , Kerala University, Fathima Matha National College, Kollam
+        year: "1982"
+      source:
+        name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+        tier: 2
+        locator: Educational Details
+      as_of: "2021"
+      checked: 2026-12-05
+      note: "Declared: 'M.A English , Kerala University, Fathima Matha National College, Kollam, 1982'. MyNeta category: Post Graduate."
+    occupation_self:
+      value: Filim Artist
+      source:
+        name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+        tier: 2
+        locator: Self Profession
+      as_of: "2021"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Background Singer
+      source:
+        name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2021"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Filim Artist , Member Of Parliment. Spouse: Background Singer. Dependent: The Income Getting From Assisting Channel Show."
+      source:
+        name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2021"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 39514434.87
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2021"
+        checked: 2026-12-05
+        note: Movable (39514434.87) plus immovable (69957018) does not equal the declared total (109471453); each figure is recorded as shown on the page.
+      immovable:
+        value: 69957018
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2021"
+        checked: 2026-12-05
+      total:
+        value: 109471453
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2021"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 65000
+          bank_deposits: 18797469.87
+          investments: 795000
+          vehicles: 20418945
+          jewellery: 20716965
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2021"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 6,00,000; (b) LIC or other insurance Policies: 2,00,00,000; Personal loans/advance given: 13,61,924."
+    liabilities:
+      value: 6800477.61
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2021"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2021"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2019-2020
+          self: 32429750
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2021"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2017-2018
+          self: 8191240
+          spouse: 5680
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2021"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          self: 8863760
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2021"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2015-2016
+          self: 19893240
+          spouse: 67840
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2021"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2014-2015
+          spouse: 5047260
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2021"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2021"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2021"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: FIR 327/CR/STATS/TVPM, CBCID Thiruvanathapuram
+            court: CJM Court Thiruvanathapuram
+            sections:
+              - act: Indian Penal Code
+                section: "420"
+                description: Cheating and dishonestly inducing delivery of property
+              - act: Indian Penal Code
+                section: "408"
+                description: Criminal breach of trust by clerk or servant
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2021 affidavit: Suresh Gopi, Thrissur"
+            url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=528
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2021"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '327/CR/STATS/TVPM, CBCID Thiruvanathapuram'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec. MV Act, 23/12/2019- Before ACJM Court(MP, MLA Court) Ernakulam, c/c 291/20 - 20/6/2020 Before ACJM Court(MP, MLA ) Ernakulam'. Descriptions are MyNeta's wording of the sections."
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Thrissur
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+      tier: 2
+    education:
+      value:
+        qualification: M.A -English From Kerala University, Fathima mamatha National College - Kollam
+        year: "1982"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'M.A -English From Kerala University, Fathima mamatha National College - Kollam in 1982'. MyNeta category: Post Graduate."
+    occupation_self:
+      value: Cinema  Artist
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Playback Singer
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Cinema Artist, Ex.MP. Spouse: Playback Singer. Dependent: NA."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 89067380
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      immovable:
+        value: 96747943
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 185815323
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 106000
+          bank_deposits: 4358903.18
+          investments: 4824600
+          vehicles: 26261000
+          jewellery: 14430000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 8,50,000; (b) LIC or other insurance Policies: 3,82,36,880."
+    liabilities:
+      value: 12916425
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2023-2024
+          self: 43968960
+          spouse: 413580
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2022-2023
+          self: 21417860
+          spouse: 288151
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 21117620
+          spouse: 744334
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 32429750
+          spouse: 51820
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 4
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CC. 1693/23
+            court: JFCM-I-TCR
+            sections:
+              - act: Indian Penal Code
+                section: "141"
+                description: Unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '2131/23, Town East Police Station Thrissur'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC. 307/2020
+            court: ACJM (Special Court for cases related to MPs/MLAs)
+            sections:
+              - act: Indian Penal Code
+                section: "420"
+                description: Cheating and dishonestly inducing delivery of property
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Suresh Gopi, Thrissur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2125
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 3"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'CBCU-II EKM CR327/CR/STATS/TVPM/2017 CBCID-TVPM'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Section 40 MV ACT'. Descriptions are MyNeta's wording of the sections."
+asset_change:
+  - value: 7937283
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2021 minus 2019)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total
+  - value: 76343870
+    derived: true
+    formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2024 minus 2021)
+    inputs:
+      - affidavits[2].assets.total
+      - affidavits[1].assets.total

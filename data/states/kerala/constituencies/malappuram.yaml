@@ -1,0 +1,70 @@
+pc_id: malappuram
+state: kerala
+number:
+  value: 6
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Kerala parliamentary constituencies, entry '6-Malappuram' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Malappuram
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Kerala parliamentary constituencies, entry '6-Malappuram' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S11-6 header 'Malappuram-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 33
+    name: Kondotty
+    district: Malappuram
+  - number: 37
+    name: Manjeri
+    district: Malappuram
+  - number: 38
+    name: Perinthalmanna
+    district: Malappuram
+  - number: 39
+    name: Mankada
+    district: Malappuram
+  - number: 40
+    name: Malappuram
+    district: Malappuram
+  - number: 41
+    name: Vengara
+    district: Malappuram
+  - number: 42
+    name: Vallikkunnu
+    district: Malappuram
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "PC 6 entry (PDF page 224): '33-Kondotty, 37- Manjeri, 38- Perinthalmanna, 39- Mankada,40- Malappuram, 41- Vengara and 42- Vallikkunnu'; 33 listed under '5 – District : Malappuram' (PDF page 212), 37-42 under the same district heading (PDF page 213)"
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order (Part B spells 'Vallikkunnu'; Part A spells 'Vallikunnu'). District names are those in the 2008 order.
+districts:
+  value:
+  - Malappuram
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Assembly constituencies 33, 37-42 under '5 – District : Malappuram' (PDF pages 212-213)"
+  as_of: '2008'
+  checked: '2026-12-05'

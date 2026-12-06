@@ -1,0 +1,36 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Palakkad
+      party: INC
+      result: won
+      votes: 421169
+      vote_pct: 41.01
+      margin: 75283
+      position: 1
+      turnout_pct: 74.16
+      electors: 1400914
+      nota_votes: 8793
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-8 (Kerala, Palakkad-GEN): Electors Total, Polling Percentage, NOTA, Result Winner, Margin"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: Votes (421169) and vote share over total valid votes polled (41.01%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls), row Kerala / Palakkad / V K SREEKANDAN. Position 1 = 'Winner' row in Report 32.
+  - value:
+      year: 2019
+      house: lok_sabha
+      constituency: Palakkad
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2019"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."

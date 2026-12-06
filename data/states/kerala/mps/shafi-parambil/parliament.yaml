@@ -1,0 +1,2218 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      value: 76
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2024-06-24 to 2026-12-03."
+    attendance_state_avg:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      value: 20
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 35, national average 21.7.
+    questions_count:
+      value: 147
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 141, national average 120. Sansad questions search returns 145 questions for this member in the 18th Lok Sabha; those 145 are listed below.
+    private_bills_count:
+      value: 2
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 1.4, national average 0.4.
+    questions:
+      - value:
+          date: 2024-07-22
+          type: starred
+          ministry: Education
+          subject: Updation/Revision of NCERT Textbooks for Classes 11th and 12th
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS19_YWan78.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 19.
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Multi-National Companies in India
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU127_vInTiC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 127.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Railways
+          subject: Renovation of Vadakara Railway Station
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU301_7qWoPD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 301.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Personal Data Protection Laws
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU406_kUes7H.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 406.
+      - value:
+          date: 2024-07-25
+          type: starred
+          ministry: Civil Aviation
+          subject: Exorbitant Rise in Air Fare
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS44_4BcnPk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 44.
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Implementation of PM JANMAN
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU654_I1rcAJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 654, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: MSME Units in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU659_rXvCh6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 659.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Breast and Cervical Cancer
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU707_4pM4sY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 707.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: External Affairs
+          subject: Indian Students studying Abroad
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU894_5WicMD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 894, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-07-29
+          type: starred
+          ministry: Environment, Forest and Climate Change
+          subject: Forest Cover in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS100_uUuUMo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 100.
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Education
+          subject: Incidents of Paper Leak
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU943_3Bo4mf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 943.
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Home Affairs
+          subject: Incidents of Fire
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1199_pxZpYn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1199, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Farmers committing Suicide
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1324_fZJvMc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1324.
+      - value:
+          date: 2024-08-01
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Ground Water Availability in North-East Region
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1814_AQXvSe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 1814, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Anaemia among Women
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1867_r00bxE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 1867, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: Law and Justice
+          subject: Vacancies in Judiciary
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2011_Pbiup6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 2011, asked jointly with 7 other member(s).
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Finance
+          subject: Group Health Insurance Coverage for MSMEs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2262_ee4oqz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2262, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Finance
+          subject: Stand-Up India Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2284_FT9R5J.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2284, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-08-07
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Digital India Bill
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2601_17i7zK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-08-07
+        checked: 2026-12-05
+        note: Question No. 2601.
+      - value:
+          date: 2024-08-08
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Impact of Glacial Lake Outburst Floods
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2765_opqfDT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-08-08
+        checked: 2026-12-05
+        note: Question No. 2765, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-08-08
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Collapse of Silkyara Tunnel
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2797_nvBgIv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-08-08
+        checked: 2026-12-05
+        note: Question No. 2797, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-08
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Registered/Closed MSMEs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2952_2aoSQa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-08-08
+        checked: 2026-12-05
+        note: Question No. 2952, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: Law and Justice
+          subject: National Litigation Policy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3001_DRyEnM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 3001.
+      - value:
+          date: 2024-11-25
+          type: unstarred
+          ministry: Education
+          subject: Vacant Teaching Posts in Central Universities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU47_hm0RzM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 47, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-11-25
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Action Taken against Shell Companies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU182_r916tA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 182, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Development of North Eastern Region
+          subject: Industrial Development in North Eastern Region
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU354_f37HGp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 354.
+      - value:
+          date: 2024-11-28
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Informal Micro Enterprises
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU578_1GqgqI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 578.
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Law and Justice
+          subject: Benches of High Courts
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU783_O73d1c.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 783, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: External Affairs
+          subject: Trafficking of Software Engineers to Overseas Countries
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU810_Z4AyhG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 810.
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Tourism
+          subject: Funds for Tourism Projects
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1009_1PsHFa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 1009, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Rural Development
+          subject: Implementation of MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1156_numdqt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1156.
+      - value:
+          date: 2024-12-04
+          type: unstarred
+          ministry: Information and Broadcasting
+          subject: Expenditure on Advertising and Public Relations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1412_3J2fxK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-04
+        checked: 2026-12-05
+        note: Question No. 1412.
+      - value:
+          date: 2024-12-05
+          type: starred
+          ministry: Jal Shakti
+          subject: Implementation of Jal Jeevan Mission in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS151_dmU9WE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-05
+        checked: 2026-12-05
+        note: Question No. 151.
+      - value:
+          date: 2024-12-06
+          type: starred
+          ministry: Health and Family Welfare
+          subject: Doctors and Nursing Staff in PHCs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS171_LYHtl8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-06
+        checked: 2026-12-05
+        note: Question No. 171.
+      - value:
+          date: 2024-12-09
+          type: unstarred
+          ministry: Tourism
+          subject: Swadesh Darshan 2.0 Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2216_8LW7HP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-09
+        checked: 2026-12-05
+        note: Question No. 2216.
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Autism Spectrum Disorder
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2342_Gz5UZx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2342.
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Railways
+          subject: Automatic Train Protection System-Kavach 4.0
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2544_8CnyBc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2544, asked jointly with 11 other member(s).
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Science and Technology
+          subject: National Research Foundation Act
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2633_szJDAt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2633.
+      - value:
+          date: 2024-12-12
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Port Connectivity Highway Corridor
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS241_KfnZv5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-12
+        checked: 2026-12-05
+        note: Question No. 241.
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Funds under the National Health Mission
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3016_I2FlZy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 3016.
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: External Affairs
+          subject: Data on Emigrants going Abroad
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3218_ozxTVb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 3218.
+      - value:
+          date: 2024-12-16
+          type: unstarred
+          ministry: Culture
+          subject: Scheme of Financial Assistance for the Promotion of Art and Culture
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3446_ovHHG1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-16
+        checked: 2026-12-05
+        note: Question No. 3446.
+      - value:
+          date: 2024-12-17
+          type: starred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Benefits to Sagarmitras under PMMSY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS316_XX0JjZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-17
+        checked: 2026-12-05
+        note: Question No. 316.
+      - value:
+          date: 2024-12-18
+          type: unstarred
+          ministry: Railways
+          subject: New Train Services for North Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3823_2F3sBV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-18
+        checked: 2026-12-05
+        note: Question No. 3823.
+      - value:
+          date: 2024-12-19
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Purakkatteri-Kuttiadi-Mananthawadi-Mysore Greenfield Highway
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4010_0lMvIt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-19
+        checked: 2026-12-05
+        note: Question No. 4010.
+      - value:
+          date: 2024-12-20
+          type: unstarred
+          ministry: External Affairs
+          subject: Indian Students going Abroad for Higher Studies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4166_JjS3qr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2024-12-20
+        checked: 2026-12-05
+        note: Question No. 4166.
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Education
+          subject: Reservation in Private Universities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU103_bfKVe1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 103.
+      - value:
+          date: 2025-02-04
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Intellectual Disability
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU282_z1A9b8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-02-04
+        checked: 2026-12-05
+        note: Question No. 282.
+      - value:
+          date: 2025-02-04
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Development of Model Fishermen Villages
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU454_gkYRMe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-02-04
+        checked: 2026-12-05
+        note: Question No. 454.
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Price of Petrol, Diesel and CNG
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU528_45jV7a.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 528.
+      - value:
+          date: 2025-02-07
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Social Security to Anganwadi Workers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU746_9yXtW9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-02-07
+        checked: 2026-12-05
+        note: Question No. 746.
+      - value:
+          date: 2025-02-11
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Supply of Kerosene
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1167_MWVroK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-02-11
+        checked: 2026-12-05
+        note: Question No. 1167.
+      - value:
+          date: 2025-02-13
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Privatised Airports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1432_dMaOxv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-02-13
+        checked: 2026-12-05
+        note: Question No. 1432.
+      - value:
+          date: 2025-03-10
+          type: unstarred
+          ministry: Finance
+          subject: List of Companies availed Writing Off Loans
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1707_r4xYR8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-03-10
+        checked: 2026-12-05
+        note: Question No. 1707.
+      - value:
+          date: 2025-03-11
+          type: unstarred
+          ministry: Rural Development
+          subject: App-based Attendance System
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1865_xMsTlq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-03-11
+        checked: 2026-12-05
+        note: Question No. 1865.
+      - value:
+          date: 2025-03-12
+          type: unstarred
+          ministry: Information and Broadcasting
+          subject: Regulating Policy for News Channels
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2203_c6CPsQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-03-12
+        checked: 2026-12-05
+        note: Question No. 2203.
+      - value:
+          date: 2025-03-13
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Privatisation of Airports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2429_9A4M7E.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-03-13
+        checked: 2026-12-05
+        note: Question No. 2429.
+      - value:
+          date: 2025-03-17
+          type: unstarred
+          ministry: Skill Development and Entrepreneurship
+          subject: Skill Development and Entrepreneurship Schemes in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2558_jTD8Dt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-03-17
+        checked: 2026-12-05
+        note: Question No. 2558.
+      - value:
+          date: 2025-03-18
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Ease of doing Business
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2784_vZnF4F.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-03-18
+        checked: 2026-12-05
+        note: Question No. 2784.
+      - value:
+          date: 2025-03-19
+          type: unstarred
+          ministry: New and Renewable Energy
+          subject: Assistance to Small Hydropower Generation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3067_XKGWkP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-03-19
+        checked: 2026-12-05
+        note: Question No. 3067.
+      - value:
+          date: 2025-03-20
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: MSMEs in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3379_V0fJ2g.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-03-20
+        checked: 2026-12-05
+        note: Question No. 3379.
+      - value:
+          date: 2025-03-20
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Growth in MSME Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3398_YOhtC4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-03-20
+        checked: 2026-12-05
+        note: Question No. 3398, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-03-21
+          type: unstarred
+          ministry: External Affairs
+          subject: Free Transport of Mortal Remains of NRIs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3536_0ouvjw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-03-21
+        checked: 2026-12-05
+        note: Question No. 3536.
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Jobs created in IT Sector Companies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3683_n0jfbX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3683.
+      - value:
+          date: 2025-03-26
+          type: unstarred
+          ministry: Communication
+          subject: Digital Connectivity in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4170_PQMviE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-03-26
+        checked: 2026-12-05
+        note: Question No. 4170, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-27
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: PMAY-U in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4407_iCweJA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-03-27
+        checked: 2026-12-05
+        note: Question No. 4407.
+      - value:
+          date: 2025-03-28
+          type: starred
+          ministry: Health and Family Welfare
+          subject: Out of Pocket Expenditure on Health
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS417_CzWAVN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 417.
+      - value:
+          date: 2025-04-01
+          type: unstarred
+          ministry: Home Affairs
+          subject: Landslide in Wayanad
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4962_uUEB8v.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-04-01
+        checked: 2026-12-05
+        note: Question No. 4962.
+      - value:
+          date: 2025-04-02
+          type: unstarred
+          ministry: Communication
+          subject: Disinvestment in BSNL and MTNL
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5138_sSbz1v.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-04-02
+        checked: 2026-12-05
+        note: Question No. 5138.
+      - value:
+          date: 2025-04-03
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: National Highway Projects in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5337_ab6ZTf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-04-03
+        checked: 2026-12-05
+        note: Question No. 5337.
+      - value:
+          date: 2025-04-04
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Allocation of funds to Kerala under NHM
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5565_rwH9zM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-04-04
+        checked: 2026-12-05
+        note: Question No. 5565.
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Amendment in Wildlife Protection Act, 1972
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU34_ninmjc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 34, asked jointly with 6 other member(s).
+      - value:
+          date: 2025-07-22
+          type: unstarred
+          ministry: Textiles
+          subject: NTC Mills
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU292_tatpKM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-07-22
+        checked: 2026-12-05
+        note: Question No. 292, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-07-23
+          type: unstarred
+          ministry: Railways
+          subject: Shornur- Mangalore Railway Line
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU512_yHZBFV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-07-23
+        checked: 2026-12-05
+        note: Question No. 512, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-24
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Prices of Petrol and Diesel
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU758_cJC493.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-07-24
+        checked: 2026-12-05
+        note: Question No. 758.
+      - value:
+          date: 2025-07-25
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Postpartum Depression among Women
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU955_3CDpvV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-07-25
+        checked: 2026-12-05
+        note: Question No. 955.
+      - value:
+          date: 2025-07-28
+          type: unstarred
+          ministry: Labour and Employment
+          subject: ESI Scheme to Unorganised Sector Workers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1221_cnOlNR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-07-28
+        checked: 2026-12-05
+        note: Question No. 1221.
+      - value:
+          date: 2025-07-29
+          type: unstarred
+          ministry: Home Affairs
+          subject: Financial support for victims of Vilangad Landslide
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1551_kCe74Q.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-07-29
+        checked: 2026-12-05
+        note: Question No. 1551.
+      - value:
+          date: 2025-07-30
+          type: unstarred
+          ministry: Atomic Energy
+          subject: Nuclear Energy Generation Plans
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1728_OBLUut.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-07-30
+        checked: 2026-12-05
+        note: Question No. 1728.
+      - value:
+          date: 2025-07-31
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Registration of Traders under Udyam Portal
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1861_5hWqnu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-07-31
+        checked: 2026-12-05
+        note: Question No. 1861.
+      - value:
+          date: 2025-08-01
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Inland Vessel Manning Rules 2022
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2148_PwI8sD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-08-01
+        checked: 2026-12-05
+        note: Question No. 2148.
+      - value:
+          date: 2025-08-04
+          type: unstarred
+          ministry: Tourism
+          subject: Hiring of Social Media Influencers for Tourism Promotion
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2422_XNxwg2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-08-04
+        checked: 2026-12-05
+        note: Question No. 2422.
+      - value:
+          date: 2025-08-05
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Business Reforms Action Plan
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2676_JjlKis.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-08-05
+        checked: 2026-12-05
+        note: Question No. 2676.
+      - value:
+          date: 2025-08-06
+          type: unstarred
+          ministry: Science and Technology
+          subject: Vigyan Jyoti Programme in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2924_zVQUjM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-08-06
+        checked: 2026-12-05
+        note: Question No. 2924.
+      - value:
+          date: 2025-08-07
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Responsibility of Highway Maintenance
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3125_trLVHB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-08-07
+        checked: 2026-12-05
+        note: Question No. 3125.
+      - value:
+          date: 2025-08-08
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Cases of Postpartum Depression
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3261_SD177O.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-08-08
+        checked: 2026-12-05
+        note: Question No. 3261.
+      - value:
+          date: 2025-08-11
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Migrant Workers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3607_EpW5Pd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-08-11
+        checked: 2026-12-05
+        note: Question No. 3607.
+      - value:
+          date: 2025-08-12
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Rubber Import
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3764_h57z5U.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-08-12
+        checked: 2026-12-05
+        note: Question No. 3764.
+      - value:
+          date: 2025-08-18
+          type: unstarred
+          ministry: Education
+          subject: Use of Sign Languages
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3928_kTDxvZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-08-18
+        checked: 2026-12-05
+        note: Question No. 3928.
+      - value:
+          date: 2025-08-19
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Traditional Fishing Community in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4178_Qzu8UU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-08-19
+        checked: 2026-12-05
+        note: Question No. 4178.
+      - value:
+          date: 2025-08-20
+          type: unstarred
+          ministry: Information and Broadcasting
+          subject: Fake News about National Leaders
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4417_ket8j4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-08-20
+        checked: 2026-12-05
+        note: Question No. 4417.
+      - value:
+          date: 2025-12-01
+          type: unstarred
+          ministry: Education
+          subject: Funds under SSA scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU146_KJlSFI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-12-01
+        checked: 2026-12-05
+        note: Question No. 146.
+      - value:
+          date: 2025-12-02
+          type: unstarred
+          ministry: Home Affairs
+          subject: Persons Arrested under UAPA
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU351_f5ddAy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-12-02
+        checked: 2026-12-05
+        note: Question No. 351.
+      - value:
+          date: 2025-12-03
+          type: unstarred
+          ministry: Information and Broadcasting
+          subject: Expenditure on Advertisement by Government
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU619_oorGgz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-12-03
+        checked: 2026-12-05
+        note: Question No. 619.
+      - value:
+          date: 2025-12-04
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Air Plane Crash
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU765_Z3NSX1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-12-04
+        checked: 2026-12-05
+        note: Question No. 765.
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Setting up of AIIMS in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU983_zmS24h.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 983, asked jointly with 5 other member(s).
+      - value:
+          date: 2025-12-08
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Distribution of CSR Funds across the Country
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1332_jPOqJd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-12-08
+        checked: 2026-12-05
+        note: Question No. 1332.
+      - value:
+          date: 2025-12-09
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: VCU testing for Seeds
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1559_4w43XY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-12-09
+        checked: 2026-12-05
+        note: Question No. 1559.
+      - value:
+          date: 2025-12-10
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Budgetory Allocation for the Education of Minorities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1666_af6uH3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-12-10
+        checked: 2026-12-05
+        note: Question No. 1666.
+      - value:
+          date: 2025-12-11
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Construction and Repair Works on NH-66
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2013_ao5BOu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-12-11
+        checked: 2026-12-05
+        note: Question No. 2013.
+      - value:
+          date: 2025-12-15
+          type: unstarred
+          ministry: Education
+          subject: Implementation of PM SHRI Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2374_2TSZuk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-12-15
+        checked: 2026-12-05
+        note: Question No. 2374.
+      - value:
+          date: 2025-12-16
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Distribution of non-subsidised PDS Kerosene
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2590_oX3S7G.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-12-16
+        checked: 2026-12-05
+        note: Question No. 2590.
+      - value:
+          date: 2025-12-17
+          type: unstarred
+          ministry: Earth Sciences
+          subject: Forecasting of Heavy Rains and Landslides
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2953_Do2uh4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-12-17
+        checked: 2026-12-05
+        note: Question No. 2953.
+      - value:
+          date: 2025-12-18
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Beneficiaries Enrolled under PMUY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3088_W0BrBd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2025-12-18
+        checked: 2026-12-05
+        note: Question No. 3088, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Listed Companies in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU355_ZJdREE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 355.
+      - value:
+          date: 2026-02-04
+          type: unstarred
+          ministry: Railways
+          subject: Mangaluru–Shoranur 3rd & 4th Line
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU732_IrmB22.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-02-04
+        checked: 2026-12-05
+        note: Question No. 732.
+      - value:
+          date: 2026-02-05
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Quality and Safety on National Highways
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1077_CMPes7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-02-05
+        checked: 2026-12-05
+        note: Question No. 1077.
+      - value:
+          date: 2026-02-06
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Juvenile Homes in the Country
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1152_gui5n5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-02-06
+        checked: 2026-12-05
+        note: Question No. 1152.
+      - value:
+          date: 2026-02-09
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Financial Support for Retired Sports Persons
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1573_qWlCzu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-02-09
+        checked: 2026-12-05
+        note: Question No. 1573.
+      - value:
+          date: 2026-02-11
+          type: unstarred
+          ministry: Railways
+          subject: Sanctioned Posts/Vacancies in Railways
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1958_1qmRsI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-02-11
+        checked: 2026-12-05
+        note: Question No. 1958, asked jointly with 3 other member(s).
+      - value:
+          date: 2026-02-12
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Safety Audit of NH-66
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2166_VNekD3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-02-12
+        checked: 2026-12-05
+        note: Question No. 2166.
+      - value:
+          date: 2026-02-13
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Salary and Benefits to Anganwadi Workers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2371_aYEOVi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-02-13
+        checked: 2026-12-05
+        note: Question No. 2371, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-11
+          type: unstarred
+          ministry: Mines
+          subject: Privatisation of Mines
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3206_bEXZkO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-03-11
+        checked: 2026-12-05
+        note: Question No. 3206.
+      - value:
+          date: 2026-03-12
+          type: unstarred
+          ministry: Power
+          subject: Villages without Electricity
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3302_hYFcxc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-03-12
+        checked: 2026-12-05
+        note: Question No. 3302, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-13
+          type: unstarred
+          ministry: External Affairs
+          subject: Foreign Policy towards Israel
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3610_3IBedS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-03-13
+        checked: 2026-12-05
+        note: Question No. 3610.
+      - value:
+          date: 2026-03-16
+          type: starred
+          ministry: Education
+          subject: Universities in Rural Areas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS332_pWvt6j.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-03-16
+        checked: 2026-12-05
+        note: Question No. 332.
+      - value:
+          date: 2026-03-17
+          type: unstarred
+          ministry: Cooperation
+          subject: Sustainability of Cooperative Societies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3918_5PnwMJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-03-17
+        checked: 2026-12-05
+        note: Question No. 3918.
+      - value:
+          date: 2026-03-18
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Sustainability of Fair Price Shops
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4252_LTgdMX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-03-18
+        checked: 2026-12-05
+        note: Question No. 4252.
+      - value:
+          date: 2026-03-19
+          type: starred
+          ministry: Civil Aviation
+          subject: Modernisation of Airport Infrastructure in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS399_bnMG7b.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-03-19
+        checked: 2026-12-05
+        note: Question No. 399, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-20
+          type: unstarred
+          ministry: Ayush
+          subject: Promotion of AYUSH Systems in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4610_i99FEo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-03-20
+        checked: 2026-12-05
+        note: Question No. 4610.
+      - value:
+          date: 2026-03-23
+          type: unstarred
+          ministry: Finance
+          subject: Transparency in Calculation of CIBIL Score
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4854_wsWUy2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 4854.
+      - value:
+          date: 2026-03-24
+          type: starred
+          ministry: Agriculture and Farmers Welfare
+          subject: Price Stabilisation and MSP in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS451_QKuJJf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-03-24
+        checked: 2026-12-05
+        note: Question No. 451.
+      - value:
+          date: 2026-03-25
+          type: unstarred
+          ministry: Earth Sciences
+          subject: Earth Science Initiatives in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5395_KFMi7I.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-03-25
+        checked: 2026-12-05
+        note: Question No. 5395.
+      - value:
+          date: 2026-03-27
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Out-of-Pocket Expenditure on Health in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5712_JCSOxs.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-03-27
+        checked: 2026-12-05
+        note: Question No. 5712.
+      - value:
+          date: 2026-03-30
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Sea Erosion in Vadakara, Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5899_sj9yFi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-03-30
+        checked: 2026-12-05
+        note: Question No. 5899.
+      - value:
+          date: 2026-04-01
+          type: unstarred
+          ministry: Railways
+          subject: Construction of Kottakadavu ROB
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6027_HdvBkM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-04-01
+        checked: 2026-12-05
+        note: Question No. 6027.
+      - value:
+          date: 2026-04-02
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Safety and Structural Concerns in NH-66, Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6270_N4LdNS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-04-02
+        checked: 2026-12-05
+        note: Question No. 6270.
+      - value:
+          date: 2026-07-20
+          type: unstarred
+          ministry: Education
+          subject: Gross Enrolment Ratio in Higher Education
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU143_aKYx4R.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-07-20
+        checked: 2026-12-05
+        note: Question No. 143, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Agricultural Census (2021–22)
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU384_VKLURZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 384.
+      - value:
+          date: 2026-07-22
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Economic Viability of FPS Dealers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU621_tXZQTy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-07-22
+        checked: 2026-12-05
+        note: Question No. 621.
+      - value:
+          date: 2026-07-23
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Status of National Highway Project in Vadakara
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU824_zXhMnS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-07-23
+        checked: 2026-12-05
+        note: Question No. 824.
+      - value:
+          date: 2026-07-24
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Progress of Vizhinjam Port
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1028_bVxLRV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-07-24
+        checked: 2026-12-05
+        note: Question No. 1028.
+      - value:
+          date: 2026-07-27
+          type: unstarred
+          ministry: Culture
+          subject: Museums and Memorials on Indian Freedom Movement
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1250_qyXJzi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-07-27
+        checked: 2026-12-05
+        note: Question No. 1250.
+      - value:
+          date: 2026-07-29
+          type: unstarred
+          ministry: Atomic Energy
+          subject: Nuclear Power Generation Capacity
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1705_J9iq2g.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-07-29
+        checked: 2026-12-05
+        note: Question No. 1705.
+      - value:
+          date: 2026-07-30
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Scheduled Tribes in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1953_JKLJxs.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-07-30
+        checked: 2026-12-05
+        note: Question No. 1953.
+      - value:
+          date: 2026-07-31
+          type: unstarred
+          ministry: Ayush
+          subject: Assessment of Contamination in AYUSH Medicines
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2217_doKTqo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-07-31
+        checked: 2026-12-05
+        note: Question No. 2217.
+      - value:
+          date: 2026-08-03
+          type: unstarred
+          ministry: Culture
+          subject: Grants to Museums
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2319_T4s5XB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-08-03
+        checked: 2026-12-05
+        note: Question No. 2319.
+      - value:
+          date: 2026-08-04
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Impact of Climate Change on Agriculture
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2596_BZVJef.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-08-04
+        checked: 2026-12-05
+        note: Question No. 2596, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-05
+          type: starred
+          ministry: Science and Technology
+          subject: Research Projects and Scientific Institutions in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS260_i9bB4D.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-08-05
+        checked: 2026-12-05
+        note: Question No. 260.
+      - value:
+          date: 2026-08-06
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Increasing Road Accidents on NH 66 in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3173_5E5m7h.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-08-06
+        checked: 2026-12-05
+        note: Question No. 3173.
+      - value:
+          date: 2026-08-07
+          type: unstarred
+          ministry: Ayush
+          subject: Kerala as Global Hub for Ayurveda Tourism
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3324_qkK05i.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-08-07
+        checked: 2026-12-05
+        note: Question No. 3324.
+      - value:
+          date: 2026-08-10
+          type: unstarred
+          ministry: Finance
+          subject: Methodology adopted for CIBIL Score
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3588_RbsjQv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-08-10
+        checked: 2026-12-05
+        note: Question No. 3588.
+      - value:
+          date: 2026-08-11
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Welfare Schemes for Fishermen
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3704_Vf0By7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-08-11
+        checked: 2026-12-05
+        note: Question No. 3704.
+      - value:
+          date: 2026-08-11
+          type: unstarred
+          ministry: Rural Development
+          subject: Road Projects under PMGSY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3839_yF7IPN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-08-11
+        checked: 2026-12-05
+        note: Question No. 3839, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-12
+          type: unstarred
+          ministry: Communications
+          subject: Internet Connectivity in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3921_duM29Z.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shafi Parambil, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5698
+          tier: 1
+        as_of: 2026-08-12
+        checked: 2026-12-05
+        note: Question No. 3921.
+    debates:
+      - value:
+          date: 2024-07-02
+          title: Regarding completion of a road project in Vadakara Parliamentary Constituency
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2024-07-02
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-26
+          title: Resolution regarding appropriate measures to regulate airfare in the country
+          type: Private Members' Resolutions
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2024-07-26
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-07
+          title: The Finance (No.2) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2024-08-07
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-07
+          title: Regarding need to provide a special package for Vilangad region in Vadakara Parliamentary Constituency, Kerala affected by landslides
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2024-08-07
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-09
+          title: Urge upon to govt. declare a special package for vilangad
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2024-08-09
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: Request for Minimum Wages and Social Security for ASHA Workers
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: Regarding need for mandatory recruitment of trained psychologists in hospitals to deal with Postpartum Depression (PPD) diagnosis and treatment
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: The Finance Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-03
+          title: "Condemning Attacks on Malayalam Film L2: Empuraan"
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-04-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-28
+          title: Discussion on India�s strong, successful and decisive �Operation Sindoor� in response to terrorist attack in Pahalgam
+          type: LS - Short Duration Discussions (Rule-193)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-07-28
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-01
+          title: Regarding need to enhance the supply of non-subsidised Kerosene to Kerala through PDS
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-08-01
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-05
+          title: Regarding need to carry out the construction work on National Highway No. 66 across Vadakara in Kerala in scientific and technologically sound manner
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-08-05
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-12
+          title: Regarding appropriate measure to regulate airfare in the country
+          type: Private Members' Resolutions
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-12-12
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-15
+          title: Regarding need to create more infrastructure for Autism Spectrum Disorder (ASD) patients in the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-12-15
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-04
+          title: Regarding need to provide adequate number of rehabilitation centres alongwith financial assistance to support Autism Spectrum Disorder (ASD) patients and other Divyangjan in country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2026-02-04
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-12
+          title: Supplementary Demands for Grants � Second Batch for 2025-26
+          type: Demands for Grants
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2026-03-12
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-23
+          title: Regarding reported abrupt retrenchment of employees in CorroHealth company in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2026-07-23
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-29
+          title: Regarding problems being faced by the pensioners covered under the Employees� Pension Scheme, 1995 in the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2026-07-29
+        checked: 2026-12-05
+      - value:
+          date: 2026-08-07
+          title: Regarding need for a coordinated and comprehensive mechanism to curb drug trafficking and rising substance abuse among youth across the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2026-08-07
+        checked: 2026-12-05
+      - value:
+          date: 2026-11-30
+          title: The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2026-11-30
+        checked: 2026-12-05
+    bills:
+      - value:
+          title: The Airfare Regulatory Board Bill, 2024
+          introduced: 2024-07-26
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2024-07-26
+        checked: 2026-12-05
+      - value:
+          title: The Mahatma Gandhi National Rural Employment Guarantee (Amendment) Bill, 2024 (Amendment of long title, etc.)
+          introduced: 2024-07-26
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shafi Parambil"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shafi-parambil
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2024-07-26
+        checked: 2026-12-05
+    committees:
+      - value:
+          committee: India-Israel Parliamentary Friendship Group
+          role: Member
+          from: 2026-02-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Shafi Parambil)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5698&locale=en
+          tier: 1
+          locator: "'Member, India-Israel Parliamentary Friendship Group', period '25 Feb 2026 onwards'"
+        as_of: 2026-02-25
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on Communications and Information Technology
+          role: Member
+          from: 2024-09-26
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Shafi Parambil)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5698&locale=en
+          tier: 1
+          locator: "'Member, Committee on Communications and Information Technology', period '26-Sep-2024 onwards'"
+        as_of: 2024-09-26
+        checked: 2026-12-05
+        note: Sansad lists no end date.

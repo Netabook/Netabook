@@ -1,0 +1,41 @@
+disha:
+  - district:
+      value: Malappuram
+      source:
+        name: DISHA - Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level
+        url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+        tier: 1
+        locator: Kerala, PDF page 11, row 9 (MALAPPURAM)
+      as_of: "2026-12-03"
+      checked: "2026-12-05"
+      note: as_of is the Last-Modified date of the PDF as served by disha.gov.in; the list carries no date of its own.
+    role:
+      value: co_chair
+      source:
+        name: DISHA - Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level
+        url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+        tier: 1
+        locator: "Kerala, PDF page 11, row 9 (MALAPPURAM), 'Dr. M. P. Abdussamad Samadani', Designation 'Co-Chairperson', constituency column 'Ponnani'"
+      as_of: "2026-12-03"
+      checked: "2026-12-05"
+    meetings: []
+  - district:
+      value: Palakkad
+      source:
+        name: DISHA - Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level
+        url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+        tier: 1
+        locator: Kerala, PDF page 11, row 10 (PALAKKAD)
+      as_of: "2026-12-03"
+      checked: "2026-12-05"
+      note: as_of is the Last-Modified date of the PDF as served by disha.gov.in; the list carries no date of its own.
+    role:
+      value: co_chair
+      source:
+        name: DISHA - Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level
+        url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+        tier: 1
+        locator: "Kerala, PDF page 11, row 10 (PALAKKAD), 'Dr. M. P. Abdussamad Samadani', Designation 'Co-Chairperson', constituency column 'Ponnani'"
+      as_of: "2026-12-03"
+      checked: "2026-12-05"
+    meetings: []

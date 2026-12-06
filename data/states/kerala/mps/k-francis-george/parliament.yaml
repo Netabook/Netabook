@@ -1,0 +1,1252 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      value: 79
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2024-06-24 to 2026-12-03."
+    attendance_state_avg:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      value: 37
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 35, national average 21.7.
+    questions_count:
+      value: 58
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 141, national average 120. Sansad questions search returns 57 questions for this member in the 18th Lok Sabha; those 57 and the one further question listed by PRS are listed below.
+    private_bills_count:
+      value: 0
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 1.4, national average 0.4.
+    questions:
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Natural Rubber
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1241_On1ajc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1241.
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Steps to Check Wild Animal Attacks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2179_LOKf8w.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2179, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-08-06
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Natural Rubber Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2473_SmwJOI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-08-06
+        checked: 2026-12-05
+        note: Question No. 2473.
+      - value:
+          date: 2024-08-07
+          type: starred
+          ministry: Railways
+          subject: Kottayam Railway Station as Terminal Station
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS240_0YAQsQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-08-07
+        checked: 2026-12-05
+        note: Question No. 240.
+      - value:
+          date: 2024-08-08
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Facilities to Retail Outlets by OMCs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2878_mNiZeO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-08-08
+        checked: 2026-12-05
+        note: Question No. 2878.
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Medical Devices Park
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3097_R7dTAc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 3097.
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Food Inflation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU343_RMIWSd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 343.
+      - value:
+          date: 2024-11-28
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Functional Tap Water Connections
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU566_jFarCv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 566, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Healthcare for Marginalised Communities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU692_KuGxgE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 692.
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Tourism
+          subject: Impact of Global Conflicts on Tourism Industry
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU930_1oMtb0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 930.
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Mitigating the Impact of Extreme Weather Events
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1226_KgwCi7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1226.
+      - value:
+          date: 2024-12-05
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Reduction in Petrol and Diesel Prices
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1733_jR4xgN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-12-05
+        checked: 2026-12-05
+        note: Question No. 1733.
+      - value:
+          date: 2024-12-06
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Fertilizer prices
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1965_zLukR1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-12-06
+        checked: 2026-12-05
+        note: Question No. 1965.
+      - value:
+          date: 2024-12-09
+          type: unstarred
+          ministry: Skill Development and Entrepreneurship
+          subject: Performance of Skill Development Centres under PMKVY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2125_fi15jx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-12-09
+        checked: 2026-12-05
+        note: Question No. 2125.
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Impact of the Growing e-Commerce and Quick-commerce Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2455_kmrJke.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2455.
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Communication
+          subject: 6G Plan in BSNL and MTNL
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2541_PkstSV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2541.
+      - value:
+          date: 2024-12-12
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Angamaly-Thiruvananthapuram Greenfield Highway
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS257_NCWAFi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-12-12
+        checked: 2026-12-05
+        note: Question No. 257, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Labelling of Processing Ingredients in Food Products
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2995_xPyzuw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 2995.
+      - value:
+          date: 2024-12-16
+          type: unstarred
+          ministry: Finance
+          subject: Special Assistance to States for Capital Investment
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3326_3OYqSK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-12-16
+        checked: 2026-12-05
+        note: Question No. 3326.
+      - value:
+          date: 2024-12-16
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Proposal on Ecologically Sensitive Areas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3329_zand6K.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-12-16
+        checked: 2026-12-05
+        note: Question No. 3329, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-17
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Imposition of Anti-Dumping Duties on Steel Imports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3545_vl0oUG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2024-12-17
+        checked: 2026-12-05
+        note: Question No. 3545.
+      - value:
+          date: 2025-03-11
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Support to Coffee Farmers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2018_YsnWDn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2025-03-11
+        checked: 2026-12-05
+        note: Question No. 2018, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-17
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Plastic Ban and Implementation of the Global Plastics Treaty
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2733_nJcSRq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2025-03-17
+        checked: 2026-12-05
+        note: Question No. 2733, asked jointly with 4 other member(s).
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Skill Development and Entrepreneurship
+          subject: AI and Digital Health Training Under Skill India Mission
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3898_jtCFf1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3898.
+      - value:
+          date: 2025-03-28
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Use of AI for Eradication of TB
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4727_YSJKfw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 4727.
+      - value:
+          date: 2025-07-30
+          type: unstarred
+          ministry: Science and Technology
+          subject: NITI Aayog Recommendation for a cut in Core Grant Support to State S&T Councils
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1818_WSV6Yx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2025-07-30
+        checked: 2026-12-05
+        note: Question No. 1818.
+      - value:
+          date: 2025-07-31
+          type: starred
+          ministry: Jal Shakti
+          subject: Flood Control in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS161_EiFymk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2025-07-31
+        checked: 2026-12-05
+        note: Question No. 161.
+      - value:
+          date: 2025-08-01
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Extension of National Waterway-3
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2283_A7ck5k.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2025-08-01
+        checked: 2026-12-05
+        note: Question No. 2283.
+      - value:
+          date: 2025-08-04
+          type: unstarred
+          ministry: Finance
+          subject: Misuse of SARFAESI Act
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2329_8Qh1jK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2025-08-04
+        checked: 2026-12-05
+        note: Question No. 2329, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-08-04
+          type: unstarred
+          ministry: Finance
+          subject: Exemption for Khadi & Village Industries Products from GST
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2450_O5XwwR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2025-08-04
+        checked: 2026-12-05
+        note: Question No. 2450.
+      - value:
+          date: 2025-08-05
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: National Industrial Corridor Development Programme (NICDP)
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2753_hkDCfr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2025-08-05
+        checked: 2026-12-05
+        note: Question No. 2753.
+      - value:
+          date: 2025-08-12
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Spice Farmers in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3871_JNACB0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2025-08-12
+        checked: 2026-12-05
+        note: Question No. 3871.
+      - value:
+          date: 2025-08-18
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Conservation and Restoration Measures for Vembanad Lake
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4109_akmwys.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2025-08-18
+        checked: 2026-12-05
+        note: Question No. 4109.
+      - value:
+          date: 2026-03-09
+          type: unstarred
+          ministry: Education
+          subject: Student Suicides in IITs/HEIs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2612_HJh17P.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-03-09
+        checked: 2026-12-05
+        note: Question No. 2612, asked jointly with 3 other member(s).
+      - value:
+          date: 2026-03-09
+          type: unstarred
+          ministry: Education
+          subject: Attendance Policies in Higher Educational Institutions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2689_spAg5j.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-03-09
+        checked: 2026-12-05
+        note: Question No. 2689.
+      - value:
+          date: 2026-03-10
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Implementation of QCOs and OTRs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2895_1f22wj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-03-10
+        checked: 2026-12-05
+        note: Question No. 2895.
+      - value:
+          date: 2026-03-12
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Landslides and Accidents on National Highway Construction Sites
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3351_dOVpJ2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-03-12
+        checked: 2026-12-05
+        note: Question No. 3351.
+      - value:
+          date: 2026-03-13
+          type: unstarred
+          ministry: External Affairs
+          subject: Welfare of Indian Citizens Abroad
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3584_L7cxtp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-03-13
+        checked: 2026-12-05
+        note: Question No. 3584.
+      - value:
+          date: 2026-03-16
+          type: unstarred
+          ministry: Education
+          subject: Bharat Bodhan AI Conclave 2026
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3863_4IbuPj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-03-16
+        checked: 2026-12-05
+        note: Question No. 3863.
+      - value:
+          date: 2026-03-17
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Declining Marine Fish Production and Aquaculture Output in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4052_gkPdEN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-03-17
+        checked: 2026-12-05
+        note: Question No. 4052.
+      - value:
+          date: 2026-03-18
+          type: unstarred
+          ministry: Railways
+          subject: Delay in Land Acquisition for Angamaly-Erumely Rail Line
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4228_82p7sc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-03-18
+        checked: 2026-12-05
+        note: Question No. 4228.
+      - value:
+          date: 2026-03-19
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Toll Plazas in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4449_JeLxtz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-03-19
+        checked: 2026-12-05
+        note: Question No. 4449.
+      - value:
+          date: 2026-03-23
+          type: unstarred
+          ministry: Finance
+          subject: GST Rate Rationalisation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4991_mYC9rT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 4991.
+      - value:
+          date: 2026-03-24
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Elimination of Untouchability Practices
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5171_cas4bF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-03-24
+        checked: 2026-12-05
+        note: Question No. 5171.
+      - value:
+          date: 2026-03-25
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Public and Private Participation in ISM
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5347_7KQ0xI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-03-25
+        checked: 2026-12-05
+        note: Question No. 5347, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-27
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: CGHS Beneficiaries in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5651_XJ4ytR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-03-27
+        checked: 2026-12-05
+        note: Question No. 5651.
+      - value:
+          date: 2026-03-30
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Growing Informality in Services Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5811_28DQb3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-03-30
+        checked: 2026-12-05
+        note: Question No. 5811.
+      - value:
+          date: 2026-04-02
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Implementation of Statutory Revival Framework for MSMEs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6266_offXvQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-04-02
+        checked: 2026-12-05
+        note: Question No. 6266.
+      - value:
+          date: 2026-07-29
+          type: unstarred
+          ministry: Science and Technology
+          subject: Financial Lapses, Project Delays and Governance Failures
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1785_rtHH9e.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-07-29
+        checked: 2026-12-05
+        note: Question No. 1785.
+      - value:
+          date: 2026-07-30
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Impact of West Asia Crisis on Aviation Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1936_aYbics.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-07-30
+        checked: 2026-12-05
+        note: Question No. 1936.
+      - value:
+          date: 2026-08-03
+          type: unstarred
+          ministry: Finance
+          subject: Cases of Wrongful Tax Relief Claims
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2494_tahX1k.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-08-03
+        checked: 2026-12-05
+        note: Question No. 2494.
+      - value:
+          date: 2026-08-05
+          type: unstarred
+          ministry: Railways
+          subject: Management of Encroached Railway Land
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2905_oSUyAY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-08-05
+        checked: 2026-12-05
+        note: Question No. 2905.
+      - value:
+          date: 2026-08-06
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Rural Households with FHTCs in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2996_eFZBBI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-08-06
+        checked: 2026-12-05
+        note: Question No. 2996.
+      - value:
+          date: 2026-08-07
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Pendency of Central Outlays under NHM
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3341_ezwLJ1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-08-07
+        checked: 2026-12-05
+        note: Question No. 3341.
+      - value:
+          date: 2026-08-10
+          type: unstarred
+          ministry: Finance
+          subject: Performance Linked Additional Borrowing Facility to States
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3497_hZ2mni.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-08-10
+        checked: 2026-12-05
+        note: Question No. 3497.
+      - value:
+          date: 2026-08-11
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Multi Sector Development Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3681_gVh7xB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-08-11
+        checked: 2026-12-05
+        note: Question No. 3681.
+      - value:
+          date: 2026-08-12
+          type: unstarred
+          ministry: Railways
+          subject: Proposal for Vizhinjam Port Tunnel Rail Connectivity
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4051_MX0HAN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K. Francis George, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=138
+          tier: 1
+        as_of: 2026-08-12
+        checked: 2026-12-05
+        note: Question No. 4051.
+      - value:
+          date: 2026-08-13
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Southern Kerala Economic Corridor
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: "Questions details of K. Francis George (58 questions asked)"
+        as_of: 2026-08-13
+        checked: 2026-12-05
+        note: "Listed by PRS; the Sansad questions search used for the other 57 questions does not return it."
+    debates:
+      - value:
+          date: 2024-07-02
+          title: Motion of Thanks on the President's Address
+          type: Motion of Thanks on the President's Address
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-07-02
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-29
+          title: (i) General Discussion on the Budget-2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-07-29
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-31
+          title: Discussion on the Demand for Grant No. 85 under the control of the Ministry of Railways
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-07-31
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-05
+          title: Regarding implementation of the recommendations of M.S Swaminathan Committee Report
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-08-05
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-03
+          title: The Banking Laws (Amendment) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-12-03
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-04
+          title: Request to govt increase import duties on compound rubber to at least 70 percent to protect domestic producers and announce a special relief package for affected rubber farmers and Include rubber under the Minimum Support Price (MSP) mechanism
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-12-04
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-04
+          title: The Railways (Amendment) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-12-04
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Supplementary Demands for Grants - First Batch for 2024-25
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-11
+          title: "Urgent Appeal to Ban the Film �Sanatani: Karma Hi Dharma� to Protect Communal Harmony"
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-11
+          title: Discussion on The Union Budget � 2025-2026
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: Request to govt for Fair Compensation and Recognition of ASHA Workers' Contributions
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-11
+          title: (i) Supplementary DFGs -Second Batch for 2024-25; (ii) Demands for Excess Grants for 2021-22; (iii) General discussion on the Budget for the State of Manipur for 2025-26; and (iv) DFGs on Account for the State of Manipur for 2025-26. (v) Supplementary DFGs for the State of Manipur for 2024-25
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-12
+          title: Request for Amendment of Wildlife Protection Act, 1972 to Empower States for Effective Management of Human-Wildlife Conflict in Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-12
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-17
+          title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-17
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-19
+          title: Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-19
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-19
+          title: Request for Urgent Intervention to Restore Cancelled Flights and Establish an Airfare Regulatory Authority
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-19
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: The Finance Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: The Boilers Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: Request for Discussion on Judicial Accountability and Transparency Following Alleged Incident Involving Delhi High Court Judge
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-26
+          title: The "Tribhuvan" Sahkari University Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-26
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-27
+          title: The Immigration and Foreigners Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-27
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-28
+          title: Request to Withdraw False Cases Filed by Kerala Forest Department Against Peaceful Protesters, Including Bishop and MP
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-28
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-01
+          title: The Coastal Shipping Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-04-01
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-02
+          title: (i) The Waqf (Amendment) Bill, 2025 and (ii) The Mussalman Wakf (Repeal) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-04-02
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-03
+          title: Request for Reconstruction of Kuda Kallu Bridge in Moonilavu Panchayat Using Tribal Affairs Funds
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-04-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-03
+          title: The Protection of Interests in Aircraft Objects Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-04-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-28
+          title: Discussion on India�s strong, successful and decisive �Operation Sindoor� in response to terrorist attack in Pahalgam
+          type: LS - Short Duration Discussions (Rule-193)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-07-28
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Regarding the issue of atrocities on minorities in Durg, Chhattisgarh
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Issue related to arrest of Nuns in Durg, Chhattisgarh
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-11
+          title: Regarding need for approval to the Project � Eco-Restoration of Vembanad wetlands-Environment friendly approaches for Flood and Salinity management in Kuttanad, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-08-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-16
+          title: The Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-11
+          title: General Discussion on the Union Budget for 2026-2027
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2026-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-12
+          title: The Industrial Relations Code (Amendment) Bill, 2026
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2026-02-12
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-11
+          title: Resolution regarding Removal of Speaker
+          type: Other
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2026-03-11
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-17
+          title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+          type: Demands for Grants
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2026-03-17
+        checked: 2026-12-05
+      - value:
+          date: 2026-04-16
+          title: The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The Delimitation Bill, 2026.
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2026-04-16
+        checked: 2026-12-05
+      - value:
+          date: 2026-11-30
+          title: The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K. Francis George"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-francis-george
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2026-11-30
+        checked: 2026-12-05
+    bills: []
+    committees:
+      - value:
+          committee: India-Argentina Parliamentary Friendship Group
+          role: Member
+          from: 2026-02-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (K. Francis George)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=138&locale=en
+          tier: 1
+          locator: "'Member, India-Argentina Parliamentary Friendship Group', period '25 Feb 2026 onwards'"
+        as_of: 2026-02-25
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on Science and Technology, Environment, Forests and Climate Change
+          role: Member
+          from: 2024-09-26
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (K. Francis George)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=138&locale=en
+          tier: 1
+          locator: "'Member, Committee on Science and Technology, Environment, Forests and Climate Change', period '26-Sep-2024 onwards'"
+        as_of: 2024-09-26
+        checked: 2026-12-05
+        note: Sansad lists no end date.

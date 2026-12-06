@@ -1,0 +1,144 @@
+mp_id: priyanka-gandhi-vadra
+name:
+  value: Priyanka Gandhi Vadra
+  source:
+    name: Sansad, Lok Sabha member biography (Priyanka Gandhi Vadra)
+    url: https://sansad.in/api_ls/member/5836?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: Sansad lists the member as 'Smt. Priyanka Gandhi Vadra'.
+gender:
+  value: female
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Vadra&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1972-01-12
+  source:
+    name: Sansad, Lok Sabha member biography (Priyanka Gandhi Vadra)
+    url: https://sansad.in/api_ls/member/5836?locale=en
+    tier: 1
+    locator: "Date of birth: 12-Jan-1972"
+  as_of: 1972-01-12
+  checked: 2026-12-05
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Priyanka Gandhi Vadra)
+    url: https://sansad.in/api_ls/member/5836?locale=en
+    tier: 1
+    locator: "Party: Indian National Congress (INC)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Wayanad
+    source:
+      name: Sansad, Lok Sabha member biography (Priyanka Gandhi Vadra)
+      url: https://sansad.in/api_ls/member/5836?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 4
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-4 (State code S11 Kerala, PC 4); header 'Wayanad-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-4 header 'Constituency Name & Code: Wayanad-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5836?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5836?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+official_accounts:
+  - value: https://x.com/priyankagandhi
+    source:
+      name: Sansad, Lok Sabha member biography (Priyanka Gandhi Vadra)
+      url: https://sansad.in/api_ls/member/5836?locale=en
+      tier: 1
+      locator: X/Twitter field
+    as_of: 2024-06
+    checked: 2026-12-05
+  - value: https://facebook.com/priyankagandhivadra
+    source:
+      name: Sansad, Lok Sabha member biography (Priyanka Gandhi Vadra)
+      url: https://sansad.in/api_ls/member/5836?locale=en
+      tier: 1
+      locator: Facebook field
+    as_of: 2024-06
+    checked: 2026-12-05
+earlier_offices: []
+current_roles:
+  - value:
+      role: Member
+      body: India-Japan Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Priyanka Gandhi Vadra)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5836&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, India-Japan Parliamentary Friendship Group', period '25 Feb 2026 onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: The Joint Committee on the Constitution (One Hundred and Twenty– Ninth Amendment) Bill, 2024 and the Union Territories Laws (Amendment) Bill, 2024.
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Priyanka Gandhi Vadra)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5836&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, The Joint Committee on the Constitution (One Hundred and Twenty– Ninth Amendment) Bill, 2024 and the Union Territories Laws (Amendment) Bill, 2024.', period '20-Dec-2024 -'"
+    as_of: 2024-12-20
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: priyankag.vadra@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Priyanka Gandhi Vadra)
+      url: https://sansad.in/api_ls/member/5836?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad also lists pgv@inc.in.
+  address:
+    value: G -80 Sujan Singh Park, Humayun Road New Delhi NCT of Delhi 110003
+    source:
+      name: Sansad, Lok Sabha member biography (Priyanka Gandhi Vadra)
+      url: https://sansad.in/api_ls/member/5836?locale=en
+      tier: 1
+      locator: Present address
+    as_of: 2026-12-05
+    checked: 2026-12-05
+photo:
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Priyanka_Gandhi_Vadra_%287%29.jpg/500px-Priyanka_Gandhi_Vadra_%287%29.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:Priyanka_Gandhi_Vadra_(7).jpg
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  author: The Times of India
+  checked: 2026-12-05

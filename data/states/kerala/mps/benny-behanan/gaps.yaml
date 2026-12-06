@@ -1,0 +1,142 @@
+gaps:
+  - section: basics
+    item: "position not recorded: Member, Consultative Committee, Ministry of Culture and Tourism"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=5124&locale=en
+    reason: Sansad lists the position with an empty period (period ''); the term and dates are not stated, so it is not recorded as a role.
+  - section: basics
+    item: name in Kannada or another regional language
+    looked_at:
+      - https://sansad.in/api_ls/member/5124?locale=en
+    reason: Not shown on any page this tool reads (Sansad English profile).
+  - section: basics
+    item: photo
+    looked_at:
+      - https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Benny+Behanan+Indian+politician+Lok+Sabha&srlimit=3&format=json
+      - https://www.wikidata.org/wiki/Special:EntityData/Q4889940.json
+      - https://commons.wikimedia.org/w/api.php?action=query&titles=File%3ABenny+Behanan+BNC.jpg&prop=imageinfo&iiprop=url%7Cextmetadata%7Csize&iiurlwidth=500&format=json
+      - https://www.wikidata.org/wiki/Special:EntityData/Q65042773.json
+      - https://www.wikidata.org/wiki/Special:EntityData/Q123022160.json
+    reason: "No usable free-licence portrait with a verified identity: Benny Behanan BNC.jpg: licence 'GFDL 1.2' is not free; 2024 Indian general election (Q65042773): not a human (P31 lacks Q5); List of members of the 18th Lok Sabha (Q123022160): not a human (P31 lacks Q5). Initials are shown instead. A human must also check that any image is a portrait."
+  - section: elections
+    item: votes, vote %, margin, turnout, electors, NOTA for elections before 2024
+    looked_at:
+      - https://old.eci.gov.in/files/category/1359-general-election-2019-excluding-vellore-pc/page/2/
+      - https://old.eci.gov.in/files/file/10929-33constituency-wise-detailed-result/
+      - https://old.eci.gov.in/statistical-report/statistical-reports/
+      - https://results.eci.gov.in/
+    reason: old.eci.gov.in loads and lists the 2019 'Constituency wise detailed result' file (file 10929), but its download link returned the HTML page again instead of the spreadsheet, so no figures could be read; results.eci.gov.in does not serve these years. The result (won/lost) from MyNeta is recorded for 2019, 2011 and 2004.
+  - section: elections
+    item: Assembly or Council elections contested, if not linked by MyNeta
+    looked_at:
+      - https://www.myneta.info/
+    reason: Elections that MyNeta (ADR) links to the same person are recorded; an election MyNeta does not link would be missed, so absence is not confirmed.
+  - section: elections
+    item: Kerala Legislative Assembly election(s) for the 1982-1987 membership
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=5124&locale=en
+      - https://www.myneta.info/
+    reason: Sansad lists 'Member, Kerala Legislative Assembly (Two Terms)', period '1982-1987, 2011-2016'. MyNeta (ADR) has no linked affidavit for a 1982 election and no ECI result for it was read, so the constituency, party and result for that election are not recorded.
+  - section: affidavits
+    item: Lok Sabha 2004 (Idukki) occupation (self)
+    looked_at:
+      - https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1877
+    reason: The MyNeta page shows no self profession; occupation_self is left out.
+  - section: affidavits
+    item: Lok Sabha 2004 (Idukki) income sources
+    looked_at:
+      - https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1877
+    reason: Not shown on this MyNeta page.
+  - section: affidavits
+    item: Kerala 2011 (Thrikkakara) income sources
+    looked_at:
+      - https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+    reason: Not shown on this MyNeta page.
+  - section: affidavits
+    item: Kerala 2011 (Thrikkakara) income-tax return amounts shown as Rs 0
+    looked_at:
+      - https://www.myneta.info/kerala2011/candidate.php?candidate_id=30
+    reason: MyNeta shows 'Rs 0' for spouse 2009-2010; it is not clear whether declared as zero or left blank, so these values are not recorded.
+  - section: affidavits
+    item: Lok Sabha 2019 (Chalakudy) income-tax return amounts shown as Rs 0
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+    reason: MyNeta shows 'Rs 0' for spouse 2016-2017, spouse 2015-2016, spouse 2014-2015, spouse 2013-2014; it is not clear whether declared as zero or left blank, so these values are not recorded.
+  - section: affidavits
+    item: Lok Sabha 2024 (Chalakudy) income-tax return amounts shown as Rs 0
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+    reason: MyNeta shows 'Rs 0' for spouse 2022-2023, spouse 2020-2021; it is not clear whether declared as zero or left blank, so these values are not recorded.
+  - section: affidavits
+    item: "Lok Sabha 2024 (Chalakudy) case 3: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+      - https://www.indiacode.nic.in/
+      - https://indiacode.gov.in/
+    reason: MyNeta lists this case under 'Cases where Pending' with the 'IPC Sections Applicable' cell empty; the provision declared is 'Section- 4(2) (e), 5 Kerala Epidemic Disease Ordinance 2021', which has no description on the MyNeta page. The India Code pages (indiacode.nic.in, indiacode.gov.in) are served by a script-driven application and returned no readable section text, so no description could be read. The case needs a section description to be listed; the count (pending_count 4) is recorded.
+  - section: affidavits
+    item: "Lok Sabha 2024 (Chalakudy) case 4: sections and description"
+    looked_at:
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2272
+      - https://www.indiacode.nic.in/
+      - https://indiacode.gov.in/
+    reason: MyNeta lists this case under 'Cases where Pending' with the 'IPC Sections Applicable' cell empty; the provision declared is 'Section- 4(2) (e), 5 Kerala Epidemic Disease Ordinance 2021', which has no description on the MyNeta page. The India Code pages (indiacode.nic.in, indiacode.gov.in) are served by a script-driven application and returned no readable section text, so no description could be read. The case needs a section description to be listed; the count (pending_count 4) is recorded.
+  - section: affidavits
+    item: assets split by self / spouse / dependents (by_holder)
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+    reason: MyNeta shows movable assets in separate columns per holder but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded.
+  - section: affidavits
+    item: original ECI affidavit links
+    looked_at:
+      - https://affidavit.eci.gov.in/
+    reason: MyNeta pages do not link to the ECI affidavits; affidavit.eci.gov.in is not read by this tool.
+  - section: parliament
+    item: debate titles with a corrupted character
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+    reason: The PRS page itself serves a replacement character (U+FFFD) inside 1 debate title(s), e.g. 'Discussion on The Union Budget � 2025-2026'; the title is recorded as served.
+  - section: parliament
+    item: list of debates from sansad.in
+    looked_at:
+      - https://sansad.in/api_ls/debate/participation?mpsno=5124&loksabha=18&house=LS
+    reason: Sansad reports debate participation counts but no per-debate list endpoint was found; the debates listed come from PRS MP Track.
+  - section: parliament
+    item: committee memberships of earlier terms and full lists for earlier terms
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/benny-behanan
+    reason: Counts are recorded for earlier Lok Sabhas; lists are recorded for the 18th Lok Sabha.
+  - section: mplads
+    item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+    looked_at:
+      - https://mplads.mospi.gov.in/
+      - https://mplads.gov.in/
+      - https://esakshi.mospi.gov.in/
+    reason: The MPLADS dashboard shows 18th Lok Sabha term-to-date totals (recorded as notes) and the works reports carry no per-year released/unspent figures, no entitlement per year and no village or taluk field. Spent amounts per work are recorded where the Works Completed report gives one amount. years is left empty.
+  - section: duties
+    item: DISHA district committee meetings held (per year, of 4 expected)
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      - https://erp.disha.gov.in/compliancepublic
+    reason: "Parked: the meeting data is per district per quarter, not per MP, and cannot be attributed to one MP (docs/parked.md item 2). meetings is left empty."
+  - section: duties
+    item: SAGY villages adopted (all phases)
+    looked_at:
+      - https://saanjhi.dord.gov.in/NationalReport.aspx
+    reason: The public SAGY portal lists gram panchayats by state, district and block but does not name the adopting MP; MP-wise data is behind logins (docs/parked.md item 13). Not recorded.
+  - section: promises
+    item: MP's own statements
+    looked_at:
+      - https://sansad.in/api_ls/member/5124?locale=en
+    reason: "Not produced by the ingest tool: tier 3 quotes need an official X/Facebook account listed in basics.yaml and a quote read from the post (see docs/research/mp-worker-brief.md)."
+  - section: promises
+    item: party-manifesto items for Chalakudy, Keralam or the MP's ministry
+    looked_at:
+      - https://www.inc.in/
+    reason: "Not produced by the ingest tool: needs the MP's own party site on the approved list and a page-level read of the manifesto; promises.yaml not written."
+  - section: affidavits
+    item: movable assets total and category breakdown for 2004 (Idukki) and 2019 (Chalakudy)
+    looked_at:
+      - https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1877
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9136
+    reason: The static HTML of these MyNeta pages contains the Assets & Liabilities box and the immovable assets table but no readable movable assets table or Gross Total row (the movable section is script-rendered and was not executed). The earlier recorded figures could not be confirmed on the fetched pages and are removed. Total assets, immovable assets and liabilities are recorded.

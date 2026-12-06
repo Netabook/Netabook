@@ -1,0 +1,2886 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      value: 83
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2024-06-24 to 2026-12-03."
+    attendance_state_avg:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      value: 53
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 35, national average 21.7.
+    questions_count:
+      value: 156
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 141, national average 120. Sansad questions search returns 154 questions for this member in the 18th Lok Sabha; those 154 are listed below.
+    private_bills_count:
+      value: 0
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 1.4, national average 0.4.
+    questions:
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Notification on Demarcation of Ecologically Sensitive Areas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU45_hSyQif.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 45, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Environment Fragility in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU154_Ywie27.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 154.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Railways
+          subject: Construction of ROB in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU280_oNJB4F.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 280.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Railways
+          subject: Allocation of Fund for Modernization of Railway Stations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU388_d0HUIP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 388.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Vandalisation of Churches
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU457_dMyHW1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 457.
+      - value:
+          date: 2024-07-25
+          type: starred
+          ministry: Civil Aviation
+          subject: Delays in Flight Services
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS42_k4Uncp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 42.
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Hike in Air Ticket Fare
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU611_42UCAX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 611.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: External Affairs
+          subject: Death of Indian Students Abroad
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU786_MEieFg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 786.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Law and Justice
+          subject: Health Insurance for Advocates
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU906_s8OEVf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 906.
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Education
+          subject: Misutilisation of University Funds
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1035_MHT3wy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 1035.
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Supporting Price for Paddy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1153_sF8umb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1153.
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Rural Development
+          subject: Funds allocated under MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1352_5SHF5B.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1352, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Railways
+          subject: Bi-weekly Train Service of Ernakulam Juction-Kollam-Velankanny Train
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1428_nudV6j.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1428.
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Railways
+          subject: Vande Bharat Train between kollam Madirai Sengottai
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1594_bXjruc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1594.
+      - value:
+          date: 2024-08-01
+          type: unstarred
+          ministry: Jal Shakti
+          subject: JJM in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1639_1VPMCy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 1639.
+      - value:
+          date: 2024-08-01
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Greenfield Highway in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1817_ymK0oR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 1817, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Accidents in Vizhinjam Port
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1866_DSHxVR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 1866.
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: External Affairs
+          subject: Indian Convicts in Foreign Prisons
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2015_ojw7tS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 2015.
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Labour and Employment
+          subject: ESI Benefits to Cashew Workers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2102_Ax7wm0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2102.
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Tourism
+          subject: Development of Religious Tourism Circuit
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2294_coPK2O.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2294.
+      - value:
+          date: 2024-08-06
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Disbursal of Paddy Procurement Price
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2425_kN6wwt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-08-06
+        checked: 2026-12-05
+        note: Question No. 2425.
+      - value:
+          date: 2024-08-07
+          type: unstarred
+          ministry: Railways
+          subject: Implementation and Details of the Sabari Rail Project
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2557_s0YBRS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-08-07
+        checked: 2026-12-05
+        note: Question No. 2557.
+      - value:
+          date: 2024-08-07
+          type: unstarred
+          ministry: Railways
+          subject: Utilization of Unused Land at Cheriyanad
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2743_lLM3X5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-08-07
+        checked: 2026-12-05
+        note: Question No. 2743.
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Child Marriages
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3015_R8iJN4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 3015.
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Deaths during Covid Pandemic
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3165_TLajNF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 3165.
+      - value:
+          date: 2024-11-25
+          type: unstarred
+          ministry: Education
+          subject: Burden of Loans on Students
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU114_PQp1iR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 114.
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Railways
+          subject: Chengannur Railway Station in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU413_73Urcl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 413.
+      - value:
+          date: 2024-11-28
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Upgrading of Kollam-Theni National Highway
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU648_oXDKkT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 648.
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Defence
+          subject: Personnel of Military Nursing Service
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU866_2FtF3c.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 866.
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Law and Justice
+          subject: Vacancies of Judges
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU917_GMx2N6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 917, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Finance
+          subject: Balancing Fiscal Deficit and Social Welfare
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1094_cAPmeF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 1094.
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Challenges faced by Farmers due to Climate Change
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1315_lNnNLQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1315.
+      - value:
+          date: 2024-12-04
+          type: unstarred
+          ministry: Railways
+          subject: Silver Line High-Speed Rail Project in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1588_LWoICa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-12-04
+        checked: 2026-12-05
+        note: Question No. 1588.
+      - value:
+          date: 2024-12-05
+          type: starred
+          ministry: Civil Aviation
+          subject: Development of Sabarimala Airport
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS150_SUg6XI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-12-05
+        checked: 2026-12-05
+        note: Question No. 150.
+      - value:
+          date: 2024-12-06
+          type: unstarred
+          ministry: Ayush
+          subject: National Ayush Mission in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1986_xIi5DT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-12-06
+        checked: 2026-12-05
+        note: Question No. 1986.
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Home Affairs
+          subject: Disaster Preparedness and Climate Resilience
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2470_E9oT4q.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2470.
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Communication
+          subject: Revival Status of BSNL
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2738_VXxN1S.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2738.
+      - value:
+          date: 2024-12-12
+          type: starred
+          ministry: Petroleum and Natural Gas
+          subject: Allocation of New Petrol Pumps
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS253_JyXJE2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-12-12
+        checked: 2026-12-05
+        note: Question No. 253.
+      - value:
+          date: 2024-12-13
+          type: starred
+          ministry: Chemicals and Fertilizers
+          subject: Supply of Fertilizers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS270_9wlmCS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 270.
+      - value:
+          date: 2024-12-16
+          type: unstarred
+          ministry: Tourism
+          subject: Tourism Projects in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3436_6JBjlQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-12-16
+        checked: 2026-12-05
+        note: Question No. 3436.
+      - value:
+          date: 2024-12-17
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Challenges faced by Inland Fishermen
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3543_H1Fcgo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-12-17
+        checked: 2026-12-05
+        note: Question No. 3543.
+      - value:
+          date: 2024-12-18
+          type: unstarred
+          ministry: Railways
+          subject: Challenges faced by Trackmen in Railways
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3794_lzgG04.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-12-18
+        checked: 2026-12-05
+        note: Question No. 3794.
+      - value:
+          date: 2024-12-19
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Commencement of International Flights in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3933_AnO0kI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-12-19
+        checked: 2026-12-05
+        note: Question No. 3933.
+      - value:
+          date: 2024-12-20
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Upgradation of Anganwadis in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4211_pfhbNl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2024-12-20
+        checked: 2026-12-05
+        note: Question No. 4211.
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Education
+          subject: Implementation of NEP 2024
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU7_nKJ4OQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 7.
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Strategic Plans for Upcoming Olympics and Paralympics Events
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU194_lTIl6z.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 194.
+      - value:
+          date: 2025-02-04
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Assistance from UN Food and Agriculture Organisation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU242_bsawmQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-02-04
+        checked: 2026-12-05
+        note: Question No. 242.
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Oil Exploration Activities along Kerala Coast
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU596_KkVPc8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 596.
+      - value:
+          date: 2025-02-07
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: National Health Mission in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU731_JuwVyq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-02-07
+        checked: 2026-12-05
+        note: Question No. 731.
+      - value:
+          date: 2025-02-10
+          type: unstarred
+          ministry: Education
+          subject: New KVs in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1027_Xx1ftS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-02-10
+        checked: 2026-12-05
+        note: Question No. 1027.
+      - value:
+          date: 2025-02-11
+          type: starred
+          ministry: Heavy Industries
+          subject: Vacancies in PSUs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS107_ilkF35.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-02-11
+        checked: 2026-12-05
+        note: Question No. 107.
+      - value:
+          date: 2025-02-13
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Sagarmala Highway Project in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1402_WOOS5A.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-02-13
+        checked: 2026-12-05
+        note: Question No. 1402.
+      - value:
+          date: 2025-03-12
+          type: unstarred
+          ministry: Planning
+          subject: Aspirational Block Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2081_trHyLY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-03-12
+        checked: 2026-12-05
+        note: Question No. 2081.
+      - value:
+          date: 2025-03-13
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Development and Upgradation of NH-183
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2355_T8Agbg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-03-13
+        checked: 2026-12-05
+        note: Question No. 2355.
+      - value:
+          date: 2025-03-17
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Job Security in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2672_2Bk84D.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-03-17
+        checked: 2026-12-05
+        note: Question No. 2672.
+      - value:
+          date: 2025-03-18
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Regulatory Council for Professional Social Workers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2882_ArBpD8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-03-18
+        checked: 2026-12-05
+        note: Question No. 2882.
+      - value:
+          date: 2025-03-19
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Cancelled or Discontinued Scholarship Schemes for Minorities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3046_XDIeIJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-03-19
+        checked: 2026-12-05
+        note: Question No. 3046.
+      - value:
+          date: 2025-03-20
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Status of Bharatmala Road Project in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3320_kIZsPL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-03-20
+        checked: 2026-12-05
+        note: Question No. 3320.
+      - value:
+          date: 2025-03-21
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Upgradation of Anganwadis
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3561_JM1sQe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-03-21
+        checked: 2026-12-05
+        note: Question No. 3561, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Exemptions from Coastal Regulation Zone (CRZ) Rules for affected Areas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3822_BC1CAN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3822.
+      - value:
+          date: 2025-03-25
+          type: unstarred
+          ministry: Rural Development
+          subject: Revision of Guidelines for PMGSY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3996_HZun3I.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-03-25
+        checked: 2026-12-05
+        note: Question No. 3996.
+      - value:
+          date: 2025-03-26
+          type: unstarred
+          ministry: Information and Broadcasting
+          subject: New FM Station in Pathanapuram
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4293_ZZEgwZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-03-26
+        checked: 2026-12-05
+        note: Question No. 4293.
+      - value:
+          date: 2025-03-27
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Financial Challenges to MSMEs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4376_C3j4i4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-03-27
+        checked: 2026-12-05
+        note: Question No. 4376.
+      - value:
+          date: 2025-03-28
+          type: unstarred
+          ministry: External Affairs
+          subject: Plans for Establishment of New Consular Services
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4638_BgpVF6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 4638.
+      - value:
+          date: 2025-04-01
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Pending Insurance Claims for Climate-related Losses
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4950_1d2vea.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-04-01
+        checked: 2026-12-05
+        note: Question No. 4950.
+      - value:
+          date: 2025-04-02
+          type: unstarred
+          ministry: Railways
+          subject: New Trains for Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5153_1X5L2z.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-04-02
+        checked: 2026-12-05
+        note: Question No. 5153.
+      - value:
+          date: 2025-04-03
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Drinking Water Problem in Kuttanad
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5435_RScE83.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-04-03
+        checked: 2026-12-05
+        note: Question No. 5435.
+      - value:
+          date: 2025-04-04
+          type: starred
+          ministry: Chemicals and Fertilizers
+          subject: Expansion Plans for FACT
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS497_co3j4C.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-04-04
+        checked: 2026-12-05
+        note: Question No. 497.
+      - value:
+          date: 2025-07-21
+          type: starred
+          ministry: Education
+          subject: Funds under SSA and PM-SHRI Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS9_3P6rhK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 9, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-22
+          type: unstarred
+          ministry: Rural Development
+          subject: Pending works under PMGSY-III in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU278_IcaRga.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-07-22
+        checked: 2026-12-05
+        note: Question No. 278.
+      - value:
+          date: 2025-07-22
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Financial Assistance to Fishing Communities in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU312_v3aMSx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-07-22
+        checked: 2026-12-05
+        note: Question No. 312, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-23
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Misuse of AI
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU533_IHnbjM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-07-23
+        checked: 2026-12-05
+        note: Question No. 533.
+      - value:
+          date: 2025-07-24
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Central Assistance under PMAY-U
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU842_DXtaUd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-07-24
+        checked: 2026-12-05
+        note: Question No. 842.
+      - value:
+          date: 2025-07-25
+          type: unstarred
+          ministry: External Affairs
+          subject: Participation of P.M. in G-7
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU923_6hb27v.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-07-25
+        checked: 2026-12-05
+        note: Question No. 923.
+      - value:
+          date: 2025-07-25
+          type: unstarred
+          ministry: External Affairs
+          subject: Indian Citizens Imprisoned in Foreign Jails
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1147_O0feQc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-07-25
+        checked: 2026-12-05
+        note: Question No. 1147, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-07-28
+          type: unstarred
+          ministry: Finance
+          subject: New Bank Branches and ATMs in Mavelikkara, Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1295_wmpmJr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-07-28
+        checked: 2026-12-05
+        note: Question No. 1295.
+      - value:
+          date: 2025-07-29
+          type: unstarred
+          ministry: Rural Development
+          subject: Enhancement of Central Assistance under PMAY-G
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1390_3IF2zU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-07-29
+        checked: 2026-12-05
+        note: Question No. 1390.
+      - value:
+          date: 2025-07-30
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Substandard Accommodation facilities to Indian Hajj Pilgrims
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1647_jTptzc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-07-30
+        checked: 2026-12-05
+        note: Question No. 1647.
+      - value:
+          date: 2025-07-31
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Development Works on NH-183 and 183A
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1989_t93bj3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-07-31
+        checked: 2026-12-05
+        note: Question No. 1989.
+      - value:
+          date: 2025-07-31
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Recognition of Forest Rights for Tribals
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1992_YvdzfE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-07-31
+        checked: 2026-12-05
+        note: Question No. 1992, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-08-01
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: National Waterways in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2137_u0adsS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-08-01
+        checked: 2026-12-05
+        note: Question No. 2137.
+      - value:
+          date: 2025-08-04
+          type: unstarred
+          ministry: Culture
+          subject: Recognition of Raja Ravi Varma College of Fine Arts as Centre of Excellence
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2468_Xd9dhl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-08-04
+        checked: 2026-12-05
+        note: Question No. 2468.
+      - value:
+          date: 2025-08-05
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: India–US Free Trade Agreement
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2679_qNRdCk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-08-05
+        checked: 2026-12-05
+        note: Question No. 2679.
+      - value:
+          date: 2025-08-06
+          type: unstarred
+          ministry: Railways
+          subject: Redevelopment of Chengannur Railway Station under ABSS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2958_aNy8aK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-08-06
+        checked: 2026-12-05
+        note: Question No. 2958.
+      - value:
+          date: 2025-08-07
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Compensation to Victims
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3168_odBzX2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-08-07
+        checked: 2026-12-05
+        note: Question No. 3168.
+      - value:
+          date: 2025-08-08
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Establishment of AIIMS in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3379_HbtoAc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-08-08
+        checked: 2026-12-05
+        note: Question No. 3379.
+      - value:
+          date: 2025-08-11
+          type: unstarred
+          ministry: Finance
+          subject: Misuse of CIBIL Score by Banks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3456_prQf74.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-08-11
+        checked: 2026-12-05
+        note: Question No. 3456, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-08-11
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Dormant Cashew Processing Companies in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3577_6IT7LX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-08-11
+        checked: 2026-12-05
+        note: Question No. 3577.
+      - value:
+          date: 2025-08-12
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Revival of Kerala’s Traditional Export Sectors
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3831_V2kDqw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-08-12
+        checked: 2026-12-05
+        note: Question No. 3831.
+      - value:
+          date: 2025-08-18
+          type: unstarred
+          ministry: Finance
+          subject: Misuse of CIBIL Score by Banks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3991_VQPTrQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-08-18
+        checked: 2026-12-05
+        note: Question No. 3991.
+      - value:
+          date: 2025-08-19
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: National Policy to Promote GIAHS Sites in India
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4266_zVHJjy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-08-19
+        checked: 2026-12-05
+        note: Question No. 4266.
+      - value:
+          date: 2025-08-20
+          type: unstarred
+          ministry: Railways
+          subject: Status of Chengannur Railway Station Redevelopment under ABSS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4431_UvuHVo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-08-20
+        checked: 2026-12-05
+        note: Question No. 4431.
+      - value:
+          date: 2025-12-02
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Venture Capital Assistance Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU412_eFBVyj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-12-02
+        checked: 2026-12-05
+        note: Question No. 412.
+      - value:
+          date: 2025-12-03
+          type: unstarred
+          ministry: Railways
+          subject: Status of Road Over Bridges (ROBs) Projects in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU533_ZEJQdA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-12-03
+        checked: 2026-12-05
+        note: Question No. 533.
+      - value:
+          date: 2025-12-04
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Delay in Financial Sanction for NH-183 Development Works
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU818_7dbTyH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-12-04
+        checked: 2026-12-05
+        note: Question No. 818.
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Infant Deaths in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1022_BMSy8z.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 1022.
+      - value:
+          date: 2025-12-08
+          type: unstarred
+          ministry: Education
+          subject: School Dropouts in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1200_dYFDny.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-12-08
+        checked: 2026-12-05
+        note: Question No. 1200.
+      - value:
+          date: 2025-12-09
+          type: unstarred
+          ministry: Rural Development
+          subject: Revision of MGNREGS Wages in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1570_e3fIec.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-12-09
+        checked: 2026-12-05
+        note: Question No. 1570.
+      - value:
+          date: 2025-12-10
+          type: unstarred
+          ministry: Railways
+          subject: Amrit Bharat Station Scheme for Chengannur Railway Station
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1641_bNDLtn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-12-10
+        checked: 2026-12-05
+        note: Question No. 1641.
+      - value:
+          date: 2025-12-11
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Status of Projects Sanctioned under JJM for Kuttanad Region
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1856_3t8yZR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-12-11
+        checked: 2026-12-05
+        note: Question No. 1856.
+      - value:
+          date: 2025-12-12
+          type: unstarred
+          ministry: Ayush
+          subject: AYUSH Projects in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2119_lyAORu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-12-12
+        checked: 2026-12-05
+        note: Question No. 2119.
+      - value:
+          date: 2025-12-15
+          type: unstarred
+          ministry: Labour and Employment
+          subject: ESIC Hospital at Ezhukone (Kollam)
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2419_h4A76F.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-12-15
+        checked: 2026-12-05
+        note: Question No. 2419.
+      - value:
+          date: 2025-12-16
+          type: unstarred
+          ministry: Cooperation
+          subject: Status of Ongoing Investigations in the Cooperative Sector in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2675_x0bxCa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-12-16
+        checked: 2026-12-05
+        note: Question No. 2675.
+      - value:
+          date: 2025-12-17
+          type: unstarred
+          ministry: Communications
+          subject: Action against 28-Day Cycle Billing by Telecom Companies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2956_Yau5Vu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-12-17
+        checked: 2026-12-05
+        note: Question No. 2956.
+      - value:
+          date: 2025-12-18
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Introduction of Ethanol-Blended Petrol
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3062_rpYcP2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2025-12-18
+        checked: 2026-12-05
+        note: Question No. 3062.
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Man–Animal Conflict in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU359_p2pXUI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 359.
+      - value:
+          date: 2026-02-03
+          type: starred
+          ministry: Social Justice and Empowerment
+          subject: Implementation of Welfare Schemes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS56_P9F3B2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-02-03
+        checked: 2026-12-05
+        note: Question No. 56.
+      - value:
+          date: 2026-02-04
+          type: unstarred
+          ministry: Railways
+          subject: Development of Railway Stations in Mavelikkara Lok Sabha Constituency
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU909_USINGM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-02-04
+        checked: 2026-12-05
+        note: Question No. 909.
+      - value:
+          date: 2026-02-05
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Projects on NH-183 and NH-183A
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1040_gkxcDl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-02-05
+        checked: 2026-12-05
+        note: Question No. 1040.
+      - value:
+          date: 2026-02-06
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Port Development and Inland Waterways in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1296_u1K7uR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-02-06
+        checked: 2026-12-05
+        note: Question No. 1296.
+      - value:
+          date: 2026-02-09
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Central Assistance for Climate Adaptation and Disaster Mitigation in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1480_MFCKHS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-02-09
+        checked: 2026-12-05
+        note: Question No. 1480.
+      - value:
+          date: 2026-02-10
+          type: unstarred
+          ministry: Panchayati Raj
+          subject: Funds Allocation and Capacity Building of Panchayati Raj Institutions in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1614_AQpYZ2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-02-10
+        checked: 2026-12-05
+        note: Question No. 1614.
+      - value:
+          date: 2026-02-11
+          type: unstarred
+          ministry: Railways
+          subject: Pending Railway Line Doubling Works between Kayamkulam and Ernakulam in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1967_2GC4VW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-02-11
+        checked: 2026-12-05
+        note: Question No. 1967.
+      - value:
+          date: 2026-02-11
+          type: unstarred
+          ministry: Railways
+          subject: Extension of Angamali - Sabarimala Railway Line
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1989_ClhVWz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-02-11
+        checked: 2026-12-05
+        note: Question No. 1989, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-02-12
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Safety Lapses during Construction of NH-66 in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS190_cA5KrK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-02-12
+        checked: 2026-12-05
+        note: Question No. 190.
+      - value:
+          date: 2026-02-13
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: National Waterway Development in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2380_QACwIv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-02-13
+        checked: 2026-12-05
+        note: Question No. 2380.
+      - value:
+          date: 2026-03-09
+          type: unstarred
+          ministry: Tourism
+          subject: New Tourism Projects in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2565_fkAe82.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-09
+        checked: 2026-12-05
+        note: Question No. 2565.
+      - value:
+          date: 2026-03-10
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Review of Policy of Bonus over MSP
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2780_Hu2MD8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-10
+        checked: 2026-12-05
+        note: Question No. 2780.
+      - value:
+          date: 2026-03-11
+          type: unstarred
+          ministry: Communications
+          subject: Availability of Low-Cost One-Month Voice-Only Mobile Recharge Plans
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3029_bPgnWw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-11
+        checked: 2026-12-05
+        note: Question No. 3029.
+      - value:
+          date: 2026-03-12
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Retail Petrol and Diesel Price Structure
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3336_YCAaF0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-12
+        checked: 2026-12-05
+        note: Question No. 3336.
+      - value:
+          date: 2026-03-13
+          type: unstarred
+          ministry: Ayush
+          subject: Initiatives for AYUSH in Budget
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3479_iiyaSL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-13
+        checked: 2026-12-05
+        note: Question No. 3479.
+      - value:
+          date: 2026-03-16
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Cancellation of New ESIC Clinics in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3845_7G6BB3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-16
+        checked: 2026-12-05
+        note: Question No. 3845.
+      - value:
+          date: 2026-03-17
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: GI Tag
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3997_kcc2Ks.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-17
+        checked: 2026-12-05
+        note: Question No. 3997.
+      - value:
+          date: 2026-03-18
+          type: unstarred
+          ministry: Railways
+          subject: Concession for Sportsperson/Senior Citizens/Journalists in Railways
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4183_Tjy97m.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-18
+        checked: 2026-12-05
+        note: Question No. 4183, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-03-18
+          type: unstarred
+          ministry: Railways
+          subject: Service and Cancellation Charges by IRCTC
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4316_Zey5we.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-18
+        checked: 2026-12-05
+        note: Question No. 4316.
+      - value:
+          date: 2026-03-19
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: RRTS/High-Speed Rail in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4518_cw2BWh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-19
+        checked: 2026-12-05
+        note: Question No. 4518.
+      - value:
+          date: 2026-03-20
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Fertilizer Subsidies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4740_lTr5wG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-20
+        checked: 2026-12-05
+        note: Question No. 4740.
+      - value:
+          date: 2026-03-23
+          type: unstarred
+          ministry: Tourism
+          subject: Recognition of Munrothuruthu as National Tourism Destination
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4990_d3dlZq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 4990.
+      - value:
+          date: 2026-03-24
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Implementation of Agricultural Schemes in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5104_OmuDCc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-24
+        checked: 2026-12-05
+        note: Question No. 5104.
+      - value:
+          date: 2026-03-24
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Avian Influenza (Bird Flu) in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5212_jWjBX2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-24
+        checked: 2026-12-05
+        note: Question No. 5212, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-25
+          type: unstarred
+          ministry: Railways
+          subject: IRCTC Convenience Fees on Online Railway Ticket
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5460_3sYubT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-25
+        checked: 2026-12-05
+        note: Question No. 5460.
+      - value:
+          date: 2026-03-27
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Sanctioning of AIIMS for Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5631_Ulihvu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-27
+        checked: 2026-12-05
+        note: Question No. 5631, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-30
+          type: unstarred
+          ministry: Education
+          subject: Suicide Cases in PM-SHRI Jawahar Navodaya Vidyalayas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5919_bASN4m.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-03-30
+        checked: 2026-12-05
+        note: Question No. 5919.
+      - value:
+          date: 2026-04-01
+          type: unstarred
+          ministry: Railways
+          subject: High-Speed/Semi High-Speed Rail Network in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6092_1Ax8hv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-04-01
+        checked: 2026-12-05
+        note: Question No. 6092.
+      - value:
+          date: 2026-04-02
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Upgradation of NH-183 from Kadavoor-Anjilimoodu stretch in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6336_EyMmDw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-04-02
+        checked: 2026-12-05
+        note: Question No. 6336.
+      - value:
+          date: 2026-07-20
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Establishment and Upgradation of ESIC Hospitals in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU122_64SzIe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-07-20
+        checked: 2026-12-05
+        note: Question No. 122.
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Regional Medical Value Tourism Hub
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU340_Q6Ah5j.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 340.
+      - value:
+          date: 2026-07-22
+          type: unstarred
+          ministry: Information and Broadcasting
+          subject: Establishment of a New FM Radio Station at Pathanapuram in Kollam
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU492_HtPBum.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-07-22
+        checked: 2026-12-05
+        note: Question No. 492.
+      - value:
+          date: 2026-07-23
+          type: unstarred
+          ministry: Jal Shakti
+          subject: New Letters of Acceptance under JJM
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU773_j1jbHH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-07-23
+        checked: 2026-12-05
+        note: Question No. 773.
+      - value:
+          date: 2026-07-24
+          type: starred
+          ministry: Health and Family Welfare
+          subject: Setting up of AIIMS in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS96_KkBBu1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-07-24
+        checked: 2026-12-05
+        note: Question No. 96, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-27
+          type: unstarred
+          ministry: Culture
+          subject: Inclusion of Kuttanad Agricultural Landscape in UNESCO Tentative List
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1173_ZYDQ2d.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-07-27
+        checked: 2026-12-05
+        note: Question No. 1173.
+      - value:
+          date: 2026-07-28
+          type: unstarred
+          ministry: Rural Development
+          subject: Status of DDU-GKY in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1460_jM8bGM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-07-28
+        checked: 2026-12-05
+        note: Question No. 1460.
+      - value:
+          date: 2026-07-29
+          type: unstarred
+          ministry: Statistics and Programme Implementation
+          subject: Revision of MPLADS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1744_l2YMUj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-07-29
+        checked: 2026-12-05
+        note: Question No. 1744, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-07-29
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Delay in Settlement of Paddy Procurement Payments in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1765_GSg0SX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-07-29
+        checked: 2026-12-05
+        note: Question No. 1765.
+      - value:
+          date: 2026-07-30
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Impact of Reduction in ATF on Airfare
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1937_vtGy4a.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-07-30
+        checked: 2026-12-05
+        note: Question No. 1937.
+      - value:
+          date: 2026-07-31
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: National List of Essential Medicines
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2252_VqeGu6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-07-31
+        checked: 2026-12-05
+        note: Question No. 2252.
+      - value:
+          date: 2026-08-03
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: CSR Expenditure by CPSUs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2382_MglSQu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-08-03
+        checked: 2026-12-05
+        note: Question No. 2382.
+      - value:
+          date: 2026-08-04
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Globally Important Agricultural Heritage Systems
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2635_zaikPa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-08-04
+        checked: 2026-12-05
+        note: Question No. 2635.
+      - value:
+          date: 2026-08-05
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Pending Release of Food Subsidy Reimbursement
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2822_lpIwLh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-08-05
+        checked: 2026-12-05
+        note: Question No. 2822.
+      - value:
+          date: 2026-08-06
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Upgradation of Existing Roads as National Highways in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS266_wsvHjz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-08-06
+        checked: 2026-12-05
+        note: Question No. 266.
+      - value:
+          date: 2026-08-07
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Fertilizer Subsidy in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3308_wxlagX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-08-07
+        checked: 2026-12-05
+        note: Question No. 3308.
+      - value:
+          date: 2026-08-10
+          type: unstarred
+          ministry: Tourism
+          subject: Promotion of Monsoon Tourism in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3599_KdqeTj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-08-10
+        checked: 2026-12-05
+        note: Question No. 3599.
+      - value:
+          date: 2026-08-11
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Promotion of Oil Palm Cultivation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3754_Tm28IQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-08-11
+        checked: 2026-12-05
+        note: Question No. 3754, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-12
+          type: unstarred
+          ministry: Railways
+          subject: Status of ROBs and RUBs in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4046_pAeBSh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Kodikunnil Suresh, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=477
+          tier: 1
+        as_of: 2026-08-12
+        checked: 2026-12-05
+        note: Question No. 4046.
+    debates:
+      - value:
+          date: 2024-07-24
+          title: Demand to govt to provide compensation for the victim's family which lost a young life to the nipah outbreak
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2024-07-24
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-29
+          title: Request to govt look into the matter related to the EPF pensioners
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2024-07-29
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-30
+          title: Regarding Landslide incident in Wayanad District, Kerala
+          type: Submissions by Members
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2024-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-30
+          title: Discussion on the Demand for Grant No. 85 under the control of the Ministry of Railways
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2024-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-01
+          title: Regarding ban on sale of Ducks
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2024-08-01
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-06
+          title: Regarding need for expansion of ESIC hospital at Ezhukone in Kollam district of Kerala with Ayurveda in-patient and OPD facilities
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2024-08-06
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-09
+          title: Request to govt. at least Rs.1,000 crore should be given as revival package to the cashew industries in Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2024-08-09
+        checked: 2026-12-05
+      - value:
+          date: 2024-11-27
+          title: need to convert existing Ayu veda Hospital at Ezhukone, Kerala to a full-fledged Ayurveda Medical College
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2024-11-27
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-05
+          title: Regarding upgradation of National Homoeopathy Research Institute in Mental Health (NHRIMH) at Kurichy, Kerala as AIIMS, Homoeopathy
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2024-12-05
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-14
+          title: Discussion on the glorious journey of 75 years of the Constitution of India
+          type: LS - Short Duration Discussions (Rule-193)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2024-12-14
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Demand for the enhancement of the minimum pension under EPFO
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Demand to sanction additional special trains for Kerala for the festive season
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Expressed concern on increase in road accidents and fatalities in Kerala, particularly on the NH-66, 966 and 544
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-18
+          title: Regarding need to set up branches of Nationalised Banks and install sufficient ATMs in rural areas of Mavelikkara Parliamentary Constituency, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2024-12-18
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-03
+          title: Regarding need for upgradation and modernization of Changanassery Market in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-02-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-10
+          title: Regarding need to establish PM Vishwkarma Skill Centre in Mannar, Kerala to revive the traditional brass industry of the region
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-02-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-11
+          title: Request to govt for Restoration of Scholarship Funds and Welfare Allocations for Minority and Marginalized Communities in Kerala"
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-11
+          title: Urgent Appeal to Withdraw Offshore Sand Mining Order to Protect Fishermen and Coastal Environment
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: Request for Direct Payment System to Protect Farmers from Loan-Based Exploitation
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: Request for Better Wages, Recognition, and Social Security for ASHA Workers
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: Request for Minimum Wages and Social Security for ASHA Workers
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: Request for Uniform Remuneration, Retirement Benefits, and Resolution of ASHA Workers' Agitation
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-12
+          title: Regarding need for construction of permanent buildings for functioning of dispensaries in Mavelikkara Parliamentary Constituency, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-03-12
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-12
+          title: Request for Declaring Man-Animal Conflict in Kerala as a State-Specific Natural Disaster and Sanctioning Funds for Mitigation
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-03-12
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-17
+          title: Regarding need to establish ECHS polyclinics and CSD Canteens in Mavelikkara Parliamentary Constituency, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-03-17
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-19
+          title: Request to Withdraw GST on Parallel Colleges in Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-03-19
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-21
+          title: Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers Welfare
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-03-21
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: Request for Immediate Action to Resolve Procurement Crisis for Paddy Farmers in Kuttanad and Upper Kuttanad
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-26
+          title: Urgent Appeal for SC Representation in Kerala Cabinet & Restoration of Scholarships for SC/ST Students
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-03-26
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-27
+          title: Demand for Independent Inquiry into Kodakara Money Laundering Case and Alleged Hawala Network
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-03-27
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-27
+          title: Regarding need for a Special Central Scheme to ensure restoration and conservation of river Pamba in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-03-27
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-02
+          title: Regarding need to declare Kuttanad and Upper Kuttanad in Kerala as a Special Agricultural Zone (SAZ)
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-04-02
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-03
+          title: Request for Government Action to Protect Freedom of Expression and Democratic Values Amid Rising Censorship and Intimidation
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-04-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-03
+          title: Request for Action Against Attack on Catholic Pilgrims in Jabalpur, Madhya Pradesh
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-04-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-03
+          title: The Protection of Interests in Aircraft Objects Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-04-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-25
+          title: Regarding need for a comprehensive plan to develop Raja Ravi Varma College of Fine Arts in Kerala as Centre of Excellence
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-07-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Demand to waive loans for the flood and landslide victims of Wayanad
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Arrest of Nuns in Durg, Chhattisgarh
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-04
+          title: Regarding need to include Sasthamkotta Lake in Kollam district, Kerala under the national plan for conservation of Aquatic Ecosystems and other rejuvenation schemes of Government
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-08-04
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-11
+          title: Regarding need to establish AYUSH Medical College in the Employees State Insurance Corporation (ESIC) Hospital at Ezhukone, Kollam, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-08-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-19
+          title: Regarding need to accord special heritage status to Kottarakkara in Kerala, the birthplace of Kathakali dance and establish a National Kathakali Cultural Centre and Museum therein
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-08-19
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-11
+          title: Regarding the shortage of Urea and potash especially in Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-12-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-12
+          title: Regarding the ongiong crisis in EPF system
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-12-12
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-17
+          title: "The Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin): VB - G RAM G Bill, 2025"
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-12-17
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-17
+          title: Regarding need for establishment of �Mappila Kala Kendram � Arabic and Urdu Literature Center of Excellence� at Charummoodu in Alappuzha district, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2025-12-17
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-09
+          title: Regarding need to enhance the salary coverage ceiling of ESIC to Rs. 25,000 and bring the state controlled ESIC dispensaries under direct ESIC management
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2026-02-09
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-12
+          title: The Industrial Relations Code (Amendment) Bill, 2026
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2026-02-12
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-11
+          title: Regarding need to constitute a Statutory Kuttanad Development Authority to safeguard Kuttanad, the wetland agricultural heritage system in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2026-03-11
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-12
+          title: Supplementary Demands for Grants � Second Batch for 2025-26
+          type: Demands for Grants
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2026-03-12
+        checked: 2026-12-05
+      - value:
+          date: 2026-04-16
+          title: The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The Delimitation Bill, 2026.
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2026-04-16
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-20
+          title: Regarding need to ensure direct procurement of paddy by FCI and prompt payment to farmers in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2026-07-20
+        checked: 2026-12-05
+      - value:
+          date: 2026-08-03
+          title: Regarding need to declare and develop the Kayamkulam -Punalur - Edamon corridor in Kerala as a four laning National Highway
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2026-08-03
+        checked: 2026-12-05
+      - value:
+          date: 2026-11-30
+          title: The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Kodikunnil Suresh"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/suresh-kodikunnil
+          tier: 2
+          locator: Debates (Participated in 53 Debates)
+        as_of: 2026-11-30
+        checked: 2026-12-05
+    bills: []
+    committees:
+      - value:
+          committee: India– Qatar Parliamentary Friendship Group
+          role: President
+          from: 2026-02-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+          tier: 1
+          locator: "'President, India– Qatar Parliamentary Friendship Group', period '25 Feb 2026 Onwards'"
+        as_of: 2026-02-25
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on Public Undertakings
+          role: Member
+          from: 2024-08-14
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+          tier: 1
+          locator: "'Member, Committee on Public Undertakings', period '14-Aug-2024 -'"
+        as_of: 2024-08-14
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Business Advisory Committee
+          role: Member
+          from: 2024-07-18
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+          tier: 1
+          locator: "'Member, Business Advisory Committee', period '18-Jul-2024 -'"
+        as_of: 2024-07-18
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: House Committee
+          role: Member
+          from: 2024-07-04
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Kodikunnil Suresh)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=477&locale=en
+          tier: 1
+          locator: "'Member, House Committee', period '04-Jul-2024 -'"
+        as_of: 2024-07-04
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+  - lok_sabha: 17
+    attendance_pct:
+      value: 86
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/17-lok-sabha/suresh-kodikunnil
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2019-06-01 to 2024-02-10."
+    attendance_state_avg:
+      value: 83
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/17-lok-sabha/suresh-kodikunnil
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 79
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/17-lok-sabha/suresh-kodikunnil
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    debates_count:
+      value: 124
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/17-lok-sabha/suresh-kodikunnil
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 78.5, national average 46.7.
+    questions_count:
+      value: 304
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/17-lok-sabha/suresh-kodikunnil
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 275, national average 210.
+    private_bills_count:
+      value: 8
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/17-lok-sabha/suresh-kodikunnil
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 4.8, national average 1.5.
+  - lok_sabha: 16
+    attendance_pct:
+      value: 69
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/16-lok-sabha/sureshkodikunnil
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2014-06-01 to 2019-02-13."
+    attendance_state_avg:
+      value: 77
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/16-lok-sabha/sureshkodikunnil
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2019-02-13
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 80
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/16-lok-sabha/sureshkodikunnil
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2019-02-13
+      checked: 2026-12-05
+    debates_count:
+      value: 100
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/16-lok-sabha/sureshkodikunnil
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 142.5, national average 67.1.
+    questions_count:
+      value: 536
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/16-lok-sabha/sureshkodikunnil
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 424, national average 293.
+    private_bills_count:
+      value: 6
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/16-lok-sabha/sureshkodikunnil
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 4.7, national average 2.3.
+  - lok_sabha: 15
+    attendance_pct:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/15-lok-sabha/sureshkodikunnil
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2009-06-03 to 2014-02-21."
+    attendance_state_avg:
+      value: 79
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/15-lok-sabha/sureshkodikunnil
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2014-02-21
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 76
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/15-lok-sabha/sureshkodikunnil
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2014-02-21
+      checked: 2026-12-05
+    debates_count:
+      value: 69
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/15-lok-sabha/sureshkodikunnil
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 53.4, national average 28.8.
+    questions_count:
+      value: 675
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/15-lok-sabha/sureshkodikunnil
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 309, national average 215.
+    private_bills_count:
+      value: 4
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Suresh Kodikunnil"
+        url: https://prsindia.org/mptrack/15-lok-sabha/sureshkodikunnil
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 1.1, national average 0.6.

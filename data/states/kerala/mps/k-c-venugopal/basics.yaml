@@ -1,0 +1,331 @@
+mp_id: k-c-venugopal
+name:
+  value: K. C Venugopal
+  source:
+    name: 'MyNeta (ADR), Lok Sabha 2024 affidavit: K. C Venugopal, Alappuzha'
+    url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+    tier: 2
+    locator: Page title 'K. C Venugopal(Indian National Congress(INC))'
+  as_of: '2024'
+  checked: 2026-12-05
+  note: Sansad lists the member as 'Shri K C Venugopal'; ECI Report 33 and the MPLADS portal list 'K. C VENUGOPAL'; MyNeta's 2014 and 2009 pages list 'K C Venugopal'; PRS MP Track lists 'K. C. Venugopal' (16th and 15th Lok Sabha) and 'K C Venugopal' (18th); the netabook roster lists 'K C Venugopal'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Venugopal&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1963-02-04
+  source:
+    name: Sansad, Lok Sabha member biography (K C Venugopal)
+    url: https://sansad.in/api_ls/member/4567?locale=en
+    tier: 1
+    locator: "Date of birth: 04-Feb-1963"
+  as_of: 1963-02-04
+  checked: 2026-12-05
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (K C Venugopal)
+    url: https://sansad.in/api_ls/member/4567?locale=en
+    tier: 1
+    locator: "Party: Indian National Congress (INC)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Alappuzha
+    source:
+      name: Sansad, Lok Sabha member biography (K C Venugopal)
+      url: https://sansad.in/api_ls/member/4567?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 15
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-15 (State code S11 Kerala, PC 15); header 'Alappuzha-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-15 header 'Constituency Name & Code: Alappuzha-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/4567?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/4567?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+official_accounts:
+  - value: https://x.com/kcvenugopalmp
+    source:
+      name: Sansad, Lok Sabha member biography (K C Venugopal)
+      url: https://sansad.in/api_ls/member/4567?locale=en
+      tier: 1
+      locator: X/Twitter field
+    as_of: 2024-06
+    checked: 2026-12-05
+  - value: https://facebook.com/kcvenugopalmp
+    source:
+      name: Sansad, Lok Sabha member biography (K C Venugopal)
+      url: https://sansad.in/api_ls/member/4567?locale=en
+      tier: 1
+      locator: Facebook field
+    as_of: 2024-06
+    checked: 2026-12-05
+earlier_offices:
+  - value:
+      office: Member, Committee on Transport, Tourism and Culture
+      from: 2020-07
+      to: 2021-09
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Transport, Tourism and Culture', period 'July 2020 - Sept. 2021'"
+    as_of: 2021-09
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 16th Lok Sabha (Alappuzha)
+      from: 2014-05-18
+      to: 2019-05-20
+    source:
+      name: "PRS Legislative Research, MP Track, 16th Lok Sabha: K. C. Venugopal"
+      url: https://prsindia.org/mptrack/16-lok-sabha/kcvenugopal
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2019-05-20
+    checked: 2026-12-05
+  - value:
+      office: Union Minister of State, Ministry of Civil Aviation
+      from: 2012-10-28
+      to: "2014"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Union Minister of State, Ministry of Civil Aviation', period '28 Oct. 2012 - 2014'"
+    as_of: "2014"
+    checked: 2026-12-05
+  - value:
+      office: Minister of State for Civil Aviation
+      from: 2012-05-01
+      to: "2014"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Minister of State for Civil Aviation', period '01-May-2012 - 2014'"
+    as_of: "2014"
+    checked: 2026-12-05
+  - value:
+      office: Union Minister of State, Ministry of Power
+      from: 2011-01-19
+      to: 2012-10-28
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Union Minister of State, Ministry of Power', period '19 Jan 2011 - 28 Oct. 2012'"
+    as_of: 2012-10-28
+    checked: 2026-12-05
+  - value:
+      office: Member, India-Bangladesh Parliamentary Friendship Group
+      from: 2010-07-22
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, India-Bangladesh Parliamentary Friendship Group', period '22 Jul. 2010'"
+    as_of: 2010-07-22
+    checked: 2026-12-05
+    note: Sansad gives one date ('22 Jul. 2010') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member, Standing Committee on Transport, Tourism and Culture
+      from: 2009-08-31
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Transport, Tourism and Culture', period '31 Aug. 2009'"
+    as_of: 2009-08-31
+    checked: 2026-12-05
+    note: Sansad gives one date ('31 Aug. 2009') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member, Committee on Estimates
+      from: 2009-08-06
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Estimates', period '6 Aug. 2009'"
+    as_of: 2009-08-06
+    checked: 2026-12-05
+    note: Sansad gives one date ('6 Aug. 2009') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Minister
+      from: 2004-09-01
+      to: "2006"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Minister', period '01-Sep-2004 - 2006'"
+    as_of: "2006"
+    checked: 2026-12-05
+  - value:
+      office: MLA, Kerala
+      from: 1996-05-01
+      to: "2009"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'MLA, Kerala', period '01-May-1996 - 2009'"
+    as_of: "2009"
+    checked: 2026-12-05
+  - value:
+      office: Member, Kerala Legislative Assembly (Three Terms)
+      from: "1996"
+      to: "2009"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Kerala Legislative Assembly (Three Terms)', period '1996-2009'"
+    as_of: "2009"
+    checked: 2026-12-05
+current_roles:
+  - value:
+      role: President
+      body: India– Portugal Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'President, India– Portugal Parliamentary Friendship Group', period '25 Feb 2026 Onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Transport, Tourism and Culture
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Transport, Tourism and Culture', period '26-Sep-2024 onwards'"
+    as_of: 2024-09-26
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Chairperson
+      body: Committee on Public Accounts
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Chairperson, Committee on Public Accounts', period '14-Aug-2024 -'"
+    as_of: 2024-08-14
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Defence
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Defence', period 'Sept. 2021 onwards'"
+    as_of: 2021-09
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Consultative Committee for the Ministry of Education
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Consultative Committee for the Ministry of Education', period 'July 2020 onwards'"
+    as_of: 2020-07
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Joint Committee on the Enforcement of Security Interest and Recovery of Debts Laws and Miscellaneous Provision (Amendment) Bill, 2016
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Joint Committee on the Enforcement of Security Interest and Recovery of Debts Laws and Miscellaneous Provision (Amendment) Bill, 2016', period '11 May 2016 onwards'"
+    as_of: 2016-05-11
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Railway Convention Committee (R.C.C.)
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Railway Convention Committee (R.C.C.)', period '27 April 2015 onwards'"
+    as_of: 2015-04-27
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Government Assurances
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Government Assurances', period '1 Sep. 2014 onwards'"
+    as_of: 2014-09-01
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: kc.venugopal@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (K C Venugopal)
+      url: https://sansad.in/api_ls/member/4567?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad also lists kcvenugopal.org@gmail.com.
+  address:
+    value: 51 Lodhi Estate New Delhi NCT of Delhi 110011
+    source:
+      name: Sansad, Lok Sabha member biography (K C Venugopal)
+      url: https://sansad.in/api_ls/member/4567?locale=en
+      tier: 1
+      locator: Present address
+    as_of: 2026-12-05
+    checked: 2026-12-05
+photo:
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/K.C._Venugopal_addressing_at_the_Concurrent_session_%E2%80%93_Young_Achievers%2C_at_the_12th_Pravasi_Bharatiya_Divas_%E2%80%98Engaging_Diaspora_Connecting_Across_Generation%E2%80%99%2C_in_New_Delhi_on_January_07%2C_2014_%28cropped%29.jpg/500px-thumbnail.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:K.C._Venugopal_addressing_at_the_Concurrent_session_%E2%80%93_Young_Achievers,_at_the_12th_Pravasi_Bharatiya_Divas_%E2%80%98Engaging_Diaspora_Connecting_Across_Generation%E2%80%99,_in_New_Delhi_on_January_07,_2014_(cropped).jpg
+  license: GODL-India
+  license_url: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
+  author: Ministry of Civil Aviation
+  checked: 2026-12-05
