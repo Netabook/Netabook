@@ -88,9 +88,11 @@ const gapsBy = m.gapsBy;
     {pc ? (
       <>
         <p class="note">The Lok Sabha seat is made up of {segs.length} assembly segments.</p>
+        <details class="fold"><summary>All {segs.length} assembly segments</summary>
         <Table head={[{ label: "No.", num: true }, { label: "Assembly segment" }, { label: "District" }]}>
           {segs.map((s: any) => <tr><td class="n" data-l="No.">{s.number}</td><td data-l="Segment">{s.name}</td><td data-l="District">{s.district}</td></tr>)}
         </Table>
+        </details>
         {districts.length ? <p class="note">District figures: {districts.map((d: any) => d.name.value).join(", ")}.</p> : <Nr reason={`district figures: ${m.why("districts")}`} />}
         <Sources entries={bc.list()} />
       </>
@@ -171,9 +173,11 @@ const gapsBy = m.gapsBy;
       {m.COV.map((c) => <tr><td data-l="Section">{c.label}</td><td data-l="Status">{c.has ? "Researched" : "Not yet researched"}</td><td class="n" data-l="Gaps logged">{gapsBy.get(c.k)?.length ?? 0}</td></tr>)}
     </Table>
     {m.gaps.length > 0 && (
+      <details class="fold"><summary>All {m.gaps.length} gaps logged</summary>
       <Table page head={[{ label: "Section" }, { label: "Gap" }, { label: "Why" }, { label: "Pages checked" }]}>
         {m.gaps.map((g: any) => <tr><td data-l="Section">{g.section}</td><td data-l="Gap">{g.item}</td><td data-l="Why">{g.reason}</td><td data-l="Pages checked">{g.looked_at.map((u: string, k: number) => <>{k > 0 && " · "}<a href={u} target="_blank" rel="noopener noreferrer">{host(u)}</a></>)}</td></tr>)}
       </Table>
+      </details>
     )}
   </section>
 </Profile>

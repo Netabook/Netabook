@@ -80,6 +80,7 @@ const edu = last?.a.education.value;
         <h2>Assets and liabilities</h2>
         <p class="note">As declared by the candidate in each election affidavit. Bars are rounded; the table gives every figure exactly as declared.</p>
         <HBars rows={rows} legend={[{ label: "Total assets" }, { label: "Liabilities", grey: true }]} caption={`One scale for all bars, 0 to ${formatInrAxis(axis.max)}. Hover or tap a row for the exact figures.`} />
+        <details class="fold"><summary>Every affidavit, exact figures ({newest.length})</summary>
         <Table head={[{ label: "Affidavit" }, { label: "Total assets", num: true }, { label: "Movable", num: true }, { label: "Immovable", num: true }, { label: "Liabilities", num: true }, ...(anyDues ? [{ label: "Government dues", num: true }] : [])]}>
           {newest.map((x: any) => (
             <tr>
@@ -92,6 +93,7 @@ const edu = last?.a.education.value;
             </tr>
           ))}
         </Table>
+        </details>
         {change.length > 0 && (
           <div class="rows">
             {change.map((d: any) => {
@@ -109,11 +111,13 @@ const edu = last?.a.education.value;
         {cats.length ? (
           <>
             <p class="note">Each category as declared, exact. "Not stated" means the affidavit gives no figure for that category.</p>
+            <details class="fold"><summary>Every category, exact ({cats.length})</summary>
             <Table head={[{ label: "Category" }, ...withBreak.map((x: any) => ({ label: colLab(x.a), num: true }))]}>
               {cats.map((c) => (
                 <tr><td data-l="Category">{CAT[c]}</td>{withBreak.map((x: any) => <td class="n" data-l={lab(x.a)}>{x.a.assets.breakdown.value[c] != null ? formatInrExact(x.a.assets.breakdown.value[c]) : "Not stated"}</td>)}</tr>
               ))}
             </Table>
+            </details>
             {noBreak.length > 0 && <p class="note">No category breakdown recorded yet for: {noBreak.map((x: any) => lab(x.a)).join("; ")}.</p>}
             <Sources entries={b2.list()} />
           </>

@@ -15,7 +15,7 @@ const seat = B.constituency.name.value;
 const tabs = TABS;
 ---
 <Base title={`${title === "Overview" ? "" : `${title} · `}${m.name} — MP for ${seat} | netabook`} description={`Sourced record of ${m.name}, Lok Sabha MP for ${seat}, Karnataka: ${title.toLowerCase()}.`}>
-  <div class="pf">
+  <div class={`pf t-${tab || "overview"}`}>
     <header class="ph">
       {photo ? (
         <span class="ph-img"><img src={photo.image_url} width="64" height="85" alt={m.name} loading="eager" decoding="async" fetchpriority="high" referrerpolicy="no-referrer" /></span>
@@ -24,14 +24,14 @@ const tabs = TABS;
       )}
       <div class="ph-t">
         <h1>{m.name}</h1>
-        <p>{seat} · {B.party.value} · {m.role}</p>
+        <p class="ph-chips"><span>{seat}</span><span>{B.party.value}</span><span>{m.role}</span></p>
       </div>
     </header>
     {tab === "" && photo && (
       <p class="credit">Photo: <a href={photo.file_page} target="_blank" rel="noopener noreferrer">{photo.author}</a>, {photo.license_url ? <a href={photo.license_url} target="_blank" rel="noopener noreferrer">{photo.license}</a> : photo.license} via Wikimedia Commons</p>
     )}
     <nav class="tabs" aria-label="Profile sections">
-      {tabs.map(([k, label]) => <a href={k ? `${root}${k}/` : root} aria-current={k === tab ? "page" : undefined}>{label}</a>)}
+      {tabs.map(([k, label]) => <a class={`tc-${k || "overview"}`} href={k ? `${root}${k}/` : root} aria-current={k === tab ? "page" : undefined}>{label}</a>)}
     </nav>
     <div class="tab-body">
       <slot />

@@ -78,8 +78,13 @@ export function model(mp: MpData, state: ReturnType<typeof loadState>) {
     return num ? { i, n, num: Number(num.replace(/,/g, "")), amt: amt ? Number(amt.replace(/,/g, "")) : null } : null;
   })();
 
+  /** The portal's term totals (allocated, sanctioned, spent), each read from its own verbatim note. */
+  const rsOf = (t: string) => { const x = t.match(/Rs\s*([\d,]+(?:\.\d+)?)/); return x ? Number(x[1].replace(/,/g, "")) : null; };
+  const noteBy = (re: RegExp) => { const i = (S.mplads?.notes ?? []).findIndex((n: any) => re.test(n.value)); return i < 0 ? null : { i, n: S.mplads.notes[i], amt: rsOf(S.mplads.notes[i].value) }; };
+  const mpTerm = { allocated: noteBy(/^Allocated Limit/i), sanctioned: noteBy(/^Works Sanctioned/i), spent: noteBy(/^Expenditure/i) };
+
   return {
-    entry, S, B, f, dir, pc, pcFile, districts, name: B.name.value as string,
+    entry, S, B, f, mpTerm, dir, pc, pcFile, districts, name: B.name.value as string,
     els, won, affs, last, affLabel, terms, cur, earlier, ministry, minister, role,
     gaps, gapsBy, COV, covN: COV.filter((c) => c.has).length, why, mpSan,
   };

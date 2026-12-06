@@ -93,9 +93,11 @@ const count = (key: string, label: string, extra?: string) => ({ key, label, ext
         <section class="sec" id="questions">
           <h2>Questions</h2>
           <p class="note">Newest first. Starred questions get an oral answer in the House; unstarred get a written answer.</p>
+          <details class="fold"><summary>All {qs.length} questions</summary>
           <Table page head={[{ label: "Date" }, { label: "Ministry" }, { label: "Subject" }, { label: "Type" }]}>
             {qs.map(({ q }: any) => <tr><td data-l="Date" class="num">{formatDate(q.value.date)}</td><td data-l="Ministry">{q.value.ministry}</td><td data-l="Subject">{q.value.url ? <a href={q.value.url} target="_blank" rel="noopener noreferrer">{q.value.subject}</a> : q.value.subject}</td><td data-l="Type">{q.value.type}</td></tr>)}
           </Table>
+          </details>
           <Sources entries={bq.list()} />
         </section>
       )}
@@ -103,9 +105,11 @@ const count = (key: string, label: string, extra?: string) => ({ key, label, ext
       {ds.length > 0 && (
         <section class="sec" id="debates">
           <h2>Debates</h2>
+          <details class="fold"><summary>All {ds.length} debates</summary>
           <Table page head={[{ label: "Date" }, { label: "Debate" }, { label: "Type" }]}>
             {ds.map(({ d }: any) => <tr><td data-l="Date" class="num">{formatDate(d.value.date)}</td><td data-l="Debate">{d.value.title}</td><td data-l="Type">{d.value.type}</td></tr>)}
           </Table>
+          </details>
           <Sources entries={bd.list()} />
         </section>
       )}

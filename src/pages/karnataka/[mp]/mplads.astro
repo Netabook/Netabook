@@ -58,6 +58,7 @@ works.forEach((x: any) => b2.add("MPLADS works", x.w, file, `works[${x.i}]`));
               <p class="lg">{byStage.map((r) => <span><i class={`k s-${r.s}`}></i>{STL[r.s]} {r.n}</span>)}</p>
               <figcaption>{works.length} works listed, by the portal's stage for each. Shades step from sanctioned to completed and do not rank anything.</figcaption>
             </figure>
+            <details class="fold"><summary>All {works.length} works</summary>
             <Table page head={[{ label: "Work" }, { label: "Sector" }, { label: "Place" }, { label: "Sanctioned on" }, { label: "Stage" }, { label: "Sanctioned", num: true }, { label: "Spent", num: true }]}>
               {works.map((x: any) => (
                 <tr>
@@ -71,6 +72,7 @@ works.forEach((x: any) => b2.add("MPLADS works", x.w, file, `works[${x.i}]`));
                 </tr>
               ))}
             </Table>
+            </details>
           </>
         )}
         <Sources entries={b2.list()} />

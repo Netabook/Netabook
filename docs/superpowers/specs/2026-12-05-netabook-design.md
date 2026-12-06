@@ -256,11 +256,18 @@ JD(S): H.D. Kumaraswamy (Mandya), M. Mallesh Babu (Kolar).
   elections, MPLADS, cases, more). Each section ends with one "Sources"
   disclosure listing the source of every fact in it (owner, 2026-12-06).
 - Font: Host Grotesk only.
-- **Colour rule (owner, 2026-12-06):** colour carries meaning only for a
-  figure compared with an official average (attendance vs state/national
-  average): cyan-blue above, magenta below, always with an arrow and words.
-  Everything else uses one neutral accent. No good/bad colours anywhere else
-  and no hues that read as a party colour (e.g. saffron/amber).
+- **Colour rule (owner, 2026-12-06, revised same day):** each topic has its
+  own colour so a reader can find their way: money teal, parliament indigo,
+  elections brown, MPLADS rose, cases and roles graphite. The colour names the
+  topic only (tab dot, card top edge, chart marks, links); it never says good
+  or bad, and text stays in the neutral inks. The one comparison colour stays:
+  a figure against an official average (attendance vs state/national) is
+  cyan-blue above, magenta below, always with an arrow and words. No green or
+  red judgement colours and no hues that read as a party colour (saffron,
+  amber, party green, party blue).
+- Overview first: the profile opens on facts plus one chart card per topic,
+  each linking to its tab. Long tables in the tabs are folded behind
+  "All N ..." and open on request (owner, 2026-12-06).
 - Photos: hotlinked from Wikimedia Commons (free licences only, credited);
   never stored. Initials when no verified portrait exists.
 - **Safeguards (owner, v1):**
