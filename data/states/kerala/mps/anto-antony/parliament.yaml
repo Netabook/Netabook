@@ -1,0 +1,3116 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      value: 78
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2024-06-24 to 2026-12-03."
+    attendance_state_avg:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      value: 29
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 35, national average 21.7.
+    questions_count:
+      value: 194
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 141, national average 120. Sansad questions search returns 192 questions for this member in the 18th Lok Sabha; those 192 are listed below.
+    private_bills_count:
+      value: 0
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 1.4, national average 0.4.
+    questions:
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Education
+          subject: Paper Leaks in India in Last 10 Years & Judicial Enquiry in NEET
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU10_3ev8MA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 10, asked jointly with 30 other member(s).
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Tourism
+          subject: Sabarimala Spiritual Circuit Project
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU15_EM7MSj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 15.
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Notification on Demarcation of Ecologically Sensitive Areas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU45_hSyQif.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 45, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Wild Animal Attacks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU89_rfX1nr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 89, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Forest Cover in the Country
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU132_zXxH3S.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 132, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Atomic Energy
+          subject: Nuclear Power Plants/Reactors
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU255_6kk1SQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 255, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Railways
+          subject: Overcrowding in Passenger Trains
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU357_jFVLK8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 357, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Technical fault in Flights
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU493_JhwrMr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 493, asked jointly with 7 other member(s).
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Power
+          subject: Power Demand in India
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU528_drZfU2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 528, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Issuance of Tenders for Smart City Projects
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU652_7mY1oG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 652, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Greenfield Airport in Kottayam
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU686_qr4aR7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 686.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: External Affairs
+          subject: Assistance from ICWF for Kuwait Fire Victims
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU754_3zuGaF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 754.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Women and Child Development
+          subject: POSHAN 2.0 Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU880_PRQ0g6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 880, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Tourism
+          subject: Employment Creation at Tourist Destinations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU938_PikwWs.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 938, asked jointly with 7 other member(s).
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Anti-Competitive Practices in Indian Digital Market
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU965_JAvFV8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 965.
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Spice Production
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1167_AjzXzI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1167.
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Digital Personal Data Protection Act, 2023
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1402_aHgXTC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1402, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Atomic Energy
+          subject: Private Investments in Nuclear Power Projects
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1470_mrgBPp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1470, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Communication
+          subject: Implementation of 5G Technology
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1574_jl9nRf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1574, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-08-01
+          type: starred
+          ministry: Civil Aviation
+          subject: Flights from Gulf Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS154_Y7euoP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 154.
+      - value:
+          date: 2024-08-01
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Tender for the Procurement of e-Buses under PM-eBus Sewa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1816_VjlWNh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 1816, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-08-01
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Guidelines for ST Welfare Budget Allocations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1825_5TVXR7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 1825.
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Audit of One Stop Centres
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1880_9MOjet.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 1880, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: Law and Justice
+          subject: One Nation, One Election
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2023_P9X5du.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 2023, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-05
+          type: starred
+          ministry: Education
+          subject: Implementation of PM SHRI and Allocation of Funds under Samagra Shiksha Abhiyan
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS188_cBhpoK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 188.
+      - value:
+          date: 2024-08-06
+          type: unstarred
+          ministry: Panchayati Raj
+          subject: Revenue of Panchayat
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2319_ZHPDCb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-08-06
+        checked: 2026-12-05
+        note: Question No. 2319.
+      - value:
+          date: 2024-08-07
+          type: unstarred
+          ministry: Personnel, Public Grievances and Pensions
+          subject: Central Civil Services (Pension) Rules
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2606_GVrDbR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-08-07
+        checked: 2026-12-05
+        note: Question No. 2606.
+      - value:
+          date: 2024-08-08
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Impact of Global Outage on Civil Aviation Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2866_E3GTSD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-08-08
+        checked: 2026-12-05
+        note: Question No. 2866, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: External Affairs
+          subject: Fake Recruitment Agents
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2993_IFmRLL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 2993, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Schemes for Ports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3042_isDmSm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 3042.
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: Law and Justice
+          subject: Regulation for Online Legal Services
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3189_8eZC9C.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 3189.
+      - value:
+          date: 2024-11-25
+          type: unstarred
+          ministry: Education
+          subject: Suicide Cases of SC/ST and OBC Students in IITs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU60_zfNX2w.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 60.
+      - value:
+          date: 2024-11-25
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Final Notification on Western Ghats
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU155_OwtVCD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 155, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-11-25
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Human-Animal Conflicts
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU193_WZ4mWU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 193, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Food Insecurity
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU314_5hhDzZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 314, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Communication
+          subject: BharatNet Project
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU320_ylPg42.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 320, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-28
+          type: starred
+          ministry: Civil Aviation
+          subject: Bomb Threats to Flights
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS55_5ZFjsi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 55, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-28
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Functional Tap Water Connections
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU566_jFarCv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 566, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Substandard Drugs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU719_yjZuTR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 719, asked jointly with 5 other member(s).
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Finance
+          subject: Decline in Indian Rupee
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU989_eOqaiJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 989, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Finance
+          subject: Equity Infusions into PSUs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU992_xAhC5D.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 992, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Finance
+          subject: Status of Cybersecurity Frameworks in Banking Sector/PSBs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1038_LssVoh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 1038, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Education
+          subject: Schools Identified for PM SHRI Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1065_JaRP1o.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 1065, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Beneficiaries under PMKMY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1188_DHXS2l.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1188, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Price of Natural Rubber
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1301_wv75yG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1301.
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Beneficiary under Pradhan Mantri Kisan Samman Nidhi
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1370_Diqd2r.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1370, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-12-05
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Disbursement of Loan under PM-SVANidhi
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1641_C8xhNV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-05
+        checked: 2026-12-05
+        note: Question No. 1641.
+      - value:
+          date: 2024-12-06
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Rising Cases of Hepatitis-B
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1868_iq0JLN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-06
+        checked: 2026-12-05
+        note: Question No. 1868.
+      - value:
+          date: 2024-12-06
+          type: unstarred
+          ministry: Ayush
+          subject: Storage of Medicinal Plants
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2067_TRDycv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-06
+        checked: 2026-12-05
+        note: Question No. 2067.
+      - value:
+          date: 2024-12-09
+          type: unstarred
+          ministry: Culture
+          subject: Scheme for Financial Assistance to Veteran Artists
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2144_R3jrdL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-09
+        checked: 2026-12-05
+        note: Question No. 2144.
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Rural Development
+          subject: Pension under IGNOAPS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2345_MVCwSu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2345.
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Personnel, Public Grievances and Pensions
+          subject: RTI Applications
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2698_sqUHxN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2698.
+      - value:
+          date: 2024-12-12
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Bharatmala Phase-I
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2830_JD7jQj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-12
+        checked: 2026-12-05
+        note: Question No. 2830.
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Anaemia among Children and Women
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3062_Uqqf4D.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 3062, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Beti Bachao Beti Padhao Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3092_HvmQsO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 3092, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-16
+          type: unstarred
+          ministry: Education
+          subject: Pension Scheme for Employees of Jawahar Navodaya Vidyalayas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3264_r0OXLR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-16
+        checked: 2026-12-05
+        note: Question No. 3264.
+      - value:
+          date: 2024-12-17
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Number of Old Age Homes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3571_WwBrxB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-17
+        checked: 2026-12-05
+        note: Question No. 3571.
+      - value:
+          date: 2024-12-18
+          type: unstarred
+          ministry: Railways
+          subject: Sabari Railway Line Project in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3894_1rTXg3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-18
+        checked: 2026-12-05
+        note: Question No. 3894.
+      - value:
+          date: 2024-12-19
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Greenfield Airport at Kottayam
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4019_mlil4u.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-19
+        checked: 2026-12-05
+        note: Question No. 4019.
+      - value:
+          date: 2024-12-20
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Suicide Cases in Medical Institutions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4157_ITKjZY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-20
+        checked: 2026-12-05
+        note: Question No. 4157.
+      - value:
+          date: 2024-12-20
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Cases of Type-2 Diabetes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4337_RcWpO9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2024-12-20
+        checked: 2026-12-05
+        note: Question No. 4337.
+      - value:
+          date: 2025-02-03
+          type: starred
+          ministry: Finance
+          subject: Devaluation of Indian Rupee
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS11_QDNKl5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 11.
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Rat-hole Coal Mining in Reserved Forests
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU219_KjxUPS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 219, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Tourism
+          subject: Ranbhoomi App
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU228_pyNHJS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 228.
+      - value:
+          date: 2025-02-04
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Deendayal Disabled Rehabilitation Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU435_n1Imo9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-02-04
+        checked: 2026-12-05
+        note: Question No. 435.
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Eklavya Model Residential Schools in Maharashtra
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU501_uE8zR8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 501, asked jointly with 4 other member(s).
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Households under PMAY-U in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU523_1meawe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 523.
+      - value:
+          date: 2025-02-07
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Prevalence of Trichophyton Indotineae
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU788_pA6T8b.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-02-07
+        checked: 2026-12-05
+        note: Question No. 788.
+      - value:
+          date: 2025-02-10
+          type: unstarred
+          ministry: Education
+          subject: Selection Process for VCs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU988_nNaa4V.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-02-10
+        checked: 2026-12-05
+        note: Question No. 988, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-02-11
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Decline in FDI Inflows
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1160_0k2kkN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-02-11
+        checked: 2026-12-05
+        note: Question No. 1160, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-02-11
+          type: unstarred
+          ministry: Rural Development
+          subject: Deletion of Job Cards from MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1176_5QkqHr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-02-11
+        checked: 2026-12-05
+        note: Question No. 1176, asked jointly with 7 other member(s).
+      - value:
+          date: 2025-02-11
+          type: unstarred
+          ministry: Home Affairs
+          subject: Release of NCRB Data
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1356_8vpcNa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-02-11
+        checked: 2026-12-05
+        note: Question No. 1356, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-02-11
+          type: unstarred
+          ministry: Rural Development
+          subject: Pending Wages
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1367_YzUoAg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-02-11
+        checked: 2026-12-05
+        note: Question No. 1367, asked jointly with 5 other member(s).
+      - value:
+          date: 2025-02-13
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Finance to MSMEs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1462_RmnAQn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-02-13
+        checked: 2026-12-05
+        note: Question No. 1462.
+      - value:
+          date: 2025-02-13
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Level of Nitrate in Groundwater
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1594_i2yEhJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-02-13
+        checked: 2026-12-05
+        note: Question No. 1594, asked jointly with 10 other member(s).
+      - value:
+          date: 2025-03-10
+          type: unstarred
+          ministry: Education
+          subject: Discrimination against Foreign Students
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1627_2SYjiH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-10
+        checked: 2026-12-05
+        note: Question No. 1627.
+      - value:
+          date: 2025-03-11
+          type: unstarred
+          ministry: Steel
+          subject: Impact of US Tariffs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1871_1pxm6d.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-11
+        checked: 2026-12-05
+        note: Question No. 1871.
+      - value:
+          date: 2025-03-12
+          type: unstarred
+          ministry: Atomic Energy
+          subject: New Atomic Energy Plants
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2149_HcDaQY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-12
+        checked: 2026-12-05
+        note: Question No. 2149.
+      - value:
+          date: 2025-03-13
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Implementation of Project ISHAN
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2399_j8sZj9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-13
+        checked: 2026-12-05
+        note: Question No. 2399.
+      - value:
+          date: 2025-03-17
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Youth Travellers used Youth Hostel Services
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2658_LaLSiI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-17
+        checked: 2026-12-05
+        note: Question No. 2658.
+      - value:
+          date: 2025-03-18
+          type: unstarred
+          ministry: Textiles
+          subject: Budgetary Allocation to NTTM
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2929_Yj9etb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-18
+        checked: 2026-12-05
+        note: Question No. 2929.
+      - value:
+          date: 2025-03-19
+          type: unstarred
+          ministry: Railways
+          subject: Restoration of Concession in Fare to Senior Citizen
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3074_E91rLk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-19
+        checked: 2026-12-05
+        note: Question No. 3074.
+      - value:
+          date: 2025-03-20
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: EV Charging Stations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3297_q4ARQK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-20
+        checked: 2026-12-05
+        note: Question No. 3297.
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Management of e-Waste
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3684_MX4rjJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3684, asked jointly with 5 other member(s).
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Steps to check Encroachments in Wetland
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3809_8a1pOr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3809.
+      - value:
+          date: 2025-03-25
+          type: unstarred
+          ministry: Home Affairs
+          subject: Use of Drugs among Students
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4050_s6NXXA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-25
+        checked: 2026-12-05
+        note: Question No. 4050.
+      - value:
+          date: 2025-03-26
+          type: unstarred
+          ministry: Railways
+          subject: Fire Safety Norms in Railway Coaches
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4285_T4cCP4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-26
+        checked: 2026-12-05
+        note: Question No. 4285.
+      - value:
+          date: 2025-03-27
+          type: unstarred
+          ministry: Food Processing Industries
+          subject: Budgetary allocation for PLI Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4459_0TUkme.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-27
+        checked: 2026-12-05
+        note: Question No. 4459.
+      - value:
+          date: 2025-03-28
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Child Marriage
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4646_9Xfads.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 4646, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-28
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Target for Elimination of Leprosy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4706_vHiHiN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 4706, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-28
+          type: unstarred
+          ministry: External Affairs
+          subject: Rejection Rates of Visitor Visas for Indians
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4729_djNMEe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 4729.
+      - value:
+          date: 2025-04-01
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Bilateral Trade Agreements
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4971_Ja3QWf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-04-01
+        checked: 2026-12-05
+        note: Question No. 4971.
+      - value:
+          date: 2025-04-02
+          type: unstarred
+          ministry: Railways
+          subject: Agreement for Angamali-Sabari Railway Project
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5101_UbC02c.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-04-02
+        checked: 2026-12-05
+        note: Question No. 5101, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-04-02
+          type: unstarred
+          ministry: Railways
+          subject: Optional Travel Insurance in Railways
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5120_S3VnEm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-04-02
+        checked: 2026-12-05
+        note: Question No. 5120, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-04-03
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Annual Report for 2023-2024
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5307_jbkv5R.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-04-03
+        checked: 2026-12-05
+        note: Question No. 5307.
+      - value:
+          date: 2025-04-03
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Works on NH 183A
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5504_UgAeWU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-04-03
+        checked: 2026-12-05
+        note: Question No. 5504.
+      - value:
+          date: 2025-04-04
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Bifurcation of Funds under National Health Mission
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5624_VDCCwX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-04-04
+        checked: 2026-12-05
+        note: Question No. 5624.
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Amendment in Wildlife Protection Act, 1972
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU34_ninmjc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 34, asked jointly with 6 other member(s).
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Environmental Impact of Sinking of Hazardous Cargo in Indian Sea
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU44_pjFRmu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 44, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Finance
+          subject: Losses due to Financial Frauds
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU90_6bcDRw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 90, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-22
+          type: unstarred
+          ministry: Rural Development
+          subject: PMGSY in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU348_PaVxIb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-07-22
+        checked: 2026-12-05
+        note: Question No. 348.
+      - value:
+          date: 2025-07-23
+          type: unstarred
+          ministry: Railways
+          subject: Angamali-Erumeli-Sabari Railway Line
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU639_IQpAqv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-07-23
+        checked: 2026-12-05
+        note: Question No. 639, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-07-24
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Defects reported by Airlines
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU740_dIKPsW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-07-24
+        checked: 2026-12-05
+        note: Question No. 740, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-07-28
+          type: unstarred
+          ministry: Finance
+          subject: Time Limit for Choosing UPS Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1152_YKgNcw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-07-28
+        checked: 2026-12-05
+        note: Question No. 1152.
+      - value:
+          date: 2025-07-28
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Companies Penalised for non-Compliance of CSR
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1196_PzSibm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-07-28
+        checked: 2026-12-05
+        note: Question No. 1196, asked jointly with 7 other member(s).
+      - value:
+          date: 2025-07-29
+          type: starred
+          ministry: Agriculture and Farmers Welfare
+          subject: Crop Insurance Claims under PMFBY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS127_revNXc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-07-29
+        checked: 2026-12-05
+        note: Question No. 127, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-30
+          type: unstarred
+          ministry: Information and Broadcasting
+          subject: Stricter Enforcement of Advertising Standards
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1680_3O4qIn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-07-30
+        checked: 2026-12-05
+        note: Question No. 1680, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-31
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Humsafar Policy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1927_cQriVx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-07-31
+        checked: 2026-12-05
+        note: Question No. 1927.
+      - value:
+          date: 2025-08-01
+          type: unstarred
+          ministry: Law and Justice
+          subject: IT Infrastructure in Courtrooms
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2249_8qw5KS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-08-01
+        checked: 2026-12-05
+        note: Question No. 2249.
+      - value:
+          date: 2025-08-04
+          type: unstarred
+          ministry: Finance
+          subject: Transfer of Black Money to Foreign Countries
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2345_qLs5DG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-08-04
+        checked: 2026-12-05
+        note: Question No. 2345.
+      - value:
+          date: 2025-08-05
+          type: unstarred
+          ministry: Cooperation
+          subject: Funds disbursed by NCDC
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2646_Vnlyte.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-08-05
+        checked: 2026-12-05
+        note: Question No. 2646.
+      - value:
+          date: 2025-08-06
+          type: unstarred
+          ministry: Atomic Energy
+          subject: Research and Development Projects
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2782_XeNuQT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-08-06
+        checked: 2026-12-05
+        note: Question No. 2782.
+      - value:
+          date: 2025-08-07
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Cities Covered under SCM
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3003_QSoNtk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-08-07
+        checked: 2026-12-05
+        note: Question No. 3003.
+      - value:
+          date: 2025-08-08
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: PMBJP Kendras
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3276_Djz8XQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-08-08
+        checked: 2026-12-05
+        note: Question No. 3276.
+      - value:
+          date: 2025-08-11
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: National Youth Corps Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3594_8cGsJ4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-08-11
+        checked: 2026-12-05
+        note: Question No. 3594.
+      - value:
+          date: 2025-08-12
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: UDID Application
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3852_RMFsqe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-08-12
+        checked: 2026-12-05
+        note: Question No. 3852.
+      - value:
+          date: 2025-08-18
+          type: unstarred
+          ministry: Finance
+          subject: Revenue through Import of Gold
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3978_V3Hmtp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-08-18
+        checked: 2026-12-05
+        note: Question No. 3978.
+      - value:
+          date: 2025-08-19
+          type: unstarred
+          ministry: Panchayati Raj
+          subject: EWRs in Panchayati Raj Institutions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4218_L3EmNj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-08-19
+        checked: 2026-12-05
+        note: Question No. 4218.
+      - value:
+          date: 2025-08-19
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Unique Disability ID Projects
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4317_C8XtFR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-08-19
+        checked: 2026-12-05
+        note: Question No. 4317, asked jointly with 5 other member(s).
+      - value:
+          date: 2025-08-20
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Construction of Girls' Hostel under PMJVK
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4521_fgILtN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-08-20
+        checked: 2026-12-05
+        note: Question No. 4521.
+      - value:
+          date: 2025-08-21
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Indo-Dutch Strategic Water Partnership
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4682_E9mNTD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-08-21
+        checked: 2026-12-05
+        note: Question No. 4682.
+      - value:
+          date: 2025-12-01
+          type: unstarred
+          ministry: Finance
+          subject: GST Reduction Benefits to Consumers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU157_h5ZBDt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-01
+        checked: 2026-12-05
+        note: Question No. 157.
+      - value:
+          date: 2025-12-02
+          type: unstarred
+          ministry: Textiles
+          subject: Establishment of Textile Parks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU382_mZv3Pc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-02
+        checked: 2026-12-05
+        note: Question No. 382.
+      - value:
+          date: 2025-12-03
+          type: unstarred
+          ministry: Planning
+          subject: People Living under Extreme Poverty
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU463_9dc26S.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-03
+        checked: 2026-12-05
+        note: Question No. 463, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-03
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: DPDP Rules
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU550_7EmWej.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-03
+        checked: 2026-12-05
+        note: Question No. 550, asked jointly with 4 other member(s).
+      - value:
+          date: 2025-12-04
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Road Accidents on National Highways in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU863_3WQtyb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-04
+        checked: 2026-12-05
+        note: Question No. 863.
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: External Affairs
+          subject: Imposed of USD on Remittances in Maldives
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU959_afCWwq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 959.
+      - value:
+          date: 2025-12-08
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Unspent CSR funds
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1156_59r3WX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-08
+        checked: 2026-12-05
+        note: Question No. 1156, asked jointly with 8 other member(s).
+      - value:
+          date: 2025-12-08
+          type: unstarred
+          ministry: Education
+          subject: Mid-Day Meal Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1265_f8ShBz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-08
+        checked: 2026-12-05
+        note: Question No. 1265.
+      - value:
+          date: 2025-12-09
+          type: unstarred
+          ministry: Textiles
+          subject: Taxation Tariff Change on Textile Industries
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1401_S3nX1f.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-09
+        checked: 2026-12-05
+        note: Question No. 1401, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-09
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Impact of US Tariffs on Seafood Exports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1429_p79VnL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-09
+        checked: 2026-12-05
+        note: Question No. 1429, asked jointly with 4 other member(s).
+      - value:
+          date: 2025-12-09
+          type: unstarred
+          ministry: Heavy Industries
+          subject: Incentives for Electric Vehicles
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1437_gHokn5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-09
+        checked: 2026-12-05
+        note: Question No. 1437, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-10
+          type: unstarred
+          ministry: Mines
+          subject: Domestic Copper Ore Production
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1728_ruBERo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-10
+        checked: 2026-12-05
+        note: Question No. 1728.
+      - value:
+          date: 2025-12-11
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Status of Cities under Smart Cities Mission
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2054_F4lo9D.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-11
+        checked: 2026-12-05
+        note: Question No. 2054, asked jointly with 5 other member(s).
+      - value:
+          date: 2025-12-12
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: AIIMS Centres in India
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2161_0utocS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-12
+        checked: 2026-12-05
+        note: Question No. 2161.
+      - value:
+          date: 2025-12-15
+          type: unstarred
+          ministry: Finance
+          subject: Implementation of Old Pension Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2308_s9KKun.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-15
+        checked: 2026-12-05
+        note: Question No. 2308, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-12-16
+          type: unstarred
+          ministry: Rural Development
+          subject: Shortage of Houses under PMAY-G
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2585_9dm5aT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-16
+        checked: 2026-12-05
+        note: Question No. 2585.
+      - value:
+          date: 2025-12-17
+          type: unstarred
+          ministry: Railways
+          subject: CCTVs at New Delhi Railway Station
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2899_HfQhNW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-17
+        checked: 2026-12-05
+        note: Question No. 2899.
+      - value:
+          date: 2025-12-18
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Closure of Airports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3035_PJW1B1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2025-12-18
+        checked: 2026-12-05
+        note: Question No. 3035.
+      - value:
+          date: 2026-01-29
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: National Highway-183A in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU84_BFmY5x.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-01-29
+        checked: 2026-12-05
+        note: Question No. 84.
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Skill Development and Entrepreneurship
+          subject: Allocation of Funds under PMKVY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU291_hSNRMr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 291.
+      - value:
+          date: 2026-02-03
+          type: unstarred
+          ministry: Rural Development
+          subject: Implementation of NSAP and NFBS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU474_dzUtsh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-02-03
+        checked: 2026-12-05
+        note: Question No. 474.
+      - value:
+          date: 2026-02-04
+          type: starred
+          ministry: Railways
+          subject: Vande Bharat Sleeper Trains in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS63_EhH317.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-02-04
+        checked: 2026-12-05
+        note: Question No. 63, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-02-05
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Excess Toll Collection on Toll Plazas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU996_a7tSFV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-02-05
+        checked: 2026-12-05
+        note: Question No. 996.
+      - value:
+          date: 2026-02-06
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Special Juvenile Police Units
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1216_0wMDQq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-02-06
+        checked: 2026-12-05
+        note: Question No. 1216.
+      - value:
+          date: 2026-02-09
+          type: unstarred
+          ministry: Education
+          subject: Functional Computer Labs and Internet in Government Schools
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1561_jT0cpg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-02-09
+        checked: 2026-12-05
+        note: Question No. 1561, asked jointly with 4 other member(s).
+      - value:
+          date: 2026-02-10
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Import of Compound Rubber
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1683_V3sJ71.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-02-10
+        checked: 2026-12-05
+        note: Question No. 1683.
+      - value:
+          date: 2026-02-11
+          type: unstarred
+          ministry: Railways
+          subject: Redevelopment of Tiruvalla Railway Station
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1970_woRW3U.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-02-11
+        checked: 2026-12-05
+        note: Question No. 1970.
+      - value:
+          date: 2026-02-11
+          type: unstarred
+          ministry: Railways
+          subject: Extension of Angamali - Sabarimala Railway Line
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1989_ClhVWz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-02-11
+        checked: 2026-12-05
+        note: Question No. 1989, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-02-13
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Inland Waterways Project in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2389_lTUqlU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-02-13
+        checked: 2026-12-05
+        note: Question No. 2389.
+      - value:
+          date: 2026-03-09
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Enrollment of National Service Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2564_KlJt4V.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-09
+        checked: 2026-12-05
+        note: Question No. 2564.
+      - value:
+          date: 2026-03-10
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: India-EU FTA
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2770_s5bSXk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-10
+        checked: 2026-12-05
+        note: Question No. 2770.
+      - value:
+          date: 2026-03-11
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Central Consumer Protection Authority (CCPA)
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3146_P6ctW6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-11
+        checked: 2026-12-05
+        note: Question No. 3146.
+      - value:
+          date: 2026-03-12
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Investigation on Flight Crash Incident
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3270_XPPzzA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-12
+        checked: 2026-12-05
+        note: Question No. 3270.
+      - value:
+          date: 2026-03-13
+          type: unstarred
+          ministry: Women and Child Development
+          subject: National Commission for Protection of Child Rights
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3603_iPwKCH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-13
+        checked: 2026-12-05
+        note: Question No. 3603.
+      - value:
+          date: 2026-03-16
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: PM Internship Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3721_Eq1lOp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-16
+        checked: 2026-12-05
+        note: Question No. 3721.
+      - value:
+          date: 2026-03-17
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Farmers and Land Insured under PMFBY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3932_l8m8qa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-17
+        checked: 2026-12-05
+        note: Question No. 3932, asked jointly with 7 other member(s).
+      - value:
+          date: 2026-03-17
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Discrepancies in PM-KISAN
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4106_HrBmRN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-17
+        checked: 2026-12-05
+        note: Question No. 4106.
+      - value:
+          date: 2026-03-18
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Demand for Skilled Workers in Electronics Manufacturing Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4149_25lMXN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-18
+        checked: 2026-12-05
+        note: Question No. 4149, asked jointly with 6 other member(s).
+      - value:
+          date: 2026-03-18
+          type: unstarred
+          ministry: Information and Broadcasting
+          subject: Outlay under BIND Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4275_ekx0Bf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-18
+        checked: 2026-12-05
+        note: Question No. 4275.
+      - value:
+          date: 2026-03-20
+          type: unstarred
+          ministry: External Affairs
+          subject: Racist Attacks on Indians in Israel
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4682_qIwg5I.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-20
+        checked: 2026-12-05
+        note: Question No. 4682, asked jointly with 4 other member(s).
+      - value:
+          date: 2026-03-23
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Labour Codes Implementation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4899_48fSuF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 4899, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-24
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Seed Replacement Rate
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5145_WMvdQl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-24
+        checked: 2026-12-05
+        note: Question No. 5145, asked jointly with 3 other member(s).
+      - value:
+          date: 2026-03-25
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Bharat Rice, Bharat Atta and Bharat Dal
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5423_KJp1LM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-25
+        checked: 2026-12-05
+        note: Question No. 5423.
+      - value:
+          date: 2026-03-27
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Safety and Protection of Women in Film Industry
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5628_qhbwx8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-27
+        checked: 2026-12-05
+        note: Question No. 5628.
+      - value:
+          date: 2026-03-30
+          type: unstarred
+          ministry: Culture
+          subject: Proposals under Museum Grant Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5782_dGL3vS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-03-30
+        checked: 2026-12-05
+        note: Question No. 5782.
+      - value:
+          date: 2026-04-01
+          type: unstarred
+          ministry: Railways
+          subject: Compensation for Victims of Rail Accidents
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6050_sIPXw5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-04-01
+        checked: 2026-12-05
+        note: Question No. 6050, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-04-01
+          type: unstarred
+          ministry: Coal
+          subject: Coal Production and Import
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6201_RsJn0f.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-04-01
+        checked: 2026-12-05
+        note: Question No. 6201.
+      - value:
+          date: 2026-04-02
+          type: unstarred
+          ministry: Power
+          subject: Installation of Pollution Control System in TPPs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6313_RoDVlF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-04-02
+        checked: 2026-12-05
+        note: Question No. 6313.
+      - value:
+          date: 2026-07-20
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Namo Oxygen Parks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU159_Agby44.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-07-20
+        checked: 2026-12-05
+        note: Question No. 159.
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Pradhan Mantri Krishi Sinchayee Yojana
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU365_8jsbAt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 365.
+      - value:
+          date: 2026-07-22
+          type: unstarred
+          ministry: Railways
+          subject: Angamaly–Erumeli Railway Line Project
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU564_DbHBF0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-07-22
+        checked: 2026-12-05
+        note: Question No. 564, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-22
+          type: unstarred
+          ministry: Railways
+          subject: RailMadad Portal
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU565_qPrySs.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-07-22
+        checked: 2026-12-05
+        note: Question No. 565.
+      - value:
+          date: 2026-07-23
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Impact of US-Iran Conflict in Civil Aviation Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU792_vpMWLP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-07-23
+        checked: 2026-12-05
+        note: Question No. 792.
+      - value:
+          date: 2026-07-24
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Stock Position of Fertilizers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU971_IkzV16.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-07-24
+        checked: 2026-12-05
+        note: Question No. 971, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-07-24
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Registration of Nurses and Midwives
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1069_34BfW3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-07-24
+        checked: 2026-12-05
+        note: Question No. 1069.
+      - value:
+          date: 2026-07-27
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Data on Wildlife Crimes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1189_6KjEhY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-07-27
+        checked: 2026-12-05
+        note: Question No. 1189.
+      - value:
+          date: 2026-07-28
+          type: starred
+          ministry: Rural Development
+          subject: Deletion of Job Cards under MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS133_WNHf9D.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-07-28
+        checked: 2026-12-05
+        note: Question No. 133, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-29
+          type: unstarred
+          ministry: Railways
+          subject: Number of Railway Station for Redevelopment under ABSS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1654_NABbYF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-07-29
+        checked: 2026-12-05
+        note: Question No. 1654, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-07-29
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Rice Diverted for Ethanol Production
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1703_NK6oqZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-07-29
+        checked: 2026-12-05
+        note: Question No. 1703.
+      - value:
+          date: 2026-07-30
+          type: unstarred
+          ministry: Food Processing Industries
+          subject: Approved Cold Chain Projects
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2010_5eWJtV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-07-30
+        checked: 2026-12-05
+        note: Question No. 2010.
+      - value:
+          date: 2026-07-31
+          type: unstarred
+          ministry: Law and Justice
+          subject: Use of AI in Indian Judiciary
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2104_DEFmGu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-07-31
+        checked: 2026-12-05
+        note: Question No. 2104.
+      - value:
+          date: 2026-08-03
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: National Sports Development Fund
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2366_BzuCHP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-08-03
+        checked: 2026-12-05
+        note: Question No. 2366.
+      - value:
+          date: 2026-08-04
+          type: unstarred
+          ministry: Cooperation
+          subject: Multipurpose Primary Agricultural Credit Society
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2659_InzzCv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-08-04
+        checked: 2026-12-05
+        note: Question No. 2659.
+      - value:
+          date: 2026-08-05
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Central Consumer Protection Authority
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2867_fV2uH0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-08-05
+        checked: 2026-12-05
+        note: Question No. 2867.
+      - value:
+          date: 2026-08-06
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: National Highway-183A in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3058_25ysTK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-08-06
+        checked: 2026-12-05
+        note: Question No. 3058.
+      - value:
+          date: 2026-08-07
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Students Appearing for NEET-UG and PG
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3377_eui6S7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-08-07
+        checked: 2026-12-05
+        note: Question No. 3377.
+      - value:
+          date: 2026-08-10
+          type: unstarred
+          ministry: Finance
+          subject: UPI-Favara Integration Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3557_M9h44c.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-08-10
+        checked: 2026-12-05
+        note: Question No. 3557.
+      - value:
+          date: 2026-08-11
+          type: starred
+          ministry: Rural Development
+          subject: Houses for Landless under PMAY-G
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS335_lWPl58.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-08-11
+        checked: 2026-12-05
+        note: Question No. 335, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-11
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Promotion of Oil Palm Cultivation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3754_Tm28IQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-08-11
+        checked: 2026-12-05
+        note: Question No. 3754, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-12
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Silos in Chhattisgarh under Hub and Spoke Model
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3939_JCyfDl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-08-12
+        checked: 2026-12-05
+        note: Question No. 3939, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-12
+          type: unstarred
+          ministry: Science and Technology
+          subject: Beneficiaries Selected under INSPIRE SHE
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4056_R251RE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Anto Antony, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4571
+          tier: 1
+        as_of: 2026-08-12
+        checked: 2026-12-05
+        note: Question No. 4056.
+    debates:
+      - value:
+          date: 2024-07-22
+          title: Regarding development of Greenfield airport at Sabarimala in Kottayam District, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-07-22
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-30
+          title: (i) General Discussion on the Budget�2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-30
+          title: Regarding Landslide incident in Wayanad District, Kerala
+          type: Submissions by Members
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-01
+          title: Discussion on the Demands for Grants Nos. 25 and 26 under the control of the Ministry of Education
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-08-01
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-01
+          title: Regarding need to establish a Minimum Support Price for natural rubber
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-08-01
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-06
+          title: Urge upon to govt to take necessary steps to ensure that nurses in the private hospitals are accorded the same respect, recongnition as in the govt. hospital
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-08-06
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-07
+          title: Request to govt provide minimum support price to the rubber farmers
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-08-07
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Demand for the enhancement of the minimum pension under EPFO
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Demand to raise the amount of MPLAD
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Regarding need to revise Standard Input Output Norms (SION) for regulating duty free import of natural rubber
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-03
+          title: Regarding need to bring legislation for protection of humans from wild animal menace in the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-02-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-11
+          title: Discussion on The Union Budget � 2025-2026
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: Request for Uniform Remuneration, Retirement Benefits, and Resolution of ASHA Workers' Agitation
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-12
+          title: Urgent Request for Release of Pending Subsidies and Increase in Replantation Subsidies for Rubber Farmers
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-03-12
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-19
+          title: Discussion on the Demands for Grants Nos. 62 and 63 under the control of the Ministry of Jal Shakti
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-03-19
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: Request for Discussion on Judicial Accountability and Transparency Following Alleged Incident Involving Delhi High Court Judge
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-26
+          title: Urgent Need for Increased Hostel Facilities in Delhi University
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-03-26
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-28
+          title: Request for Immediate Implementation and Extension of the Shabari Rail Project for Sabarimala Pilgrims
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-03-28
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-28
+          title: Regarding need to expedite implementation of Sabarimala Greenfield Airport Project in Kottayam district, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-03-28
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-03
+          title: Request for Recognition and Fair Compensation of ASHA Workers as Government Employees
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-04-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Statutory resolution regarding the extension of President�s rule in Manipur
+          type: Others
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-18
+          title: Regarding timely execution of Sabarimala Airport in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-08-18
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-10
+          title: Regarding need for inquiry into reported theft of gold in Sabarimala Ayyappa Temple in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-12-10
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-12
+          title: Regarding problems being faced by rubber growers in the country due to import of compound rubber under the IndiaASEAN Free Trade Agreement
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2026-02-12
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-12
+          title: Request for Government Statement on Assault, Public Humiliation and Protection of Religious Freedom in Odisha
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2026-02-12
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-18
+          title: Regarding hike in prices of LPG Cylinder and its impact on domestic households and commercial establishments in the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2026-03-18
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-20
+          title: Regarding need to review certain provisions of Foreign Contribution (Regulation) Amendment Bill, 2026 to ensure protection of genuine NGOs
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2026-07-20
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-29
+          title: Regarding need to provide uninterrupted LPG supply to consumers in Kerala and other parts of the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2026-07-29
+        checked: 2026-12-05
+      - value:
+          date: 2026-08-06
+          title: Regarding need for registration of Nurses under National Nurses Registration and Tracking System along with issuance of Nurse Unique Identification Number Cards to them
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Anto Antony"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/anto-antony
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2026-08-06
+        checked: 2026-12-05
+    bills: []
+    committees:
+      - value:
+          committee: Joint Committee on the Foreign Contribution (Regulation) Amendment Bill, 2026
+          role: Member
+          from: 2026-09-03
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Anto Antony)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4571&locale=en
+          tier: 1
+          locator: "'Member, Joint Committee on the Foreign Contribution (Regulation) Amendment Bill, 2026', period '03 Sep 2026 onwards'"
+        as_of: 2026-09-03
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: India– Singapore Parliamentary Friendship Group
+          role: Member
+          from: 2026-02-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Anto Antony)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4571&locale=en
+          tier: 1
+          locator: "'Member,India– Singapore Parliamentary Friendship Group', period '25 Feb 2026 Onwards'"
+        as_of: 2026-02-25
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on Petitions
+          role: Member
+          from: 2025-02-24
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Anto Antony)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4571&locale=en
+          tier: 1
+          locator: "'Member, Committee on Petitions', period '24-Feb-2025 -'"
+        as_of: 2025-02-24
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on consumer Affairs, Food and Public Distribution
+          role: Member
+          from: 2024-09-26
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Anto Antony)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4571&locale=en
+          tier: 1
+          locator: "'Member, Committee on consumer Affairs, Food and Public Distribution', period '26/09/2024 onwards'"
+        as_of: 2024-09-26
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+  - lok_sabha: 17
+    attendance_pct:
+      value: 82
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/17-lok-sabha/anto-antony
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2019-06-01 to 2024-02-10."
+    attendance_state_avg:
+      value: 83
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/17-lok-sabha/anto-antony
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 79
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/17-lok-sabha/anto-antony
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    debates_count:
+      value: 61
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/17-lok-sabha/anto-antony
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 78.5, national average 46.7.
+    questions_count:
+      value: 386
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/17-lok-sabha/anto-antony
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 275, national average 210.
+    private_bills_count:
+      value: 2
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/17-lok-sabha/anto-antony
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 4.8, national average 1.5.
+  - lok_sabha: 16
+    attendance_pct:
+      value: 78
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/16-lok-sabha/antoantony
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2014-06-01 to 2019-02-13."
+    attendance_state_avg:
+      value: 77
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/16-lok-sabha/antoantony
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2019-02-13
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 80
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/16-lok-sabha/antoantony
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2019-02-13
+      checked: 2026-12-05
+    debates_count:
+      value: 80
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/16-lok-sabha/antoantony
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 142.5, national average 67.1.
+    questions_count:
+      value: 658
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/16-lok-sabha/antoantony
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 424, national average 293.
+    private_bills_count:
+      value: 1
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/16-lok-sabha/antoantony
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 4.7, national average 2.3.
+  - lok_sabha: 15
+    attendance_pct:
+      value: 86
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/15-lok-sabha/antoantony
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2009-06-03 to 2014-02-21."
+    attendance_state_avg:
+      value: 79
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/15-lok-sabha/antoantony
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2014-02-21
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 76
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/15-lok-sabha/antoantony
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2014-02-21
+      checked: 2026-12-05
+    debates_count:
+      value: 79
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/15-lok-sabha/antoantony
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 69.4, national average 37.9.
+    questions_count:
+      value: 618
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/15-lok-sabha/antoantony
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 416, national average 300.
+    private_bills_count:
+      value: 0
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Anto Antony"
+        url: https://prsindia.org/mptrack/15-lok-sabha/antoantony
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 1.5, national average 0.8.

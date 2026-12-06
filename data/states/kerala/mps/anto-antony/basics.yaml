@@ -1,0 +1,230 @@
+mp_id: anto-antony
+name:
+  value: Anto Antony
+  source:
+    name: Sansad, Lok Sabha member biography (Anto Antony)
+    url: https://sansad.in/api_ls/member/4571?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: Sansad lists the member as 'Shri Anto Antony'. ECI (Statistical Report 33) and MyNeta list the candidate as 'ANTO ANTONY'; the spelling is the same, in capitals.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Antony&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1957-05-01
+  source:
+    name: Sansad, Lok Sabha member biography (Anto Antony)
+    url: https://sansad.in/api_ls/member/4571?locale=en
+    tier: 1
+    locator: "Date of birth: 01-May-1957"
+  as_of: 1957-05-01
+  checked: 2026-12-05
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Anto Antony)
+    url: https://sansad.in/api_ls/member/4571?locale=en
+    tier: 1
+    locator: "Party: Indian National Congress (INC)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Pathanamthitta
+    source:
+      name: Sansad, Lok Sabha member biography (Anto Antony)
+      url: https://sansad.in/api_ls/member/4571?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 17
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-17 (State code S11 Kerala, PC 17); header 'Pathanamthitta-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-17 header 'Constituency Name & Code: Pathanamthitta-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/4571?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/4571?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+earlier_offices:
+  - value:
+      office: Member of Parliament, 17th Lok Sabha (Pathanamthitta)
+      from: 2019-05-23
+      to: 2024-06-05
+    source:
+      name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Anto Antony"
+      url: https://prsindia.org/mptrack/17-lok-sabha/anto-antony
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2024-06-05
+    checked: 2026-12-05
+  - value:
+      office: Member, Committee on Government Assurances
+      from: 2014-09-01
+      to: 2019-05-25
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Anto Antony)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4571&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Government Assurances', period '1 Sep. 2014 - 25 May 2019'"
+    as_of: 2019-05-25
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 16th Lok Sabha (Pathanamthitta)
+      from: 2014-05-18
+      to: 2019-05-20
+    source:
+      name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Anto Antony"
+      url: https://prsindia.org/mptrack/16-lok-sabha/antoantony
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2019-05-20
+    checked: 2026-12-05
+  - value:
+      office: Member, Committee on Papers Laid on the Table
+      from: 2009-09-23
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Anto Antony)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4571&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Papers Laid on the Table', period '23 Sep. 2009'"
+    as_of: 2009-09-23
+    checked: 2026-12-05
+    note: Sansad gives one date ('23 Sep. 2009') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member, Standing Committee on External Affairs
+      from: 2009-08-31
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Anto Antony)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4571&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on External Affairs', period '31 Aug. 2009'"
+    as_of: 2009-08-31
+    checked: 2026-12-05
+    note: Sansad gives one date ('31 Aug. 2009') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member, Standing Committee on Energy
+      from: 2009-08-31
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Anto Antony)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4571&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Energy', period '31 Aug. 2009'"
+    as_of: 2009-08-31
+    checked: 2026-12-05
+    note: Sansad gives one date ('31 Aug. 2009') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+current_roles:
+  - value:
+      role: Member
+      body: Joint Committee on the Foreign Contribution (Regulation) Amendment Bill, 2026
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Anto Antony)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4571&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Joint Committee on the Foreign Contribution (Regulation) Amendment Bill, 2026', period '03 Sep 2026 onwards'"
+    as_of: 2026-09-03
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: India– Singapore Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Anto Antony)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4571&locale=en
+      tier: 1
+      locator: "Positions held: 'Member,India– Singapore Parliamentary Friendship Group', period '25 Feb 2026 Onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Petitions
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Anto Antony)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4571&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Petitions', period '24-Feb-2025 -'"
+    as_of: 2025-02-24
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on consumer Affairs, Food and Public Distribution
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Anto Antony)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4571&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on consumer Affairs, Food and Public Distribution', period '26/09/2024 onwards'"
+    as_of: 2024-09-26
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Petitions
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Anto Antony)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4571&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Petitions', period '9 Oct. 2019 onwards'"
+    as_of: 2019-10-09
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Standing Committee on Transport, Tourism and Culture
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Anto Antony)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4571&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Transport, Tourism and Culture', period '13 Sept. 2019 onwards'"
+    as_of: 2019-09-13
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: anto.antony@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Anto Antony)
+      url: https://sansad.in/api_ls/member/4571?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad also lists mppathanamthitta@gmail.com.
+  address:
+    value: Flat No. 25 (Duplex) North Avenue, New Delhi NCT of Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (Anto Antony)
+      url: https://sansad.in/api_ls/member/4571?locale=en
+      tier: 1
+      locator: Present address
+    as_of: 2026-12-05
+    checked: 2026-12-05

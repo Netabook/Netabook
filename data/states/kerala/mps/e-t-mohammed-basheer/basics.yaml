@@ -1,0 +1,326 @@
+mp_id: e-t-mohammed-basheer
+name:
+  value: E.T. Mohammed Basheer
+  source:
+    name: "ECI, General Election to Lok Sabha 2024, Statistical Report 33: Constituency Wise Detailed Result"
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls
+    tier: 1
+    locator: Row Kerala / Malappuram, candidate 'E.T. MOHAMMED BASHEER'
+  as_of: 2024-06-04
+  checked: 2026-12-05
+  note: "Sansad lists the member as 'Shri E T Mohammed Basheer'; ECI Report 33 and MyNeta (Lok Sabha 2024) list 'E.T. MOHAMMED BASHEER'; MyNeta Lok Sabha 2019 lists 'E T Mohammed Basheer'; PRS MP Track lists 'E. T. Mohammed Basheer'."
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Basheer&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1946-07-01
+  source:
+    name: Sansad, Lok Sabha member biography (E T Mohammed Basheer)
+    url: https://sansad.in/api_ls/member/4561?locale=en
+    tier: 1
+    locator: "Date of birth: 01-Jul-1946"
+  as_of: 1946-07-01
+  checked: 2026-12-05
+party:
+  value: Indian Union Muslim League
+  source:
+    name: Sansad, Lok Sabha member biography (E T Mohammed Basheer)
+    url: https://sansad.in/api_ls/member/4561?locale=en
+    tier: 1
+    locator: "Party: Indian Union Muslim League  (IUML)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Malappuram
+    source:
+      name: Sansad, Lok Sabha member biography (E T Mohammed Basheer)
+      url: https://sansad.in/api_ls/member/4561?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 6
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-6 (State code S11 Kerala, PC 6); header 'Malappuram-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-6 header 'Constituency Name & Code: Malappuram-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/4561?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/4561?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+earlier_offices:
+  - value:
+      office: Member, Standing Committee on Science & Technology, Environment & Forests
+      from: 2019-09-13
+      to: 2022-09-12
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Science & Technology, Environment & Forests', period '13 Sept. 2019 - 12 Sept. 2022'"
+    as_of: 2022-09-12
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 17th Lok Sabha (Ponnani)
+      from: 2019-05-23
+      to: 2024-06-05
+    source:
+      name: "PRS Legislative Research, MP Track, 17th Lok Sabha: E. T. Mohammed Basheer"
+      url: https://prsindia.org/mptrack/17-lok-sabha/e-t-mohammed-basheer
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2024-06-05
+    checked: 2026-12-05
+  - value:
+      office: Member, Committee on Government Assurances
+      from: 2018-01-06
+      to: 2019-05-25
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Government Assurances', period '6 Jan. 2018 - 25 May 2019'"
+    as_of: 2019-05-25
+    checked: 2026-12-05
+  - value:
+      office: Member, Standing Committee on Science & Technology and Environment & Forests
+      from: 2016-10-19
+      to: 2019-05-25
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Science & Technology and Environment & Forests', period '19 Oct. 2016 - 25 May 2019'"
+    as_of: 2019-05-25
+    checked: 2026-12-05
+  - value:
+      office: Member, Standing Committee on Industry
+      from: 2014-09-01
+      to: 2016-10-18
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Industry', period '1 Sep. 2014 - 18 Oct. 2016'"
+    as_of: 2016-10-18
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 16th Lok Sabha (Ponnani)
+      from: 2014-05-18
+      to: 2019-05-20
+    source:
+      name: "PRS Legislative Research, MP Track, 16th Lok Sabha: E. T. Mohammed Basheer"
+      url: https://prsindia.org/mptrack/16-lok-sabha/etmohammedbasheer
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2019-05-20
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 15th Lok Sabha (Ponnani)
+      from: 2009-05-18
+      to: 2014-05-16
+    source:
+      name: "PRS Legislative Research, MP Track, 15th Lok Sabha: E. T. Mohammed Basheer"
+      url: https://prsindia.org/mptrack/15-lok-sabha/etmohammedbasheer
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2014-05-16
+    checked: 2026-12-05
+  - value:
+      office: Member, Committee on Petitions
+      from: 2009-09-23
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Petitions', period '23 Sep. 2009'"
+    as_of: 2009-09-23
+    checked: 2026-12-05
+    note: Sansad gives one date ('23 Sep. 2009') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member, Standing Committee on Social Justice and Empowerment
+      from: 2009-08-31
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Social Justice and Empowerment', period '31 Aug. 2009'"
+    as_of: 2009-08-31
+    checked: 2026-12-05
+    note: Sansad gives one date ('31 Aug. 2009') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Education Minister Kerela
+      from: 2007-04-30
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Education Minister Kerela', period '30/04/2007'"
+    as_of: 2007-04-30
+    checked: 2026-12-05
+    note: Sansad gives one date ('30/04/2007') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Estimates Committee
+      from: 2004-04-30
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Estimates Committee', period '30/04/2004'"
+    as_of: 2004-04-30
+    checked: 2026-12-05
+    note: Sansad gives one date ('30/04/2004') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Chairman, Estimates Committee of Kerala Legislature
+      from: "2001"
+      to: "2004"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Chairman, Estimates Committee of Kerala Legislature', period '2001-2004'"
+    as_of: "2004"
+    checked: 2026-12-05
+  - value:
+      office: Education Minister
+      from: 1996-04-30
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Education Minister', period '30/04/1996'"
+    as_of: 1996-04-30
+    checked: 2026-12-05
+    note: Sansad gives one date ('30/04/1996') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member, Public Accounts Committee of Kerala Legislature
+      from: "1996"
+      to: "2001"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Public Accounts Committee of Kerala Legislature', period '1996-2001'"
+    as_of: "2001"
+    checked: 2026-12-05
+current_roles:
+  - value:
+      role: Member
+      body: Joint Committee on the Foreign Contribution (Regulation) Amendment Bill, 2026
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Joint Committee on the Foreign Contribution (Regulation) Amendment Bill, 2026', period '03 Sep 2026 onwards'"
+    as_of: 2026-09-03
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: India– Madagascar Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, India– Madagascar Parliamentary Friendship Group', period '25 Feb 2026 Onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Joint Committee on the Viksit Bharat Shiksha Adhishthan Bill, 2025
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Joint Committee on the Viksit Bharat Shiksha Adhishthan Bill, 2025', period '10-Feb-2026 -'"
+    as_of: 2026-02-10
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Social Justice and Empowerment
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Social Justice and Empowerment', period '26-Sep-2024 onwards'"
+    as_of: 2024-09-26
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Standing Committee on External Affairs
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on External Affairs', period '13 Sept. 2022 onwards'"
+    as_of: 2022-09-13
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Secretary
+      body: National Committee, Indian Union Muslim League
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (E T Mohammed Basheer)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=4561&locale=en
+      tier: 1
+      locator: "Positions held: 'Secretary, National Committee, Indian Union Muslim League', period '2013 onwards'"
+    as_of: "2013"
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: basheer.et@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (E T Mohammed Basheer)
+      url: https://sansad.in/api_ls/member/4561?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad also lists basheeret@gmail.com.
+  address:
+    value: 1002, Kosi Apartment, BKS Marg, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (E T Mohammed Basheer)
+      url: https://sansad.in/api_ls/member/4561?locale=en
+      tier: 1
+      locator: Present address (fields presentFaddr and presentLaddr, joined by a space)
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad gives the address in two fields; the value is the first field, a space, then the second field.
+photo:
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/E._T._Muhammed_Basheer%2C_MP_in_Palakkad_District_in_2013_%28cropped%29.jpg/500px-E._T._Muhammed_Basheer%2C_MP_in_Palakkad_District_in_2013_%28cropped%29.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:E._T._Muhammed_Basheer,_MP_in_Palakkad_District_in_2013_(cropped).jpg
+  license: GODL-India
+  license_url: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf
+  author: Ministry of Information and Broadcasting
+  checked: 2026-12-05

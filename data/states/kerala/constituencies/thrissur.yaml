@@ -1,0 +1,70 @@
+pc_id: thrissur
+state: kerala
+number:
+  value: 10
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Kerala parliamentary constituencies table, entry '10-Thrissur' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Thrissur
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Kerala parliamentary constituencies table, entry '10-Thrissur' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: "Sheet S11-10 header 'Thrissur-GEN'"
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 63
+    name: Guruvayoor
+    district: Thrissur
+  - number: 64
+    name: Manalur
+    district: Thrissur
+  - number: 66
+    name: Ollur
+    district: Thrissur
+  - number: 67
+    name: Thrissur
+    district: Thrissur
+  - number: 68
+    name: Nattika (SC)
+    district: Thrissur
+  - number: 70
+    name: Irinjalakuda
+    district: Thrissur
+  - number: 71
+    name: Pudukkad
+    district: Thrissur
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "PC 10 entry (PDF page 224): '63- Guruvayoor, 64- Manalur, 66- Ollur, 67-Thrissur, 68- Nattika(SC), 70- Irinjalakuda and 71-Pudukkad'; districts from Table A: 63, 64, 66, 67 and 68 under '7 - District : Thrissur' (PDF page 215), 70 and 71 under the same heading (PDF page 216)"
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. District names are those in the 2008 order.
+districts:
+  value:
+  - Thrissur
+  source:
+    name: 'ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008'
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Table A (PDF pages 215-216), districts under which assembly constituencies 63, 64, 66, 67, 68, 70 and 71 are listed
+  as_of: '2008'
+  checked: '2026-12-05'

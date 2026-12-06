@@ -1,0 +1,2564 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      value: 73
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2024-06-24 to 2026-12-03."
+    attendance_state_avg:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      value: 26
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 35, national average 21.7.
+    questions_count:
+      value: 155
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 141, national average 120. Sansad questions search returns 153 questions for this member in the 18th Lok Sabha; those 153 are listed below.
+    private_bills_count:
+      value: 0
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 1.4, national average 0.4.
+    questions:
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Education
+          subject: Paper Leaks in India in Last 10 Years & Judicial Enquiry in NEET
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU10_3ev8MA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 10, asked jointly with 30 other member(s).
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Education
+          subject: Allocation of Funds for Kendriya Vidyalayas in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU80_ioWdh9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 80.
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Education
+          subject: Exam Scams
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU186_SMpvNn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 186.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Railways
+          subject: New Trains
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU283_MHobrm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 283.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Railways
+          subject: Safety Measures for Railway Employees
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU392_xSSjlw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 392.
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Civil Aviation
+          subject: RESA Work at Calicut Airport
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU548_befegD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 548, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Setting up of AIIMS in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU726_asxB9Y.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 726.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: External Affairs
+          subject: Procedure for Issue of Passports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU860_PHo6jw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 860, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Education
+          subject: New Transfer Policy in Kendriya Vidyalayas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1005_MPNq0g.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 1005, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Support to Coconut and Rubber Farmers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1227_9uLwlU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1227.
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Railways
+          subject: Kozhikode Railway Station Redevelopment Project
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1396_RiXymZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1396.
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Personnel, Public Grievances and Pensions
+          subject: Vacancies in Central Government/CPSEs/Banks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1569_1R5qYE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1569.
+      - value:
+          date: 2024-08-01
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Implementation of GAGAN
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1715_e66dPj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 1715.
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: External Affairs
+          subject: Shortage of Staff in Passport Offices
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1889_RdfuUk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 1889.
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Beypore Port
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2035_7CbUYx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 2035.
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Culture
+          subject: Promotion of UNESCO Literature City Calicut
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2163_ifdXUZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2163.
+      - value:
+          date: 2024-08-06
+          type: unstarred
+          ministry: Cooperation
+          subject: Software for Cooperative Banks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2407_BwldMd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-08-06
+        checked: 2026-12-05
+        note: Question No. 2407.
+      - value:
+          date: 2024-08-07
+          type: unstarred
+          ministry: Railways
+          subject: Ladies Compartments in Express Trains
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2555_4rA9jR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-08-07
+        checked: 2026-12-05
+        note: Question No. 2555.
+      - value:
+          date: 2024-08-07
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Electronic Manufacturing Companies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2727_2Veupg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-08-07
+        checked: 2026-12-05
+        note: Question No. 2727, asked jointly with 7 other member(s).
+      - value:
+          date: 2024-08-07
+          type: unstarred
+          ministry: Personnel, Public Grievances and Pensions
+          subject: Officials on Central Deputation from Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2741_co5ohu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-08-07
+        checked: 2026-12-05
+        note: Question No. 2741.
+      - value:
+          date: 2024-08-08
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Exploitation of Passengers at Airports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2761_RUN3uk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-08-08
+        checked: 2026-12-05
+        note: Question No. 2761, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-09
+          type: starred
+          ministry: Health and Family Welfare
+          subject: Affordable Treatment of Cancer
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS278_XuHD5U.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 278.
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Shortage of Doctors in Rural Areas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3175_mEtB1o.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 3175, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Statistics and Programme Implementation
+          subject: Digitalisation of MPLADS e-Sakshi Portal
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU326_jo3DAO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 326.
+      - value:
+          date: 2024-11-28
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Policy and Regulatory Framework for VTOL Aircraft
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU597_kGH244.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 597.
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Food Safety Violations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU737_gJ5tmf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 737.
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Finance
+          subject: India's Stance on BRICS Currency
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU927_Yj8UIs.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 927.
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Rural Development
+          subject: ULPIN (Bhu-Aadhaar)
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1243_wGGIh5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1243.
+      - value:
+          date: 2024-12-04
+          type: unstarred
+          ministry: Communication
+          subject: Lack of 4G/5G Network
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1392_qjlnFb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-12-04
+        checked: 2026-12-05
+        note: Question No. 1392.
+      - value:
+          date: 2024-12-05
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Sanction of Fuel Outlets by Public Sector Oil Companies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1669_MV22vl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-12-05
+        checked: 2026-12-05
+        note: Question No. 1669.
+      - value:
+          date: 2024-12-06
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Issuance of Ayushman Vay Vandana Cards in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1890_jBR6JM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-12-06
+        checked: 2026-12-05
+        note: Question No. 1890.
+      - value:
+          date: 2024-12-09
+          type: unstarred
+          ministry: Education
+          subject: Irregularities in Conducting Examinations in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2230_embF9T.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-12-09
+        checked: 2026-12-05
+        note: Question No. 2230.
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Dedicated Law to regulate e-Commerce Websites
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2516_nZii7H.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2516.
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Educational Scholarship Schemes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2590_ol1Z4J.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2590, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-12
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Status of Calicut Light Metro Project
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2840_Lx6HzK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-12-12
+        checked: 2026-12-05
+        note: Question No. 2840.
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Financial Assistance under Rashtriya Arogya Nidhi
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3028_m1j0kg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 3028.
+      - value:
+          date: 2024-12-16
+          type: unstarred
+          ministry: Finance
+          subject: GST on Khadi Products
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3235_GWZyaw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-12-16
+        checked: 2026-12-05
+        note: Question No. 3235.
+      - value:
+          date: 2024-12-18
+          type: unstarred
+          ministry: Communication
+          subject: Mobile Prepaid and Postpaid Connections in BSNL
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3706_H4cbPm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-12-18
+        checked: 2026-12-05
+        note: Question No. 3706.
+      - value:
+          date: 2024-12-19
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Mysore-Kutta-Purakkattiri (Kozhikode) Highway
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4031_J47pOS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-12-19
+        checked: 2026-12-05
+        note: Question No. 4031.
+      - value:
+          date: 2024-12-20
+          type: unstarred
+          ministry: Defence
+          subject: Hospitals Empanelled under ECHS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4210_nb0Oux.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2024-12-20
+        checked: 2026-12-05
+        note: Question No. 4210.
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Education
+          subject: Discrepancies in Hostel Allotment of Central Universities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU96_IpzY8g.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 96.
+      - value:
+          date: 2025-02-04
+          type: starred
+          ministry: Social Justice and Empowerment
+          subject: Fellowship Amount under NFOBC
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS35_c2JLBI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-02-04
+        checked: 2026-12-05
+        note: Question No. 35.
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Power
+          subject: Ultra Mega Solar Plant in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU488_001IQB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 488.
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Construction of Calicut International Airport
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU675_CvCOqE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 675.
+      - value:
+          date: 2025-02-07
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Establishment of AIIMS in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU779_pfN1KF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-02-07
+        checked: 2026-12-05
+        note: Question No. 779.
+      - value:
+          date: 2025-02-10
+          type: unstarred
+          ministry: Finance
+          subject: Exemption of GST on Health & Life Insurance Premium
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1072_k3CzI0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-02-10
+        checked: 2026-12-05
+        note: Question No. 1072.
+      - value:
+          date: 2025-02-11
+          type: unstarred
+          ministry: Cooperation
+          subject: Uniform Software for PACS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1214_i2EUKX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-02-11
+        checked: 2026-12-05
+        note: Question No. 1214.
+      - value:
+          date: 2025-02-13
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Diesel Leakage at HPCL Depot, Elathur, Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1526_LDM65A.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-02-13
+        checked: 2026-12-05
+        note: Question No. 1526.
+      - value:
+          date: 2025-03-10
+          type: unstarred
+          ministry: Education
+          subject: Introduction of dedicated Portal for Redressal of Student's Grievances
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1613_9MkN4I.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-03-10
+        checked: 2026-12-05
+        note: Question No. 1613.
+      - value:
+          date: 2025-03-11
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Ensuring of Quality Product Goods from China
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1932_745AY4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-03-11
+        checked: 2026-12-05
+        note: Question No. 1932.
+      - value:
+          date: 2025-03-12
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Discriminatory Pricing in e-Commerce Platforms based on Operating systems
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2233_HFgdE0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-03-12
+        checked: 2026-12-05
+        note: Question No. 2233.
+      - value:
+          date: 2025-03-17
+          type: unstarred
+          ministry: Finance
+          subject: Non-adherence of Timeframe in Disbursement of Education Loans by Banks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2594_iNAydW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-03-17
+        checked: 2026-12-05
+        note: Question No. 2594.
+      - value:
+          date: 2025-03-19
+          type: unstarred
+          ministry: Railways
+          subject: Vandalism against AC Coaches Trains in Bihar
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3066_DlsR9H.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-03-19
+        checked: 2026-12-05
+        note: Question No. 3066.
+      - value:
+          date: 2025-03-20
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Flyover at CWRDM-Panath Thazham Road in Kozhikode
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3305_maLq3j.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-03-20
+        checked: 2026-12-05
+        note: Question No. 3305.
+      - value:
+          date: 2025-03-21
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: PMSSY Block in Government Medical College, Kozhikode
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3522_lKh3yJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-03-21
+        checked: 2026-12-05
+        note: Question No. 3522.
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Disbursement of Petitions of Labourers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3721_ns6Igj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3721.
+      - value:
+          date: 2025-03-25
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Studies on Business Friendly Atmosphere
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4067_5538YP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-03-25
+        checked: 2026-12-05
+        note: Question No. 4067.
+      - value:
+          date: 2025-03-26
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Grievance Redressal Mechanism Sales on e-Commerce Platforms
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4161_9X55jk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-03-26
+        checked: 2026-12-05
+        note: Question No. 4161.
+      - value:
+          date: 2025-03-27
+          type: unstarred
+          ministry: Power
+          subject: Establishment of Power Plants in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4500_XXBsan.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-03-27
+        checked: 2026-12-05
+        note: Question No. 4500.
+      - value:
+          date: 2025-03-28
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Honorarium for ASHA Workers of Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4778_zwnCi5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 4778.
+      - value:
+          date: 2025-04-01
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Winding up of Start-ups
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4906_JZ3eRW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-04-01
+        checked: 2026-12-05
+        note: Question No. 4906.
+      - value:
+          date: 2025-04-02
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: IT Hub in Kozhikode
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5170_ApTfvM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-04-02
+        checked: 2026-12-05
+        note: Question No. 5170.
+      - value:
+          date: 2025-04-03
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Digi Yatra Facility
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5318_OR0QuL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-04-03
+        checked: 2026-12-05
+        note: Question No. 5318.
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Amendment in Wildlife Protection Act, 1972
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU34_ninmjc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 34, asked jointly with 6 other member(s).
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Culture
+          subject: Functions organised at Regional Planetarium, Kozhikode
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU87_b29Xdg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 87.
+      - value:
+          date: 2025-07-22
+          type: unstarred
+          ministry: Home Affairs
+          subject: Incidents of Cyber Crime Targeting Elderly People
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU321_012eOB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-07-22
+        checked: 2026-12-05
+        note: Question No. 321.
+      - value:
+          date: 2025-07-23
+          type: unstarred
+          ministry: Railways
+          subject: Shornur- Mangalore Railway Line
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU512_yHZBFV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-07-23
+        checked: 2026-12-05
+        note: Question No. 512, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-23
+          type: unstarred
+          ministry: Railways
+          subject: Dedicated Railway Ticket Booking Portal for MPs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU557_fxgkPy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-07-23
+        checked: 2026-12-05
+        note: Question No. 557.
+      - value:
+          date: 2025-07-24
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Four Lane Road from Malaparamba to Vellimadukunnu on NH-766
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU732_eTJ3DY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-07-24
+        checked: 2026-12-05
+        note: Question No. 732.
+      - value:
+          date: 2025-07-24
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Crude Oil and Hydrocarbon Reserves Exploration Plan in Andaman and Nicobar Region
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU813_9HfWTb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-07-24
+        checked: 2026-12-05
+        note: Question No. 813, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-25
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Passenger Vessel Services from Beypore to Lakshadweep
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1003_GE8V1Q.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-07-25
+        checked: 2026-12-05
+        note: Question No. 1003.
+      - value:
+          date: 2025-07-28
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Delay in Disbursement of Higher Wage Pensions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1198_rFFJju.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-07-28
+        checked: 2026-12-05
+        note: Question No. 1198.
+      - value:
+          date: 2025-07-29
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Fake Gem and Jewellery Testing Labs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1407_wVwuyv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-07-29
+        checked: 2026-12-05
+        note: Question No. 1407.
+      - value:
+          date: 2025-07-30
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Status of Proposed IT Hub in Kozhikode
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1670_qjx3wz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-07-30
+        checked: 2026-12-05
+        note: Question No. 1670.
+      - value:
+          date: 2025-07-31
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Service Road on NH-66
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1993_0LfMKd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-07-31
+        checked: 2026-12-05
+        note: Question No. 1993.
+      - value:
+          date: 2025-08-01
+          type: unstarred
+          ministry: Law and Justice
+          subject: Linking of Aadhaar and Voter ID
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2073_DjRqLN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-08-01
+        checked: 2026-12-05
+        note: Question No. 2073.
+      - value:
+          date: 2025-08-04
+          type: unstarred
+          ministry: Education
+          subject: Recognition/Equivalency of Degrees Awarded by Central Universities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2495_ZG3Iil.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-08-04
+        checked: 2026-12-05
+        note: Question No. 2495.
+      - value:
+          date: 2025-08-05
+          type: unstarred
+          ministry: Rural Development
+          subject: Implementation of PMGSY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2552_yWxbkO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-08-05
+        checked: 2026-12-05
+        note: Question No. 2552, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-08-05
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Schemes for Development of Fisheries Sector in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2554_JnmW1I.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-08-05
+        checked: 2026-12-05
+        note: Question No. 2554.
+      - value:
+          date: 2025-08-06
+          type: unstarred
+          ministry: Communication
+          subject: Lack of Digital Payment System in India Post
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2839_wx9nWv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-08-06
+        checked: 2026-12-05
+        note: Question No. 2839.
+      - value:
+          date: 2025-08-07
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Jal Jeevan Mission in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3151_IkcSJY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-08-07
+        checked: 2026-12-05
+        note: Question No. 3151, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-08-08
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: AIIMS in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3330_7P90tL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-08-08
+        checked: 2026-12-05
+        note: Question No. 3330, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-08-08
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Packaged Food Products
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3361_dOmG3J.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-08-08
+        checked: 2026-12-05
+        note: Question No. 3361.
+      - value:
+          date: 2025-08-11
+          type: unstarred
+          ministry: Culture
+          subject: Financial Assistance for Veteran Artists Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3470_RQVjGW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-08-11
+        checked: 2026-12-05
+        note: Question No. 3470, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-08-11
+          type: unstarred
+          ministry: Finance
+          subject: Reciprocal Tariff Threat of USA on Indian Goods
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3604_CBbQMx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-08-11
+        checked: 2026-12-05
+        note: Question No. 3604.
+      - value:
+          date: 2025-08-12
+          type: unstarred
+          ministry: Heavy Industries
+          subject: Revival and Modernisation of HMT Watch Division
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3837_Xhlryn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-08-12
+        checked: 2026-12-05
+        note: Question No. 3837.
+      - value:
+          date: 2025-08-18
+          type: unstarred
+          ministry: Education
+          subject: Derogatory Statement against Mahatma Gandhi
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3929_DVDyf4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-08-18
+        checked: 2026-12-05
+        note: Question No. 3929.
+      - value:
+          date: 2025-08-19
+          type: unstarred
+          ministry: Rural Development
+          subject: Non-adherence of PMGSY Guidelines
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4255_u5Hse6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-08-19
+        checked: 2026-12-05
+        note: Question No. 4255.
+      - value:
+          date: 2025-08-20
+          type: unstarred
+          ministry: Communications
+          subject: Status of Calling Name Presentation Facility in Mobile Networks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4440_UMSZKG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-08-20
+        checked: 2026-12-05
+        note: Question No. 4440.
+      - value:
+          date: 2025-08-21
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Grievance Redressal Mechanism under Street Vendors Act, 2014
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4606_DoSMXa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-08-21
+        checked: 2026-12-05
+        note: Question No. 4606.
+      - value:
+          date: 2025-12-01
+          type: starred
+          ministry: Education
+          subject: Provision for withdrawal of MoU under PM SHRI Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS14_n2l6CY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-01
+        checked: 2026-12-05
+        note: Question No. 14.
+      - value:
+          date: 2025-12-02
+          type: unstarred
+          ministry: Home Affairs
+          subject: Resumption of Census 2021
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU258_kJCJs6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-02
+        checked: 2026-12-05
+        note: Question No. 258.
+      - value:
+          date: 2025-12-03
+          type: starred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Extreme-Poverty Free Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS59_VYGOhh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-03
+        checked: 2026-12-05
+        note: Question No. 59, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-04
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Elevated Flyover in Kozhikode
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU816_mbIL8H.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-04
+        checked: 2026-12-05
+        note: Question No. 816.
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Setting up of AIIMS in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU983_zmS24h.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 983, asked jointly with 5 other member(s).
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Tobacco Consumption
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1058_BN4jIq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 1058.
+      - value:
+          date: 2025-12-08
+          type: starred
+          ministry: Education
+          subject: New Education Policy, 2020
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS110_OZjHGx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-08
+        checked: 2026-12-05
+        note: Question No. 110, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-09
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Pradhan Mantri Matsya Sampada Yojana
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1506_bC5o57.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-09
+        checked: 2026-12-05
+        note: Question No. 1506.
+      - value:
+          date: 2025-12-10
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Updation and Verification of Death Records
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1798_zdsfPr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-10
+        checked: 2026-12-05
+        note: Question No. 1798.
+      - value:
+          date: 2025-12-11
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Construction of Two-lane Bridge on Old NH-17
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1885_47GphN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-11
+        checked: 2026-12-05
+        note: Question No. 1885.
+      - value:
+          date: 2025-12-12
+          type: unstarred
+          ministry: External Affairs
+          subject: Wallet Integration of Indian Passports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2097_HcF4To.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-12
+        checked: 2026-12-05
+        note: Question No. 2097.
+      - value:
+          date: 2025-12-12
+          type: unstarred
+          ministry: External Affairs
+          subject: Issuance of Passports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2124_HHujej.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-12
+        checked: 2026-12-05
+        note: Question No. 2124, asked jointly with 10 other member(s).
+      - value:
+          date: 2025-12-15
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Delay in filling the Vacant Post of Presiding Officer
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2466_9Vrlg0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-15
+        checked: 2026-12-05
+        note: Question No. 2466.
+      - value:
+          date: 2025-12-16
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: SC and OBC Post-matric Scholarships
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2621_iRs2Nn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-16
+        checked: 2026-12-05
+        note: Question No. 2621.
+      - value:
+          date: 2025-12-17
+          type: unstarred
+          ministry: Railways
+          subject: Unauthorised travelling in Railways
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2941_iGSTaK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-17
+        checked: 2026-12-05
+        note: Question No. 2941.
+      - value:
+          date: 2025-12-18
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Construction of 4-Lane Road from Malaparamba to Vellimadukunnu on NH-766
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3040_jWB0Lt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2025-12-18
+        checked: 2026-12-05
+        note: Question No. 3040.
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Finance
+          subject: GST Rebates for Assistive Devices for Persons with Disabilities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU256_txnz3i.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 256, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Measures to address Air Pollution in Delhi-NCR
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU431_XHqgFW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 431, asked jointly with 5 other member(s).
+      - value:
+          date: 2026-02-03
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Import and Export of Coconut Oil
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU542_4wUAOJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-02-03
+        checked: 2026-12-05
+        note: Question No. 542.
+      - value:
+          date: 2026-02-03
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Draft Seed Bill 2025
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU640_P9CRBu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-02-03
+        checked: 2026-12-05
+        note: Question No. 640.
+      - value:
+          date: 2026-02-04
+          type: unstarred
+          ministry: Science and Technology
+          subject: National Mapping Data
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU742_TOhSXh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-02-04
+        checked: 2026-12-05
+        note: Question No. 742.
+      - value:
+          date: 2026-02-05
+          type: unstarred
+          ministry: Power
+          subject: Policy for the Large-scale implementation of Insulated Conductors
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1098_xrrEyR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-02-05
+        checked: 2026-12-05
+        note: Question No. 1098.
+      - value:
+          date: 2026-02-06
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Establishment of Virus Detection and Surveillance Institutes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1318_Y7qveu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-02-06
+        checked: 2026-12-05
+        note: Question No. 1318.
+      - value:
+          date: 2026-02-09
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Penalties under the Companies Act
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1398_HYJh0X.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-02-09
+        checked: 2026-12-05
+        note: Question No. 1398, asked jointly with 3 other member(s).
+      - value:
+          date: 2026-02-09
+          type: unstarred
+          ministry: Skill Development and Entrepreneurship
+          subject: Skill Gaps in Emerging Sectors
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1518_GdbtMO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-02-09
+        checked: 2026-12-05
+        note: Question No. 1518.
+      - value:
+          date: 2026-02-09
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Salary limit for workers in Unorganized Sector to avail ESI Facilities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1556_W1j2JZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-02-09
+        checked: 2026-12-05
+        note: Question No. 1556.
+      - value:
+          date: 2026-02-11
+          type: starred
+          ministry: Communications
+          subject: Global Satellite Phone Service (GSPS)
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS176_dB4oQX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-02-11
+        checked: 2026-12-05
+        note: Question No. 176.
+      - value:
+          date: 2026-02-12
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Reduction of RoW from Malaparamba to Vellimadukunnu Section of NH-766
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2204_2TMVlI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-02-12
+        checked: 2026-12-05
+        note: Question No. 2204.
+      - value:
+          date: 2026-02-13
+          type: starred
+          ministry: Ports, Shipping and Waterways
+          subject: Development of Beypore and Kollam Ports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS213_7q6hgC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-02-13
+        checked: 2026-12-05
+        note: Question No. 213.
+      - value:
+          date: 2026-03-09
+          type: unstarred
+          ministry: Finance
+          subject: Loans against Silver and its Impact on Financial Inclusion
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2719_XIBi2S.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-03-09
+        checked: 2026-12-05
+        note: Question No. 2719.
+      - value:
+          date: 2026-03-10
+          type: unstarred
+          ministry: Heavy Industries
+          subject: Reducing Carbon Emissions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2944_1K7jFk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-03-10
+        checked: 2026-12-05
+        note: Question No. 2944.
+      - value:
+          date: 2026-03-11
+          type: unstarred
+          ministry: Statistics and Programme Implementation
+          subject: Delay in implementation of MPLADS project in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3010_hLeD8O.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-03-11
+        checked: 2026-12-05
+        note: Question No. 3010.
+      - value:
+          date: 2026-03-12
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Hydrocarbon Exploration in the Andaman-Nicobar Region
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3324_upVPrl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-03-12
+        checked: 2026-12-05
+        note: Question No. 3324.
+      - value:
+          date: 2026-03-13
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Enhancement of Salary and Social Security for AWWs in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3507_1Afo28.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-03-13
+        checked: 2026-12-05
+        note: Question No. 3507.
+      - value:
+          date: 2026-03-16
+          type: unstarred
+          ministry: Finance
+          subject: Unclaimed Bank Deposits
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3806_qMjM6L.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-03-16
+        checked: 2026-12-05
+        note: Question No. 3806.
+      - value:
+          date: 2026-03-17
+          type: unstarred
+          ministry: Home Affairs
+          subject: Modernisation of State Police Forces
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3942_xUrhcJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-03-17
+        checked: 2026-12-05
+        note: Question No. 3942.
+      - value:
+          date: 2026-03-18
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Rising of Consumer Complaints regarding Mobile Phone Screens
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4315_X5rGVL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-03-18
+        checked: 2026-12-05
+        note: Question No. 4315.
+      - value:
+          date: 2026-03-19
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Implementation of Autonomous Vehicle (AV) Technology
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4464_O7cnZX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-03-19
+        checked: 2026-12-05
+        note: Question No. 4464.
+      - value:
+          date: 2026-03-20
+          type: starred
+          ministry: Health and Family Welfare
+          subject: Use of Maltodextrin in Food Products
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS417_TRSRIw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-03-20
+        checked: 2026-12-05
+        note: Question No. 417.
+      - value:
+          date: 2026-03-23
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Implementation of Large-Scale Urban Air Purification Systems
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5059_guXN2r.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 5059.
+      - value:
+          date: 2026-03-24
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Digital Trade
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5243_gJYXz4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-03-24
+        checked: 2026-12-05
+        note: Question No. 5243, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-25
+          type: unstarred
+          ministry: Railways
+          subject: DPR for Third Railway Line in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5389_dMgmZo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-03-25
+        checked: 2026-12-05
+        note: Question No. 5389.
+      - value:
+          date: 2026-03-27
+          type: starred
+          ministry: External Affairs
+          subject: Restrictions on Agri Exports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS498_pWveOz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-03-27
+        checked: 2026-12-05
+        note: Question No. 498.
+      - value:
+          date: 2026-03-30
+          type: unstarred
+          ministry: Finance
+          subject: Share of Digital and Cash Payments in Transactions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5787_c2RPCe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-03-30
+        checked: 2026-12-05
+        note: Question No. 5787.
+      - value:
+          date: 2026-04-01
+          type: unstarred
+          ministry: Space
+          subject: Adoption of NavIC-enabled Devices across Various Sectors
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6138_GwKQMK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-04-01
+        checked: 2026-12-05
+        note: Question No. 6138.
+      - value:
+          date: 2026-04-02
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Impact of Ethanol Blending on Vehicles and Consumers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6315_GgrZ65.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-04-02
+        checked: 2026-12-05
+        note: Question No. 6315.
+      - value:
+          date: 2026-07-20
+          type: unstarred
+          ministry: Finance
+          subject: Performance of Public Sector General Insurance Companies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU119_MiPqkb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-07-20
+        checked: 2026-12-05
+        note: Question No. 119.
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Stray Dog Menace
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU339_lFpxUp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 339.
+      - value:
+          date: 2026-07-22
+          type: unstarred
+          ministry: Railways
+          subject: Third Railway Line Project in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU618_tosGmH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-07-22
+        checked: 2026-12-05
+        note: Question No. 618.
+      - value:
+          date: 2026-07-23
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Construction of Elevated Flyover in Kozhikode District
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU848_y6sVaI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-07-23
+        checked: 2026-12-05
+        note: Question No. 848.
+      - value:
+          date: 2026-07-27
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Welfare and Employment Generation in Healthcare Outsourcing Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1322_ld5grO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-07-27
+        checked: 2026-12-05
+        note: Question No. 1322.
+      - value:
+          date: 2026-07-28
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Rehabilitation, Palliative Care and Multidisciplinary Support for Divyangjans
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1563_UE4b85.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-07-28
+        checked: 2026-12-05
+        note: Question No. 1563.
+      - value:
+          date: 2026-07-29
+          type: unstarred
+          ministry: New and Renewable Energy
+          subject: Renewable Energy Transmission Infrastructure
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1782_UjCyEQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-07-29
+        checked: 2026-12-05
+        note: Question No. 1782.
+      - value:
+          date: 2026-07-30
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Impact of E20 Fuel
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS164_MDxJWp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-07-30
+        checked: 2026-12-05
+        note: Question No. 164.
+      - value:
+          date: 2026-07-31
+          type: unstarred
+          ministry: External Affairs
+          subject: Rehabilitation Support for Indian Expatriates
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2251_aSBO4v.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-07-31
+        checked: 2026-12-05
+        note: Question No. 2251.
+      - value:
+          date: 2026-08-03
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Establishment of ESI Dispensary at Balussery
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2364_OiyQXX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-08-03
+        checked: 2026-12-05
+        note: Question No. 2364.
+      - value:
+          date: 2026-08-04
+          type: unstarred
+          ministry: Rural Development
+          subject: Financial Constraints Under PMAY-G
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2546_iSdRX6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-08-04
+        checked: 2026-12-05
+        note: Question No. 2546.
+      - value:
+          date: 2026-08-05
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Paddy Procurement Subsidy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2900_MeLiDE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-08-05
+        checked: 2026-12-05
+        note: Question No. 2900.
+      - value:
+          date: 2026-08-06
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Amendment in Model Building Bye-Laws
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3143_5FJjjp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-08-06
+        checked: 2026-12-05
+        note: Question No. 3143.
+      - value:
+          date: 2026-08-07
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Shortage of Doctors in Government Hospitals
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3442_Montdd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-08-07
+        checked: 2026-12-05
+        note: Question No. 3442.
+      - value:
+          date: 2026-08-10
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Pending Claims on the Higher Pension Option under EPFO
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3573_sOUmmX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-08-10
+        checked: 2026-12-05
+        note: Question No. 3573.
+      - value:
+          date: 2026-08-11
+          type: unstarred
+          ministry: Home Affairs
+          subject: Anti Narcotics Campaign and Drive
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3800_yxubTP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-08-11
+        checked: 2026-12-05
+        note: Question No. 3800, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-12
+          type: unstarred
+          ministry: Statistics and Programme Implementation
+          subject: Problems in e-Sakshi Portal of MPLADS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3995_RD8YW9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M K Raghavan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4560
+          tier: 1
+        as_of: 2026-08-12
+        checked: 2026-12-05
+        note: Question No. 3995.
+    debates:
+      - value:
+          date: 2024-07-30
+          title: Discussion on the Demand for Grant No. 85 under the control of the Ministry of Railways
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-30
+          title: Regarding Landslide incident in Wayanad District, Kerala
+          type: Submissions by Members
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-05
+          title: Regarding setting up of an AIIMS at Calicut
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-08-05
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-06
+          title: Request to govt provide all the possible support to the waynad landslide affected people
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-08-06
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-07
+          title: Request to minister to restore the old transfer policy immediately for admission in kendriya vidyalayas
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-08-07
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-03
+          title: Regarding setting up of AIIMS at Kozhikode and allocation of more funds under the National Health Mission to Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-12-03
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-04
+          title: The Railways (Amendment) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-12-04
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Demand for special train services connecting Northern Kerala with Chennai, Delhi, Bangalore, Trivandrum, and Mumbai
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Demand to raise the amount of MPLAD
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Demand for the enhancement of the minimum pension under EPFO
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-11
+          title: Regarding need to expedite the process of setting up of AIIMS at Kozhikode, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: need to address the grievances of ASHA workers of Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: Request for Uniform Remuneration, Retirement Benefits, and Resolution of ASHA Workers' Agitation
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-17
+          title: Request for Review of Appointment Decision at NITC Due to Controversial Statement
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-03-17
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: Regarding need to introduce new express trains including Vande Bharat Express train from Kerala to different major cities of country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: Request for Discussion on Judicial Accountability and Transparency Following Alleged Incident Involving Delhi High Court Judge
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-26
+          title: The "Tribhuvan" Sahkari University Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-03-26
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-25
+          title: Regarding need to ensure scientific and technology based construction of 6-laning project on NH No. 66 in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-07-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Arrest of Nuns in Durg, Chhattisgarh
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Regarding the issue of atrocities on minorities in Durg, Chhattisgarh
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-18
+          title: Regarding need for comprehensive measures to control stray dog menace in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-08-18
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-17
+          title: "The Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin): VB - G RAM G Bill, 2025"
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-12-17
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-04
+          title: Regarding need to abolish toll collection charges on NH66-Kozhikode bypass in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2026-02-04
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-10
+          title: Regarding need to expedite establishment of AIIMS at Kozhikode, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2026-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-18
+          title: Regarding need for calculated measures to ensure uninterrupted supply of LPG across the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2026-03-18
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-27
+          title: Regarding need to ensure impartial judicial inquiry into alleged police high-handedness on protesters in Delhi and need to address their grievances with dialogues
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M K Raghavan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-k-raghavan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2026-07-27
+        checked: 2026-12-05
+    bills: []
+    committees:
+      - value:
+          committee: India-Ethiopia Parliamentary Friendship Group
+          role: Member
+          from: 2026-02-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (M K Raghavan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4560&locale=en
+          tier: 1
+          locator: "'Member, India-Ethiopia Parliamentary Friendship Group', period '25 Feb 2026 onwards'"
+        as_of: 2026-02-25
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: committee on Railways
+          role: Member
+          from: 2024-09-26
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (M K Raghavan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4560&locale=en
+          tier: 1
+          locator: "'Member, committee on Railways', period '26-Sep-2024 onwards'"
+        as_of: 2024-09-26
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on Estimates
+          role: Member
+          from: 2024-08-14
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (M K Raghavan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4560&locale=en
+          tier: 1
+          locator: "'Member of the Committee on Estimates', period '14 Aug. 2024 onwards'"
+        as_of: 2024-08-14
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+  - lok_sabha: 17
+    attendance_pct:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/m-k-raghavan
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2019-06-01 to 2024-02-10."
+    attendance_state_avg:
+      value: 83
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/m-k-raghavan
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 79
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/m-k-raghavan
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    debates_count:
+      value: 54
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/m-k-raghavan
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 78.5, national average 46.7.
+    questions_count:
+      value: 270
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/m-k-raghavan
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 275, national average 210.
+    private_bills_count:
+      value: 11
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/m-k-raghavan
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 4.8, national average 1.5.
+  - lok_sabha: 16
+    attendance_pct:
+      value: 76
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/16-lok-sabha/mkraghavan
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2014-06-01 to 2019-02-13."
+    attendance_state_avg:
+      value: 77
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/16-lok-sabha/mkraghavan
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2019-02-13
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 80
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/16-lok-sabha/mkraghavan
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2019-02-13
+      checked: 2026-12-05
+    debates_count:
+      value: 70
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/16-lok-sabha/mkraghavan
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 142.5, national average 67.1.
+    questions_count:
+      value: 339
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/16-lok-sabha/mkraghavan
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 424, national average 293.
+    private_bills_count:
+      value: 15
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/16-lok-sabha/mkraghavan
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 4.7, national average 2.3.
+  - lok_sabha: 15
+    attendance_pct:
+      value: 75
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/15-lok-sabha/mkraghavan
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2009-06-03 to 2014-02-21."
+    attendance_state_avg:
+      value: 79
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/15-lok-sabha/mkraghavan
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2014-02-21
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 76
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/15-lok-sabha/mkraghavan
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2014-02-21
+      checked: 2026-12-05
+    debates_count:
+      value: 40
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/15-lok-sabha/mkraghavan
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 69.4, national average 37.9.
+    questions_count:
+      value: 458
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/15-lok-sabha/mkraghavan
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 416, national average 300.
+    private_bills_count:
+      value: 8
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: M. K. Raghavan"
+        url: https://prsindia.org/mptrack/15-lok-sabha/mkraghavan
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 1.5, national average 0.8.

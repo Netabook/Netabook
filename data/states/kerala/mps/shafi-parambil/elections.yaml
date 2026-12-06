@@ -1,0 +1,50 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Vadakara
+      party: INC
+      result: won
+      votes: 557528
+      vote_pct: 49.78
+      margin: 114506
+      position: 1
+      turnout_pct: 79.26
+      electors: 1424792
+      nota_votes: 2909
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-3 (Kerala, Vadakara-GEN): Electors Total, Polling Percentage, NOTA, Result Winner, Margin"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: Votes (557528) and vote share over total valid votes polled (49.78%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls), row Kerala / Vadakara / SHAFI PARAMBIL. Position 1 = 'Winner' row in Report 32.
+  - value:
+      year: 2016
+      house: assembly
+      constituency: Palakkad
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Kerala 2016 affidavit: Shafi Parambil, Palakkad"
+      url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=127
+      tier: 2
+      locator: "Candidate header: SHAFI PARAMBIL (Winner), PALAKKAD (PALAKKAD), Party: INC, S/o Shanavas"
+    as_of: "2016"
+    checked: 2026-12-05
+    note: Votes, vote share, margin, turnout, electors and NOTA not recorded; no approved source with them was read (see gaps.yaml). The MyNeta page gives S/o Shanavas, the same parent name as the 2024 affidavit.
+  - value:
+      year: 2011
+      house: assembly
+      constituency: Palakkad
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Kerala 2011 affidavit: Shafi Parambil, Palakkad"
+      url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=218
+      tier: 2
+      locator: "Candidate header: SHAFI PARAMBIL (Winner), PALAKKAD (PALAKKAD), Party: INC, S/o Shanavas"
+    as_of: "2011"
+    checked: 2026-12-05
+    note: Votes, vote share, margin, turnout, electors and NOTA not recorded; no approved source with them was read (see gaps.yaml). The MyNeta page gives S/o Shanavas, the same parent name as the 2024 affidavit.

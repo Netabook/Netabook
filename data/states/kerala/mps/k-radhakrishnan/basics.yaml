@@ -1,0 +1,252 @@
+mp_id: k-radhakrishnan
+name:
+  value: K Radhakrishnan
+  source:
+    name: Sansad, Lok Sabha member biography (K Radhakrishnan)
+    url: https://sansad.in/api_ls/member/5812?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: "Sansad lists the member as 'Shri K Radhakrishnan'. MyNeta spells the name 'K.RADHAKRISHNAN' (2011 and 2024 affidavits) and 'K RADHAKRISHNAN' (2021 affidavit); ECI's 2024 statistical report spells it 'K.RADHAKRISHNAN'; PRS lists 'K Radhakrishnan'."
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Radhakrishnan&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1963-05-24
+  source:
+    name: Sansad, Lok Sabha member biography (K Radhakrishnan)
+    url: https://sansad.in/api_ls/member/5812?locale=en
+    tier: 1
+    locator: "Date of birth: 24-May-1963"
+  as_of: 1963-05-24
+  checked: 2026-12-05
+party:
+  value: Communist Party of India (Marxist)
+  source:
+    name: Sansad, Lok Sabha member biography (K Radhakrishnan)
+    url: https://sansad.in/api_ls/member/5812?locale=en
+    tier: 1
+    locator: "Party: Communist Party of India (Marxist) (CPI(M))"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Alathur
+    source:
+      name: Sansad, Lok Sabha member biography (K Radhakrishnan)
+      url: https://sansad.in/api_ls/member/5812?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 9
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-9 (State code S11 Kerala, PC 9); header 'Alathur-SC'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: SC
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-9 header 'Constituency Name & Code: Alathur-SC'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: Sansad members list also shows categoryCode '(SC)' for this member.
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5812?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5812?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+official_accounts:
+  - value: https://facebook.com/kradhakrishnanofficial
+    source:
+      name: Sansad, Lok Sabha member biography (K Radhakrishnan)
+      url: https://sansad.in/api_ls/member/5812?locale=en
+      tier: 1
+      locator: Facebook field
+    as_of: 2024-06
+    checked: 2026-12-05
+earlier_offices:
+  - value:
+      office: Member, Committee on Rural Development and Panchayati Raj
+      from: 2024-09-26
+      to: 2026-09-25
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Rural Development and Panchayati Raj', period '26-Sep-2024-25- Sep- 2026'"
+    as_of: 2026-09-25
+    checked: 2026-12-05
+  - value:
+      office: member
+      from: 2021-06-01
+      to: "2024"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+      tier: 1
+      locator: "Positions held: 'member', period '01-Jun-2021 - 2024'"
+    as_of: "2024"
+    checked: 2026-12-05
+  - value:
+      office: Cabinet Minister, Govt. of Kerala
+      from: 2021-05-20
+      to: 2024-06-18
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+      tier: 1
+      locator: "Positions held: 'Cabinet Minister, Govt. of Kerala', period '20-May-2021 - 18-June-2024'"
+    as_of: 2024-06-18
+    checked: 2026-12-05
+  - value:
+      office: member
+      from: 2011-06-01
+      to: "2016"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+      tier: 1
+      locator: "Positions held: 'member', period '01-Jun-2011 - 2016'"
+    as_of: "2016"
+    checked: 2026-12-05
+  - value:
+      office: member
+      from: 2006-06-01
+      to: "2011"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+      tier: 1
+      locator: "Positions held: 'member', period '01-Jun-2006 - 2011'"
+    as_of: "2011"
+    checked: 2026-12-05
+  - value:
+      office: Speaker, State Legislative Assembly, Govt of Kerala
+      from: 2006-05-21
+      to: 2011-05-21
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+      tier: 1
+      locator: "Positions held: 'Speaker, State Legislative Assembly, Govt of Kerala', period '21-May-2006 - 21-May-2011'"
+    as_of: 2011-05-21
+    checked: 2026-12-05
+  - value:
+      office: member
+      from: 2001-06-01
+      to: "2006"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+      tier: 1
+      locator: "Positions held: 'member', period '01-Jun-2001 - 2006'"
+    as_of: "2006"
+    checked: 2026-12-05
+  - value:
+      office: Member State Legislative Assembly, Govt of erala
+      from: 2001-05-20
+      to: 2006-05-20
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+      tier: 1
+      locator: "Positions held: 'Member State Legislative Assembly, Govt of erala', period '20-May-2001 - 20-May-2006'"
+    as_of: 2006-05-20
+    checked: 2026-12-05
+    note: "Office text is copied as the Sansad positionHeld API returns it, including 'erala'."
+  - value:
+      office: member
+      from: 1996-06-01
+      to: "2001"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+      tier: 1
+      locator: "Positions held: 'member', period '01-Jun-1996 - 2001'"
+    as_of: "2001"
+    checked: 2026-12-05
+  - value:
+      office: Cabinet Minister Govt. of Kerala
+      from: 1996-05-20
+      to: 2001-05-20
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+      tier: 1
+      locator: "Positions held: 'Cabinet Minister Govt. of Kerala', period '20-May-1996 - 20-May-2001'"
+    as_of: 2001-05-20
+    checked: 2026-12-05
+current_roles:
+  - value:
+      role: Member
+      body: Committee on Home Affairs
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Home Affairs', period '26 Sep 2026 onwards'"
+    as_of: 2026-09-26
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position. Sansad lists this position twice with identical text; recorded once.
+  - value:
+      role: Member
+      body: India– Malaysia Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, India– Malaysia Parliamentary Friendship Group', period '25 Feb 2026 Onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: The Joint Committee on the Constitution (One Hundred and Twenty– Ninth Amendment) Bill, 2024 and the Union Territories Laws (Amendment) Bill, 2024.
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, The Joint Committee on the Constitution (One Hundred and Twenty– Ninth Amendment) Bill, 2024 and the Union Territories Laws (Amendment) Bill, 2024.', period '20-Dec-2024 -'"
+    as_of: 2024-12-20
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: k.radhakrishnan64@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (K Radhakrishnan)
+      url: https://sansad.in/api_ls/member/5812?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad also lists kradhakrishnan64@gmail.com.
+  address:
+    value: 42, South Avenue, New Delhi 110011
+    source:
+      name: Sansad, Lok Sabha member biography (K Radhakrishnan)
+      url: https://sansad.in/api_ls/member/5812?locale=en
+      tier: 1
+      locator: Present address
+    as_of: 2026-12-05
+    checked: 2026-12-05

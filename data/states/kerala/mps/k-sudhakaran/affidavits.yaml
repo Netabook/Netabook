@@ -1,0 +1,964 @@
+affidavits:
+  - election_year: 2016
+    house: assembly
+    constituency: Udma
+    document:
+      name: "MyNeta (ADR), Kerala 2016 affidavit: K Sudhakaran, Udma"
+      url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+      tier: 2
+    education:
+      value:
+        qualification: LLB, Manglore University, BA, Calicut University, PDC, Calicut University, S S L C, Kerala State Board
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: K Sudhakaran, Udma"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+        tier: 2
+        locator: Educational Details
+      as_of: "2016"
+      checked: 2026-12-05
+      note: "Declared: 'LLB, Manglore University, BA, Calicut University, PDC, Calicut University, S S L C, Kerala State Board'. MyNeta category: Graduate Professional."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: K Sudhakaran, Udma"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+        tier: 2
+        locator: Self Profession
+      as_of: "2016"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: HIGH SCHOOL EMPLOYEE
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: K Sudhakaran, Udma"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2016"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 2492001
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: K Sudhakaran, Udma"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2016"
+        checked: 2026-12-05
+      immovable:
+        value: 38750000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: K Sudhakaran, Udma"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2016"
+        checked: 2026-12-05
+      total:
+        value: 41242001
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: K Sudhakaran, Udma"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2016"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 18000
+          bank_deposits: 497210.16
+          vehicles: 1296791
+          jewellery: 630000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: K Sudhakaran, Udma"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2016"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other. Rows not mapped to a category and not included: (b) LIC or other insurance Policies: 50,000."
+    liabilities:
+      value: 5399285
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: K Sudhakaran, Udma"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2016"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: K Sudhakaran, Udma"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2016"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2015-2016
+          self: 435732
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: K Sudhakaran, Udma"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2016"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: K Sudhakaran, Udma"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2016"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: K Sudhakaran, Udma"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2016"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: Court taking Cognizance- Additional Session Court Thiruvananthapuram, SC-1473/2001 Date 27.02.2001, Cr. No. 148/1997 of Thampanoor PS
+            sections:
+              - act: Indian Penal Code
+                section: 120B
+                description: Punishment of criminal conspiracy
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2016 affidavit: K Sudhakaran, Udma"
+            url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=928
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 1"
+          as_of: "2016"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+  - election_year: 2019
+    house: lok_sabha
+    constituency: Kannur
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+      tier: 2
+    education:
+      value:
+        qualification: LLB, S.D.M.Law College, Mangalapuram, 1975-1978, M.A. from Govt. Bhranan College Thalaserry in1971-73
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+        tier: 2
+        locator: Educational Details
+      as_of: "2019"
+      checked: 2026-12-05
+      note: "Declared: 'LLB, S.D.M.Law College, Mangalapuram, 1975-1978, M.A. from Govt. Bhranan College Thalaserry in1971-73'. MyNeta category: Post Graduate."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+        tier: 2
+        locator: Self Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Rtd.Teacher
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Pension ( Lokh Sabha , Assembly). Spouse: Pension (Rtd.Teacher). Dependent: NIL."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2019"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 4999205.68
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+        note: Movable (4999205.68) plus immovable (24700000) does not equal the declared total (29699206); each figure is recorded as shown on the page.
+      immovable:
+        value: 24700000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      total:
+        value: 29699206
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2019"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 15300
+          bank_deposits: 2441097.68
+          vehicles: 1600000
+          jewellery: 747500
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2019"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other. Rows not mapped to a category and not included: (b) LIC or other insurance Policies: 1,95,308."
+    liabilities:
+      value: 7468632.62
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2017-2018
+          self: 257918
+          spouse: 1142549
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          self: 316900
+          spouse: 1460821
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2015-2016
+          self: 435732
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2014-2015
+          self: 502231
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2013-2014
+          self: 610622
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 2
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Pending (2 rows, serial 1 to 2)"
+        as_of: "2019"
+        note: "MyNeta Crime-O-Meter shows 3 criminal cases in total (2 under 'Cases where Pending' and 1 under 'Cases where Convicted')."
+        checked: 2026-12-05
+      convicted_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Convicted"
+        as_of: "2019"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CC No.928/17
+            court: Judicial First Class Magistrate Court-II Hosdurg
+            sections:
+              - act: Indian Penal Code
+                section: 171F
+                description: Punishment for undue influence or personation at an election
+              - act: Indian Penal Code
+                section: "116"
+                description: Abetment of offence punishable with imprisonment
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr No. 341/2016, Bekal P S'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: SC 1473/2001
+            court: Additional sessions court-IV Thiruvananthapuram
+            sections:
+              - act: Indian Penal Code
+                section: 120B
+                description: Punishment of criminal conspiracy
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'CC No.148/1997, Thampanoor P S'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No.470/2018
+            court: JFCM Court-1 Kannur
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: 600 Fine Paid
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 1"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Kannur
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+      tier: 2
+    education:
+      value:
+        qualification: MA (History), Govt. Brennen College, Thalassery, 1971-73, LLB- S.D.M Law College, Mangalapuram , 1975-78, Mangalapuram University
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'MA (History), Govt. Brennen College, Thalassery, 1971-73, LLB- S.D.M Law College, Mangalapuram , 1975-78, Mangalapuram University'. MyNeta category: Post Graduate."
+    occupation_self:
+      value: Social Worker and Politician
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Retired Teacher
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Lok Sabha Member- Salary. Spouse: Govt. Pension. Dependent: NA."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 4098919
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      immovable:
+        value: 58881000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 62979919
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 14400
+          bank_deposits: 903261
+          investments: 49950
+          vehicles: 1400000
+          jewellery: 1550000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (b) LIC or other insurance Policies: 1,45,308; Personal loans/advance given: 36,000."
+    liabilities:
+      value: 5933624
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2023-2024
+          self: 1100000
+          spouse: 275320
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2022-2023
+          self: 1070000
+          spouse: 641080
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 922530
+          spouse: 399970
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 925110
+          spouse: 329380
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 454793
+          spouse: 1872673
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 12
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Pending (12 rows, serial 1 to 12)"
+        as_of: "2024"
+        note: "MyNeta Crime-O-Meter shows 14 criminal cases in total (12 under 'Cases where Pending' and 2 under 'Cases where Convicted')."
+        checked: 2026-12-05
+      convicted_count:
+        value: 2
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Convicted"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CC 765/2023
+            court: JFCM III Thiruvanathapuram
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr. No. 498/2023, Cantonment Police Station Thiruvanathapuram'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Section 77(B), 39, 121 of K.P. Act.'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1408/2023
+            court: JFCM III Thiruvanathapuram
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr. No. 1124/2023, Cantonment Police Station, Thiruvanathapuram'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Section 77(B), 39, 121 of K.P. Act.'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: FIR Cr. No. 1168/2022, Cantonment Police Station Thiruvanathapuram
+            court: JFCM III Thiruvanathapuram
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 3"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr. No. 1168/2022, Cantonment Police Station Thiruvanathapuram'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Section 77(B), 39, 121 of K.P. Act.'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: FIR Cr. No. 584/2011, Museum Police Station Thiruvanathapuram
+            court: JFCM III Thiruvanathapuram
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 4"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr. No. 584/2011, Museum Police Station Thiruvanathapuram'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: FIR Cr. No. 1650/2023, Museum Police Station Thiruvanathapuram
+            court: JFCM III Thiruvanathapuram
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "324"
+                description: Voluntarily causing hurt by dangerous weapons or means
+              - act: Indian Penal Code
+                section: "353"
+                description: Assault or criminal force to deter public servant from discharge of his duty
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 5"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr. No. 1650/2023, Museum Police Station Thiruvanathapuram'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 39, 121 of K.P. Act & Section 5 of PDPP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: FIR Cr. No. 925/2021, Museum Police Station Thiruvanathapuram
+            court: JFCM III Thiruvanathapuram
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 6"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr. No. 925/2021, Museum Police Station Thiruvanathapuram'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Section 4(2)(e) 5 of KEDO'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: FIR Cr. No. 902/2023 , Central Police Station Ernakulam
+            court: JFMC II Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "153"
+                description: Wantonly giving provocation with intent to cause riot-if rioting be committed-if not committed
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 7"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr. No. 902/2023 , Central Police Station Ernakulam'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: FIR Cr. No. 521/2022, Ernakulam Palarivattom Police Station
+            court: JFMC II Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "153"
+                description: Wantonly giving provocation with intent to cause riot-if rioting be committed-if not committed
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 8"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr. No. 521/2022, Ernakulam Palarivattom Police Station'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1914/2020
+            court: JFCM I Kannur
+            sections:
+              - act: Indian Penal Code
+                section: 171C
+                description: Undue influence at elections
+              - act: Indian Penal Code
+                section: 171G
+                description: False statement in connection with an election
+              - act: Indian Penal Code
+                section: "509"
+                description: Word, gesture or act intended to insult the modesty of a woman
+              - act: Indian Penal Code
+                section: 505(2)
+                description: Statements creating or promoting enmity, hatred or ill-will between classes
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 9"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr. No. 522/2019, Kannur Town Police Station'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: FIR 260/CB/CU11/EKM/D/2021, Ernakulam Crime Branch
+            court: ACJM Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "420"
+                description: Cheating and dishonestly inducing delivery of property
+              - act: Indian Penal Code
+                section: 120B
+                description: Punishment of criminal conspiracy
+              - act: Indian Penal Code
+                section: "34"
+                description: Acts done by several persons in furtherance of common intention
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 10"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '260/CB/CU11/EKM/D/2021, Ernakulam Crime Branch'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Charge Sheet Filed on 26.02.2024'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: S.C. 1473/2001
+            court: Fast Track Court, Thiruvanathapuram
+            sections:
+              - act: Indian Penal Code
+                section: 120B
+                description: Punishment of criminal conspiracy
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 11"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '148/1997, Shangumugam Police Station, Thiruvanathapuram'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1304/2021
+            court: JFCM (3) Court, Thiruvanathapuram
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 12"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Thambanur Police Station'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 39, 121 K.P. Act. and Section 4 KEDO Act.'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No. 470/2018
+            court: JFCM Court 1, Kannur
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: Fine Rs.600/-
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: CC No. 93/2021
+            court: ACJM Thalassery
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "145"
+                description: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: Fine Rs.500/-
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Sudhakaran, Kannur"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2279
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Other Details / Other Acts as declared: 'Section 118E, Section 14(2)(a) and Section 5 of KEDO Act'. Descriptions are MyNeta's wording of the sections."
+asset_change:
+  - value: -11542795
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2019 minus 2016)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total
+  - value: 33280713
+    derived: true
+    formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2024 minus 2019)
+    inputs:
+      - affidavits[2].assets.total
+      - affidavits[1].assets.total

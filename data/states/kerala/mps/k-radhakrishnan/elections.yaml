@@ -1,0 +1,50 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Alathur
+      party: CPI(M)
+      result: won
+      votes: 403447
+      vote_pct: 41.16
+      margin: 20111
+      position: 1
+      turnout_pct: 74.15
+      electors: 1340183
+      nota_votes: 12033
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-9 (Kerala, Alathur-SC): Electors Total, Polling Percentage, NOTA, Result Winner, Margin"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: Checked against the ECI .xls files on 2026-12-05. Report 32, sheet S11-9, gives electors 1340183, polling percentage 74.15, NOTA 12033, winner votes 403447 and margin 20111 (runner-up 383336). Vote share over total valid votes polled (41.16%) is printed only in Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls), row Kerala / Alathur / K.RADHAKRISHNAN, which also gives votes 403447, electors 1340183 and NOTA 12033. Position 1 = 'Winner' row in Report 32.
+  - value:
+      year: 2021
+      house: assembly
+      constituency: Chelakkara
+      party: CPI(M)
+      result: won
+    source:
+      name: "MyNeta (ADR), Kerala 2021 affidavit: K Radhakrishnan, Chelakkara"
+      url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2021"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."
+  - value:
+      year: 2011
+      house: assembly
+      constituency: Chelakkara
+      party: CPI[M]
+      result: won
+    source:
+      name: "MyNeta (ADR), Kerala 2011 affidavit: K Radhakrishnan, Chelakkara"
+      url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=152
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2011"
+    checked: 2026-12-05
+    note: "Party is written 'CPI[M]' on the MyNeta page and is recorded as printed. Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."

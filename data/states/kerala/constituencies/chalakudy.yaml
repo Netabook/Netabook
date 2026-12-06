@@ -1,0 +1,71 @@
+pc_id: chalakudy
+state: kerala
+number:
+  value: 11
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Part B, Parliamentary Constituencies of Kerala, entry '11-Chalakudy' (PDF page 224)
+  as_of: '2008'
+  checked: '2026-12-06'
+name:
+  value: Chalakudy
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Part B, Parliamentary Constituencies of Kerala, entry '11-Chalakudy' (PDF page 224)
+  as_of: '2008'
+  checked: '2026-12-06'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S11-11 header 'Chalakudy-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-06'
+assembly_segments:
+  value:
+  - number: 69
+    name: Kaipamangalam
+    district: Thrissur
+  - number: 72
+    name: Chalakudy
+    district: Thrissur
+  - number: 73
+    name: Kodungallur
+    district: Thrissur
+  - number: 74
+    name: Perumbavoor
+    district: Ernakulam
+  - number: 75
+    name: Angamaly
+    district: Ernakulam
+  - number: 76
+    name: Aluva
+    district: Ernakulam
+  - number: 84
+    name: Kunnathunad
+    district: Ernakulam
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'PC 11 entry in Part B (PDF page 224); assembly constituencies 69, 72, 73 under ''7 – District : Thrissur'' (PDF pages 215-216); 74, 75, 76 under ''8 – District : Ernakulam'' (PDF pages 216-217); 84 Kunnathunad (SC) listed after Ernakulam constituencies 74-83 and before ''9 – District : Idukki'' (PDF page 217)'
+  as_of: '2008'
+  checked: '2026-12-06'
+  note: Segment names as spelled in the 2008 order; 84 Kunnathunad is marked (SC) in the order. District names are the 2008 district names.
+districts:
+  value:
+  - Thrissur
+  - Ernakulam
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: 'Assembly constituencies 69, 72, 73 under ''7 – District : Thrissur''; 74, 75, 76, 84 under ''8 – District : Ernakulam'''
+  as_of: '2008'
+  checked: '2026-12-06'

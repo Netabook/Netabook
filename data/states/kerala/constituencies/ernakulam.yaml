@@ -1,0 +1,70 @@
+pc_id: ernakulam
+state: kerala
+number:
+  value: 12
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Parliamentary Constituencies of Kerala, entry '12-Ernakulam' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-06'
+name:
+  value: Ernakulam
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Parliamentary Constituencies of Kerala, entry '12-Ernakulam' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-06'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S11-12 header 'Ernakulam-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-06'
+assembly_segments:
+  value:
+  - number: 77
+    name: Kalamassery
+    district: Ernakulam
+  - number: 78
+    name: Paravur
+    district: Ernakulam
+  - number: 79
+    name: Vypeen
+    district: Ernakulam
+  - number: 80
+    name: Kochi
+    district: Ernakulam
+  - number: 81
+    name: Thripunithura
+    district: Ernakulam
+  - number: 82
+    name: Ernakulam
+    district: Ernakulam
+  - number: 83
+    name: Thrikkakara
+    district: Ernakulam
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "PC 12 entry in Part B (PDF page 224); assembly constituencies 77, 78 (PDF page 216) and 79-83 (PDF page 217) under '8 – District : Ernakulam'"
+  as_of: '2008'
+  checked: '2026-12-06'
+  note: Segment names as spelled in the 2008 order (79 Vypeen, 81 Thripunithura in the district listing; the PC 12 entry spells 81 'Tripunithura'). District names are the 2008 district names.
+districts:
+  value:
+  - Ernakulam
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Assembly constituencies 77-83 under '8 – District : Ernakulam'"
+  as_of: '2008'
+  checked: '2026-12-06'

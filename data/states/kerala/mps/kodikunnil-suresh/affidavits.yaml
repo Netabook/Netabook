@@ -1,0 +1,564 @@
+affidavits:
+  - election_year: 2019
+    house: lok_sabha
+    constituency: Mavelikkara
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+      tier: 2
+    education:
+      value:
+        qualification: LLB, Govt.Law College, Thiruvanathapuram, Kerala University, 1989, Pre Degree From Mar Ivanios College Thiruvananadapuram Year
+        year: "1982"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+        tier: 2
+        locator: Educational Details
+      as_of: "2019"
+      checked: 2026-12-05
+      note: "Declared: 'LLB, Govt.Law College, Thiruvanathapuram, Kerala University, 1989, Pre Degree From Mar Ivanios College Thiruvananadapuram Year 1982'. MyNeta category: Graduate Professional."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+        tier: 2
+        locator: Self Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: House wife
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Member of Parliment. Spouse: House wife. Dependent: NIL."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2019"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 2465129
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      immovable:
+        value: 10500000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      total:
+        value: 12965129
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2019"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 20000
+          bank_deposits: 256129
+          vehicles: 835000
+          jewellery: 520000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2019"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other. Rows not mapped to a category and not included: (b) LIC or other insurance Policies: 10,59,000."
+    liabilities:
+      value: 982819
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2018-2019
+          self: 419444
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2017-2018
+          self: 425409
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          self: 429969
+          spouse: 459962
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2015-2016
+          self: 422222
+          spouse: 496902
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2014-2015
+          self: 510327
+          spouse: 394522
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: C.C. No. 190/18
+            court: Additional Chief Judicial Magistrate Court (Special Court for MPs & MLAs Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "144"
+                description: Joining unlawful assembly armed with deadly weapon
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '3497/2016, Kollam East Police Station'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Mavelikkara
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+      tier: 2
+    education:
+      value:
+        qualification: LLB from Govt. Law College ,Thiruvananthapuram -
+        year: "1989"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'LLB from Govt. Law College ,Thiruvananthapuram -1989'. MyNeta category: Graduate Professional."
+    occupation_self:
+      value: Social Work
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: House Wife
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 5812324
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: Movable (5812324) plus immovable (0) does not equal the declared total (15312324); each figure is recorded as shown on the page.
+      immovable:
+        value: 0
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 15312324
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 16000
+          bank_deposits: 1762324
+          vehicles: 2575000
+          jewellery: 750000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other. Rows not mapped to a category and not included: (b) LIC or other insurance Policies: 7,09,000."
+    liabilities:
+      value: 880986
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "The same page shows Rs 8,80,956 for liabilities in the Assets & Liabilities summary at the top; the Grand Total of Liabilities (as per affidavit) row shows Rs 8,80,986. The value recorded is the Grand Total row."
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2023-2024
+          self: 960700
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2022-2023
+          self: 939510
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 766410
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 859800
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 938754
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          spouse: 459962
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 6
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CC No.539/2023
+            court: JFMC Ramankeri(Alappuzha )
+            sections:
+              - act: Indian Penal Code
+                section: "141"
+                description: Unlawful assembly
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "353"
+                description: Assault or criminal force to deter public servant from discharge of his duty
+              - act: Indian Penal Code
+                section: "332"
+                description: Voluntarily causing hurt to deter public servant from his duty
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '307/2023, Pulimkunnu'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No.297/22
+            court: JFMC 3 Thiruvananthapuram
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 3"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '253/2022 , Trivandrum Contonment'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 4(2)(e), 4(2)FR/W5'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No.07/2023
+            court: ACJM Special Court ,Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 4"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1690/21 , Maradu'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 4(2)(e)(j)'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No.136/2021
+            court: JFMC 1st Kottarakkara
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 5"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '2401/2020, Kottarakkara'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 118(e) KP Act, Section 5 of KEDO'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No. 932/2011
+            court: JFCM 1st Kottarakkara
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Kodikunnil Suresh, Mavelikkara"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3127
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 6"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '223/2007, Kottarakkara'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 38/52 of KP Act.'. Descriptions are MyNeta's wording of the sections."
+asset_change:
+  - value: 2347195
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2024 minus 2019)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total

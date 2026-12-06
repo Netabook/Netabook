@@ -1,0 +1,650 @@
+affidavits:
+  - election_year: 2019
+    house: lok_sabha
+    constituency: Palakkad
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+      tier: 2
+    education:
+      value:
+        qualification: B.A HISTORY SHOBID UNIVERSITY MERRUT
+        year: "2013"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+        tier: 2
+        locator: Educational Details
+      as_of: "2019"
+      checked: 2026-12-05
+      note: "Declared: 'B.A HISTORY SHOBID UNIVERSITY MERRUT 2013'. MyNeta category: Graduate."
+    occupation_self:
+      value: MUNICIPAL CONICELLOR SOCIAL ACTIVIST
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+        tier: 2
+        locator: Self Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: COLLEGE LECTURER
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: paid travel expenses. Spouse: SALARY FOR LECTURER. Dependent: NIL."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2019"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 4077199
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      immovable:
+        value: 2279200
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      total:
+        value: 6356399
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2019"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 82000
+          bank_deposits: 75199
+          vehicles: 2200000
+          jewellery: 420000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2019"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other. Rows not mapped to a category and not included: (b) LIC or other insurance Policies: 13,00,000."
+    liabilities:
+      value: 2709000
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2018-2019
+          spouse: 53464
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2017-2018
+          spouse: 46626
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          spouse: 8690
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2015-2016
+          spouse: 20015
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2014-2015
+          spouse: 58768
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 5
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Pending"
+        as_of: "2019"
+        checked: 2026-12-05
+      convicted_count:
+        value: 2
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Convicted"
+        as_of: "2019"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CC No.49/2018
+            court: Addl.CJM COURT Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '109/2017, Palakkad Town South Police Station'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: ST 1280/2017
+            court: JFCM-1 Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '257/2017, Kasaba Police Station Palakkad'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No.89/2017
+            court: CJM COURT Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 3"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '428/2017, Palakkad Town South Police Station'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: FIR 87/2019, Palakkad Town South Police Station
+            court: JFCM 3 Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "145"
+                description: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 4"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '87/2019, Palakkad Town South Police Station'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No.268/2017, Crime No. 8/17 TOWN NORTH PS PALLAKAD
+            court: JFCM-II Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: Fine 600 Rs
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 1"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: CC No.751/2018 Crime No.512/2018 SOUTH PLOICE STATION PALLKAD
+            court: JFCM-III Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: null
+            status: convicted
+            sentence: Fine 1000 Rs
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: V K Sreekandan, Palakkad"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9254
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 2"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Other Details / Other Acts as declared: 'Section- 3,4, 6 OF KPRAW'. Descriptions are MyNeta's wording of the sections."
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Palakkad
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+      tier: 2
+    education:
+      value:
+        qualification: BA (History) from Shobid University, Meerut
+        year: "2013"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'BA (History) from Shobid University, Meerut, 2013'. MyNeta category: Graduate."
+    occupation_self:
+      value: Public Worker (Member of Parliament)
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: College Teacher
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Salary, allowances and other benefits as a Member of Parliament. Spouse: Salary as College Teacher. Dependent: NIL."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 5296358
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      immovable:
+        value: 7125000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 12421358
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 70000
+          bank_deposits: 376357
+          vehicles: 3987599
+          jewellery: 1450000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other. Rows not mapped to a category and not included: (b) LIC or other insurance Policies: 7,00,000. MyNeta's 'Gross Total Value (as per Affidavit)' row shows 52,96,358 (the figure recorded as movable total) but its 'Totals (Calculated as Sum of Values)' row shows 65,83,956; the two differ on MyNeta's page and the difference is not explained there."
+    liabilities:
+      value: 5462812
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2023-2024
+          self: 444000
+          spouse: 738000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Pending"
+        as_of: "2024"
+        checked: 2026-12-05
+      convicted_count:
+        value: 4
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Convicted"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CC 877/19
+            court: JFCM -III Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "145"
+                description: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '109/17, Palakkad Town South Police Station'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: ST 1280/2017
+            court: JFCM -I Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "288"
+                description: Negligent conduct with respect to pulling down or repairing buildings
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: Fine and imprisonment till dismissal of the court
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: CC 89/2017
+            court: CJM Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: Fine and imprisonment till dismissal of the court
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: CC 506/2019
+            court: JFCM -III Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "145"
+                description: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: Fine and imprisonment till dismissal of the court
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 3"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Other Details / Other Acts as declared: 'Section 4, 5 Kerala Publicway Restriction of assembly and Procession Act 51C (KPRAP-ACT)'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 268/2017
+            court: JFCM -II Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: Fine and imprisonment till dismissal of the court
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: V K Sreekandan, Palakkad"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2305
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 4"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+asset_change:
+  - value: 6064959
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2024 minus 2019)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total

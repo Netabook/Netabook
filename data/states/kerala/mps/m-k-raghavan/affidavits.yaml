@@ -1,0 +1,537 @@
+affidavits:
+  - election_year: 2019
+    house: lok_sabha
+    constituency: Kozhikode
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+      tier: 2
+    education:
+      value:
+        qualification: B.A Mysore University
+        year: "1979"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+        tier: 2
+        locator: Educational Details
+      as_of: "2019"
+      checked: 2026-12-05
+      note: "Declared: 'B.A Mysore University in 1979'. MyNeta category: Graduate."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+        tier: 2
+        locator: Self Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Pension
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Salary as Member of Parliament. Spouse: Pension. Dependent: Nil."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2019"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 5402009
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      immovable:
+        value: 7100000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      total:
+        value: 12502009
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2019"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 18000
+          bank_deposits: 1900587
+          investments: 543350
+          vehicles: 2167079
+          jewellery: 325000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2019"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (b) LIC or other insurance Policies: 4,25,000. MyNeta shows 'Gross Total Value (as per Affidavit)' Rs 54,02,009 and 'Totals (Calculated as Sum of Values)' Rs 53,79,016; the difference is in the page, and no figure here was adjusted."
+    liabilities:
+      value: 3174805
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2017-2018
+          self: 609062
+          spouse: 444030
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          self: 641350
+          spouse: 636438
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2015-2016
+          self: 634019
+          spouse: 942402
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2014-2015
+          self: 600000
+          spouse: 637391
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2013-2014
+          self: 600000
+          spouse: 603004
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: FIR 180/2019, Kannaur Town Police Station
+            sections:
+              - act: Indian Penal Code
+                section: "409"
+                description: Criminal breach of trust by public servant, or by banker, merchant or agent
+              - act: Indian Penal Code
+                section: "420"
+                description: Cheating and dishonestly inducing delivery of property
+              - act: Indian Penal Code
+                section: "468"
+                description: Forgery for purpose of cheating
+              - act: Indian Penal Code
+                section: "471"
+                description: Using as genuine a forged document or electronic record
+              - act: Indian Penal Code
+                section: 120B
+                description: Punishment of criminal conspiracy
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M K Raghavan, Kozhikode"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9217
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '180/2019, Kannaur Town Police Station'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section PC 13(1)d r/w (2)d'. Descriptions are MyNeta's wording of the sections."
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Kozhikode
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+      tier: 2
+    education:
+      value:
+        qualification: B.A - Mysore University-
+        year: "1979"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'B.A - Mysore University-1979'. MyNeta category: Graduate."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Pensioner
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Salary(Member of Parliment). Spouse: Pensioner. Dependent: NA."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 4236775
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      immovable:
+        value: 20700000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 24936775
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 23000
+          bank_deposits: 1903003
+          investments: 839772
+          vehicles: 651000
+          jewellery: 520000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (b) LIC or other insurance Policies: 3,00,000."
+    liabilities:
+      value: 12600000
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2022-2023
+          self: 1200000
+          spouse: 635252
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 1170000
+          spouse: 606409
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 870000
+          spouse: 492050
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 1100000
+          spouse: 541591
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2018-2019
+          self: 1150000
+          spouse: 467726
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 4
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: FIR 414/2019, Nadakav Police Station
+            sections:
+              - act: Indian Penal Code
+                section: 171C
+                description: Undue influence at elections
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '414/2019, Nadakav Police Station'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section- 13(1)(a) of Prevention of Corruption Act 1988'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: ST.1787/2020
+            court: JFCM IV Kozhikode
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+              - act: Indian Penal Code
+                section: "336"
+                description: Act endangering life or personal safety of others
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1425/2020, Nadakav Police Station'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Section- 4(2)(d) R/W 5,4(2)e R/W 3 (e) of KEDO 2020'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 474/2023
+            court: JFCM I Kozhikode
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "145"
+                description: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "290"
+                description: Punishment for public nuisance in cases not otherwise provided for
+              - act: Indian Penal Code
+                section: "291"
+                description: Continuance of nuisance after injunction to discontinue
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 3"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '788/2022, Town Police Station'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Section- 77(b) 121 of KP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: FIR 186/2019, Kannur Police Station
+            sections:
+              - act: Indian Penal Code
+                section: "409"
+                description: Criminal breach of trust by public servant, or by banker, merchant or agent
+              - act: Indian Penal Code
+                section: "420"
+                description: Cheating and dishonestly inducing delivery of property
+              - act: Indian Penal Code
+                section: "268"
+                description: Public nuisance
+              - act: Indian Penal Code
+                section: "471"
+                description: Using as genuine a forged document or electronic record
+              - act: Indian Penal Code
+                section: 120B
+                description: Punishment of criminal conspiracy
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M K Raghavan, Kozhikode"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=1855
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 4"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '186/2019, Kannur Police Station'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+asset_change:
+  - value: 12434766
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2024 minus 2019)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total

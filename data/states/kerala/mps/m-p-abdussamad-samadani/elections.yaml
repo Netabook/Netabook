@@ -1,0 +1,50 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Ponnani
+      party: IUML
+      result: won
+      votes: 562516
+      vote_pct: 55.16
+      margin: 235760
+      position: 1
+      turnout_pct: 69.78
+      electors: 1471260
+      nota_votes: 6561
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-7 (Kerala, Ponnani-GEN): Electors Total, Polling Percentage, NOTA, Result Winner, Margin"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: Votes (562516) and vote share over total valid votes polled (55.16%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls), row Kerala / Ponnani / DR. M.P ABDUSSAMAD SAMADANI. Position 1 = 'Winner' row in Report 32.
+  - value:
+      year: 2021
+      house: lok_sabha
+      constituency: "Malappuram : Bye Election On 06-04-2021"
+      party: IUML
+      result: won
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2021"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."
+  - value:
+      year: 2011
+      house: assembly
+      constituency: Kottakkal
+      party: ML
+      result: won
+    source:
+      name: "MyNeta (ADR), Kerala 2011 affidavit: M P Abdussamad Samadani, Kottakkal"
+      url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=247
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2011"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."

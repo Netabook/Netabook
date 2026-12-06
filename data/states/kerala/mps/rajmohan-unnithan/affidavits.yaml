@@ -1,0 +1,693 @@
+affidavits:
+  - election_year: 2016
+    house: assembly
+    constituency: Kundara
+    document:
+      name: "MyNeta (ADR), Kerala 2016 affidavit: Rajmohan Unnithan, Kundara"
+      url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=19
+      tier: 2
+    education:
+      value:
+        qualification: B.A.(Economics) in 1976 from S.N.College Kollam University of Kerala
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: Rajmohan Unnithan, Kundara"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=19
+        tier: 2
+        locator: Educational Details
+      as_of: "2016"
+      checked: 2026-12-05
+      note: "Declared: 'B.A.(Economics) in 1976 from S.N.College Kollam University of Kerala'. MyNeta category: Graduate."
+    occupation_self:
+      value: PUBLIC SERVICE
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: Rajmohan Unnithan, Kundara"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=19
+        tier: 2
+        locator: Self Profession
+      as_of: "2016"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: ADMINISTRATIVE OFFICER, RAJIV GANDHI CENTRE FOR BIOTECHNOLOGY, TRIVANDRUM
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: Rajmohan Unnithan, Kundara"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=19
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2016"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 4213838.01
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Rajmohan Unnithan, Kundara"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=19
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2016"
+        checked: 2026-12-05
+        note: Each figure is recorded as shown on the page. The movable table is embedded in the page as a packed script; the figure is the 'Gross Total Value (as per Affidavit)' row, total column (Rs 42,13,838.01). The page's own 'Totals (Calculated as Sum of Values)' row shows Rs 43,54,454.01.
+      immovable:
+        value: 13780000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Rajmohan Unnithan, Kundara"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=19
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2016"
+        checked: 2026-12-05
+      total:
+        value: 17993838
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Rajmohan Unnithan, Kundara"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=19
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2016"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 126000
+          bank_deposits: 670954.01
+          vehicles: 995000
+          jewellery: 2337500
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Rajmohan Unnithan, Kundara"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=19
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2016"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other. Rows not mapped to a category and not included: (b) LIC or other insurance Policies: 2,25,000. The page's 'Totals (Calculated as Sum of Values)' row shows Rs 43,54,454.01 and its 'Gross Total Value (as per Affidavit)' row shows Rs 42,13,838.01."
+    liabilities:
+      value: 1810551
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: Rajmohan Unnithan, Kundara"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=19
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2016"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: Rajmohan Unnithan, Kundara"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=19
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2016"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2014-2015
+          spouse: 871890
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Rajmohan Unnithan, Kundara"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=19
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2016"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Rajmohan Unnithan, Kundara"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=19
+          tier: 2
+          locator: "Crime-O-Meter: No criminal cases"
+        as_of: "2016"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Rajmohan Unnithan, Kundara"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=19
+          tier: 2
+          locator: "Details of Criminal Cases: no criminal cases"
+        as_of: "2016"
+        checked: 2026-12-05
+      items: []
+  - election_year: 2019
+    house: lok_sabha
+    constituency: Kasaragod
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+      tier: 2
+    education:
+      value:
+        qualification: B.A. (Economics) from S.N. College, Kollam University of Kerala
+        year: "1976"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+        tier: 2
+        locator: Educational Details
+      as_of: "2019"
+      checked: 2026-12-05
+      note: "Declared: 'B.A. (Economics) from S.N. College, Kollam University of Kerala in 1976'. MyNeta category: Graduate."
+    occupation_self:
+      value: SOCIAL WORKER
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+        tier: 2
+        locator: Self Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Central Govt Sarvant,  Senior Administrative office, Rajiv Gandhi Centre fro Bio-Technology, Jagathy, Trivandrum-14
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: NO. Spouse: Salary (Central Government Servant). Dependent: Dependent 1-Salary (Pvt Firm), Dependent-2-Salary (Pvt Firm), Dependent-3- Salary (Self Employed Income)."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2019"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 4890257
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      immovable:
+        value: 16680000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      total:
+        value: 21570257
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2019"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 126000
+          bank_deposits: 480926
+          vehicles: 1521475
+          jewellery: 2500000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2019"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 1,61,855; (b) LIC or other insurance Policies: 1,00,000. The page's 'Totals (Calculated as Sum of Values)' row shows Rs 48,90,256 and its 'Gross Total Value (as per Affidavit)' row shows Rs 48,90,257."
+    liabilities:
+      value: 862257
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2018-2019
+          spouse: 1684103
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2017-2018
+          spouse: 1082519
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          spouse: 1024000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2015-2016
+          spouse: 955006
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2014-2015
+          spouse: 871890
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CC 2227/2017
+            court: Judical First Class Magistrate Court-I, Cherthala
+            sections:
+              - act: Indian Penal Code
+                section: "500"
+                description: Punishment for Defamation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Rajmohan Unnithan, Kasaragod"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8824
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Kasaragod
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+      tier: 2
+    education:
+      value:
+        qualification: Pre-Degree Course, Bachelor of Arts ( Economics) Course completed during 1976, sree Narayana College, Kollam, University of Kerala
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'Pre-Degree Course, Bachelor of Arts ( Economics) Course completed during 1976, sree Narayana College, Kollam, University of Kerala'. MyNeta category: Graduate."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Senior Administrative Officer (Rtd), Rajiv Gandhi Centre for Bio-Technology, Jagathy, Thiruvananthapuram-14
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Member of Parliament. Spouse: Pensioner. Dependent: NIL."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 15752135
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      immovable:
+        value: 16680000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 32432135
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 30000
+          bank_deposits: 5227716
+          investments: 1596000
+          vehicles: 2688088
+          jewellery: 4399200
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (b) LIC or other insurance Policies: 18,41,131. The page's 'Totals (Calculated as Sum of Values)' row shows Rs 1,57,82,135 and its 'Gross Total Value (as per Affidavit)' row shows Rs 1,57,52,135."
+    liabilities:
+      value: 678829
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2022-2023
+          self: 990000
+          spouse: 693070
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 1031070
+          spouse: 604790
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 716250
+          spouse: 640700
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 840000
+          spouse: 775720
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2018-2019
+          spouse: 1684103
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 4
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Pending (serials 1 to 4)"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "MyNeta's Crime-O-Meter shows 'Number of Criminal Cases: 6', which is the 4 cases listed under 'Cases where Pending' and the 2 under 'Cases where Convicted'."
+      convicted_count:
+        value: 2
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Convicted"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CC.No.974/2023
+            court: JFCM-1, Kottayam
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "145"
+                description: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "447"
+                description: Punishment for criminal trespass
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1642/2023, Kottayam East Police Station, Kottayam'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC.No.104/2021
+            court: Addl. Chief Judicial Magistrate for MPs and MLAs Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '425/2021, Harbour Police Station, Ernakulam'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Section 4(2)(e) & 5 of Kerala Epidemic Diseases Ordinance 2020'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC.No.873/2019
+            court: Judicial First Class Magistrate Court-III, Palakkad
+            sections:
+              - act: Indian Penal Code
+                section: 354A
+                description: Sexual harassment (unwelcome physical contact,advances,demand,request for sexual favours, showing pornography, sexually coloured remark)
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 3"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1026/2018, Town South Police Station, Palakkad'. Charges framed: 'No'. IPC sections as declared: '354A, (1), (IV), (2)'; 354A is recorded as a section, the entries '(1)', '(IV)' and '(2)' are not recorded. Description is the wording on the MyNeta page (Brief Details of IPC / BNS)."
+        - value:
+            case_number: CC.No.2227/2017
+            court: Judicial First Class Magistrate Court-I, Cherthala
+            sections:
+              - act: Indian Penal Code
+                section: "500"
+                description: Punishment for Defamation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 4"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 134/2023
+            court: Judicial First Class Magistrate Court, Ambalapuzha
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "145"
+                description: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+            charges_framed: null
+            status: convicted
+            sentence: Fine. Rs.800
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Other Details / Other Acts as declared: 'Section 4(2)(a), 4(2)(e), 4(2) (f), Section 5 of Kerala Epidemic Diseases Ordinance'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 187/2019
+            court: Judicial First Class Magistrate Court-III, Kollam
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: Fine. Rs.500
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Rajmohan Unnithan, Kasaragod"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2287
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+asset_change:
+  - value: 3576419
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2019 minus 2016)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total
+  - value: 10861878
+    derived: true
+    formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2024 minus 2019)
+    inputs:
+      - affidavits[2].assets.total
+      - affidavits[1].assets.total

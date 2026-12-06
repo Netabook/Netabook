@@ -1,0 +1,2058 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      value: 80
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2024-06-24 to 2026-12-03."
+    attendance_state_avg:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      value: 22
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 35, national average 21.7.
+    questions_count:
+      value: 129
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 141, national average 120. Sansad questions search returns 127 questions for this member in the 18th Lok Sabha; those 127 are listed below.
+    private_bills_count:
+      value: 0
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 1.4, national average 0.4.
+    questions:
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Education
+          subject: Revision of NCERT Textbook
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU56_I8j3Di.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 56, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Education
+          subject: Kendriya Vidyalayas in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU165_w1uKZo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 165.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Statistics and Programme Implementation
+          subject: Increasing MPLAD Funds
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU261_lyWtk2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 261, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Railways
+          subject: Train Service in Shornur-Mangalore Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU313_XrRtA6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 313.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Railways
+          subject: No Stoppage in Malappuram District on Shornur Mangalore Line
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU417_g0dIxn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 417.
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Flight Cancellation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU531_gJoM7W.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 531.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Training to Healthcare Professionals
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU765_Dyi36B.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 765.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Lack of Functional Dialysis Machines
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU886_e9r1qe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 886.
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Education
+          subject: Breach of Confidentiality of Exams by NTA
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1000_L6571Z.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 1000.
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Impact of Climate Change on Agriculture
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1164_9uQbzo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1164.
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Sea Turbulence
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1358_ZEbUBq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1358.
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Railways
+          subject: Pathetic Condition of Railway Porters
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1474_h3habK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1474.
+      - value:
+          date: 2024-08-01
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Flight Services to Gulf Countries
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1634_EoPxmc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 1634.
+      - value:
+          date: 2024-08-01
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Public Vehicle Scrap Policy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1824_YeT2V9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 1824.
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Extension of National Waterways-3
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1909_5xcnoO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 1909, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: External Affairs
+          subject: Indian Expatriates trapped in Foreign
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1949_dYk49N.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 1949.
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: To Develop Football in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2121_5Jj6Eb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2121.
+      - value:
+          date: 2024-08-06
+          type: unstarred
+          ministry: Rural Development
+          subject: Improvement in Financial Management System of MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2402_2lo8rS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-08-06
+        checked: 2026-12-05
+        note: Question No. 2402.
+      - value:
+          date: 2024-08-07
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Hate Speech Incidents
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2618_CYMjAn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-08-07
+        checked: 2026-12-05
+        note: Question No. 2618.
+      - value:
+          date: 2024-08-08
+          type: unstarred
+          ministry: Jal Shakti
+          subject: NRCP in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2763_vIdc68.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-08-08
+        checked: 2026-12-05
+        note: Question No. 2763.
+      - value:
+          date: 2024-08-08
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Infrastructure Deficiencies in NH-66
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2981_Ssey6g.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-08-08
+        checked: 2026-12-05
+        note: Question No. 2981.
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: External Affairs
+          subject: Rehabilitation of Indians Returning from GCC Countries
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2994_GIfVqj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 2994.
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Development of Minor ports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3186_woYu2z.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 3186.
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Food Insecurity
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU314_5hhDzZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 314, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Minority Affairs
+          subject: PM New 15-Point Programme for Welfare of Minorities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU324_nDM7pY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 324, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Statistics and Programme Implementation
+          subject: Increase MPLAD Fund
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU325_Ps6cju.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 325.
+      - value:
+          date: 2024-11-28
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: National Highways Projects in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU472_YtGfnn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 472.
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Women and Child Development
+          subject: SANKALP Initiative
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU738_5vJnh0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 738, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: External Affairs
+          subject: Vacancy in Passport Offices
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU743_mFmDTE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 743, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Namo Drone Didi Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU754_mgFMX9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 754, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Supply of medicines to Jan Aushadhi Kendras
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU915_27yAmh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 915, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Finance
+          subject: Credit Support to MSMEs under Mudra Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1023_re78BZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 1023, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Measures to Promote Biofertilizers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1210_4S7nqw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1210, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Climate Change and Livelihood of Fishermen
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1214_b2B2I0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1214.
+      - value:
+          date: 2024-12-04
+          type: unstarred
+          ministry: Communication
+          subject: Rollout of 5G Network
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1440_8H3LGi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-04
+        checked: 2026-12-05
+        note: Question No. 1440, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-12-04
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Cases of Misinformation and Fake News
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1536_K1IUkQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-04
+        checked: 2026-12-05
+        note: Question No. 1536, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-05
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Expansion of existing Airports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1689_uKFZaB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-05
+        checked: 2026-12-05
+        note: Question No. 1689, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-12-09
+          type: unstarred
+          ministry: Education
+          subject: Implementation of PM SHRI Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2110_TsTVO4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-09
+        checked: 2026-12-05
+        note: Question No. 2110, asked jointly with 8 other member(s).
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: National Logistics Policy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2467_JvNsOC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2467.
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Earth Sciences
+          subject: Deaths due to Extreme Weather Events in the Country
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2532_1PqEQM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2532, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-12
+          type: unstarred
+          ministry: Power
+          subject: Uniform Protection Protocol
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2849_sjJwuh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-12
+        checked: 2026-12-05
+        note: Question No. 2849.
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: Women and Child Development
+          subject: One Stop Centre
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3087_mKKr8d.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 3087, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-12-16
+          type: unstarred
+          ministry: Education
+          subject: Internet Facility in Schools
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3325_VRtBx2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-16
+        checked: 2026-12-05
+        note: Question No. 3325, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-17
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Implementation of Agristack under DPI Initiative
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3540_cga5Hl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-17
+        checked: 2026-12-05
+        note: Question No. 3540, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-12-17
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Climate Change on the Livelihood of Fishermen
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3587_Im4t48.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-17
+        checked: 2026-12-05
+        note: Question No. 3587.
+      - value:
+          date: 2024-12-18
+          type: unstarred
+          ministry: Minority Affairs
+          subject: PM Jan Vikas Karyakram in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3724_Axbh9C.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-18
+        checked: 2026-12-05
+        note: Question No. 3724.
+      - value:
+          date: 2024-12-19
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Access to Regular Supply of Drinking Water
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3929_KwDjbH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2024-12-19
+        checked: 2026-12-05
+        note: Question No. 3929, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Projects under AMRUT 2.0 Scheme in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU493_0bYu1D.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 493.
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Funds under PVTG Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU649_WlhLpQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 649, asked jointly with 8 other member(s).
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Expansion of Rajiv Gandhi Institute of Petroleum Technology
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU680_RNXQMv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 680.
+      - value:
+          date: 2025-02-07
+          type: unstarred
+          ministry: External Affairs
+          subject: Official Language status for Hindi in the UN
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU726_VXm3kr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-02-07
+        checked: 2026-12-05
+        note: Question No. 726.
+      - value:
+          date: 2025-02-10
+          type: unstarred
+          ministry: Culture
+          subject: Ancient Martial Art 'Kalaripayattu'
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU967_3rexkc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-02-10
+        checked: 2026-12-05
+        note: Question No. 967.
+      - value:
+          date: 2025-02-11
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Climate-Resilient Agriculture
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1156_jgbrL8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-02-11
+        checked: 2026-12-05
+        note: Question No. 1156.
+      - value:
+          date: 2025-02-13
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Ethanol Blended Fuel
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1486_vrsHa6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-02-13
+        checked: 2026-12-05
+        note: Question No. 1486.
+      - value:
+          date: 2025-03-10
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Regulation of Working Hours
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1701_yeHeS8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-03-10
+        checked: 2026-12-05
+        note: Question No. 1701.
+      - value:
+          date: 2025-03-11
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Funds Released for PM-AASHA
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1941_eEcBji.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-03-11
+        checked: 2026-12-05
+        note: Question No. 1941.
+      - value:
+          date: 2025-03-12
+          type: unstarred
+          ministry: New and Renewable Energy
+          subject: Regulatory Disparity in Green Hydrogen Trade
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2083_ZQVi4q.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-03-12
+        checked: 2026-12-05
+        note: Question No. 2083.
+      - value:
+          date: 2025-03-13
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: FoBs on NH-66
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2449_JLoftr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-03-13
+        checked: 2026-12-05
+        note: Question No. 2449.
+      - value:
+          date: 2025-03-17
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Uses of Psychotropic Drugs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2584_KAFCZU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-03-17
+        checked: 2026-12-05
+        note: Question No. 2584.
+      - value:
+          date: 2025-03-19
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Inclusion of Millets in PDS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3215_eQXXuf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-03-19
+        checked: 2026-12-05
+        note: Question No. 3215.
+      - value:
+          date: 2025-03-20
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Natural Gas Exploration in Kerala-Konkan Offshore Block
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3225_9LYdz8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-03-20
+        checked: 2026-12-05
+        note: Question No. 3225.
+      - value:
+          date: 2025-03-21
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Rising Cases of Depression Among Youth
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3539_fXtJbo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-03-21
+        checked: 2026-12-05
+        note: Question No. 3539.
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Tourism
+          subject: Plastic Pollution in Eco-Tourism Centers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3744_dW9alS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3744.
+      - value:
+          date: 2025-03-25
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Quantity of Groundnut procured in Gujarat and Karnataka
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3934_qBYoXF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-03-25
+        checked: 2026-12-05
+        note: Question No. 3934, asked jointly with 4 other member(s).
+      - value:
+          date: 2025-03-25
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Progress of Doubling the Farmers' Income
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4063_SzvvXi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-03-25
+        checked: 2026-12-05
+        note: Question No. 4063.
+      - value:
+          date: 2025-03-26
+          type: unstarred
+          ministry: New and Renewable Energy
+          subject: Green Hydrogen Production
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4142_B5o3le.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-03-26
+        checked: 2026-12-05
+        note: Question No. 4142.
+      - value:
+          date: 2025-03-27
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Progress in Offshore and Unconventional Hydrocarbons under HELP
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4397_AHH2mo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-03-27
+        checked: 2026-12-05
+        note: Question No. 4397.
+      - value:
+          date: 2025-03-28
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Challenges in Malaria Vaccination Deployment
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4622_zTALLd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 4622.
+      - value:
+          date: 2025-04-01
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Stray Dogs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4870_9YFpWw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-04-01
+        checked: 2026-12-05
+        note: Question No. 4870, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-04-01
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Decline of Pepper Cultivation in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4889_tbDyLr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-04-01
+        checked: 2026-12-05
+        note: Question No. 4889.
+      - value:
+          date: 2025-04-02
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Impact of Online Gambling
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5200_lnmGfu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-04-02
+        checked: 2026-12-05
+        note: Question No. 5200.
+      - value:
+          date: 2025-04-03
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Promotion of Tribal Handicrafts
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5373_sfiQOh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-04-03
+        checked: 2026-12-05
+        note: Question No. 5373.
+      - value:
+          date: 2025-04-04
+          type: unstarred
+          ministry: Law and Justice
+          subject: Linking of Aadhaar with EPIC
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5530_brr71b.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-04-04
+        checked: 2026-12-05
+        note: Question No. 5530.
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Classification of Gig Workers in PLFS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU118_ZLE58T.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 118.
+      - value:
+          date: 2025-07-23
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Global Risks Report 2025
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU592_X3vFN6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-07-23
+        checked: 2026-12-05
+        note: Question No. 592.
+      - value:
+          date: 2025-07-24
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Decline in Groundwater Levels in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU805_u23nf8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-07-24
+        checked: 2026-12-05
+        note: Question No. 805.
+      - value:
+          date: 2025-07-25
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Infrastructure Deficiencies in Government Hospitals for Organ Transplants
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1023_8fpVHD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-07-25
+        checked: 2026-12-05
+        note: Question No. 1023.
+      - value:
+          date: 2025-07-28
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Ethical Culling/Sterilization Policy for Overpopulated Wild Species
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1287_2Aaqmp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-07-28
+        checked: 2026-12-05
+        note: Question No. 1287.
+      - value:
+          date: 2025-07-29
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Persistence of Manual Scavenging
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1521_U4BiUl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-07-29
+        checked: 2026-12-05
+        note: Question No. 1521.
+      - value:
+          date: 2025-07-30
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Household-Level Food Waste
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1685_cA8Ywa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-07-30
+        checked: 2026-12-05
+        note: Question No. 1685.
+      - value:
+          date: 2025-07-31
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Targets of Ethanol Blending Programme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1885_FLRHmz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-07-31
+        checked: 2026-12-05
+        note: Question No. 1885.
+      - value:
+          date: 2025-08-01
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Trial of Dengue Vaccine
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2165_Je5ddc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-08-01
+        checked: 2026-12-05
+        note: Question No. 2165, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-08-04
+          type: unstarred
+          ministry: Finance
+          subject: Financial Inclusion to Poor People
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2476_v49rRU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-08-04
+        checked: 2026-12-05
+        note: Question No. 2476.
+      - value:
+          date: 2025-08-12
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Unavailability of Safety Gear to Sanitation Workers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3793_1OAtGN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-08-12
+        checked: 2026-12-05
+        note: Question No. 3793.
+      - value:
+          date: 2025-08-19
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Lack of Safety Gear for Sanitation Workers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4153_IIkQt7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-08-19
+        checked: 2026-12-05
+        note: Question No. 4153.
+      - value:
+          date: 2025-08-21
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Mechanisation of Sewer Cleaning Operations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4674_Fel0o1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-08-21
+        checked: 2026-12-05
+        note: Question No. 4674.
+      - value:
+          date: 2025-12-01
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Presence of Microplastics in Rivers, Lakes and Coastal Waters
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU99_jmSt0t.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-12-01
+        checked: 2026-12-05
+        note: Question No. 99.
+      - value:
+          date: 2025-12-02
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Excessive Fishing
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU322_qvlkTj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-12-02
+        checked: 2026-12-05
+        note: Question No. 322.
+      - value:
+          date: 2025-12-04
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Heavy Metal Contamination of Groundwater
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU713_EZC7UI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-12-04
+        checked: 2026-12-05
+        note: Question No. 713.
+      - value:
+          date: 2025-12-08
+          type: unstarred
+          ministry: Education
+          subject: Artificial Intelligence in Rural Government Schools
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1324_seQy3I.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-12-08
+        checked: 2026-12-05
+        note: Question No. 1324.
+      - value:
+          date: 2025-12-09
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Support for Mixed Farming
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1460_WfJQxE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-12-09
+        checked: 2026-12-05
+        note: Question No. 1460.
+      - value:
+          date: 2025-12-10
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Harmful Content on Social Media Platforms
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1684_r3g02c.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-12-10
+        checked: 2026-12-05
+        note: Question No. 1684.
+      - value:
+          date: 2025-12-11
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Mechanism for Investigation of Aircraft Accidents
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1931_Lqpn0M.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-12-11
+        checked: 2026-12-05
+        note: Question No. 1931.
+      - value:
+          date: 2025-12-12
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Empanelment of Hospitals under Ayushman Bharat Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2213_K0hT4o.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-12-12
+        checked: 2026-12-05
+        note: Question No. 2213.
+      - value:
+          date: 2025-12-15
+          type: unstarred
+          ministry: Tourism
+          subject: Development of Coastal Circuit in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2478_Bgiutd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-12-15
+        checked: 2026-12-05
+        note: Question No. 2478.
+      - value:
+          date: 2025-12-16
+          type: unstarred
+          ministry: Rural Development
+          subject: Namo Drone Didi Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2540_lhHekv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-12-16
+        checked: 2026-12-05
+        note: Question No. 2540.
+      - value:
+          date: 2025-12-17
+          type: unstarred
+          ministry: Earth Sciences
+          subject: Salinisation of Coastal Regions in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2874_PrFW6I.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-12-17
+        checked: 2026-12-05
+        note: Question No. 2874.
+      - value:
+          date: 2025-12-18
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Functioning of EMRS in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3131_3W6GtO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2025-12-18
+        checked: 2026-12-05
+        note: Question No. 3131.
+      - value:
+          date: 2026-02-03
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Evaluation of the Make in India Initiative’s Impact on Manufacturing
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU570_lplLvs.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-02-03
+        checked: 2026-12-05
+        note: Question No. 570.
+      - value:
+          date: 2026-02-05
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Adi Vani App and Tribal Welfare in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU988_yAOo3q.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-02-05
+        checked: 2026-12-05
+        note: Question No. 988.
+      - value:
+          date: 2026-02-09
+          type: unstarred
+          ministry: Education
+          subject: Filling up of Faculty Vacancies in Higher Education Institutions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1476_5aEBKu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-02-09
+        checked: 2026-12-05
+        note: Question No. 1476, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-02-11
+          type: unstarred
+          ministry: Communications
+          subject: Proposed closure of Payyanangadi Post Office in Tirur and Tanur Nagaram Branch Post Office, Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1910_f2YK52.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-02-11
+        checked: 2026-12-05
+        note: Question No. 1910.
+      - value:
+          date: 2026-03-11
+          type: unstarred
+          ministry: Personnel, Public Grievances and Pensions
+          subject: Use of Artificial Intelligence in Central Government Ministries/Departments
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2992_0bEV6x.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-03-11
+        checked: 2026-12-05
+        note: Question No. 2992.
+      - value:
+          date: 2026-03-12
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Inter-State River Water Disputes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3317_mKSWbR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-03-12
+        checked: 2026-12-05
+        note: Question No. 3317.
+      - value:
+          date: 2026-03-13
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Cases of Life Style Diseases
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3466_YLhfE8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-03-13
+        checked: 2026-12-05
+        note: Question No. 3466.
+      - value:
+          date: 2026-03-17
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Initiatives for the Enhancing Farmers Income
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4057_iocdLD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-03-17
+        checked: 2026-12-05
+        note: Question No. 4057.
+      - value:
+          date: 2026-03-18
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Excessive Added Sugar in Soft Drinks and Consumer Safety
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4205_Dl2jCJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-03-18
+        checked: 2026-12-05
+        note: Question No. 4205.
+      - value:
+          date: 2026-03-19
+          type: unstarred
+          ministry: Food Processing Industries
+          subject: Job Opportunities in Food Processing Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4494_tzGkJv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-03-19
+        checked: 2026-12-05
+        note: Question No. 4494.
+      - value:
+          date: 2026-03-20
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Distribution of Fertilizer Subsidy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4773_nX2Oee.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-03-20
+        checked: 2026-12-05
+        note: Question No. 4773.
+      - value:
+          date: 2026-03-23
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Protection of Interests of Investors
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4935_375SkZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 4935.
+      - value:
+          date: 2026-03-24
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Enhancement in Agricultural Infrastructure
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5174_6fERsG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-03-24
+        checked: 2026-12-05
+        note: Question No. 5174.
+      - value:
+          date: 2026-03-27
+          type: unstarred
+          ministry: Ayush
+          subject: Promotion of Ayurveda
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5540_jumKTd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-03-27
+        checked: 2026-12-05
+        note: Question No. 5540.
+      - value:
+          date: 2026-03-30
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Protection of Investors
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5857_44rIAm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-03-30
+        checked: 2026-12-05
+        note: Question No. 5857.
+      - value:
+          date: 2026-04-01
+          type: unstarred
+          ministry: Atomic Energy
+          subject: Development in Nuclear Energy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5984_BIabQP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-04-01
+        checked: 2026-12-05
+        note: Question No. 5984.
+      - value:
+          date: 2026-04-01
+          type: unstarred
+          ministry: Coal
+          subject: Transparency in Coal Block Auction
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6181_xLtwnk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-04-01
+        checked: 2026-12-05
+        note: Question No. 6181.
+      - value:
+          date: 2026-04-02
+          type: unstarred
+          ministry: Food Processing Industries
+          subject: New Policy to Promote Food Processing Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6362_ACO8BB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-04-02
+        checked: 2026-12-05
+        note: Question No. 6362.
+      - value:
+          date: 2026-07-28
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Traditional Fisheries
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1396_Luu3bW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-07-28
+        checked: 2026-12-05
+        note: Question No. 1396.
+      - value:
+          date: 2026-07-29
+          type: unstarred
+          ministry: Statistics and Programme Implementation
+          subject: Revision of MPLADS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1744_l2YMUj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-07-29
+        checked: 2026-12-05
+        note: Question No. 1744, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-07-30
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Proposed RGIPT Centre in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1961_9izccW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-07-30
+        checked: 2026-12-05
+        note: Question No. 1961.
+      - value:
+          date: 2026-07-31
+          type: unstarred
+          ministry: Ayush
+          subject: Recognition and Integration of Kalarichikitsa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2214_iatJxH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-07-31
+        checked: 2026-12-05
+        note: Question No. 2214.
+      - value:
+          date: 2026-08-04
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: ASCAD
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2626_x7E83i.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-08-04
+        checked: 2026-12-05
+        note: Question No. 2626, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-05
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Proposals for Development of Minorities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2898_2knOoG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-08-05
+        checked: 2026-12-05
+        note: Question No. 2898.
+      - value:
+          date: 2026-08-06
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Financial, Technical and Logistical Assistance to Kerala under AMRUT
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3107_rrCdct.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-08-06
+        checked: 2026-12-05
+        note: Question No. 3107.
+      - value:
+          date: 2026-08-07
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Microplastics in Packaged and Processed Foods
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3226_OdBjxT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-08-07
+        checked: 2026-12-05
+        note: Question No. 3226.
+      - value:
+          date: 2026-08-10
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Dedicated Climate Resilient Ageing Policy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3476_7xZPDF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-08-10
+        checked: 2026-12-05
+        note: Question No. 3476.
+      - value:
+          date: 2026-08-11
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Homes for Beggar
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3735_ZrGil0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-08-11
+        checked: 2026-12-05
+        note: Question No. 3735.
+      - value:
+          date: 2026-08-12
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Maulana Azad Education Foundation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3933_Qvve6v.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: M P Abdussamad Samadani, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+          tier: 1
+        as_of: 2026-08-12
+        checked: 2026-12-05
+        note: Question No. 3933.
+    debates:
+      - value:
+          date: 2024-07-22
+          title: Matters related to coastal erosion along the Arabian sea coast in Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2024-07-22
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-26
+          title: (i) General Discussion on the Budget-2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2024-07-26
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-31
+          title: Regarding difficulties faced by expatriates travelling from Kerala to the GCC Countries
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2024-07-31
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-01
+          title: Discussion on the Demands for Grants Nos. 25 and 26 under the control of the Ministry of Education
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2024-08-01
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-08
+          title: The Bhartiya Vayuyan Vidheyak, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2024-08-08
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-02
+          title: Regarding need to expedite completion of construction work alongwith provision of essential amenities on National Highway No. 66 in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2024-12-02
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-04
+          title: The Railways (Amendment) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2024-12-04
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Supplementary Demands for Grants - First Batch for 2024-25
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-17
+          title: Regarding need for comprehensive scientific and research oriented studies to find the reasons leading to deaths of younger people in the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2024-12-17
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-11
+          title: (i) Supplementary DFGs -Second Batch for 2024-25; (ii) Demands for Excess Grants for 2021-22; (iii) General discussion on the Budget for the State of Manipur for 2025-26; and (iv) DFGs on Account for the State of Manipur for 2025-26. (v) Supplementary DFGs for the State of Manipur for 2024-25
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2025-03-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-26
+          title: The "Tribhuvan" Sahkari University Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2025-03-26
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Regarding situation arising out of eviction drive in Assam
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-08
+          title: Regarding safety and security of minorities
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2025-08-08
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-19
+          title: Regarding need to restore the deleted chapter on Mughal empire and Tipu Sultan in NCERT textbooks
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2025-08-19
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-09
+          title: Discussion on Election Reforms
+          type: LS - Short Duration Discussions (Rule-193)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2025-12-09
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-17
+          title: The Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2025-12-17
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-11
+          title: General Discussion on the Union Budget for 2026-2027
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2026-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-16
+          title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+          type: Demands for Grants
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2026-03-16
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-16
+          title: Regarding need for diplomatic intervention to restore peace in West Asia, safe repatriation of stranded Indian nationals and uninterrupted household LPG supply in the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2026-03-16
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-23
+          title: Regarding need to put in place a Standard Operating Procedure for nationwide rollout of Virtual Autopsy technology in the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2026-07-23
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-27
+          title: Regarding need to address the situation arising out of stray dog menace in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2026-07-27
+        checked: 2026-12-05
+      - value:
+          date: 2026-08-05
+          title: Regarding need to ensure protection of academic ecosystem in Maulana Muhammad Ali Jauhar University in Rampur, Uttar Pradesh
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: M P Abdussamad Samadani"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+          tier: 2
+          locator: Debates (Participated in 22 Debates)
+        as_of: 2026-08-05
+        checked: 2026-12-05
+    bills: []
+    committees:
+      - value:
+          committee: Committee on Communications and Information Technology
+          role: Member
+          from: 2026-09-26
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (M P Abdussamad Samadani)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5532&locale=en
+          tier: 1
+          locator: "'Member, Committee on Communications and Information Technology', period '26 Sep 2026 onwards'"
+        as_of: 2026-09-26
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: India-Algeria Parliamentary Friendship Group
+          role: Member
+          from: 2026-02-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (M P Abdussamad Samadani)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5532&locale=en
+          tier: 1
+          locator: "'Member, India-Algeria Parliamentary Friendship Group', period '25 Feb 2026 onwards'"
+        as_of: 2026-02-25
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on Transport, Tourism and Culture
+          role: Member
+          from: 2024-09-26
+          to: 2026-09-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (M P Abdussamad Samadani)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5532&locale=en
+          tier: 1
+          locator: "'Member, Committee on Transport, Tourism and Culture', period '26-Sep-2024 - 25-Sep-2026'"
+        as_of: 2026-09-25
+        checked: 2026-12-05
+  - lok_sabha: 17
+    attendance_pct:
+      value: 96
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: M.P. Abdussamad Samadani"
+        url: https://prsindia.org/mptrack/17-lok-sabha/mp-abdussamad-samadani
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2019-06-01 to 2024-02-10."
+    attendance_state_avg:
+      value: 83
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: M.P. Abdussamad Samadani"
+        url: https://prsindia.org/mptrack/17-lok-sabha/mp-abdussamad-samadani
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 79
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: M.P. Abdussamad Samadani"
+        url: https://prsindia.org/mptrack/17-lok-sabha/mp-abdussamad-samadani
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    debates_count:
+      value: 32
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: M.P. Abdussamad Samadani"
+        url: https://prsindia.org/mptrack/17-lok-sabha/mp-abdussamad-samadani
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 41, national average 22.3.
+    questions_count:
+      value: 117
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: M.P. Abdussamad Samadani"
+        url: https://prsindia.org/mptrack/17-lok-sabha/mp-abdussamad-samadani
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 166, national average 133.
+    private_bills_count:
+      value: 0
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: M.P. Abdussamad Samadani"
+        url: https://prsindia.org/mptrack/17-lok-sabha/mp-abdussamad-samadani
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 4.1, national average 1.2.

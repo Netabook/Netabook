@@ -1,0 +1,756 @@
+affidavits:
+  - election_year: 2014
+    house: lok_sabha
+    constituency: Kollam
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2014 affidavit: N K Premachandran, Kollam"
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=14
+      tier: 2
+    education:
+      value:
+        qualification: Govt. Law College Thiruvananthapuram, Kerala University
+        year: "1985"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=14
+        tier: 2
+        locator: Educational Details
+      as_of: "2014"
+      checked: 2026-12-05
+      note: "Declared: 'Govt. Law College Thiruvananthapuram, Kerala University in 1985'. MyNeta category: Graduate Professional."
+    occupation_self:
+      value: Advocate
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=14
+        tier: 2
+        locator: Self Profession
+      as_of: "2014"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: lecturer
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=14
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2014"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 11447436
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=14
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2014"
+        checked: 2026-12-05
+      total:
+        value: 16228989
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=14
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2014"
+        checked: 2026-12-05
+    liabilities:
+      value: 3114638
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=14
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2014"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=14
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2014"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2012-2013
+          self: 325129
+          spouse: 481783
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=14
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2014"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=14
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2014"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=14
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2014"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: Case No. 917/2013, Police Act Section 39, Section 03 & 04 in Kerala Public Ways Act, Cantonment Police Station, Thiruvananthapuram, Thiruvananthapuram (dist), Kerala (state), Judicial First Class Magistrate Court No. 3, Thiruvananthapuram
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2014 affidavit: N K Premachandran, Kollam"
+            url: https://www.myneta.info/ls2014/candidate.php?candidate_id=14
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where charges framed, serial 1"
+          as_of: "2014"
+          checked: 2026-12-05
+          note: Declared as 'Date of Framed 13.3.2014'. Listed by MyNeta under 'Cases where charges framed'. Descriptions are MyNeta's wording of the sections.
+  - election_year: 2019
+    house: lok_sabha
+    constituency: Kollam
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+      tier: 2
+    education:
+      value:
+        qualification: LLB Passed in 1985, Govt. Law College Thiruvanathapuram, Kerala University, B.Sc Degree Passed From Fatima Mather Degree College
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+        tier: 2
+        locator: Educational Details
+      as_of: "2019"
+      checked: 2026-12-05
+      note: "Declared: 'LLB Passed in 1985, Govt. Law College Thiruvanathapuram, Kerala University, B.Sc Degree Passed From Fatima Mather Degree College'. MyNeta category: Graduate Professional."
+    occupation_self:
+      value: Advocate
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+        tier: 2
+        locator: Self Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Reader NSS Homeo Medical  College
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: M.P (Salary and Allowances). Spouse: Salary. Dependent: NIL."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2019"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 12300000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      total:
+        value: 17500650
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2019"
+        checked: 2026-12-05
+    liabilities:
+      value: 3270587
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+      note: "The MyNeta page header 'Assets & Liabilities: Liabilities' shows Rs 29,70,587; the 'Grand Total of Liabilities (as per affidavit)' row shows Rs 32,70,587. The row value is recorded."
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2017-2018
+          self: 432340
+          spouse: 1018470
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          self: 408060
+          spouse: 1315620
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2015-2016
+          self: 514590
+          spouse: 682870
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2014-2015
+          self: 858090
+          spouse: 468460
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2013-2014
+          self: 172390
+          spouse: 362080
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 5
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: ST No. 360/19
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '295/2018, Pamba Police Station'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: C.C. No. 295/18
+            court: Special Additional Chief Judicial Magistrate Court (M.P/M.L.A) Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '110/2017, Contonment Police Station Thiruvananthpuram'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 39 r/w 121 K.P.Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: C.C. No. 293/18
+            court: Special Additional Chief Judicial Magistrate Court (M.P/M.L.A) Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 3"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1691/2013, Museum Police Station Thiruvananthpuram City'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 188, 39, 77 r/w 121 K.P. Act.'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: C.C. No.51/18
+            court: Special Additional Chief Judicial Magistrate Court (M.P/M.L.A) Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 4"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '868/2013, Contonment Police Station Thiruvananthpuram'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 39 r/w 121 K.P. Act.'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: C.C. No. 297/18
+            court: Special Additional Chief Judicial Magistrate Court (M.P/M.L.A) Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: N K Premachandran, Kollam"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9099
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 5"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '898/2012, Contonment Police Station Thiruvananthpuram'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 4(1) r/w 121 K.P. Act., 5(1) Noise Pollution Regulation Control Act.'. Descriptions are MyNeta's wording of the sections."
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Kollam
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+      tier: 2
+    education:
+      value:
+        qualification: LLB Degree, 1985, Govt. Law College, Thiruvananthapuram, University Of Kerala
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'LLB Degree, 1985, Govt. Law College, Thiruvananthapuram, University Of Kerala'. MyNeta category: Graduate Professional."
+    occupation_self:
+      value: Advocate
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Reader, ANSS Homoeo Medical College, Kurichi, Kottayam
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Salary & Allowance As Member Of Parliament. Spouse: Salary From Employment. Dependent: Not Applicable."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 23950000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 31194899
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+    liabilities:
+      value: 3800000
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2022-2023
+          self: 864440
+          spouse: 1631440
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 913790
+          spouse: 2123110
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 662270
+          spouse: 1005620
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 932900
+          spouse: 877590
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2018-2019
+          self: 1088540
+          spouse: 1121910
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 5
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CC 1408/2023
+            court: JFCM III, Thrivananthapuram
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1124/2023, Thrivananthapuram City Cantonment PS'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section- 121, 39, 77B Police Act 2010'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 297/2022
+            court: JFCM III Thrivananthapuram
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '253/2022, Cantonment PS, Thrivananthapuram City ,Thrivananthapuram'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Kerala Epidemic Diseases Act 2021 4(2)F, r/w 5 KP Act 77B'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 876/2023
+            court: JFCM II Kollam
+            sections:
+              - act: Indian Penal Code
+                section: 120B
+                description: Punishment of criminal conspiracy
+              - act: Indian Penal Code
+                section: "451"
+                description: House-trespass in order to commit offence punishable with imprisonment
+              - act: Indian Penal Code
+                section: "465"
+                description: Punishment for forgery
+              - act: Indian Penal Code
+                section: "468"
+                description: Forgery for purpose of cheating
+              - act: Indian Penal Code
+                section: "471"
+                description: Using as genuine a forged document or electronic record
+              - act: Indian Penal Code
+                section: "506"
+                description: Punishment for criminal intimidation
+              - act: Indian Penal Code
+                section: "34"
+                description: Acts done by several persons in furtherance of common intention
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 3"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '19/22, Saktikulangara PS, Kollam City'. Charges framed: 'No'. MyNeta's sections column for this case reads '120b, 294b , 451, 465, 468, 471, 506, 34'; section 294b is not recorded because the page gives no description for it and India Code could not be read (see gaps.yaml). Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1067/2021
+            court: Aditional Chief Judicial Margistrate, Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 4"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '408/21, Ernakulam City Harbour Crime PS'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Kerala Epidemic Diseases Act 2021 4(2)e, r/w section 5'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 305/2020, Transferred From CC 295/18
+            court: JFCM IV, Thiruvananthapuram ( Transferred From Additional Chief Judicial Magistrate, Ernakulam)
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: N K Premachandran, Kollam"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3132
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 5"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '110/17, City Cantonment PS, Thrivananthapuram City ,Thrivananthapuram'. Charges framed: 'Yes'. MyNeta's sections column for this case also lists '39' and '121'; they are not recorded as IPC sections because the 2019 affidavit lists the same FIR (110/2017) with 'Section 39 r/w 121 K.P.Act' under other acts. Descriptions are MyNeta's wording of the sections."
+asset_change:
+  - value: 1271661
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2019 minus 2014)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total
+  - value: 13694249
+    derived: true
+    formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2024 minus 2019)
+    inputs:
+      - affidavits[2].assets.total
+      - affidavits[1].assets.total

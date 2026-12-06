@@ -1,0 +1,72 @@
+pc_id: mavelikkara
+state: kerala
+number:
+  value: 16
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Kerala parliamentary constituencies, entry 16 (PDF page 225)
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Mavelikkara
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Kerala parliamentary constituencies, entry 16 (PDF page 225)
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: SC
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S11-16 header 'Mavelikkara -SC'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 99
+    name: Changanassery
+    district: Kottayam
+  - number: 106
+    name: Kuttanad
+    district: Alappuzha
+  - number: 109
+    name: Mavelikkara (SC)
+    district: Alappuzha
+  - number: 110
+    name: Chengannur
+    district: Alappuzha
+  - number: 118
+    name: Kunnathur (SC)
+    district: Kollam
+  - number: 119
+    name: Kottarakkara
+    district: Kollam
+  - number: 120
+    name: Pathanapuram
+    district: Kollam
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "PC 16 entry (PDF page 225): '99- Changanassery, 106- Kuttanad, 109- Mavelikkara (SC) 110- Chengannur, 118- Kunnathur (SC), 119- Kottarakkara, and 120- Pathanapuram'; districts from Table A (PDF pages 218-221): 106, 109, 110 under '11 - District : Alappuzha'; 118, 119, 120 under '13 - District : Kollam'; 99 under '10 - District : Kottayam' (PDF page 218)"
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order; '(SC)' marks a seat reserved for Scheduled Castes. District names are those in the 2008 order.
+districts:
+  value:
+  - Kottayam
+  - Alappuzha
+  - Kollam
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Table A (PDF pages 218-221), districts under which assembly constituencies 99, 106, 109, 110, 118, 119, 120 are listed
+  as_of: '2008'
+  checked: '2026-12-05'

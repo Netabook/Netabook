@@ -1,0 +1,848 @@
+affidavits:
+  - election_year: 2014
+    house: lok_sabha
+    constituency: Thiruvananthapuram
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2014 affidavit: Shashi Tharoor, Thiruvananthapuram"
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=64
+      tier: 2
+    education:
+      value:
+        qualification: PhD, D Literature,Doctor is Honor's Causa, MA LAWS AND DIPLOCAMACY
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=64
+        tier: 2
+        locator: Educational Details
+      as_of: "2014"
+      checked: 2026-12-05
+      note: "Declared: 'PhD, D Literature,Doctor is Honor's Causa, MA LAWS AND DIPLOCAMACY'. MyNeta category: Doctorate."
+    occupation_self:
+      value: social service
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=64
+        tier: 2
+        locator: Self Profession
+      as_of: "2014"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 220834220
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=64
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2014"
+        checked: 2026-12-05
+      immovable:
+        value: 9440966
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=64
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2014"
+        checked: 2026-12-05
+      total:
+        value: 230275186
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=64
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2014"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 15371955
+          bank_deposits: 78752265
+          vehicles: 150000
+          jewellery: 3200000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=64
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2014"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other. Rows not mapped to a category and not included: Personal loans/advance given: 12,33,60,000."
+    liabilities:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=64
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2014"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=64
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2014"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2012-2013
+          self: 7540650
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=64
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2014"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=64
+          tier: 2
+          locator: "Crime-O-Meter: No criminal cases"
+        as_of: "2014"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=64
+          tier: 2
+          locator: "Details of Criminal Cases: no criminal cases"
+        as_of: "2014"
+        checked: 2026-12-05
+      items: []
+  - election_year: 2019
+    house: lok_sabha
+    constituency: Thiruvananthapuram
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+      tier: 2
+    education:
+      value:
+        qualification: Ph.D. in Law & Diplomacy from Fletcher School of Law and Diplomacy (Tufts University, USA) in 1978, Doctor of Letters in International Affairs (Honorary) from University of Puget Sound USA
+        year: "2000"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+        tier: 2
+        locator: Educational Details
+      as_of: "2019"
+      checked: 2026-12-05
+      note: "Declared: 'Ph.D. in Law & Diplomacy from Fletcher School of Law and Diplomacy (Tufts University, USA) in 1978, Doctor of Letters in International Affairs (Honorary) from University of Puget Sound USA in 2000'. MyNeta category: Doctorate."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+        tier: 2
+        locator: Self Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: No
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: M.P. Salary, U.N Pension, Books & Articles Royalty fee for Speeches. Spouse: Not stated. Dependent: No."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2019"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 340022585
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      immovable:
+        value: 10000000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      total:
+        value: 350022585
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2019"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 25000
+          bank_deposits: 58893996
+          investments: 153266871
+          vehicles: 675000
+          jewellery: 3801718
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2019"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: Personal loans/advance given: 12,33,60,000."
+    liabilities:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2017-2018
+          self: 36621978
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          self: 40669693
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2015-2016
+          self: 21214275
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2014-2015
+          self: 10962347
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2013-2014
+          self: 6880496
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 2
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CN/471/2018
+            court: ACMM Court Kolkota
+            sections:
+              - act: Indian Penal Code
+                section: 121A
+                description: Conspiracy to commit offences punishable by section 121
+              - act: Indian Penal Code
+                section: 153A
+                description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony
+              - act: Indian Penal Code
+                section: 295A
+                description: Deliberate and malicious acts, intended to outrage religious feelings or any class by insulting its religion or religious beliefs
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 2 of Prevention of Insults to National Honour Act, 1971'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: SC No. 97/19
+            court: Addl. Session Judge, Patiala House Court New Delhi
+            sections:
+              - act: Indian Penal Code
+                section: "306"
+                description: Abetment of suicide
+              - act: Indian Penal Code
+                section: 498A
+                description: Husband or relative of husband of a woman subjecting her to cruelty
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Shashi Tharoor, Thiruvananthapuram"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9269
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '04/2015 Sarojini Nagar PS., New Delhi'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Thiruvananthapuram
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+      tier: 2
+    education:
+      value:
+        qualification: Doctorate Honoris Causa in History from University of Bucharest, Romania in 2008, Doctor of Letters in International Affairs (Honorary) from University of Puget Soud, USA in 2000, PhD in Law & Diplomacy in 1978, MA in Law & Diplomacy in 1977 from Fletcher
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'Doctorate Honoris Causa in History from University of Bucharest, Romania in 2008, Doctor of Letters in International Affairs (Honorary) from University of Puget Soud, USA in 2000, PhD in Law & Diplomacy in 1978, MA in Law & Diplomacy in 1977 from Fletcher'. MyNeta category: Doctorate."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: NA
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: MP Salary, UN Pension, Books & Articles Royalty and Fee for speeches. Spouse: NA. Dependent: NA."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 493151505
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      immovable:
+        value: 67504621
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 560656126
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 36000
+          bank_deposits: 102362917
+          investments: 209190988
+          vehicles: 2268506
+          jewellery: 3200000
+          other: 11119194
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Rows not mapped to a category and not included: Personal loans/advance given: 16,49,80,000."
+    liabilities:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2022-2023
+          self: 43256834
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 33530370
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 38566706
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 34985873
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2018-2019
+          self: 42663186
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 12
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: 76/2021, Noida Police Station, Sector 20, Dist. Commissionarate, Goutham Budh Nagar UP
+            sections:
+              - act: Indian Penal Code
+                section: 121A
+                description: Conspiracy to commit offences punishable by section 121
+              - act: Indian Penal Code
+                section: 153A
+                description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony
+              - act: Indian Penal Code
+                section: 295A
+                description: Deliberate and malicious acts, intended to outrage religious feelings or any class by insulting its religion or religious beliefs
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '76/2021, Noida Police Station, Sector 20, Dist. Commissionarate, Goutham Budh Nagar UP'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: 82/2021, Mautai Police Station, Dist. Betul, Madhya Pradesh
+            sections:
+              - act: Indian Penal Code
+                section: 121A
+                description: Conspiracy to commit offences punishable by section 121
+              - act: Indian Penal Code
+                section: 153A
+                description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony
+              - act: Indian Penal Code
+                section: 295A
+                description: Deliberate and malicious acts, intended to outrage religious feelings or any class by insulting its religion or religious beliefs
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '82/2021, Mautai Police Station, Dist. Betul, Madhya Pradesh'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: 67/2021, Sarni Police Station, Dist. Betul, Madhya Pradesh
+            sections:
+              - act: Indian Penal Code
+                section: 121A
+                description: Conspiracy to commit offences punishable by section 121
+              - act: Indian Penal Code
+                section: 153A
+                description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony
+              - act: Indian Penal Code
+                section: 295A
+                description: Deliberate and malicious acts, intended to outrage religious feelings or any class by insulting its religion or religious beliefs
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 3"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '67/2021, Sarni Police Station, Dist. Betul, Madhya Pradesh'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: 45/2021, Misrod Police Station, Dist. Bhopal, Madhya Pradesh
+            sections:
+              - act: Indian Penal Code
+                section: 121A
+                description: Conspiracy to commit offences punishable by section 121
+              - act: Indian Penal Code
+                section: 153A
+                description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony
+              - act: Indian Penal Code
+                section: 295A
+                description: Deliberate and malicious acts, intended to outrage religious feelings or any class by insulting its religion or religious beliefs
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 4"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '45/2021, Misrod Police Station, Dist. Bhopal, Madhya Pradesh'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: 13/2021, Shivpur Police Station, Dist. Hoshangabad, Madhya Pradesh
+            sections:
+              - act: Indian Penal Code
+                section: 121A
+                description: Conspiracy to commit offences punishable by section 121
+              - act: Indian Penal Code
+                section: 153A
+                description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony
+              - act: Indian Penal Code
+                section: 295A
+                description: Deliberate and malicious acts, intended to outrage religious feelings or any class by insulting its religion or religious beliefs
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 5"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '13/2021, Shivpur Police Station, Dist. Hoshangabad, Madhya Pradesh'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: 22/2021, IP Estate Police Station, Dist. Central New Delhi
+            sections:
+              - act: Indian Penal Code
+                section: 121A
+                description: Conspiracy to commit offences punishable by section 121
+              - act: Indian Penal Code
+                section: 153A
+                description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony
+              - act: Indian Penal Code
+                section: 295A
+                description: Deliberate and malicious acts, intended to outrage religious feelings or any class by insulting its religion or religious beliefs
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 6"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '22/2021, IP Estate Police Station, Dist. Central New Delhi'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: 9/2021, Cyber Crime Police Station, Dist. Gurugram, Haryana
+            sections:
+              - act: Indian Penal Code
+                section: 121A
+                description: Conspiracy to commit offences punishable by section 121
+              - act: Indian Penal Code
+                section: 153A
+                description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony
+              - act: Indian Penal Code
+                section: 295A
+                description: Deliberate and malicious acts, intended to outrage religious feelings or any class by insulting its religion or religious beliefs
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 7"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '9/2021, Cyber Crime Police Station, Dist. Gurugram, Haryana'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: 24/2021, Parappana Agrahara Police Station, Dist. Bengaluru South, Karnataka
+            sections:
+              - act: Indian Penal Code
+                section: 153A
+                description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony
+              - act: Indian Penal Code
+                section: "506"
+                description: Punishment for criminal intimidation
+              - act: Indian Penal Code
+                section: "34"
+                description: Acts done by several persons in furtherance of common intention
+              - act: Indian Penal Code
+                section: "504"
+                description: Intentional insult with intent to provoke breach of the peace
+              - act: Indian Penal Code
+                section: 120B
+                description: Punishment of criminal conspiracy
+              - act: Indian Penal Code
+                section: 124A
+                description: Sedition
+              - act: Indian Penal Code
+                section: 153B
+                description: Imputations, assertions prejudicial to national-integration
+              - act: Indian Penal Code
+                section: 295A
+                description: Deliberate and malicious acts, intended to outrage religious feelings or any class by insulting its religion or religious beliefs
+              - act: Indian Penal Code
+                section: "298"
+                description: Uttering, words, etc., with deliberate intent to wound the religious feelings of any person
+              - act: Indian Penal Code
+                section: 505(2)
+                description: Statements creating or promoting enmity, hatred or ill-will between classes
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 8"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '24/2021, Parappana Agrahara Police Station, Dist. Bengaluru South, Karnataka'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: 1650/2023, Museum Police Station, Thiruvanthapuran, Kerala
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "324"
+                description: Voluntarily causing hurt by dangerous weapons or means
+              - act: Indian Penal Code
+                section: "353"
+                description: Assault or criminal force to deter public servant from discharge of his duty
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 9"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1650/2023, Museum Police Station, Thiruvanthapuran, Kerala'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 39, 121 of KP Act, Section 5 of Kerala Prevention of Damage to Private Property and Payment of Compensation Act 2019'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1416/2019
+            court: Addl. Chief Judicial Magistrate Court, Thiruvananthapuram, Kerala
+            sections:
+              - act: Indian Penal Code
+                section: "500"
+                description: Punishment for Defamation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 10"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: Complaint Case No. 471/2018
+            court: ACMM Court Kolkata 1971
+            sections:
+              - act: Indian Penal Code
+                section: 121A
+                description: Conspiracy to commit offences punishable by section 121
+              - act: Indian Penal Code
+                section: 153A
+                description: Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony
+              - act: Indian Penal Code
+                section: 295A
+                description: Deliberate and malicious acts, intended to outrage religious feelings or any class by insulting its religion or religious beliefs
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 11"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Complaint Case No. 471/2018'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section- 2 of Prevention of Insult to National Honour Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: Complaint Case No. 23/2019
+            court: Rose Avenue Court, Delhi
+            sections:
+              - act: Indian Penal Code
+                section: "500"
+                description: Punishment for Defamation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Shashi Tharoor, Thiruvananthapuram"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2313
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 12"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Complaint Case No. 23/2019'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+asset_change:
+  - value: 119747399
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2019 minus 2014)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total
+  - value: 210633541
+    derived: true
+    formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2024 minus 2019)
+    inputs:
+      - affidavits[2].assets.total
+      - affidavits[1].assets.total

@@ -1,0 +1,21 @@
+disha:
+  - district:
+      value: Kozhikode
+      source:
+        name: DISHA - Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level
+        url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+        tier: 1
+        locator: Kerala, PDF page 10, row 8 (KOZHIKODE)
+      as_of: '2026-12-03'
+      checked: '2026-12-05'
+      note: as_of is the Last-Modified date of the PDF as served by disha.gov.in; the list carries no date of its own.
+    role:
+      value: chair
+      source:
+        name: DISHA - Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level
+        url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+        tier: 1
+        locator: Kerala, PDF page 10, row 8 (KOZHIKODE), 'Shri M K Raghavan, Chairperson, Kozhikode'
+      as_of: '2026-12-03'
+      checked: '2026-12-05'
+    meetings: []

@@ -1,0 +1,35 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Idukki
+      party: INC
+      result: won
+      votes: 432372
+      margin: 133727
+      position: 1
+      turnout_pct: 67.24
+      electors: 1251172
+      nota_votes: 9519
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-13 (Kerala, Idukki-GEN): Electors Total, Polling Percentage, NOTA, RESULT Winner (votes), Margin"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: Position 1 = 'Winner' row in the Result block of Report 32. Votes (432372) are the Winner row's Votes cell. Vote share is not in Report 32 (see gaps.yaml).
+  - value:
+      year: 2019
+      house: lok_sabha
+      constituency: Idukki
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Dean Kuriakose, Idukki"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8847
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2019"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."

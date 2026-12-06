@@ -1,0 +1,2181 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      value: 82
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2024-06-24 to 2026-12-03."
+    attendance_state_avg:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      value: 20
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 35, national average 21.7.
+    questions_count:
+      value: 143
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 141, national average 120. Sansad questions search returns 142 questions for this member in the 18th Lok Sabha; those 142 are listed below.
+    private_bills_count:
+      value: 0
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 1.4, national average 0.4.
+    questions:
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Education
+          subject: Paper Leaks in India in Last 10 Years & Judicial Enquiry in NEET
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU10_3ev8MA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 10, asked jointly with 30 other member(s).
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Wild Animal Attacks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU89_rfX1nr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 89, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Rise in Unemployment
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU201_1FoR1I.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 201.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Coal
+          subject: Mission Life
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU235_NgORSi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 235, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Atomic Energy
+          subject: Nuclear Power Plants/Reactors
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU255_6kk1SQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 255, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Railways
+          subject: Overcrowding in Passenger Trains
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU357_jFVLK8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 357, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-07-25
+          type: starred
+          ministry: Tribal Affairs
+          subject: Funds Allocated to Tribals
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS56_pH3Lxx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 56.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Honorarium for Anganwadi Workers and Helpers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU732_gNvgmQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 732, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Law and Justice
+          subject: Pending Cases before Supreme Court Bench
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU863_bIMjDO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 863.
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Labour and Employment
+          subject: EPF Pension
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1020_EMP4Nn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 1020.
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Promoting the Use of Advanced Agricultural Technologies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1157_SsF6Lr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1157, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Implementation of PM-KISAN Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1266_Ern2gS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1266, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Atomic Energy
+          subject: Private Investments in Nuclear Power Projects
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1470_mrgBPp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1470, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Railways
+          subject: Amrit Bharat Station in Andhra Pradesh
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1491_pc3GD1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1491, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Kerala Foodgrains Allocation Crisis
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1602_Plziry.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1602, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-01
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: National Housing Park Project in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1646_Ddm0CS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 1646.
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Expansion of Vizhinjam International Port
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1991_cFu2BO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 1991.
+      - value:
+          date: 2024-08-05
+          type: starred
+          ministry: Education
+          subject: Scholarships to SC/ST Students of Class 1 to 12
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS196_sc1CKm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 196, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Status of Unemployment
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2264_tYrf1l.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2264, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Finance
+          subject: Stand-Up India Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2284_FT9R5J.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2284, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-08-06
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Scholarships to SC Students
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2311_7cvwnR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-08-06
+        checked: 2026-12-05
+        note: Question No. 2311, asked jointly with 6 other member(s).
+      - value:
+          date: 2024-08-06
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: 12th Ministerial Conference of WTO
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2478_r2ow67.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-08-06
+        checked: 2026-12-05
+        note: Question No. 2478.
+      - value:
+          date: 2024-08-07
+          type: unstarred
+          ministry: New and Renewable Energy
+          subject: Allocation of Funds for NNBOMP
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2539_hjRQ3F.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-08-07
+        checked: 2026-12-05
+        note: Question No. 2539.
+      - value:
+          date: 2024-08-08
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Implementation of Har Ghar Jal Yojana
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2776_X1YfDi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-08-08
+        checked: 2026-12-05
+        note: Question No. 2776.
+      - value:
+          date: 2024-11-25
+          type: starred
+          ministry: Culture
+          subject: Financial Assistance for Veteran Artists
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS16_RD5mDZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 16, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-25
+          type: unstarred
+          ministry: Education
+          subject: PM SHRI Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU158_q6oBLY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 158, asked jointly with 8 other member(s).
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Global Hunger Index
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU425_aZync5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 425.
+      - value:
+          date: 2024-11-28
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Air Traffic Congestion
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU552_dHZYiZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 552, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-11-28
+          type: unstarred
+          ministry: Power
+          subject: Power Transmission Capacity
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU656_4U2N3x.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 656, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Women and Child Development
+          subject: SANKALP Initiative
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU738_5vJnh0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 738, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Forest Cover in the Country
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU983_BEaG91.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 983, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Home Affairs
+          subject: FIR Against Persons with Disabilities Act, 2016
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1219_kQkUay.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1219.
+      - value:
+          date: 2024-12-04
+          type: unstarred
+          ministry: Mines
+          subject: Amendments to the Mines and Minerals (Development & Regulation) Act, 1957
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1537_3DGXVy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-04
+        checked: 2026-12-05
+        note: Question No. 1537.
+      - value:
+          date: 2024-12-05
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Intelligent Transport Systems
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1706_a9GWiR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-05
+        checked: 2026-12-05
+        note: Question No. 1706.
+      - value:
+          date: 2024-12-06
+          type: unstarred
+          ministry: Ayush
+          subject: AYUSH Professionals
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1901_rZjAN0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-06
+        checked: 2026-12-05
+        note: Question No. 1901.
+      - value:
+          date: 2024-12-09
+          type: unstarred
+          ministry: Tourism
+          subject: Sustainable Development in Indian Tourism Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2236_hNIrLm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-09
+        checked: 2026-12-05
+        note: Question No. 2236.
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Protection of Startups
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2452_fq8hp8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2452.
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Railways
+          subject: Modernization of Kerala Railway Station
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2671_cWMpcy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2671.
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Railways
+          subject: Unmanned Railway Crossings in the Country
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2687_u6a1Hm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2687, asked jointly with 6 other member(s).
+      - value:
+          date: 2024-12-12
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Privatisation of Airports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2806_FEgj5w.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-12
+        checked: 2026-12-05
+        note: Question No. 2806.
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Anganwadi Centres in rented Buildings in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3110_tOtROi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 3110.
+      - value:
+          date: 2024-12-16
+          type: unstarred
+          ministry: Culture
+          subject: Funds for Schemes in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3444_Om4tkH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-16
+        checked: 2026-12-05
+        note: Question No. 3444.
+      - value:
+          date: 2024-12-17
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: PM Gati Shakti National Master Plan
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3525_wNDifd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-17
+        checked: 2026-12-05
+        note: Question No. 3525, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-12-17
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Seats reserved for SC/ST/OBC
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3671_3cAlVR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-17
+        checked: 2026-12-05
+        note: Question No. 3671.
+      - value:
+          date: 2024-12-18
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Pre-Matric Scholarships for Minority Students
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3824_eo9LvN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-18
+        checked: 2026-12-05
+        note: Question No. 3824.
+      - value:
+          date: 2024-12-19
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Increase in Air Ticket Price
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4124_J3KgMr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-19
+        checked: 2026-12-05
+        note: Question No. 4124.
+      - value:
+          date: 2024-12-20
+          type: unstarred
+          ministry: Women and Child Development
+          subject: New AWCs and Anganwadi-cum-Creche Centres
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4277_WqDiqe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2024-12-20
+        checked: 2026-12-05
+        note: Question No. 4277, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Education
+          subject: School Drop-outs Aged 6 to 14 years
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU176_2TtAMH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 176.
+      - value:
+          date: 2025-02-04
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: MSP For Rubber Farmers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU292_9D9R3K.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-02-04
+        checked: 2026-12-05
+        note: Question No. 292.
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Progress of JJM in Alathur Parliamentary Constituency in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU597_7bjygb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 597.
+      - value:
+          date: 2025-02-07
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Honorarium to Anganwadi Workers and Helpers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU709_m9VY6J.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-02-07
+        checked: 2026-12-05
+        note: Question No. 709.
+      - value:
+          date: 2025-02-10
+          type: unstarred
+          ministry: Education
+          subject: Sanctioned Post and Vacancies in HEIs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1111_IJkDrH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-02-10
+        checked: 2026-12-05
+        note: Question No. 1111.
+      - value:
+          date: 2025-02-13
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Malfunctioning of Aircrafts
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1411_w9atKt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-02-13
+        checked: 2026-12-05
+        note: Question No. 1411.
+      - value:
+          date: 2025-03-10
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Influence of Large Corporate Houses on Policy Decisions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1743_wYHDEL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-03-10
+        checked: 2026-12-05
+        note: Question No. 1743.
+      - value:
+          date: 2025-03-11
+          type: starred
+          ministry: Rural Development
+          subject: Rural Job Seekers under MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS162_zIyiae.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-03-11
+        checked: 2026-12-05
+        note: Question No. 162.
+      - value:
+          date: 2025-03-12
+          type: unstarred
+          ministry: Railways
+          subject: Stampede at New Delhi Railway Station
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2090_d8PBWT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-03-12
+        checked: 2026-12-05
+        note: Question No. 2090, asked jointly with 16 other member(s).
+      - value:
+          date: 2025-03-13
+          type: unstarred
+          ministry: Power
+          subject: Power Generation Capacity
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2443_V3gipU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-03-13
+        checked: 2026-12-05
+        note: Question No. 2443.
+      - value:
+          date: 2025-03-20
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Cancellations of Flights
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3313_EmOweg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-03-20
+        checked: 2026-12-05
+        note: Question No. 3313.
+      - value:
+          date: 2025-03-21
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Sagarmala Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3482_aEzFBb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-03-21
+        checked: 2026-12-05
+        note: Question No. 3482.
+      - value:
+          date: 2025-03-21
+          type: unstarred
+          ministry: External Affairs
+          subject: Illegal Immigration of Indian Citizens
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3488_UuZydT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-03-21
+        checked: 2026-12-05
+        note: Question No. 3488, asked jointly with 6 other member(s).
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Job-oriented Infrastructure
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3766_4zwixt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3766.
+      - value:
+          date: 2025-03-25
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Procurement of Agricultural Produce at MSP
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3931_7MgQUL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-03-25
+        checked: 2026-12-05
+        note: Question No. 3931.
+      - value:
+          date: 2025-03-26
+          type: unstarred
+          ministry: Railways
+          subject: Railway Infrastructure Projects in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4364_FtOkm1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-03-26
+        checked: 2026-12-05
+        note: Question No. 4364.
+      - value:
+          date: 2025-03-28
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Regularisation of ASHA Workers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4711_QCkYSu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 4711.
+      - value:
+          date: 2025-04-01
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Increase in Minimum Support Price
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4873_cJcWUH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-04-01
+        checked: 2026-12-05
+        note: Question No. 4873.
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Tourism
+          subject: Promotion of Tourism in Less-explored Regions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU185_9EMvgb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 185.
+      - value:
+          date: 2025-07-22
+          type: unstarred
+          ministry: Home Affairs
+          subject: Seawall Construction and Coastal Protection Works
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU241_SnSBeB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-07-22
+        checked: 2026-12-05
+        note: Question No. 241.
+      - value:
+          date: 2025-07-23
+          type: unstarred
+          ministry: Railways
+          subject: Number of Major Railway Accidents
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU629_01XcKI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-07-23
+        checked: 2026-12-05
+        note: Question No. 629.
+      - value:
+          date: 2025-07-24
+          type: starred
+          ministry: Tribal Affairs
+          subject: Implementation of Forest Rights Act, 2006
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS73_2vbM8t.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-07-24
+        checked: 2026-12-05
+        note: Question No. 73, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-25
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Shortage of Medical Staff in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1036_5qT5jL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-07-25
+        checked: 2026-12-05
+        note: Question No. 1036.
+      - value:
+          date: 2025-07-28
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Employment Opportunities in Rural and Semi Urban Areas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1297_wav5Jk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-07-28
+        checked: 2026-12-05
+        note: Question No. 1297.
+      - value:
+          date: 2025-07-29
+          type: unstarred
+          ministry: Rural Development
+          subject: Construction of Rural Roads under PMGSY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1437_Fl1BGl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-07-29
+        checked: 2026-12-05
+        note: Question No. 1437, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-07-30
+          type: unstarred
+          ministry: Railways
+          subject: Increase in Railway Fare and Amenities to passengers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1673_N3TDLf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-07-30
+        checked: 2026-12-05
+        note: Question No. 1673, asked jointly with 11 other member(s).
+      - value:
+          date: 2025-07-31
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Rising Prices of Petroleum Products
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1875_jnQBSq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-07-31
+        checked: 2026-12-05
+        note: Question No. 1875.
+      - value:
+          date: 2025-08-01
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Allocation and Disbursement of Subsidy for Fertilizers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2229_0I7e7Q.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-08-01
+        checked: 2026-12-05
+        note: Question No. 2229.
+      - value:
+          date: 2025-08-04
+          type: unstarred
+          ministry: Education
+          subject: Caste-Based Discrimination in Higher Education Institutions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2408_l7wGa5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-08-04
+        checked: 2026-12-05
+        note: Question No. 2408.
+      - value:
+          date: 2025-08-05
+          type: unstarred
+          ministry: Rural Development
+          subject: Projects under PMGSY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2580_QDJDZp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-08-05
+        checked: 2026-12-05
+        note: Question No. 2580.
+      - value:
+          date: 2025-08-06
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Welfare Schemes for Minorities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2951_ngYztn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-08-06
+        checked: 2026-12-05
+        note: Question No. 2951.
+      - value:
+          date: 2025-08-08
+          type: starred
+          ministry: External Affairs
+          subject: Relation with West Asian Countries
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS292_C2y3J5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-08-08
+        checked: 2026-12-05
+        note: Question No. 292.
+      - value:
+          date: 2025-08-11
+          type: unstarred
+          ministry: Education
+          subject: Closure of Government Schools
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3606_xYhGfS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-08-11
+        checked: 2026-12-05
+        note: Question No. 3606, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-08-12
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Amendment to Strengthen the Prevention of Atrocities Act
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3754_Jrd1sa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-08-12
+        checked: 2026-12-05
+        note: Question No. 3754.
+      - value:
+          date: 2025-08-19
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Impact of US Policies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4184_mcD9m9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-08-19
+        checked: 2026-12-05
+        note: Question No. 4184.
+      - value:
+          date: 2025-08-20
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Additional allocation of Rice to Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4542_iDkjkP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-08-20
+        checked: 2026-12-05
+        note: Question No. 4542.
+      - value:
+          date: 2025-12-01
+          type: unstarred
+          ministry: Education
+          subject: Funds under Sarva Shiksha Abhiyan
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU169_zHyeWA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-12-01
+        checked: 2026-12-05
+        note: Question No. 169.
+      - value:
+          date: 2025-12-02
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Losses due to imposition of Higher Tariffs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU315_oRbptK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-12-02
+        checked: 2026-12-05
+        note: Question No. 315.
+      - value:
+          date: 2025-12-03
+          type: starred
+          ministry: Railways
+          subject: Violence/attacks on Women Passengers in Trains and Railway Premises
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS60_woXzVB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-12-03
+        checked: 2026-12-05
+        note: Question No. 60.
+      - value:
+          date: 2025-12-04
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Wayanad Tunnel Road Project
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS63_UT1kWF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-12-04
+        checked: 2026-12-05
+        note: Question No. 63.
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Strengthening the Supply of Fertilizers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1017_jovROk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 1017.
+      - value:
+          date: 2025-12-08
+          type: unstarred
+          ministry: Tourism
+          subject: Promotion of Tourism in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1290_Qonzq5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-12-08
+        checked: 2026-12-05
+        note: Question No. 1290.
+      - value:
+          date: 2025-12-09
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Complaints of non-payment of PMFBY Claims
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1467_wYQnw8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-12-09
+        checked: 2026-12-05
+        note: Question No. 1467.
+      - value:
+          date: 2025-12-11
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Status of Welfare Schemes for STs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1999_WFclcA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-12-11
+        checked: 2026-12-05
+        note: Question No. 1999.
+      - value:
+          date: 2025-12-12
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Implementation of Key Women Schemes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2210_o0FRUC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-12-12
+        checked: 2026-12-05
+        note: Question No. 2210.
+      - value:
+          date: 2025-12-15
+          type: starred
+          ministry: Education
+          subject: Timely Release of Funds to Government Schools
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS207_UB6jHr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-12-15
+        checked: 2026-12-05
+        note: Question No. 207.
+      - value:
+          date: 2025-12-16
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Financial Distress of Farmers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2643_gpKryC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-12-16
+        checked: 2026-12-05
+        note: Question No. 2643.
+      - value:
+          date: 2025-12-17
+          type: unstarred
+          ministry: Space
+          subject: Major Space Mission by ISRO
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2930_Jkc2yj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-12-17
+        checked: 2026-12-05
+        note: Question No. 2930.
+      - value:
+          date: 2025-12-18
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Highway Projects in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS279_0Gemvd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-12-18
+        checked: 2026-12-05
+        note: Question No. 279, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-18
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Beneficiaries Enrolled under PMUY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3088_W0BrBd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2025-12-18
+        checked: 2026-12-05
+        note: Question No. 3088, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-01-29
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Collection of Tax and Revenue through the Sale of Petroleum Products
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU80_eI3GEY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-01-29
+        checked: 2026-12-05
+        note: Question No. 80.
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Education
+          subject: Pending Central Funds for Education Sector in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU297_cQMaF0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 297.
+      - value:
+          date: 2026-02-04
+          type: unstarred
+          ministry: Railways
+          subject: Revision of Passenger Fares
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU718_8KIszg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-02-04
+        checked: 2026-12-05
+        note: Question No. 718, asked jointly with 7 other member(s).
+      - value:
+          date: 2026-02-04
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Implementation of Schemes for Upliftment of Minority Communities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU868_81Kw1X.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-02-04
+        checked: 2026-12-05
+        note: Question No. 868.
+      - value:
+          date: 2026-02-05
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Flight Cancellations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1097_fREWyX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-02-05
+        checked: 2026-12-05
+        note: Question No. 1097.
+      - value:
+          date: 2026-02-06
+          type: unstarred
+          ministry: External Affairs
+          subject: Exploitation of Indian Workers Abroad
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1188_9XzHjd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-02-06
+        checked: 2026-12-05
+        note: Question No. 1188.
+      - value:
+          date: 2026-02-09
+          type: unstarred
+          ministry: Education
+          subject: Dropout and Suicide Rate in IITs/NITs/IIMs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1485_9t7PRy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-02-09
+        checked: 2026-12-05
+        note: Question No. 1485.
+      - value:
+          date: 2026-02-11
+          type: unstarred
+          ministry: Railways
+          subject: Unmanned Level Crossings in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2024_kSzPTP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-02-11
+        checked: 2026-12-05
+        note: Question No. 2024.
+      - value:
+          date: 2026-02-13
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Average Annual Price of Urea
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2408_7DUvno.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-02-13
+        checked: 2026-12-05
+        note: Question No. 2408.
+      - value:
+          date: 2026-03-09
+          type: unstarred
+          ministry: Labour and Employment
+          subject: ESI Hospitals in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2600_6vfsjg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-03-09
+        checked: 2026-12-05
+        note: Question No. 2600.
+      - value:
+          date: 2026-03-10
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: PM Gati Shakti National Master Plan
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2921_ou7RKr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-03-10
+        checked: 2026-12-05
+        note: Question No. 2921.
+      - value:
+          date: 2026-03-11
+          type: starred
+          ministry: Railways
+          subject: Revenue Collection from Railway Stations in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS269_pBTuyQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-03-11
+        checked: 2026-12-05
+        note: Question No. 269.
+      - value:
+          date: 2026-03-12
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Toll Collection on NHs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS296_6zkU8y.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-03-12
+        checked: 2026-12-05
+        note: Question No. 296.
+      - value:
+          date: 2026-03-13
+          type: unstarred
+          ministry: Ayush
+          subject: Promotion of Ayurveda
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3493_lFZfxo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-03-13
+        checked: 2026-12-05
+        note: Question No. 3493, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-16
+          type: unstarred
+          ministry: Finance
+          subject: Revenue Concerns of States
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3726_u2ESqO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-03-16
+        checked: 2026-12-05
+        note: Question No. 3726.
+      - value:
+          date: 2026-03-17
+          type: unstarred
+          ministry: Rural Development
+          subject: Allocation of Funds under MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4092_ZF85hF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-03-17
+        checked: 2026-12-05
+        note: Question No. 4092.
+      - value:
+          date: 2026-03-18
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: NFSA
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4262_9DWzaz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-03-18
+        checked: 2026-12-05
+        note: Question No. 4262.
+      - value:
+          date: 2026-03-19
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Shortage of ATCs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4438_IK43x9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-03-19
+        checked: 2026-12-05
+        note: Question No. 4438.
+      - value:
+          date: 2026-03-20
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Viability Gap Funding in Ports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4625_ACvSCa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-03-20
+        checked: 2026-12-05
+        note: Question No. 4625.
+      - value:
+          date: 2026-03-23
+          type: unstarred
+          ministry: Tourism
+          subject: Development of Coastal Tourism
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4866_OmQpqg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 4866.
+      - value:
+          date: 2026-03-24
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Underutilisation of Schemes for Persons with Disabilities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5172_wSQrmO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-03-24
+        checked: 2026-12-05
+        note: Question No. 5172, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-30
+          type: unstarred
+          ministry: Finance
+          subject: Pradhan Mantri MUDRA Yojana
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5803_fuDmOn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-03-30
+        checked: 2026-12-05
+        note: Question No. 5803.
+      - value:
+          date: 2026-04-02
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Impact of Middle East Conflict on LPG Prices
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6392_DAljtv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-04-02
+        checked: 2026-12-05
+        note: Question No. 6392.
+      - value:
+          date: 2026-07-20
+          type: unstarred
+          ministry: Finance
+          subject: Sale of Shares to MSC
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU62_Tklwia.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-07-20
+        checked: 2026-12-05
+        note: Question No. 62.
+      - value:
+          date: 2026-07-20
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Status of Employment
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU177_0Zfvpu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-07-20
+        checked: 2026-12-05
+        note: Question No. 177, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Rural Development
+          subject: Launching of VB-GRAM-G
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU235_VhS58F.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 235, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Post-Matric Scholarship for SC, OBC and EWS Students
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU336_UuZtfg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 336, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Beneficiaries under PM-KISAN
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU448_DBxjVV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 448, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-22
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: NFSA and PMGKAY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU622_hCCp2I.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-07-22
+        checked: 2026-12-05
+        note: Question No. 622, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-22
+          type: unstarred
+          ministry: Railways
+          subject: Number of Railway Accidents during 2023
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU670_KfpvRw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-07-22
+        checked: 2026-12-05
+        note: Question No. 670, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-23
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: National Highway Projects
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU843_Phz3XH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-07-23
+        checked: 2026-12-05
+        note: Question No. 843, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-07-23
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Impact of Ethanol-Blended Petrol on Vehicles
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU869_cuYsZT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-07-23
+        checked: 2026-12-05
+        note: Question No. 869, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-07-27
+          type: unstarred
+          ministry: Finance
+          subject: Apportionment and Settlement of IGST Revenue
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1178_jJ9R2I.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-07-27
+        checked: 2026-12-05
+        note: Question No. 1178, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-28
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Support for Farmers in Agricultural Distress
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1533_Iipe71.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-07-28
+        checked: 2026-12-05
+        note: Question No. 1533.
+      - value:
+          date: 2026-07-29
+          type: unstarred
+          ministry: Railways
+          subject: Additional Train Stoppages, New Trains and Passenger Amenities in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1791_11SeQx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-07-29
+        checked: 2026-12-05
+        note: Question No. 1791.
+      - value:
+          date: 2026-07-30
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Subsidy to LPG Beneficiaries
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1901_SwKooe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-07-30
+        checked: 2026-12-05
+        note: Question No. 1901.
+      - value:
+          date: 2026-08-03
+          type: unstarred
+          ministry: Finance
+          subject: Impact of Rising Prices on Purchasing Power
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2437_utikPB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-08-03
+        checked: 2026-12-05
+        note: Question No. 2437.
+      - value:
+          date: 2026-08-04
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Farmers Organisations Demand
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2729_a5JbAa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-08-04
+        checked: 2026-12-05
+        note: Question No. 2729.
+      - value:
+          date: 2026-08-05
+          type: unstarred
+          ministry: Railways
+          subject: Vacancies in Railways
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2925_KXwRAa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-08-05
+        checked: 2026-12-05
+        note: Question No. 2925.
+      - value:
+          date: 2026-08-06
+          type: unstarred
+          ministry: Power
+          subject: Electrification of Tribal Households
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3113_FMWNuV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-08-06
+        checked: 2026-12-05
+        note: Question No. 3113, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-07
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Vacancies in Government Hospitals and Medical Colleges
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3246_pyXI6h.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-08-07
+        checked: 2026-12-05
+        note: Question No. 3246, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-08-07
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Child Care Institutions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3323_Nn6LRW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-08-07
+        checked: 2026-12-05
+        note: Question No. 3323.
+      - value:
+          date: 2026-08-10
+          type: unstarred
+          ministry: Education
+          subject: Dropout Rate of Students at various Level of Schools
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3603_nXvy9y.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-08-10
+        checked: 2026-12-05
+        note: Question No. 3603.
+      - value:
+          date: 2026-08-11
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Posts Reserved for Divyangjans
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3846_DJxWOK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-08-11
+        checked: 2026-12-05
+        note: Question No. 3846, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-12
+          type: unstarred
+          ministry: Railways
+          subject: Improvement of Safety and Prevention of Train Accidents
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3968_xhyvYx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K Radhakrishnan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5812
+          tier: 1
+        as_of: 2026-08-12
+        checked: 2026-12-05
+        note: Question No. 3968.
+    debates:
+      - value:
+          date: 2024-07-02
+          title: Motion of Thanks on the President's Address
+          type: Motion of Thanks on the President's Address
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2024-07-02
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-22
+          title: Demand for financial aid to flood hit Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2024-07-22
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-29
+          title: (i) General Discussion on the Budget-2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2024-07-29
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-08
+          title: Opposed the introduction of The Waqf (Amendment) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2024-08-08
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-12
+          title: The Disaster Management (Amendment) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2024-12-12
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-14
+          title: Discussion on the glorious journey of 75 years of the Constitution of India
+          type: LS - Short Duration Discussions (Rule-193)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2024-12-14
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-18
+          title: Regarding need to establish an Intra Circle Hub at Shoranur Railway Mail Service office in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2024-12-18
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-04
+          title: Regarding need to enhance Central assistance for Pradhan Mantri Awas Yojana in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-02-04
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-21
+          title: Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers Welfare
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-03-21
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-26
+          title: Regarding exemption of toll tax for persons residing near Panniankara toll plaza on National Highway No. 544 in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-03-26
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-27
+          title: The Immigration and Foreigners Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-03-27
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-02
+          title: (i) The Waqf (Amendment) Bill, 2025 and (ii) The Mussalman Wakf (Repeal) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-04-02
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-21
+          title: Regarding need to provide enhanced ex-gratia compensation to the family members of civilians who lost their lives and were injured in terrorist attack in Pahalgam, Jammu and Kashmir
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-07-21
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-31
+          title: Regarding need for comprehensive measures to curb use and selling of banned pesticides in the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-07-31
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-16
+          title: The Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-17
+          title: "The Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin): VB - G RAM G Bill, 2025"
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2025-12-17
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-12
+          title: The Industrial Relations Code (Amendment) Bill, 2026
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2026-02-12
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-11
+          title: Resolution regarding Removal of Speaker
+          type: Other
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2026-03-11
+        checked: 2026-12-05
+      - value:
+          date: 2026-04-16
+          title: Opposed the introduction of i) The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The Delimitation Bill, 2026.
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2026-04-16
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-23
+          title: Regarding need to sanction Kollengode-Thrissur railway line project in Kerala along with adequate allocation of funds for its timely implementation
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K Radhakrishnan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-radhakrishnan
+          tier: 2
+          locator: Debates (Participated in 20 Debates)
+        as_of: 2026-07-23
+        checked: 2026-12-05
+    bills: []
+    committees:
+      - value:
+          committee: Committee on Home Affairs
+          role: Member
+          from: 2026-09-26
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+          tier: 1
+          locator: "'Member, Committee on Home Affairs', period '26 Sep 2026 onwards'"
+        as_of: 2026-09-26
+        checked: 2026-12-05
+        note: Sansad lists no end date. Sansad lists this position twice with identical text; recorded once.
+      - value:
+          committee: India– Malaysia Parliamentary Friendship Group
+          role: Member
+          from: 2026-02-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+          tier: 1
+          locator: "'Member, India– Malaysia Parliamentary Friendship Group', period '25 Feb 2026 Onwards'"
+        as_of: 2026-02-25
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: The Joint Committee on the Constitution (One Hundred and Twenty– Ninth Amendment) Bill, 2024 and the Union Territories Laws (Amendment) Bill, 2024.
+          role: Member
+          from: 2024-12-20
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+          tier: 1
+          locator: "'Member, The Joint Committee on the Constitution (One Hundred and Twenty– Ninth Amendment) Bill, 2024 and the Union Territories Laws (Amendment) Bill, 2024.', period '20-Dec-2024 -'"
+        as_of: 2024-12-20
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on Rural Development and Panchayati Raj
+          role: Member
+          from: 2024-09-26
+          to: 2026-09-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (K Radhakrishnan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5812&locale=en
+          tier: 1
+          locator: "'Member, Committee on Rural Development and Panchayati Raj', period '26-Sep-2024-25- Sep- 2026'"
+        as_of: 2026-09-25
+        checked: 2026-12-05

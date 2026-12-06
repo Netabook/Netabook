@@ -1,0 +1,182 @@
+mp_id: hibi-eden
+name:
+  value: Hibi Eden
+  source:
+    name: Sansad, Lok Sabha member biography (Hibi Eden)
+    url: https://sansad.in/api_ls/member/5125?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: Sansad lists the member as 'Shri Hibi Eden'.
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Eden&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1983-04-19
+  source:
+    name: Sansad, Lok Sabha member biography (Hibi Eden)
+    url: https://sansad.in/api_ls/member/5125?locale=en
+    tier: 1
+    locator: "Date of birth: 19-April-1983"
+  as_of: 1983-04-19
+  checked: 2026-12-05
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Hibi Eden)
+    url: https://sansad.in/api_ls/member/5125?locale=en
+    tier: 1
+    locator: "Party: Indian National Congress (INC)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Ernakulam
+    source:
+      name: Sansad, Lok Sabha member biography (Hibi Eden)
+      url: https://sansad.in/api_ls/member/5125?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 12
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-12 (State code S11 Kerala, PC 12); header 'Ernakulam-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-12 header 'Constituency Name & Code: Ernakulam-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5125?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5125?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+earlier_offices:
+  - value:
+      office: Member of Parliament, 17th Lok Sabha (Ernakulam)
+      from: 2019-05-23
+      to: 2024-06-05
+    source:
+      name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Hibi Eden"
+      url: https://prsindia.org/mptrack/17-lok-sabha/hibi-eden
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2024-06-05
+    checked: 2026-12-05
+  - value:
+      office: MLA,Kerala, two terms
+      from: 2011-06-01
+      to: "2019"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Hibi Eden)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5125&locale=en
+      tier: 1
+      locator: "Positions held: 'MLA,Kerala, two terms', period '01-Jun-2011 - 2019'"
+    as_of: "2019"
+    checked: 2026-12-05
+  - value:
+      office: Member, Kerala Legislative Assembly (Two terms)
+      from: "2011"
+      to: "2019"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Hibi Eden)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5125&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Kerala Legislative Assembly (Two terms)', period '2011 - 2019'"
+    as_of: "2019"
+    checked: 2026-12-05
+current_roles:
+  - value:
+      role: Member
+      body: India– Singapore Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Hibi Eden)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5125&locale=en
+      tier: 1
+      locator: "Positions held: 'Member,India– Singapore Parliamentary Friendship Group', period '25 Feb 2026 Onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Housing and Urban Affairs
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Hibi Eden)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5125&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Housing and Urban Affairs', period '26-Sep-2024 onwards'"
+    as_of: 2024-09-26
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Library Committee
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Hibi Eden)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5125&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Library Committee', period '09 Oct. 2019 onwards'"
+    as_of: 2019-10-09
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Standing Committee on Housing and Urban Affairs
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Hibi Eden)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5125&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Housing and Urban Affairs', period '13 Sept. 2019 onwards'"
+    as_of: 2019-09-13
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: hibi.eden@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Hibi Eden)
+      url: https://sansad.in/api_ls/member/5125?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad also lists hibieden@gmail.com.
+  address:
+    value: C 1/7, Humayun Road, New Delhi 110011
+    source:
+      name: Sansad, Lok Sabha member biography (Hibi Eden)
+      url: https://sansad.in/api_ls/member/5125?locale=en
+      tier: 1
+      locator: Present address
+    as_of: 2026-12-05
+    checked: 2026-12-05
+photo:
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Hibi_Eden_W.jpg/500px-Hibi_Eden_W.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:Hibi_Eden_W.jpg
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  author: Augustus Binu / facebook
+  checked: 2026-12-05

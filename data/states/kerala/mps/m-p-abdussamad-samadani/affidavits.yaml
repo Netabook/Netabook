@@ -1,0 +1,524 @@
+affidavits:
+  - election_year: 2011
+    house: assembly
+    constituency: Kottakkal
+    document:
+      name: "MyNeta (ADR), Kerala 2011 affidavit: M P Abdussamad Samadani, Kottakkal"
+      url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=247
+      tier: 2
+    education:
+      value:
+        qualification: M.Phill,LLB
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: M P Abdussamad Samadani, Kottakkal"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=247
+        tier: 2
+        locator: Educational Details
+      as_of: "2011"
+      checked: 2026-12-05
+      note: "Declared: 'M.Phill,LLB'. MyNeta category: Post Graduate."
+    occupation_self:
+      value: EX-MLA
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: M P Abdussamad Samadani, Kottakkal"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=247
+        tier: 2
+        locator: Self Profession
+      as_of: "2011"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Teacher
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: M P Abdussamad Samadani, Kottakkal"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=247
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2011"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 736689
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: M P Abdussamad Samadani, Kottakkal"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=247
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2011"
+        checked: 2026-12-05
+      immovable:
+        value: 9900000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: M P Abdussamad Samadani, Kottakkal"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=247
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2011"
+        checked: 2026-12-05
+      total:
+        value: 10636689
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: M P Abdussamad Samadani, Kottakkal"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=247
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2011"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 62000
+          bank_deposits: 32124
+          vehicles: 275000
+          jewellery: 285000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: M P Abdussamad Samadani, Kottakkal"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=247
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2011"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 41,400; (b) LIC or other insurance Policies: 51,165."
+    liabilities:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: M P Abdussamad Samadani, Kottakkal"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=247
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2011"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: M P Abdussamad Samadani, Kottakkal"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=247
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2011"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2010-2011
+          self: 163200
+          spouse: 297712
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: M P Abdussamad Samadani, Kottakkal"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=247
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2011"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: M P Abdussamad Samadani, Kottakkal"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=247
+          tier: 2
+          locator: "Crime-O-Meter: No criminal cases"
+        as_of: "2011"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: M P Abdussamad Samadani, Kottakkal"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=247
+          tier: 2
+          locator: "Details of Criminal Cases: no criminal cases"
+        as_of: "2011"
+        checked: 2026-12-05
+      items: []
+  - election_year: 2021
+    house: lok_sabha
+    constituency: "Malappuram : Bye Election On 06-04-2021"
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+      tier: 2
+    education:
+      value:
+        qualification: M.Phil from Calicut University in 1986, M.A. from Farook College, Calicut University in 1982,
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+        tier: 2
+        locator: Educational Details
+      as_of: "2019"
+      checked: 2026-12-05
+      note: "Declared: 'M.Phil from Calicut University in 1986, M.A. from Farook College, Calicut University in 1982,'. MyNeta category: Post Graduate."
+    occupation_self:
+      value: Ex MP (Rajyasabha) and Ex MLA (Kerala Legislative Assembly)
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+        tier: 2
+        locator: Self Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Spouse1-Retired Teacher, Spouse 2- V.P.-Teacher
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Pension. Spouse: Spouse 1-Service Pension, Spouse 2 V.P.-Salary. Dependent: Nil."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2019"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 17789000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      total:
+        value: 19370167
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2019"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 96800
+          bank_deposits: 376767
+          jewellery: 877200
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2019"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, vehicles, other. Rows not mapped to a category and not included: (b) LIC or other insurance Policies: 2,30,400."
+    liabilities:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2019-2020
+          self: 660800
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2018-2019
+          self: 633000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2017-2018
+          self: 476000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          self: 346230
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2015-2016
+          self: 528230
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+          tier: 2
+          locator: "Crime-O-Meter: No criminal cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: M P Abdussamad Samadani, Malappuram : Bye Election On 06-04-2021"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+          tier: 2
+          locator: "Details of Criminal Cases: no criminal cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      items: []
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Ponnani
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+      tier: 2
+    education:
+      value:
+        qualification: Doctor of Philosophy(PHD), JNU, New Delhi 2021, LLB From Govt. Law College Calicut University 2003, MPhil From Calicut University 1986, MA Arts Calicut University
+        year: "1982"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'Doctor of Philosophy(PHD), JNU, New Delhi 2021, LLB From Govt. Law College Calicut University 2003, MPhil From Calicut University 1986, MA Arts Calicut University 1982'. MyNeta category: Doctorate."
+    occupation_self:
+      value: Ex MP(Rajya Sabha & Lok Sabha) and Ex MLA (Kerala Legislative Assembly)
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: 1. Retired Teacher. 2. Teacher
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Pension. Spouse: 1. Service Pension. 2. Salary. Dependent: Employment at Abroad."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 18872000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 21977344
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 100000
+          bank_deposits: 1217841
+          vehicles: 600000
+          jewellery: 1187500
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other."
+    liabilities:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2023-2024
+          self: 1050000
+          spouse: 832980
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2022-2023
+          self: 905770
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 700320
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 660800
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 660800
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CC No 1041/2021
+            court: ACJM(MP/MLA) Ernakulam
+            sections:
+              - act: IPC / BNS
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: M P Abdussamad Samadani, Ponnani"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'CR No 425/2021, Harbour Police Station'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Section 4(2)(e) 5 of KED Ordinance 2021'. Descriptions are MyNeta's wording of the sections."
+asset_change:
+  - value: 8733478
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2019 minus 2011)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total
+  - value: 2607177
+    derived: true
+    formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2024 minus 2019)
+    inputs:
+      - affidavits[2].assets.total
+      - affidavits[1].assets.total

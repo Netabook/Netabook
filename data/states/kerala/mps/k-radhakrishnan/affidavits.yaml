@@ -1,0 +1,442 @@
+affidavits:
+  - election_year: 2011
+    house: assembly
+    constituency: Chelakkara
+    document:
+      name: "MyNeta (ADR), Kerala 2011 affidavit: K Radhakrishnan, Chelakkara"
+      url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=152
+      tier: 2
+    education:
+      value:
+        qualification: B.A,Sree Kerala Varma College,Calicuy University
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: K Radhakrishnan, Chelakkara"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=152
+        tier: 2
+        locator: Educational Details
+      as_of: "2011"
+      checked: 2026-12-05
+      note: "Declared: 'B.A,Sree Kerala Varma College,Calicuy University'. MyNeta category: Graduate."
+    occupation_self:
+      value: Speaker,Kerala Legislative Assembly
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: K Radhakrishnan, Chelakkara"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=152
+        tier: 2
+        locator: Self Profession
+      as_of: "2011"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 144084
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: K Radhakrishnan, Chelakkara"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=152
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2011"
+        checked: 2026-12-05
+      immovable:
+        value: 1340000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: K Radhakrishnan, Chelakkara"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=152
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2011"
+        checked: 2026-12-05
+      total:
+        value: 1484084
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: K Radhakrishnan, Chelakkara"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=152
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2011"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 1000
+          bank_deposits: 114084.7
+          investments: 10000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: K Radhakrishnan, Chelakkara"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=152
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2011"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': vehicles, jewellery, other."
+    liabilities:
+      value: 431823
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: K Radhakrishnan, Chelakkara"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=152
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2011"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: K Radhakrishnan, Chelakkara"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=152
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2011"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2010-2011
+          self: 430181
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: K Radhakrishnan, Chelakkara"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=152
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2011"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: K Radhakrishnan, Chelakkara"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=152
+          tier: 2
+          locator: "Crime-O-Meter: No criminal cases"
+        as_of: "2011"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: K Radhakrishnan, Chelakkara"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=152
+          tier: 2
+          locator: "Details of Criminal Cases: no criminal cases"
+        as_of: "2011"
+        checked: 2026-12-05
+      items: []
+  - election_year: 2021
+    house: assembly
+    constituency: Chelakkara
+    document:
+      name: "MyNeta (ADR), Kerala 2021 affidavit: K Radhakrishnan, Chelakkara"
+      url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+      tier: 2
+    education:
+      value:
+        qualification: B.A Economics In 1985-1988 from Sri Kerala Varma College, Thrissur, Calicut University
+      source:
+        name: "MyNeta (ADR), Kerala 2021 affidavit: K Radhakrishnan, Chelakkara"
+        url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+        tier: 2
+        locator: Educational Details
+      as_of: "2021"
+      checked: 2026-12-05
+      note: "Declared: 'B.A Economics In 1985-1988 from Sri Kerala Varma College, Thrissur, Calicut University'. MyNeta category: Graduate."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Kerala 2021 affidavit: K Radhakrishnan, Chelakkara"
+        url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+        tier: 2
+        locator: Self Profession
+      as_of: "2021"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: NIL
+      source:
+        name: "MyNeta (ADR), Kerala 2021 affidavit: K Radhakrishnan, Chelakkara"
+        url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2021"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: MLA Pension. Spouse: NIL. Dependent: Farming Rs. 1000/- Annum per Year."
+      source:
+        name: "MyNeta (ADR), Kerala 2021 affidavit: K Radhakrishnan, Chelakkara"
+        url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2021"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 3315000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: K Radhakrishnan, Chelakkara"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2021"
+        checked: 2026-12-05
+      total:
+        value: 3497780
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: K Radhakrishnan, Chelakkara"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2021"
+        checked: 2026-12-05
+    liabilities:
+      value: 491392
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2021 affidavit: K Radhakrishnan, Chelakkara"
+        url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2021"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2021 affidavit: K Radhakrishnan, Chelakkara"
+        url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2021"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2019-2020
+          self: 386400
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: K Radhakrishnan, Chelakkara"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2021"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: K Radhakrishnan, Chelakkara"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2021"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2021 affidavit: K Radhakrishnan, Chelakkara"
+          url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2021"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: CC No 336/2019
+            court: Judicial First Class Magistrate No.3 Thiruvananthapuram
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "332"
+                description: Voluntarily causing hurt to deter public servant from his duty
+              - act: Indian Penal Code
+                section: "353"
+                description: Assault or criminal force to deter public servant from discharge of his duty
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2021 affidavit: K Radhakrishnan, Chelakkara"
+            url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=124
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2021"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Crime no.854/2013, Thiruvananthapuram Cantonment Police Station'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 39 KP Act'. Descriptions are MyNeta's wording of the sections."
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Alathur
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Radhakrishnan, Alathur"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+      tier: 2
+    education:
+      value:
+        qualification: B.A. Economics, Kerala Varma College, 1985-88
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Radhakrishnan, Alathur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'B.A. Economics, Kerala Varma College, 1985-88'. MyNeta category: Graduate."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Radhakrishnan, Alathur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Not Applicable
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Radhakrishnan, Alathur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Salary & Allowances as Minister. Spouse: Not Applicable. Dependent: Not Applicable."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Radhakrishnan, Alathur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 3710000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Radhakrishnan, Alathur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 4014637
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Radhakrishnan, Alathur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+    liabilities:
+      value: 406028
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Radhakrishnan, Alathur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Radhakrishnan, Alathur"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2022-2023
+          self: 357960
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Radhakrishnan, Alathur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 380608
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Radhakrishnan, Alathur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 349960
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Radhakrishnan, Alathur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 386400
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Radhakrishnan, Alathur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Radhakrishnan, Alathur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+          tier: 2
+          locator: "Crime-O-Meter: No criminal cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K Radhakrishnan, Alathur"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2268
+          tier: 2
+          locator: "Details of Criminal Cases: no criminal cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      items: []
+asset_change:
+  - value: 2013696
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2021 minus 2011)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total
+  - value: 516857
+    derived: true
+    formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2024 minus 2021)
+    inputs:
+      - affidavits[2].assets.total
+      - affidavits[1].assets.total

@@ -1,0 +1,1417 @@
+affidavits:
+  - election_year: 2011
+    house: assembly
+    constituency: Eranakulam
+    document:
+      name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+      url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+      tier: 2
+    education:
+      value:
+        qualification: B.COM
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+        tier: 2
+        locator: Educational Details
+      as_of: "2011"
+      checked: 2026-12-05
+      note: "Declared: 'B.COM'. MyNeta category: Graduate."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+        tier: 2
+        locator: Self Profession
+      as_of: "2011"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 536308
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2011"
+        checked: 2026-12-05
+      immovable:
+        value: 1200000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2011"
+        checked: 2026-12-05
+      total:
+        value: 1736308
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2011"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 18000
+          bank_deposits: 3308
+          investments: 35000
+          vehicles: 390000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2011"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': jewellery, other. Rows not mapped to a category and not included: (b) LIC or other insurance Policies: 90,000."
+    liabilities:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2011"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+        url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2011"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    cases:
+      pending_count:
+        value: 15
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2011"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+          url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2011"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: 52 OF KP ACT, CJMC, Trivandrum, CC 96/2008, dt. 19-3-2008
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "324"
+                description: Voluntarily causing hurt by dangerous weapons or means
+              - act: Indian Penal Code
+                section: "332"
+                description: Voluntarily causing hurt to deter public servant from his duty
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 1"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: 3(A)(C) OF PDPP ACT, JFCMC3 - Trivandrum, CC 332/2008, dt. 30-9-2008
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "447"
+                description: criminal trespass
+              - act: Indian Penal Code
+                section: "333"
+                description: Voluntarily causing grievous hurt to deter public servant from his duty
+              - act: Indian Penal Code
+                section: "427"
+                description: Mischief causing damage to the amount of fifty rupees
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 2"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: 52 KP ACT, JFCMC3 - Trivandrum, CC 264/2010, dt. 18-9-2010
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "341"
+                description: wrongful restraint
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 3"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: 52 KP ACT, JFCMC3 - Trivandrum, ST 1370/2008, dt. 31-12-2008
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 4"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: 52 ACT, JFCMC3 - Trivandrum, ST 2065/2010, dt. 2-11-2007
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 5"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: JFCMC5 - Trivandum, CC 627/2008, dt. 18-9-2007
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 6"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: 3(1) PDPP ACT, JFCMC2 - Aluva, CC 1210/2008, dt. 2-7-2008
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "332"
+                description: Voluntarily causing hurt to deter public servant from his duty
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 7"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: JFCMC2 - Kollam, CC 2732/2008, dt. 22.2.2011
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "145"
+                description: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 8"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: JFCMC2 - Emakulam, CC 295/2008, dt. 8.4.2008
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "183"
+                description: Resistance to the taking of property by the lawful authority of a public servant
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 9"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: JFCMC2 - Emakulam, CC 868/2009, dt. 19.3.2009
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "148"
+                description: Rioting, armed with deadly weapon
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 10"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: JFCMC2 - Emakulam, CC 93/2007
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 11"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: JFCMC2 - Emakulam, CC 554/2007, dt. 7.9.2007
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 12"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: JFCMC2 - Emakulam, CC 643/2007, dt. 24.10.2007
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 13"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: 3(1)PDPP ACT, JFCMC2 - Emakulam, CC 1226/2009, dt. 4.5.2009
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "447"
+                description: criminal trespass
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 14"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: JFCMC2 - Emakulam, CC 80/2007, dt. 12.2.2007
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "447"
+                description: criminal trespass
+              - act: Indian Penal Code
+                section: "427"
+                description: Mischief causing damage to the amount of fifty rupees
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+            url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 15"
+          as_of: "2011"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+  - election_year: 2016
+    house: assembly
+    constituency: Eranakulam
+    document:
+      name: "MyNeta (ADR), Kerala 2016 affidavit: Hibi Eden, Eranakulam"
+      url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=514
+      tier: 2
+    education:
+      value:
+        qualification: B.Com From Sacred Heart College Thevara, Mahatma Gandhi University, Kottayam
+        year: "2004"
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: Hibi Eden, Eranakulam"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=514
+        tier: 2
+        locator: Educational Details
+      as_of: "2016"
+      checked: 2026-12-05
+      note: "Declared: 'B.Com From Sacred Heart College Thevara, Mahatma Gandhi University, Kottayam 2004'. MyNeta category: Graduate."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: Hibi Eden, Eranakulam"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=514
+        tier: 2
+        locator: Self Profession
+      as_of: "2016"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: House Wife
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: Hibi Eden, Eranakulam"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=514
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2016"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 1800000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Hibi Eden, Eranakulam"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=514
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2016"
+        checked: 2026-12-05
+      total:
+        value: 4482312
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Hibi Eden, Eranakulam"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=514
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2016"
+        checked: 2026-12-05
+        note: "Movable assets are not recorded: the Details of Movable Assets table is not shown on the MyNeta page when read (see gaps.yaml)."
+    liabilities:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: Hibi Eden, Eranakulam"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=514
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2016"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: Hibi Eden, Eranakulam"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=514
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2016"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Hibi Eden, Eranakulam"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=514
+          tier: 2
+          locator: "Crime-O-Meter: No criminal cases"
+        as_of: "2016"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Hibi Eden, Eranakulam"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=514
+          tier: 2
+          locator: "Details of Criminal Cases: No criminal cases"
+        as_of: "2016"
+        checked: 2026-12-05
+      items: []
+  - election_year: 2019
+    house: lok_sabha
+    constituency: Ernakulam
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+      tier: 2
+    education:
+      value:
+        qualification: B.Com From Sacred Heart College Thevara, Mahathma Gandhi University 2003-
+        year: "2004"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+        tier: 2
+        locator: Educational Details
+      as_of: "2019"
+      checked: 2026-12-05
+      note: "Declared: 'B.Com From Sacred Heart College Thevara, Mahathma Gandhi University 2003-2004'. MyNeta category: Graduate."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+        tier: 2
+        locator: Self Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Student
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Assembly Allowance and Perquisities. Spouse: Tuition fess and Agriculture Income. Dependent: Nil."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2019"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 4750000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      total:
+        value: 7908467
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2019"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 55000
+          bank_deposits: 702017.01
+          vehicles: 1263154
+          jewellery: 463000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2019"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 1,10,637; (b) LIC or other insurance Policies: 5,64,660; Personal loans/advance given: 2,00,000."
+    liabilities:
+      value: 200000
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2017-2018
+          self: 150000
+          spouse: 290000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          self: 150000
+          spouse: 280000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 7
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: FIR Cr.No.140/2019, Dt.12/03/2019, Crime Branch P.S.
+            court: Special Addl. Chief Judicial Magistrate Court (cases relating to offences against MP/MLA in the state of Kerala)
+            sections:
+              - act: Indian Penal Code
+                section: "376"
+                description: Punishment for rape
+              - act: Indian Penal Code
+                section: "354"
+                description: Assault or criminal force to woman with intent to outrage her modesty
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr.No.140/2019, Dt.12/03/2019, Crime Branch P.S.'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC.No.540/2019
+            court: Special Addl. Chief Judicial Magistrate Court (cases relating to offences against MP/MLA in the state of Kerala)
+            sections:
+              - act: Indian Penal Code
+                section: "343"
+                description: Wrongful confinement for three or more days
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr.No.341/2018, dated 27/04/2018 of Varapuzha Police Station'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC.No.139/2019
+            court: Special Addl. Chief Judicial Magistrate Court (cases relating to offences against MP/MLA in the state of Kerala)
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 3"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr.No.2670/2017, Dated.28/06/2017 of Aluva East Police Station'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Sec.62,63 of Metro Railway (Operation and Maintains) Act 2002'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC.No.533/2019
+            court: Special Addl. Chief Judicial Magistrate Court (cases relating to offences against MP/MLA in the state of Kerala)
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 4"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr.No.202/2017, Dated.12/02/2017 of Ernakulam Town South Police Station'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC.NO.3/2018
+            court: Special Addl. Chief Judicial Magistrate Court (cases relating to offences against MP/MLA in the state of Kerala)
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "158"
+                description: Being hired to take part in an unlawful assembly or riot
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 5"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr.No.1293/2016 dated.15/12/2016 of Cheranelloor Police Station'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC.NO.55/2018
+            court: Special Addl. Chief Judicial Magistrate Court (cases relating to offences against MP/MLA in the state of Kerala)
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 6"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr.No.1704/2016, Dated.03/11/2016 of Museum Police Station Thiruvanthapuram'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.39 r/w 121 of The Kerala Police Act 2011'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC.NO.207/2019
+            court: Special Addl. Chief Judicial Magistrate Court (cases relating to offences against MP/MLA in the state of Kerala)
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 7"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Cr.No.3210/2011, Dated.01/10/2011 of Central Police Station Ernakulam'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sec.3,4 and 6 of the Kerala Public ways (Restriction of Assemblies and Processions) Act 2011'. Descriptions are MyNeta's wording of the sections."
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Ernakulam
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+      tier: 2
+    education:
+      value:
+        qualification: Bachelor of Commerce, Sacred Heart College Thevara Mahatham Gandhi University 2003-
+        year: "2004"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'Bachelor of Commerce, Sacred Heart College Thevara Mahatham Gandhi University 2003-2004'. MyNeta category: Graduate."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Advocate
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Assembly Allowance and Perquisites. Spouse: Professional fees and Agricultural Income. Dependent: Nil."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 22900000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 34000696
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 55000
+          bank_deposits: 7045471
+          vehicles: 1195000
+          jewellery: 1224819
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 6,71,825; (b) LIC or other insurance Policies: 9,08,580."
+    liabilities:
+      value: 4454363
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2023-2024
+          self: 1200000
+          spouse: 454010
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2022-2023
+          self: 1250700
+          spouse: 386470
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 689650
+          spouse: 345470
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 916350
+          spouse: 297000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 300000
+          spouse: 260000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 10
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      convicted_count:
+        value: 2
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Convicted"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: FIR Crime No 4/2024, Dated 02-01-2024 of Palarivattom Police Station
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Crime No 4/2024, Dated 02-01-2024 of Palarivattom Police Station'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 117(E) of Kerala Police ActCognizance not taken by the concerned Court, No Final Report has been filed'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No. 1073/2021
+            court: Before The Special Addl. Chief Judicial Magistrate Court (Case Relating to Offences Against MPs/MLAs in The State of Kerala)
+            sections:
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Crime No 492/2021, Dated 21-06-2021 of Harbour Police Station'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sections 4(2)(E), 5 of Kerala Epidemic Diseases Ordinance 2020'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No. 1041/2021
+            court: Before The Special Addl. Chief Judicial Magistrate Court (Case Relating to Offences Against MPs/MLAs in The State of Kerala)
+            sections:
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 3"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Crime No 425/2021, Dated 07-06-2021 of Harbour Police Station'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sections 4(2)(E), 5 of Kerala Epidemic Diseases Ordinance 2020'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: FIR Crime No 759/2020, Dated 13-10-2020 of Fort Kochi Police Station
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "144"
+                description: Joining unlawful assembly armed with deadly weapon
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 4"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Crime No 759/2020, Dated 13-10-2020 of Fort Kochi Police Station'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 4(2) ( E), 4(2) (J) of Kerala Epidemic Diseases Ordinance 2020 and Section 118(E) of KP Act, Cognizance not taken by the concerned Court, No Final Report has been filed'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No. 67/2022
+            court: Before The Special Addl. Chief Judicial Magistrate Court (Case Relating to Offences Against MPs/MLAs in The State of Kerala)
+            sections:
+              - act: Indian Penal Code
+                section: "142"
+                description: Being member of unlawful assembly
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 5"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Crime No 484/2020, Dated 22-06-2020 of Kannamaly South Police Station'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Section 5 Kerala Epidemic Diseases Ordinance 2020'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No. 1036/2021
+            court: Before The Special Addl. Chief Judicial Magistrate Court (Case Relating to Offences Against MPs/MLAs in The State of Kerala)
+            sections:
+              - act: Indian Penal Code
+                section: "145"
+                description: Joining or continuing in unlawful assembly, knowing it has been commanded to disperse
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 6"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Crime No 346/2019, Dated 20-04-2019 of Cheranel Loor Police Station'. Charges framed: 'Yes'. Other Details / Other Acts as declared: 'Sections 4(1), 6 of Kerala Public Ways (Restrictions Assemblies and Procession) Act, 2011'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No. 79/2023
+            court: Before The Special Addl. Chief Judicial Magistrate Court (Case Relating to Offences Against MPs/MLAs in The State of Kerala)
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 7"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Crime No 295/2017, Dated 09-02-2017 of ET North Police Station Ernakulum'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No. 65/2022
+            court: Before The Special Addl. Chief Judicial Magistrate Court (Case Relating to Offences Against MPs/MLAs in The State of Kerala)
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: true
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 8"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Crime No 2811/2016, Dated 05-12-2016 of Central Police Station Ernakulam'. Charges framed: 'Yes'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No. 8/2021
+            court: Before The Special Addl. Chief Judicial Magistrate Court (Case Relating to Offences Against MPs/MLAs in The State of Kerala)
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: The Accused Found Guilty of Offences Under Sections 143, 147, and 283 R/W 149 of IPC and he is Convicted and Sentenced to Pay Fine of Rs. 200/- each u/s 143, 147 and 283 R/W 149 of IPC in Default of Payment of Fine The Accused Shall Undergo Simple Imprisonment For a Period of 3 Days
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: CC No. 6/2021
+            court: Before The Special Addl. Chief Judicial Magistrate Court (Case Relating to Offences Against MPs/MLAs in The State of Kerala)
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: null
+            status: convicted
+            sentence: The Accused Found Guilty of Offences Under Sections 143, 147, and 283 R/W 149 of IPC And He is Convicted And Sentenced to pay Fine of Rs. 200/- Each u/s 143, 147, Ind 283 R/W 149 of IPC, In Default of Payment of Fine The Accused Shall Undergo Simple Imprisonment for A Period of 3 Days
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Hibi Eden, Ernakulam"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3093
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+asset_change:
+  - value: 6172159
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2019 minus 2011)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total
+  - value: 26092229
+    derived: true
+    formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2024 minus 2019)
+    inputs:
+      - affidavits[2].assets.total
+      - affidavits[1].assets.total

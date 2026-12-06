@@ -1,0 +1,195 @@
+mp_id: shafi-parambil
+name:
+  value: Shafi Parambil
+  source:
+    name: Sansad, Lok Sabha member biography (Shafi Parambil)
+    url: https://sansad.in/api_ls/member/5698?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: "Sansad lists the member as 'Shri Shafi Parambil'. ECI (Statistical Report 33) and MyNeta spell the name 'SHAFI PARAMBIL', which is the same name; the spelling is not different."
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Parambil&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1983-02-12
+  source:
+    name: Sansad, Lok Sabha member biography (Shafi Parambil)
+    url: https://sansad.in/api_ls/member/5698?locale=en
+    tier: 1
+    locator: "Date of birth: 12-Feb-1983"
+  as_of: 1983-02-12
+  checked: 2026-12-05
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Shafi Parambil)
+    url: https://sansad.in/api_ls/member/5698?locale=en
+    tier: 1
+    locator: "Party: Indian National Congress (INC)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Vadakara
+    source:
+      name: Sansad, Lok Sabha member biography (Shafi Parambil)
+      url: https://sansad.in/api_ls/member/5698?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 3
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-3 (State code S11 Kerala, PC 3); header 'Vadakara-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-3 header 'Constituency Name & Code: Vadakara-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5698?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5698?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+earlier_offices:
+  - value:
+      office: MLA, Palakkad Assembly, Kerala
+      from: 2021-06-01
+      to: "2024"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shafi Parambil)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5698&locale=en
+      tier: 1
+      locator: "Positions held: 'MLA, Palakkad Assembly, Kerala', period '01-Jun-2021 - 2024'"
+    as_of: "2024"
+    checked: 2026-12-05
+  - value:
+      office: State President, IYC
+      from: 2020-06-01
+      to: "2023"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shafi Parambil)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5698&locale=en
+      tier: 1
+      locator: "Positions held: 'State President, IYC', period '01-Jun-2020 - 2023'"
+    as_of: "2023"
+    checked: 2026-12-05
+  - value:
+      office: National General Secretary at IYC
+      from: 2018-06-01
+      to: "2020"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shafi Parambil)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5698&locale=en
+      tier: 1
+      locator: "Positions held: 'National General Secretary at IYC', period '01-Jun-2018 - 2020'"
+    as_of: "2020"
+    checked: 2026-12-05
+  - value:
+      office: MLA, Palakkad Assembly, Kerala
+      from: 2016-06-01
+      to: "2021"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shafi Parambil)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5698&locale=en
+      tier: 1
+      locator: "Positions held: 'MLA, Palakkad Assembly, Kerala', period '01-Jun-2016 - 2021'"
+    as_of: "2021"
+    checked: 2026-12-05
+  - value:
+      office: MLA, Palakkad Assembly, Kerala
+      from: 2011-06-01
+      to: "2016"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shafi Parambil)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5698&locale=en
+      tier: 1
+      locator: "Positions held: 'MLA, Palakkad Assembly, Kerala', period '01-Jun-2011 - 2016'"
+    as_of: "2016"
+    checked: 2026-12-05
+  - value:
+      office: State President, KSU
+      from: 2007-06-01
+      to: "2009"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shafi Parambil)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5698&locale=en
+      tier: 1
+      locator: "Positions held: 'State President, KSU', period '01-Jun-2007 - 2009'"
+    as_of: "2009"
+    checked: 2026-12-05
+  - value:
+      office: General Secretary, Pattambi Government College Union
+      from: 2003-06-01
+      to: "2004"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shafi Parambil)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5698&locale=en
+      tier: 1
+      locator: "Positions held: 'General Secretary, Pattambi Government College Union', period '01-Jun-2003 - 2004'"
+    as_of: "2004"
+    checked: 2026-12-05
+current_roles:
+  - value:
+      role: Member
+      body: India-Israel Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shafi Parambil)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5698&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, India-Israel Parliamentary Friendship Group', period '25 Feb 2026 onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Communications and Information Technology
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shafi Parambil)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5698&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Communications and Information Technology', period '26-Sep-2024 onwards'"
+    as_of: 2024-09-26
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: shafi.parambil@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Shafi Parambil)
+      url: https://sansad.in/api_ls/member/5698?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: "Sansad also lists shafiparambilpkd@gmail.com. The Sansad page shows no date for the e-mail; as_of is the date the page was read."
+photo:
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Shafi_Parambil.JPG/500px-Shafi_Parambil.JPG
+  file_page: https://commons.wikimedia.org/wiki/File:Shafi_Parambil.JPG
+  license: CC BY-SA 3.0
+  license_url: https://creativecommons.org/licenses/by-sa/3.0
+  author: Arkarjun1
+  checked: 2026-12-05

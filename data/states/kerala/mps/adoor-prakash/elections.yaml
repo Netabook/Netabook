@@ -1,0 +1,50 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Attingal
+      party: INC
+      result: won
+      votes: 328051
+      vote_pct: 33.63
+      margin: 684
+      position: 1
+      turnout_pct: 70.44
+      electors: 1401114
+      nota_votes: 9791
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-19 (Kerala, Attingal-GEN): Electors Total, Polling Percentage, NOTA, Result Winner, Margin"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: "Votes (328051) are also in Statistical Report 32 (Winner row, S11-19). Vote share over total valid votes polled (33.63%) is printed in Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls), row Kerala / Attingal / ADOOR PRAKASH. Report 33 also prints electors 1401114 and NOTA 9791. Position 1 = Winner row in Report 32."
+  - value:
+      year: 2019
+      house: lok_sabha
+      constituency: Attingal
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2019"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."
+  - value:
+      year: 2016
+      house: assembly
+      constituency: Konni
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Kerala 2016 affidavit: Adoor Prakash, Konni"
+      url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=1316
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2016"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."

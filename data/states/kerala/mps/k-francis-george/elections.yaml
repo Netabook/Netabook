@@ -1,0 +1,78 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Kottayam
+      party: KEC
+      result: won
+      votes: 364631
+      vote_pct: 44.24
+      margin: 87266
+      position: 1
+      turnout_pct: 66.7
+      electors: 1256138
+      nota_votes: 11933
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-14 (Kerala, Kottayam-GEN): Electors Total, Polling Percentage, NOTA, Result Winner, Margin"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: Votes (364631) and vote share over total valid votes polled (44.24%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls), row Kerala / Kottayam / ADV K FRANCIS GEORGE. Position 1 = 'Winner' row in Report 32.
+  - value:
+      year: 2021
+      house: assembly
+      constituency: Idukki
+      party: Kerala Congress
+      result: lost
+    source:
+      name: "MyNeta (ADR), Kerala 2021 affidavit: K. Francis George, Idukki"
+      url: https://www.myneta.info/Kerala2021/candidate.php?candidate_id=685
+      tier: 2
+      locator: "Candidate header: (no Winner mark)"
+    as_of: "2021"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."
+  - value:
+      year: 2016
+      house: assembly
+      constituency: Idukki
+      party: IND
+      result: lost
+    source:
+      name: "MyNeta (ADR), Kerala 2016 affidavit: K. Francis George, Idukki"
+      url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=181
+      tier: 2
+      locator: "Candidate header: (no Winner mark)"
+    as_of: "2016"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."
+  - value:
+      year: 2009
+      house: lok_sabha
+      constituency: Idukki
+      party: KEC
+      result: lost
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2009 affidavit: K. Francis George, Idukki"
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1568
+      tier: 2
+      locator: "Candidate header: (no Winner mark)"
+    as_of: "2009"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."
+  - value:
+      year: 2004
+      house: lok_sabha
+      constituency: Idukki
+      party: KEC
+      result: won
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2004 affidavit: K. Francis George, Idukki"
+      url: https://www.myneta.info/loksabha2004/candidate.php?candidate_id=1876
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2004"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."

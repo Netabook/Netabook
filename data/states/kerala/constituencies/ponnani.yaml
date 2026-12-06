@@ -1,0 +1,71 @@
+pc_id: ponnani
+state: kerala
+number:
+  value: 7
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B (Parliamentary Constituencies), Kerala, entry '7-Ponnani' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Ponnani
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B (Parliamentary Constituencies), Kerala, entry '7-Ponnani' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S11-7 header 'Ponnani-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 43
+    name: Tirurangadi
+    district: Malappuram
+  - number: 44
+    name: Tanur
+    district: Malappuram
+  - number: 45
+    name: Tirur
+    district: Malappuram
+  - number: 46
+    name: Kottakkal
+    district: Malappuram
+  - number: 47
+    name: Thavanur
+    district: Malappuram
+  - number: 48
+    name: Ponnani
+    district: Malappuram
+  - number: 49
+    name: Thrithala
+    district: Palakkad
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B entry '7-Ponnani' (PDF page 224): '43- Tirurangadi, 44- Tanur, 45- Tirur , 46- Kottakkal, 47-Thavanur, 48- Ponnani and 49- Thrithala'; 43-48 listed under '5 – District : Malappuram' (heading on PDF page 212; entries on PDF pages 213-214), 49 under '6 – District : Palakkad' (PDF page 214)"
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order. District names are those in the 2008 order.
+districts:
+  value:
+  - Malappuram
+  - Palakkad
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Assembly constituencies 43-48 under '5 – District : Malappuram' (PDF pages 212-214); 49 under '6 – District : Palakkad' (PDF page 214)"
+  as_of: '2008'
+  checked: '2026-12-05'

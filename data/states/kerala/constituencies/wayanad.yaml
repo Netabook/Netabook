@@ -1,0 +1,76 @@
+pc_id: wayanad
+state: kerala
+number:
+  value: 4
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Kerala parliamentary constituencies, entry 4 (PDF page 224)
+  as_of: "2008"
+  checked: 2026-12-05
+name:
+  value: Wayanad
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: Schedule, Kerala parliamentary constituencies, entry 4 (PDF page 224)
+  as_of: "2008"
+  checked: 2026-12-05
+reservation:
+  value: GEN
+  source:
+    name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32:
+      Constituency Data Summary"
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S11-4 header 'Wayanad-GEN'
+  as_of: 2024-06-04
+  checked: 2026-12-05
+assembly_segments:
+  value:
+    - number: 17
+      name: Mananthavady (ST)
+      district: Wayanad
+    - number: 18
+      name: Sulthanbathery (ST)
+      district: Wayanad
+    - number: 19
+      name: Kalpetta
+      district: Wayanad
+    - number: 32
+      name: Thiruvambadi
+      district: Kozhikode
+    - number: 34
+      name: Ernad
+      district: Malappuram
+    - number: 35
+      name: Nilambur
+      district: Malappuram
+    - number: 36
+      name: Wandoor (SC)
+      district: Malappuram
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: PC 4 entry (PDF page 224); segment districts from Table A (PDF pages
+      211, 212, 213)
+  as_of: "2008"
+  checked: 2026-12-05
+  note: Segment names as spelled in the 2008 order. Districts are the 2008
+    district names under which each segment is listed.
+districts:
+  value:
+    - Wayanad
+    - Kozhikode
+    - Malappuram
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: PC 4 entry (PDF page 224); segment districts from Table A (PDF pages
+      211, 212, 213)
+  as_of: "2008"
+  checked: 2026-12-05

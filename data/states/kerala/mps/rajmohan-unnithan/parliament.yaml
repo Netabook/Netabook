@@ -1,0 +1,2063 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      value: 80
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2024-06-24 to 2026-12-03."
+    attendance_state_avg:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      value: 26
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 35, national average 21.7.
+    questions_count:
+      value: 126
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 141, national average 120. Sansad questions search returns 124 questions for this member in the 18th Lok Sabha; those 124 are listed below.
+    private_bills_count:
+      value: 0
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 1.4, national average 0.4.
+    questions:
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Education
+          subject: Undue Interference of AICTE in Admissions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU88_lEPgbM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 88.
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Education
+          subject: Staffing in IHRD Colleges Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU199_RabECO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 199.
+      - value:
+          date: 2024-07-24
+          type: starred
+          ministry: Information and Broadcasting
+          subject: Establishment of FM Radio Station in Kasaragod, Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS39_0OzSlM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 39.
+      - value:
+          date: 2024-07-25
+          type: starred
+          ministry: Civil Aviation
+          subject: Cancellation of Flights in Gulf Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS59_1lTt8q.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 59.
+      - value:
+          date: 2024-07-26
+          type: starred
+          ministry: External Affairs
+          subject: Indian Community Welfare Fund
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS63_XD98X0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 63, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Defence
+          subject: Penury Fund Allocation to Ex-servicemen
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU910_pAKjNX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 910.
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Amendment in Wildlife Protection Act
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1083_qrdS9c.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 1083.
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Rural Development
+          subject: Change in Geo Tagged Rules under MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1292_PuDRyy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1292.
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Railways
+          subject: Kanhangad-Kaniyur Railway Line
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1550_1LjRN7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1550.
+      - value:
+          date: 2024-08-01
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Widening of NH-66
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1782_CDUO4C.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 1782.
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: Ayush
+          subject: AYUSH Kendra in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1992_aZA46U.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 1992.
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Finance
+          subject: Issues in Public Insurance Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2218_0xzOWi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2218, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-06
+          type: unstarred
+          ministry: Rural Development
+          subject: Appointment of Staff Members in LSGD
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2492_m8LSXL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-08-06
+        checked: 2026-12-05
+        note: Question No. 2492.
+      - value:
+          date: 2024-08-07
+          type: unstarred
+          ministry: Railways
+          subject: Vande Bharat Train in Kasargod
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2708_Cw6KTT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-08-07
+        checked: 2026-12-05
+        note: Question No. 2708.
+      - value:
+          date: 2024-08-08
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Koraga Community Issues
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2955_AgoMw5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-08-08
+        checked: 2026-12-05
+        note: Question No. 2955.
+      - value:
+          date: 2024-11-25
+          type: unstarred
+          ministry: Education
+          subject: Sports Facilities in Central Universities Campuses
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU133_SztjR2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 133.
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Railways
+          subject: Reinstatement of the Concession Policy for Senior Citizens on Train Fares
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU367_29iD4x.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 367.
+      - value:
+          date: 2024-11-28
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Air Traffic Congestion
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU552_dHZYiZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 552, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-11-29
+          type: starred
+          ministry: External Affairs
+          subject: Challenges faced by NRIs in Maldives
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS76_FBICjA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 76.
+      - value:
+          date: 2024-12-02
+          type: starred
+          ministry: Culture
+          subject: Welfare of Veteran Artists
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS92_f1hEpG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 92.
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Finance
+          subject: Decline in Indian Rupee
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU989_eOqaiJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 989, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Beneficiaries under PMKMY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1188_DHXS2l.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1188, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Classification of Arecanut by WHO
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1380_etvyXO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1380.
+      - value:
+          date: 2024-12-04
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Wheat and Paddy Production
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1461_wfrceg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-04
+        checked: 2026-12-05
+        note: Question No. 1461, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-12-05
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Forest Rights Act Implementation in Kasargod District
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1771_s96oFj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-05
+        checked: 2026-12-05
+        note: Question No. 1771.
+      - value:
+          date: 2024-12-09
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: National Climate Action Plan
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2209_oAu7c4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-09
+        checked: 2026-12-05
+        note: Question No. 2209.
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Agrarian Crisis due to Fall in Commodity Price
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2486_sMoGTe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2486.
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Foodgrains Storage Capacity in Karnataka
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2652_PyPerf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2652.
+      - value:
+          date: 2024-12-12
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Re-alignment of National Highway- 66 in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2825_LuBNHE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-12
+        checked: 2026-12-05
+        note: Question No. 2825.
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Empanelled Hospitals in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3159_70Rggh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 3159.
+      - value:
+          date: 2024-12-16
+          type: unstarred
+          ministry: Finance
+          subject: Pay related Court Cases
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3281_29o4Tj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-16
+        checked: 2026-12-05
+        note: Question No. 3281.
+      - value:
+          date: 2024-12-18
+          type: unstarred
+          ministry: Railways
+          subject: Amrit Bharat Station Scheme for Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3737_6UljaJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-18
+        checked: 2026-12-05
+        note: Question No. 3737, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-19
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: e-Grant for ST Students
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4008_etUClU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-19
+        checked: 2026-12-05
+        note: Question No. 4008.
+      - value:
+          date: 2024-12-20
+          type: unstarred
+          ministry: Law and Justice
+          subject: Fast Track Courts in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4359_V4Q6n0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-20
+        checked: 2026-12-05
+        note: Question No. 4359.
+      - value:
+          date: 2024-12-20
+          type: unstarred
+          ministry: External Affairs
+          subject: Passport Seva Kendra in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4368_xTrclq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2024-12-20
+        checked: 2026-12-05
+        note: Question No. 4368.
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Increasing of Maximum Working Hours
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU9_YbcxsQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 9.
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Improvement of Sports Infrastructure in Rural Areas of Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU196_wM3DvU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 196.
+      - value:
+          date: 2025-02-04
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Export of Coconut Products
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU407_LLGfJ3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-02-04
+        checked: 2026-12-05
+        note: Question No. 407.
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Jal Sanchay Jan Bhagidari Initiative in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU640_dk5DGJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 640.
+      - value:
+          date: 2025-02-10
+          type: unstarred
+          ministry: Education
+          subject: Selection Process for VCs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU988_nNaa4V.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-02-10
+        checked: 2026-12-05
+        note: Question No. 988, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-02-10
+          type: unstarred
+          ministry: Education
+          subject: Subsidies for Education Loan
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1045_MZxpx8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-02-10
+        checked: 2026-12-05
+        note: Question No. 1045.
+      - value:
+          date: 2025-02-11
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Milk Union
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1294_Q69ZJr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-02-11
+        checked: 2026-12-05
+        note: Question No. 1294.
+      - value:
+          date: 2025-03-10
+          type: unstarred
+          ministry: Finance
+          subject: GST and Other Taxes received from States
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1758_RA3Ksp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-03-10
+        checked: 2026-12-05
+        note: Question No. 1758.
+      - value:
+          date: 2025-03-11
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Benchmark Pricing Policy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1908_rtsKH4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-03-11
+        checked: 2026-12-05
+        note: Question No. 1908.
+      - value:
+          date: 2025-03-12
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Uninterrupted Distribution of Rations to Public during Strike Period
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2077_Iv5u23.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-03-12
+        checked: 2026-12-05
+        note: Question No. 2077.
+      - value:
+          date: 2025-03-13
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Launch of Centres of Excellence
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2455_fvyUjr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-03-13
+        checked: 2026-12-05
+        note: Question No. 2455.
+      - value:
+          date: 2025-03-17
+          type: unstarred
+          ministry: Skill Development and Entrepreneurship
+          subject: Goal of Skilling 400 million People Under NSD Programme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2542_LuTOjB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-03-17
+        checked: 2026-12-05
+        note: Question No. 2542.
+      - value:
+          date: 2025-03-18
+          type: unstarred
+          ministry: Textiles
+          subject: Programmes Implemented under NCDPD
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2917_BasIx4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-03-18
+        checked: 2026-12-05
+        note: Question No. 2917.
+      - value:
+          date: 2025-03-19
+          type: unstarred
+          ministry: Railways
+          subject: Funds for Installation of Kavach System in Railway
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3100_J88b3I.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-03-19
+        checked: 2026-12-05
+        note: Question No. 3100, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-20
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Instances of Flight Delays
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3269_fvQQIJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-03-20
+        checked: 2026-12-05
+        note: Question No. 3269.
+      - value:
+          date: 2025-03-21
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Sagarmala Young Professional Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3531_r6ydoG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-03-21
+        checked: 2026-12-05
+        note: Question No. 3531.
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Development of Essential Infrastructure through CSR Funds
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3790_Krtnek.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3790.
+      - value:
+          date: 2025-03-25
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Make in India Projects
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3952_5pz1N8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-03-25
+        checked: 2026-12-05
+        note: Question No. 3952, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-26
+          type: unstarred
+          ministry: Communication
+          subject: Digital Connectivity in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4170_PQMviE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-03-26
+        checked: 2026-12-05
+        note: Question No. 4170, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-26
+          type: unstarred
+          ministry: Atomic Energy
+          subject: Energy Needs of the Country
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4197_q60utX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-03-26
+        checked: 2026-12-05
+        note: Question No. 4197.
+      - value:
+          date: 2025-03-27
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Heli-Emergency Medical Service in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4424_8JrqIH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-03-27
+        checked: 2026-12-05
+        note: Question No. 4424.
+      - value:
+          date: 2025-03-28
+          type: unstarred
+          ministry: Ayush
+          subject: Action against Quacks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4740_mljWwq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 4740.
+      - value:
+          date: 2025-04-01
+          type: unstarred
+          ministry: Steel
+          subject: CO2 Emissions of Steel Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4947_hLKKuL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-04-01
+        checked: 2026-12-05
+        note: Question No. 4947.
+      - value:
+          date: 2025-04-02
+          type: unstarred
+          ministry: Planning
+          subject: Aspirational Districts Programme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5146_hMeBTE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-04-02
+        checked: 2026-12-05
+        note: Question No. 5146.
+      - value:
+          date: 2025-04-03
+          type: unstarred
+          ministry: Power
+          subject: Electrified Houses under SAUBHAGYA in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5362_VXQd0u.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-04-03
+        checked: 2026-12-05
+        note: Question No. 5362.
+      - value:
+          date: 2025-04-04
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Financial assistance for BPL Cancer Patient
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5561_tNqey7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-04-04
+        checked: 2026-12-05
+        note: Question No. 5561.
+      - value:
+          date: 2025-04-04
+          type: unstarred
+          ministry: Law and Justice
+          subject: Initiatives to Increase Female Enrolment in Legal Education
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5723_ewfrib.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-04-04
+        checked: 2026-12-05
+        note: Question No. 5723.
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Finance
+          subject: Measures to Sustain Economic Growth
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU202_kAxLLl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 202.
+      - value:
+          date: 2025-07-22
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Initiatives to Promote Organic and Climate Smart Farming
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU397_SIVoZt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-07-22
+        checked: 2026-12-05
+        note: Question No. 397.
+      - value:
+          date: 2025-07-23
+          type: unstarred
+          ministry: Railways
+          subject: Passenger Safety and Freight Network Expansion
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU643_8o4PtE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-07-23
+        checked: 2026-12-05
+        note: Question No. 643.
+      - value:
+          date: 2025-07-24
+          type: unstarred
+          ministry: Civil Aviation
+          subject: National and International Flight Safety Standards
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU869_H5DrQj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-07-24
+        checked: 2026-12-05
+        note: Question No. 869.
+      - value:
+          date: 2025-07-25
+          type: starred
+          ministry: Health and Family Welfare
+          subject: Strengthening Healthcare Access and Infrastructure
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS96_FkJT5z.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-07-25
+        checked: 2026-12-05
+        note: Question No. 96.
+      - value:
+          date: 2025-07-31
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Status of Smart Cities Mission
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1969_3j5oes.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-07-31
+        checked: 2026-12-05
+        note: Question No. 1969.
+      - value:
+          date: 2025-08-01
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Expansion of Maritime Infrastructure and Inland Navigation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2091_7tDJTs.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-08-01
+        checked: 2026-12-05
+        note: Question No. 2091.
+      - value:
+          date: 2025-08-04
+          type: unstarred
+          ministry: Culture
+          subject: Heritage Site for inclusion in UNESCO World Heritage List
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2428_KoQeVc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-08-04
+        checked: 2026-12-05
+        note: Question No. 2428.
+      - value:
+          date: 2025-08-05
+          type: unstarred
+          ministry: Rural Development
+          subject: Promotion of Rural Entrepreneurship
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2553_Dy3iD4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-08-05
+        checked: 2026-12-05
+        note: Question No. 2553.
+      - value:
+          date: 2025-08-07
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Technological Support to MSME Manufacturing Clusters
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3002_b1n06W.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-08-07
+        checked: 2026-12-05
+        note: Question No. 3002.
+      - value:
+          date: 2025-08-08
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Healthcare Infrastructure and Disease Control
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3274_dsscSc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-08-08
+        checked: 2026-12-05
+        note: Question No. 3274.
+      - value:
+          date: 2025-08-11
+          type: unstarred
+          ministry: Education
+          subject: Lack of Smart Classes in Kasaragod
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3581_rkX53t.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-08-11
+        checked: 2026-12-05
+        note: Question No. 3581.
+      - value:
+          date: 2025-08-18
+          type: unstarred
+          ministry: Education
+          subject: JRF to NET Qualified Scholars
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4079_3A0vGZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-08-18
+        checked: 2026-12-05
+        note: Question No. 4079.
+      - value:
+          date: 2025-08-20
+          type: unstarred
+          ministry: Communications
+          subject: Expansion of Telecom and Digital Connectivity
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4470_nCjKTH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-08-20
+        checked: 2026-12-05
+        note: Question No. 4470.
+      - value:
+          date: 2025-08-21
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Urban Water Recycling
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4753_bqpC9l.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-08-21
+        checked: 2026-12-05
+        note: Question No. 4753.
+      - value:
+          date: 2025-12-02
+          type: starred
+          ministry: Agriculture and Farmers Welfare
+          subject: Crop Loss faced by Arecanut Farmers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS34_6j7Phk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-12-02
+        checked: 2026-12-05
+        note: Question No. 34.
+      - value:
+          date: 2025-12-03
+          type: unstarred
+          ministry: Railways
+          subject: Upgradation of Passenger Amenities at Kasaragod Railway Station
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU563_heFi3h.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-12-03
+        checked: 2026-12-05
+        note: Question No. 563.
+      - value:
+          date: 2025-12-04
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Drinking Water Scarcity in Border Villages of Kasaragod
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU812_UoWj5I.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-12-04
+        checked: 2026-12-05
+        note: Question No. 812.
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: External Affairs
+          subject: Remittance Restrictions on Indian Teachers in Maldives
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU968_djIBPa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 968.
+      - value:
+          date: 2025-12-09
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Rehabilitation Welfare Schemes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1425_pQmRY9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-12-09
+        checked: 2026-12-05
+        note: Question No. 1425.
+      - value:
+          date: 2025-12-10
+          type: unstarred
+          ministry: Railways
+          subject: Overcrowding/Shortage of Coaches Constraints on Palakkad Division
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1681_AK0us0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-12-10
+        checked: 2026-12-05
+        note: Question No. 1681.
+      - value:
+          date: 2025-12-11
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Regional Air Connectivity in Kasaragod
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1932_1nm0LD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-12-11
+        checked: 2026-12-05
+        note: Question No. 1932.
+      - value:
+          date: 2025-12-15
+          type: unstarred
+          ministry: Skill Development and Entrepreneurship
+          subject: Skill Development Hubs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2395_0DvPwh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-12-15
+        checked: 2026-12-05
+        note: Question No. 2395.
+      - value:
+          date: 2025-12-16
+          type: unstarred
+          ministry: Rural Development
+          subject: Social-Security Schemes in Border Panchayats
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2660_Pv6nQY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-12-16
+        checked: 2026-12-05
+        note: Question No. 2660.
+      - value:
+          date: 2025-12-17
+          type: starred
+          ministry: Earth Sciences
+          subject: Satellite-based Weather & Disaster Forecasting Systems
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS257_8hNfYJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-12-17
+        checked: 2026-12-05
+        note: Question No. 257.
+      - value:
+          date: 2025-12-18
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: NH-66 in Kasaragod
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3154_pR1m8n.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2025-12-18
+        checked: 2026-12-05
+        note: Question No. 3154.
+      - value:
+          date: 2026-01-29
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Urban Solid Waste Management in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU12_5ZQptY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-01-29
+        checked: 2026-12-05
+        note: Question No. 12.
+      - value:
+          date: 2026-01-29
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Implementation of Welfare Schemes in Kasaragod, Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU203_zlhHXS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-01-29
+        checked: 2026-12-05
+        note: Question No. 203.
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Tourism
+          subject: Tourism Promotion Initiatives in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU288_mYOTPp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 288.
+      - value:
+          date: 2026-02-03
+          type: starred
+          ministry: Agriculture and Farmers Welfare
+          subject: Demands of Farmers Union Organisations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS50_gRtgfg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-02-03
+        checked: 2026-12-05
+        note: Question No. 50.
+      - value:
+          date: 2026-02-06
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Poor Public Health Infrastructure in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1295_8T5flM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-02-06
+        checked: 2026-12-05
+        note: Question No. 1295.
+      - value:
+          date: 2026-02-09
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Environmental Stress and Coastal Vulnerability in Kasaragod
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1406_N8TaSE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-02-09
+        checked: 2026-12-05
+        note: Question No. 1406.
+      - value:
+          date: 2026-02-11
+          type: unstarred
+          ministry: Communications
+          subject: Closure and Merger of Post Offices in Kasaragod
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1848_1HlQQZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-02-11
+        checked: 2026-12-05
+        note: Question No. 1848.
+      - value:
+          date: 2026-02-12
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Water Scarcity and Drinking Water Stress in Northern Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2147_tduDDu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-02-12
+        checked: 2026-12-05
+        note: Question No. 2147.
+      - value:
+          date: 2026-02-13
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Protection of Women and Children under Welfare Schemes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2391_gPOFnN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-02-13
+        checked: 2026-12-05
+        note: Question No. 2391.
+      - value:
+          date: 2026-03-10
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Proposed Seed Bill
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2979_dc5M1N.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-03-10
+        checked: 2026-12-05
+        note: Question No. 2979.
+      - value:
+          date: 2026-03-11
+          type: unstarred
+          ministry: Communications
+          subject: Closure of Sub-Post Offices in Kasargod
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3207_djP8YM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-03-11
+        checked: 2026-12-05
+        note: Question No. 3207.
+      - value:
+          date: 2026-03-13
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Lack of Healthcare Infrastructure in Kasaragod
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3637_LpKwx7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-03-13
+        checked: 2026-12-05
+        note: Question No. 3637.
+      - value:
+          date: 2026-03-16
+          type: unstarred
+          ministry: Finance
+          subject: Fiscal Federalism and Share of States in Divisible Tax Pool
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3901_RNoYa3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-03-16
+        checked: 2026-12-05
+        note: Question No. 3901.
+      - value:
+          date: 2026-03-17
+          type: starred
+          ministry: Commerce and Industry
+          subject: Rubber Price Stabilisation Fund
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS357_Vk0YEq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-03-17
+        checked: 2026-12-05
+        note: Question No. 357.
+      - value:
+          date: 2026-03-19
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Tax Exemptions on Road Accident Compensation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4579_VTG2ZN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-03-19
+        checked: 2026-12-05
+        note: Question No. 4579.
+      - value:
+          date: 2026-03-20
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Inland Navigation in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4782_BcqMtG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-03-20
+        checked: 2026-12-05
+        note: Question No. 4782.
+      - value:
+          date: 2026-03-23
+          type: starred
+          ministry: Education
+          subject: Integration of Lakhpati Didi Initiative in Higher Education
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS421_qynYjC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 421.
+      - value:
+          date: 2026-03-24
+          type: unstarred
+          ministry: Rural Development
+          subject: Construction Cost under PMAY-G
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5062_5bERxZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-03-24
+        checked: 2026-12-05
+        note: Question No. 5062.
+      - value:
+          date: 2026-03-25
+          type: unstarred
+          ministry: Communications
+          subject: Deactivation of Incoming Mobile Services Immediately After Expiry of Recharge Validity
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5471_0kcUUX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-03-25
+        checked: 2026-12-05
+        note: Question No. 5471.
+      - value:
+          date: 2026-03-27
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Reduction of Cancer Drug Prices
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5729_tSLNVD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-03-27
+        checked: 2026-12-05
+        note: Question No. 5729.
+      - value:
+          date: 2026-03-30
+          type: unstarred
+          ministry: Finance
+          subject: Fiscal Impact of Tax Exemption for Road Accident Compensation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5922_YydMje.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-03-30
+        checked: 2026-12-05
+        note: Question No. 5922.
+      - value:
+          date: 2026-04-02
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Expansion of National Highway Infrastructure in Coastal Regions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6398_k9cV78.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-04-02
+        checked: 2026-12-05
+        note: Question No. 6398.
+      - value:
+          date: 2026-07-20
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Coastal Erosion Mitigation in Kasaragod
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU201_PnvGVZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-07-20
+        checked: 2026-12-05
+        note: Question No. 201.
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Rural Development
+          subject: PMGSY-III in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU239_fcz80J.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 239, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Ajanur Fishing Harbour
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU398_YXVd6E.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 398.
+      - value:
+          date: 2026-07-22
+          type: unstarred
+          ministry: Railways
+          subject: Improvement of Railway Services in Kasaragod
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU653_LBZdf3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-07-22
+        checked: 2026-12-05
+        note: Question No. 653.
+      - value:
+          date: 2026-07-23
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Expansion of UDAN Scheme in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU917_V2Cnes.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-07-23
+        checked: 2026-12-05
+        note: Question No. 917.
+      - value:
+          date: 2026-07-24
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Treatment Facility for Cancer and Rare Diseases
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1084_vIyC0f.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-07-24
+        checked: 2026-12-05
+        note: Question No. 1084.
+      - value:
+          date: 2026-07-27
+          type: unstarred
+          ministry: Skill Development and Entrepreneurship
+          subject: Promotion of Skill Development in the Maritime Sector
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1358_a1g78z.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-07-27
+        checked: 2026-12-05
+        note: Question No. 1358.
+      - value:
+          date: 2026-07-31
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Strengthening of Healthcare facilities in Northern Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2277_ixBHdt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-07-31
+        checked: 2026-12-05
+        note: Question No. 2277.
+      - value:
+          date: 2026-08-03
+          type: unstarred
+          ministry: Skill Development and Entrepreneurship
+          subject: Skill Development for Healthcare Professionals
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2316_hlbtzD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-08-03
+        checked: 2026-12-05
+        note: Question No. 2316.
+      - value:
+          date: 2026-08-04
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Impact of Climate Change on Agriculture
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2596_BZVJef.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-08-04
+        checked: 2026-12-05
+        note: Question No. 2596, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-04
+          type: unstarred
+          ministry: Rural Development
+          subject: Allocation of Funds to Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2597_Q2LehR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-08-04
+        checked: 2026-12-05
+        note: Question No. 2597.
+      - value:
+          date: 2026-08-05
+          type: unstarred
+          ministry: Railways
+          subject: Modernisation of Railway Stations in Kerala under ABSS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2955_mpjaRa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-08-05
+        checked: 2026-12-05
+        note: Question No. 2955.
+      - value:
+          date: 2026-08-06
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Road Safety Audit of NHs in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3119_H5HQNn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-08-06
+        checked: 2026-12-05
+        note: Question No. 3119.
+      - value:
+          date: 2026-08-12
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Cyber Security Preparedness of Central Government Digital Platforms
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4107_M6PGlj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Rajmohan Unnithan, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5127
+          tier: 1
+        as_of: 2026-08-12
+        checked: 2026-12-05
+        note: Question No. 4107.
+    debates:
+      - value:
+          date: 2024-07-26
+          title: Regarding distribution of wage arrears under MGNREGA in Kasaragod Parliamentary constituency
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-07-26
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-31
+          title: Discussion on the Demand for Grant No. 85 under the control of the Ministry of Railways
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-07-31
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-09
+          title: Urge upon to govt. to intervene in the matter related to the wages of the MGNREGS in kasaragod
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-08-09
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-09
+          title: Regarding need to set up an institute like AIIMS at Kasaragod in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-08-09
+        checked: 2026-12-05
+      - value:
+          date: 2024-11-29
+          title: Regarding need to provide financial assistance for rehabilitation works in landslide affected areas of Wayanad, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-11-29
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-04
+          title: The Railways (Amendment) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-12-04
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Demand to raise the amount of MPLAD
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-17
+          title: Regarding need to make �Saha Jeevanam Sneha Graman� centre for Endosulfan victims in Kasaragod, Kerala fully operational as rehabilitation Centre
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2024-12-17
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-07
+          title: Regarding decline in Hajj Pilgrims choosing Khozhikode embarkation point amid soaring costs
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-02-07
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-11
+          title: Request for Urgent Measures to Address Growing Man-Animal Conflict in Kasaragod, Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: Regarding need to accord approval to various development projects pertaining to development of fishing harbours along coastal belt in Kasargod Parliamentary Constituency
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-11
+          title: Request for Increased Honorarium, Timely Payments, and Pension Benefits for ASHA Workers
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-03-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-17
+          title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-03-17
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-18
+          title: Regarding need for long term and comprehensive measures to address the problems being faced by people due to erosion along the coast of Kasargod, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-03-18
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-19
+          title: Request for Expedited Approval and Implementation of Coastal Development Projects in Kasaragod
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-03-19
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-27
+          title: Request for Introduction of a Universal Cancer Insurance Scheme to Ensure Equitable Access to Comprehensive Cancer Care
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-03-27
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-03
+          title: Appeal for Immediate Action to Rescue Seven Indian Seafarers Kidnapped by Pirates, Including a Constituent from Kasaragod
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-04-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-24
+          title: Regarding need to allocate additional 5Kg of rice to non-National Food Security Act card holder households of Kerala during Onam festival
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-07-24
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Urgent Appeal for Central Assistance to Prevent Sea Erosion in Kasaragod, Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-12
+          title: Regarding need to release revised pension and arrears to EPF pensioners as per the judgment of Supreme Court
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-12-12
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-16
+          title: The Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2025-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-16
+          title: Regarding need to expedite approval to the proposed mini Fishing Harbour project at Kanhangad in Kasaragod district, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2026-03-16
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-17
+          title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+          type: Demands for Grants
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2026-03-17
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-22
+          title: Regarding need to expedite establishment of Central Research Institute of Yoga and Naturopathy at Karinthalam in Kasaragod district, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2026-07-22
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-28
+          title: Regarding need to review and rationalize the enhanced passport fee structure in the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2026-07-28
+        checked: 2026-12-05
+      - value:
+          date: 2026-08-04
+          title: Regarding need to review the proposal to change in allocation of ration under National Food Security Act and ensure timely and adequate allocation to Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Rajmohan Unnithan"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/rajmohan-unnithan
+          tier: 2
+          locator: Debates (Participated in 26 Debates)
+        as_of: 2026-08-04
+        checked: 2026-12-05
+    bills: []
+    committees:
+      - value:
+          committee: India– Madagascar Parliamentary Friendship Group
+          role: Member
+          from: 2026-02-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Rajmohan Unnithan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5127&locale=en
+          tier: 1
+          locator: "'Member,India– Madagascar Parliamentary Friendship Group', period '25 Feb 2026 Onwards'"
+        as_of: 2026-02-25
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on Petitions
+          role: Member
+          from: 2025-02-24
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Rajmohan Unnithan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5127&locale=en
+          tier: 1
+          locator: "'Member, Committee on Petitions', period '24-Feb-2025 -'"
+        as_of: 2025-02-24
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on Consumer Affairs, Food and Public Distribution
+          role: Member
+          from: 2024-09-26
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Rajmohan Unnithan)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5127&locale=en
+          tier: 1
+          locator: "'Member, Committee on Consumer Affairs, Food and Public Distribution', period '26-Sep-2024 onwards'"
+        as_of: 2024-09-26
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+  - lok_sabha: 17
+    attendance_pct:
+      value: 86
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Rajmohan Unnithan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/rajmohan-unnithan
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2019-06-01 to 2024-02-10."
+    attendance_state_avg:
+      value: 83
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Rajmohan Unnithan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/rajmohan-unnithan
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 79
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Rajmohan Unnithan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/rajmohan-unnithan
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    debates_count:
+      value: 52
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Rajmohan Unnithan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/rajmohan-unnithan
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 78.5, national average 46.7.
+    questions_count:
+      value: 208
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Rajmohan Unnithan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/rajmohan-unnithan
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 275, national average 210.
+    private_bills_count:
+      value: 0
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Rajmohan Unnithan"
+        url: https://prsindia.org/mptrack/17-lok-sabha/rajmohan-unnithan
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 4.8, national average 1.5.

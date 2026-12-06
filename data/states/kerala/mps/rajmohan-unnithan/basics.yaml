@@ -1,0 +1,163 @@
+mp_id: rajmohan-unnithan
+name:
+  value: Rajmohan Unnithan
+  source:
+    name: Sansad, Lok Sabha member biography (Rajmohan Unnithan)
+    url: https://sansad.in/api_ls/member/5127?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: "Sansad lists the member as 'Shri Rajmohan Unnithan'. ECI (Statistical Report 33) and MyNeta list the name as 'RAJMOHAN UNNITHAN'; same spelling."
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Unnithan&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1953-06-10
+  source:
+    name: Sansad, Lok Sabha member biography (Rajmohan Unnithan)
+    url: https://sansad.in/api_ls/member/5127?locale=en
+    tier: 1
+    locator: "Date of birth: 10-Jun-1953"
+  as_of: 1953-06-10
+  checked: 2026-12-05
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Rajmohan Unnithan)
+    url: https://sansad.in/api_ls/member/5127?locale=en
+    tier: 1
+    locator: "Party: Indian National Congress (INC)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Kasaragod
+    source:
+      name: Sansad, Lok Sabha member biography (Rajmohan Unnithan)
+      url: https://sansad.in/api_ls/member/5127?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 1
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-1 (State code S11 Kerala, PC 1); header 'Kasaragod-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-1 header 'Constituency Name & Code: Kasaragod-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5127?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5127?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+earlier_offices:
+  - value:
+      office: Member of Parliament, 17th Lok Sabha (Kasaragod)
+      from: 2019-05-23
+      to: 2024-06-05
+    source:
+      name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Rajmohan Unnithan"
+      url: https://prsindia.org/mptrack/17-lok-sabha/rajmohan-unnithan
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2024-06-05
+    checked: 2026-12-05
+  - value:
+      office: Chairman, Kerala State Film Development Corporation
+      from: "2015"
+      to: "2016"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Rajmohan Unnithan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5127&locale=en
+      tier: 1
+      locator: "Positions held: 'Chairman, Kerala State Film Development Corporation', period '2015 - 2016'"
+    as_of: "2016"
+    checked: 2026-12-05
+current_roles:
+  - value:
+      role: Member
+      body: India– Madagascar Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Rajmohan Unnithan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5127&locale=en
+      tier: 1
+      locator: "Positions held: 'Member,India– Madagascar Parliamentary Friendship Group', period '25 Feb 2026 Onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Petitions
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Rajmohan Unnithan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5127&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Petitions', period '24-Feb-2025 -'"
+    as_of: 2025-02-24
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Consumer Affairs, Food and Public Distribution
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Rajmohan Unnithan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5127&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Consumer Affairs, Food and Public Distribution', period '26-Sep-2024 onwards'"
+    as_of: 2024-09-26
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Standing Committee on Food, Consumer Affairs and Public Distribution
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Rajmohan Unnithan)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5127&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Food, Consumer Affairs and Public Distribution', period '13 Sept. 2019 onwards'"
+    as_of: 2019-09-13
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: rajmohan.unnithan@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Rajmohan Unnithan)
+      url: https://sansad.in/api_ls/member/5127?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+  address:
+    value: 802, Yamuna Tower, Dr. B. D. Marg, New Delhi NCT of Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (Rajmohan Unnithan)
+      url: https://sansad.in/api_ls/member/5127?locale=en
+      tier: 1
+      locator: Present address
+    as_of: 2026-12-05
+    checked: 2026-12-05

@@ -1,0 +1,478 @@
+affidavits:
+  - election_year: 2009
+    house: lok_sabha
+    constituency: Alappuzha
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2009 affidavit: K C Venugopal, Alappuzha"
+      url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1600
+      tier: 2
+    education:
+      value:
+        qualification: M.Sc.
+        institution: Payyanoor Collage
+        year: "1985"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2009 affidavit: K C Venugopal, Alappuzha"
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1600
+        tier: 2
+        locator: Educational Details
+      as_of: "2009"
+      checked: 2026-12-05
+      note: "Declared as 'M.Sc. Payyanoor Collage (1985)' (spelling as shown on MyNeta). MyNeta category: Post Graduate."
+    assets:
+      movable:
+        value: 433704
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2009 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1600
+          tier: 2
+          locator: "Details of Movable Assets: Totals, 'Rs' total column"
+        as_of: "2009"
+        checked: 2026-12-05
+        note: LIC or other insurance Policies (9,75,000) are marked 'Not counted in total assets' on MyNeta and are not part of this total.
+      immovable:
+        value: 3100000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2009 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1600
+          tier: 2
+          locator: "Details of Immovable Assets: Totals, 'Rs' total column"
+        as_of: "2009"
+        checked: 2026-12-05
+      total:
+        value: 3533704
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2009 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1600
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2009"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 15000
+          bank_deposits: 67704
+          jewellery: 294000
+          other: 1000
+          non_agricultural_land: 2000000
+          buildings: 1100000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2009 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1600
+          tier: 2
+          locator: "Details of Movable Assets and Details of Immovable Assets: category totals, 'Rs' total column"
+        as_of: "2009"
+        checked: 2026-12-05
+        note: "Categories as listed on MyNeta (all holders): Cash: row i; Bank deposits: row ii; Jewellery: row vi; Other: other assets row vii (KVP); Non-agricultural land: immovable row ii; Buildings: immovable row iii. Declared 'Nil': investments. Motor vehicle shown as '0*(Value Not Given)'. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 56,000; (b) LIC or other insurance Policies: 9,75,000 (marked 'Not counted in total assets')."
+    liabilities:
+      value: 203374
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2009 affidavit: K C Venugopal, Alappuzha"
+        url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1600
+        tier: 2
+        locator: "Details of Liabilities: Totals"
+      as_of: "2009"
+      checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2009 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1600
+          tier: 2
+          locator: "Crime-O-Meter: 'No criminal cases'"
+        as_of: "2009"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2009 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/ls2009/candidate.php?candidate_id=1600
+          tier: 2
+          locator: "Details of Criminal Cases: 'No criminal cases'"
+        as_of: "2009"
+        checked: 2026-12-05
+      items: []
+  - election_year: 2014
+    house: lok_sabha
+    constituency: Alappuzha
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2014 affidavit: K C Venugopal, Alappuzha"
+      url: https://www.myneta.info/ls2014/candidate.php?candidate_id=327
+      tier: 2
+    education:
+      value:
+        qualification: MASTER DEGREE OF SCEINCE IN MATHEMATICS FROM PAYYANNUR COLLEGE CALICUT UNIVERSITY IN THE YEAR 1985
+        institution: PAYYANNUR COLLEGE
+        year: "1985"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: K C Venugopal, Alappuzha"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=327
+        tier: 2
+        locator: Educational Details
+      as_of: "2014"
+      checked: 2026-12-05
+      note: "Declared text as shown on MyNeta (spelling 'SCEINCE' as shown). MyNeta category: Post Graduate."
+    occupation_self:
+      value: SOCIAL WORK
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: K C Venugopal, Alappuzha"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=327
+        tier: 2
+        locator: Self Profession
+      as_of: "2014"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: ASST. PROF V T M N.S.S COLLEGE DHANUVACHAPURAM
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: K C Venugopal, Alappuzha"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=327
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2014"
+      checked: 2026-12-05
+    assets:
+      immovable:
+        value: 8700000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=327
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value of (i) to (v) (as per Affidavit)"
+        as_of: "2014"
+        checked: 2026-12-05
+      total:
+        value: 12856075
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=327
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2014"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 25000
+          bank_deposits: 273075
+          vehicles: 1220000
+          jewellery: 638000
+          non_agricultural_land: 6200000
+          buildings: 2500000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=327
+          tier: 2
+          locator: "Details of Movable Assets and Details of Immovable Assets: category totals, 'Rs' total column"
+        as_of: "2014"
+        checked: 2026-12-05
+        note: "Categories as listed on MyNeta (rows as listed, all holders): Cash: row i; Bank deposits: row ii; Vehicles: motor vehicles; Jewellery: jewellery row; Non-agricultural land: immovable row ii; Buildings: residential buildings row iv. Declared 'Nil': investments, other. Row not mapped to a category and not included: LIC or other insurance Policies: 20,00,000. No separate movable total is recorded because the page shows 'Gross Total Value (as per Affidavit)' as 0 for movable assets."
+    liabilities:
+      value: 456010
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: K C Venugopal, Alappuzha"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=327
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2014"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2014 affidavit: K C Venugopal, Alappuzha"
+        url: https://www.myneta.info/ls2014/candidate.php?candidate_id=327
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2014"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2013-2014
+          self: 608951
+          spouse: 353649
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=327
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2014"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=327
+          tier: 2
+          locator: "Crime-O-Meter: 'No criminal cases'"
+        as_of: "2014"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2014 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/ls2014/candidate.php?candidate_id=327
+          tier: 2
+          locator: "Details of Criminal Cases: 'No criminal cases'"
+        as_of: "2014"
+        checked: 2026-12-05
+      items: []
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Alappuzha
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+      tier: 2
+    education:
+      value:
+        qualification: Master of Science from Payyannur College, Payyannur (Calicut University) Kerala
+        year: "1986"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'Master of Science from Payyannur College, Payyannur (Calicut University) Kerala in 1986'. MyNeta category: Post Graduate."
+    occupation_self:
+      value: Social Worker
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Asst. Professor (Retired), Department of English, VTM NSS College, Dhanuvachapuram, Thiruvananthapuram
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: MP Remuneration. Spouse: Pension, Royalty from Books published. Dependent: 1.Gokul Venugopal-Income from YouTube, 2.Parvathy venugopal-Royalty from Book published."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 12442460
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      immovable:
+        value: 23900000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 36342460
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 15000
+          bank_deposits: 3972996
+          vehicles: 3625140
+          jewellery: 1469720
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': investments, other. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 18,59,600; (b) LIC or other insurance Policies: 15,00,000."
+    liabilities:
+      value: 272817
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2022-2023
+          self: 1024890
+          spouse: 235750
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 1078250
+          spouse: 537600
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 1153100
+          spouse: 278240
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 421200
+          spouse: 836360
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2018-2019
+          self: 900000
+          spouse: 509900
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: FIR 55/24, Basistha PS, Dist Kamrup(M), Assam.
+            court: Chief Judicial Magistrate Guwahati Metro
+            sections:
+              - act: Indian Penal Code
+                section: 120B
+                description: Punishment of criminal conspiracy
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "353"
+                description: Assault or criminal force to deter public servant from discharge of his duty
+              - act: Indian Penal Code
+                section: "332"
+                description: Voluntarily causing hurt to deter public servant from his duty
+              - act: Indian Penal Code
+                section: "333"
+                description: Voluntarily causing grievous hurt to deter public servant from his duty
+              - act: Indian Penal Code
+                section: "427"
+                description: Mischief causing damage to the amount of fifty rupees
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: K C Venugopal, Alappuzha"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3079
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '55/24, Basistha PS, Dist Kamrup(M), Assam.'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 3 OF PDPP ACT'. Descriptions are MyNeta's wording of the sections."
+asset_change:
+  - value: 9322371
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2014 minus 2009)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total
+  - value: 23486385
+    derived: true
+    formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2024 minus 2014)
+    inputs:
+      - affidavits[2].assets.total
+      - affidavits[1].assets.total

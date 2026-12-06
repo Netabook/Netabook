@@ -1,0 +1,14 @@
+tenures:
+- value:
+    ministry: Petroleum and Natural Gas; and Tourism
+    role: mos
+    from: '2024-06-09'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held (Suresh Gopi)'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=5552&locale=en
+    tier: 1
+    locator: "Positions held: 'Union Minister of State in the Ministry of Petroleum and  Natural Gas; and  Minister of State in the Ministry of Tourism', period '09-Jun-2024 - '"
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+commitments: []

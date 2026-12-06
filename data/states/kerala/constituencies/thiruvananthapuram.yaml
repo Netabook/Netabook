@@ -1,0 +1,70 @@
+pc_id: thiruvananthapuram
+state: kerala
+number:
+  value: 20
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Parliamentary Constituencies of Kerala, entry '20-Thiruvananthapuram' (PDF page 225)"
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Thiruvananthapuram
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B, Parliamentary Constituencies of Kerala, entry '20-Thiruvananthapuram' (PDF page 225)"
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S11-20 header 'Thiruvananthapuram-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 132
+    name: Kazhakkoottam
+    district: Thiruvananthapuram
+  - number: 133
+    name: Vattiyoorkavu
+    district: Thiruvananthapuram
+  - number: 134
+    name: Thiruvananthapuram
+    district: Thiruvananthapuram
+  - number: 135
+    name: Nemom
+    district: Thiruvananthapuram
+  - number: 137
+    name: Parassala
+    district: Thiruvananthapuram
+  - number: 139
+    name: Kovalam
+    district: Thiruvananthapuram
+  - number: 140
+    name: Neyyattinkara
+    district: Thiruvananthapuram
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "PC 20 entry in Part B (PDF page 225): '132-Kazhakkoottam, 133-Vattiyoorkavu, 134-Thiruvananthapuram, 135-Nemom, 137-Parassala, 139-Kovalam and 140-Neyyattinkara'; assembly constituencies 132-135 and 137 (PDF page 222) and 139-140 (PDF page 223) under '14 – District : Thiruvananthapuram'"
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the PC 20 entry of Part B (the district listing spells 132 'Kazhakoottam'). District names are the 2008 district names.
+districts:
+  value:
+  - Thiruvananthapuram
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Assembly constituencies 132-135, 137, 139, 140 under '14 – District : Thiruvananthapuram' (PDF pages 222-223)"
+  as_of: '2008'
+  checked: '2026-12-05'

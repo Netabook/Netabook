@@ -1,0 +1,49 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Kannur
+      party: INC
+      result: won
+      votes: 518524
+      margin: 108982
+      position: 1
+      turnout_pct: 78.22
+      electors: 1363080
+      nota_votes: 8873
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-2 (Kerala, Kannur-GEN): Electors Total, Polling Percentage, NOTA, Result Winner, Margin"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: "Vote share over total valid votes polled (49.15%) is in Statistical Report 33 only (row Kerala / Kannur / K. SUDHAKARAN), not in Report 32, so it is not recorded on this fact (see gaps.yaml). Position 1 = 'Winner' row in Report 32."
+  - value:
+      year: 2019
+      house: lok_sabha
+      constituency: Kannur
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: K Sudhakaran, Kannur"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9167
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2019"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."
+  - value:
+      year: 2009
+      house: lok_sabha
+      constituency: Kannur
+      party: INC
+      result: won
+    source:
+      name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Kumbakudi Sudhakaran"
+      url: https://prsindia.org/mptrack/15-lok-sabha/kumbakudisudhakaran
+      tier: 2
+      locator: "Constituency: Kannur; Party: Indian National Congress; Nature of membership: Elected; Start of Term: 18-May-09"
+    as_of: "2009"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election could not be read (see gaps.yaml)."

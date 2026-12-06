@@ -1,0 +1,43 @@
+disha:
+  - district:
+      value: Ernakulam
+      source:
+        name: 'DISHA, Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level'
+        url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+        tier: 1
+        locator: "PDF page 10, Keralam, row 2 ERNAKULAM: 'Shri Benny Behanan Co-Chairperson Chalakudy'"
+      as_of: '2026-12-03'
+      checked: '2026-12-05'
+      note: The file is undated; the server lists it as last modified on 3 December 2026.
+    role:
+      value: co_chair
+      source:
+        name: 'DISHA, Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level'
+        url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+        tier: 1
+        locator: "PDF page 10, Keralam, row 2 ERNAKULAM: 'Shri Benny Behanan Co-Chairperson Chalakudy'"
+      as_of: '2026-12-03'
+      checked: '2026-12-05'
+      note: The list gives the designation 'Co-Chairperson' for this member in the Ernakulam district committee.
+    meetings: []
+  - district:
+      value: Thrissur
+      source:
+        name: 'DISHA, Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level'
+        url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+        tier: 1
+        locator: "PDF page 11, Keralam, row 13 THRISSUR: 'Shri Benny Behanan Co-Chairperson Chalakudy'"
+      as_of: '2026-12-03'
+      checked: '2026-12-05'
+      note: The file is undated; the server lists it as last modified on 3 December 2026.
+    role:
+      value: co_chair
+      source:
+        name: 'DISHA, Members of Parliament (18th Lok Sabha) nominated as Chairperson / Co-Chairperson of District Level'
+        url: https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+        tier: 1
+        locator: "PDF page 11, Keralam, row 13 THRISSUR: 'Shri Benny Behanan Co-Chairperson Chalakudy'"
+      as_of: '2026-12-03'
+      checked: '2026-12-05'
+      note: The list gives the designation 'Co-Chairperson' for this member in the Thrissur district committee.
+    meetings: []

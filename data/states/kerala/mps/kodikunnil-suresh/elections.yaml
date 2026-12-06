@@ -1,0 +1,36 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Mavelikkara
+      party: INC
+      result: won
+      votes: 369516
+      vote_pct: 41.75
+      margin: 10868
+      position: 1
+      turnout_pct: 67.07
+      electors: 1339159
+      nota_votes: 9883
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-16 (Kerala, Mavelikkara-SC): Polling Percentage, NOTA, Result Winner, Margin, Electors Total. Fields votes and vote_pct are from Report 33, not Report 32: see note"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: Fields votes (369516) and vote_pct (41.75) are from ECI Statistical Report 33, Constituency Wise Detailed Result (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls), row Kerala / Mavelikkara / KODIKUNNIL SURESH, columns Total (Votes Secured) and Over Total Valid Votes Polled In Constituency (% of Votes Secured). Report 32 has no vote-share column. The source block above names Report 32 because the schema allows one source per election. Position 1 = 'Winner' row in Report 32.
+  - value:
+      year: 2019
+      house: lok_sabha
+      constituency: Mavelikkara
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Kodikunnil Suresh, Mavelikkara"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8862
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2019"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."

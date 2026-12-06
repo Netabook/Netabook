@@ -1,0 +1,63 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Ernakulam
+      party: INC
+      result: won
+      votes: 482317
+      margin: 250385
+      position: 1
+      turnout_pct: 68.77
+      electors: 1324757
+      nota_votes: 7758
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-12 (Kerala, Ernakulam-GEN): Electors Total, Polling Percentage, NOTA, Result Winner, Margin"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: Position 1 = 'Winner' row in Report 32. Vote share is not recorded here (see gaps.yaml).
+  - value:
+      year: 2019
+      house: lok_sabha
+      constituency: Ernakulam
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Hibi Eden, Ernakulam"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=8832
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2019"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election was not fetched in this review (see gaps.yaml)."
+  - value:
+      year: 2016
+      house: assembly
+      constituency: Eranakulam
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Kerala 2016 affidavit: Hibi Eden, Eranakulam"
+      url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=514
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2016"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election was not fetched in this review (see gaps.yaml). Sansad's positions list also records two terms as Kerala MLA, 2011 to 2019."
+  - value:
+      year: 2011
+      house: assembly
+      constituency: Eranakulam
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Kerala 2011 affidavit: Hibi Eden, Eranakulam"
+      url: https://www.myneta.info/kerala2011/candidate.php?candidate_id=380
+      tier: 2
+      locator: "Candidate header: (Winner)"
+    as_of: "2011"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election was not fetched in this review (see gaps.yaml)."

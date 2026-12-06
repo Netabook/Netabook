@@ -1,0 +1,94 @@
+gaps:
+  - section: basics
+    item: "position not recorded: Member, Consulative Committee for the Ministry of External Affairs"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=5532&locale=en
+    reason: "Sansad period '1996 - 2004, 2004- 2006' is ambiguous (two ranges for one position), so term and dates are not recorded."
+  - section: basics
+    item: "position not recorded: Member, Central Advisory Board of Education, Govt. of India"
+    looked_at:
+      - https://sansad.in/api_ls/member/positionHeld?mpCode=5532&locale=en
+    reason: "Sansad period '2004': only a year is given, which could mean a start year or the whole tenure, so term and dates are unknown."
+  - section: basics
+    item: name in Kannada or another regional language
+    looked_at:
+      - https://sansad.in/api_ls/member/5532?locale=en
+    reason: Not shown on any page this tool reads (Sansad English profile).
+  - section: elections
+    item: votes, vote %, margin, turnout, electors, NOTA for elections before 2024
+    looked_at:
+      - https://old.eci.gov.in/
+      - https://results.eci.gov.in/
+    reason: ECI's earlier statistical reports are on old.eci.gov.in, which refuses the connection; results.eci.gov.in does not serve these years. Only the result (won/lost) from MyNeta is recorded.
+  - section: elections
+    item: Assembly or Council elections contested, if not linked by MyNeta
+    looked_at:
+      - https://www.myneta.info/
+    reason: Only elections that MyNeta (ADR) links to the same person are recorded; an election MyNeta does not link would be missed, so absence is not confirmed.
+  - section: affidavits
+    item: Kerala 2011 (Kottakkal) income sources
+    looked_at:
+      - https://www.myneta.info/kerala2011/candidate.php?candidate_id=247
+    reason: Not shown on this MyNeta page.
+  - section: affidavits
+    item: assets split by self / spouse / dependents (by_holder)
+    looked_at: []
+    reason: MyNeta shows movable assets in separate columns per holder but no declared holder-wise total of all assets; forming one would require adding values, which is not recorded.
+  - section: affidavits
+    item: original ECI affidavit links
+    looked_at:
+      - https://affidavit.eci.gov.in/
+    reason: MyNeta pages do not link to the ECI affidavits; affidavit.eci.gov.in is not read by this tool.
+  - section: affidavits
+    item: IPC section 269 description from India Code
+    looked_at:
+      - https://indiacode.gov.in
+      - https://www.indiacode.nic.in/
+    reason: "indiacode.gov.in could not be read on 2026-12-05 and indiacode.nic.in only shows a migration notice; the section 269 description recorded is MyNeta's wording (as stated in that case's note)."
+  - section: parliament
+    item: question count difference
+    looked_at:
+      - https://prsindia.org/mptrack/18th-lok-sabha/m-p-abdussamad-samadani
+      - https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5532
+    reason: PRS reports 129 questions and the Sansad search returns 127; the 127 listed come from Sansad. The two lists were not reconciled.
+  - section: parliament
+    item: list of debates from sansad.in
+    looked_at:
+      - https://sansad.in/api_ls/debate/participation?mpsno=5532&loksabha=18&house=LS
+    reason: Sansad reports debate participation counts but no per-debate list endpoint was found; the debates listed come from PRS MP Track.
+  - section: parliament
+    item: committee memberships of earlier terms and full lists for earlier terms
+    looked_at: []
+    reason: Only counts are required for earlier Lok Sabhas; lists are recorded for the 18th only.
+  - section: mplads
+    item: entitlement per year; released, sanctioned, spent and unspent per financial year; village or taluk per work; spent amount for works not yet completed
+    looked_at:
+      - https://mplads.mospi.gov.in/
+      - https://mplads.gov.in/
+      - https://esakshi.mospi.gov.in/
+    reason: The MPLADS dashboard shows 18th Lok Sabha term-to-date totals only (recorded as notes) and the works reports carry no per-year released/unspent figures, no entitlement per year and no village or taluk field. Spent amounts per work are recorded only where the Works Completed report gives one amount. years is left empty.
+  - section: duties
+    item: DISHA district committee meetings held (per year, of 4 expected)
+    looked_at:
+      - https://disha.gov.in/disha/pdfs/chairperson_and_cochairperson_List.pdf
+      - https://erp.disha.gov.in/compliancepublic
+    reason: "Parked: the meeting data is per district per quarter, not per MP, and cannot be attributed to one MP (docs/parked.md item 2). meetings is left empty."
+  - section: duties
+    item: SAGY villages adopted (all phases)
+    looked_at:
+      - https://saanjhi.dord.gov.in/NationalReport.aspx
+    reason: The public SAGY portal lists gram panchayats by state, district and block but does not name the adopting MP; MP-wise data is behind logins (docs/parked.md item 13). Not recorded.
+  - section: promises
+    item: MP's own statements
+    looked_at: []
+    reason: "Not sourced: no official X/Facebook account is listed in basics.yaml (none was seen named on sansad.in, the affidavit or PIB), and tier 3 quotes are allowed only from such an account. No URLs were tried."
+  - section: promises
+    item: party-manifesto items for Ponnani, Keralam or the MP's ministry
+    looked_at: []
+    reason: "Not sourced: the MP's party (IUML) has no site on sources/approved.yaml, so no manifesto page could be used; promises.yaml not written. needs owner approval: IUML party site (domain not identified)."
+  - section: affidavits
+    item: movable assets total for 2019 (bye-election) and 2024 affidavits
+    looked_at:
+      - https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=14245
+      - https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=2310
+    reason: These MyNeta pages show the total assets and the immovable total but no declared gross movable total; the difference would be arithmetic between declared values, so it is not recorded.

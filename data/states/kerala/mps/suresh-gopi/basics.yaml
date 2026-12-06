@@ -1,0 +1,125 @@
+mp_id: suresh-gopi
+name:
+  value: Suresh Gopi
+  source:
+    name: Sansad, Lok Sabha member biography (Suresh Gopi)
+    url: https://sansad.in/api_ls/member/5552?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: "Sansad lists the member as 'Shri Suresh Gopi'. ECI (Statistical Report 33, candidate row) and MyNeta list 'SURESH GOPI'; the spelling is the same; the honorific differs."
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Gopi&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1958-06-26
+  source:
+    name: Sansad, Lok Sabha member biography (Suresh Gopi)
+    url: https://sansad.in/api_ls/member/5552?locale=en
+    tier: 1
+    locator: "Date of birth: 26-Jun-1958"
+  as_of: 1958-06-26
+  checked: 2026-12-05
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (Suresh Gopi)
+    url: https://sansad.in/api_ls/member/5552?locale=en
+    tier: 1
+    locator: "Party: Bharatiya Janata Party (BJP)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: Thrissur
+    source:
+      name: Sansad, Lok Sabha member biography (Suresh Gopi)
+      url: https://sansad.in/api_ls/member/5552?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 10
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S11-10 (State code S11 Kerala, PC 10); header 'Thrissur-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S11-10 header 'Constituency Name & Code: Thrissur-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5552?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5552?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+official_accounts:
+  - value: https://x.com/thesureshgopi
+    source:
+      name: Sansad, Lok Sabha member biography (Suresh Gopi)
+      url: https://sansad.in/api_ls/member/5552?locale=en
+      tier: 1
+      locator: X/Twitter field
+    as_of: 2024-06
+    checked: 2026-12-05
+  - value: https://www.facebook.com/ActorSureshGopi/
+    source:
+      name: Sansad, Lok Sabha member biography (Suresh Gopi)
+      url: https://sansad.in/api_ls/member/5552?locale=en
+      tier: 1
+      locator: Facebook field
+    as_of: 2024-06
+    checked: 2026-12-05
+earlier_offices: []
+current_roles:
+  - value:
+      role: Union Minister of State
+      body: Ministry of Petroleum and Natural Gas; and Minister of State in the Ministry of Tourism
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Suresh Gopi)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5552&locale=en
+      tier: 1
+      locator: "Positions held: 'Union Minister of State in the Ministry of Petroleum and Natural Gas; and Minister of State in the Ministry of Tourism', period '09-Jun-2024 -'"
+    as_of: 2024-06-09
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: suresh.gopi@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Suresh Gopi)
+      url: https://sansad.in/api_ls/member/5552?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+  address:
+    value: 1B, Maulana Azad Road, New Delhi 110011
+    source:
+      name: Sansad, Lok Sabha member biography (Suresh Gopi)
+      url: https://sansad.in/api_ls/member/5552?locale=en
+      tier: 1
+      locator: Present address
+    as_of: 2026-12-05
+    checked: 2026-12-05

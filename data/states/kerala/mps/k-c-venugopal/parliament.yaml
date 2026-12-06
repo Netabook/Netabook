@@ -1,0 +1,2709 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      value: 83
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2024-06-24 to 2026-12-03."
+    attendance_state_avg:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      value: 46
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 35, national average 21.7.
+    questions_count:
+      value: 153
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 141, national average 120. Sansad questions search returns 152 questions for this member in the 18th Lok Sabha; those 152 are listed below.
+    private_bills_count:
+      value: 0
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 1.4, national average 0.4.
+    questions:
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Education
+          subject: Paper Leaks in India in Last 10 Years & Judicial Enquiry in NEET
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU10_3ev8MA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 10, asked jointly with 30 other member(s).
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Tourism
+          subject: Nehru Trophy Boat Race
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU12_YYgnF7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 12.
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Culture
+          subject: Financial Assistance Programme for Veteran Artists
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU131_Sr5p5J.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 131.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: One Nation One Ration Card Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU305_NaI9o7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 305.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Cyber Frauds
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU410_EAb9rM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 410.
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Civil Aviation
+          subject: User Development Fee
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU478_jb1X3a.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 478.
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Collapse of Airport Roof
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU608_D3c4FM.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 608, asked jointly with 17 other member(s).
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Division of Densely Populated Regions during Road Construction
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU675_tQW9SJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 675.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Cases of Amoebic Meningoencephalitis in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU857_DjFqnA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 857, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Development of Sports Infrastructure in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU933_O0kDmc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 933.
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Construction of New ESI Hospital
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1103_M8x1u4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 1103.
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: MSP for Natural Rubber
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1247_qrA4rE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1247.
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Pradhan Mantri Jan Vikas Karyakram (PMJVK) in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1606_LzNuxY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1606.
+      - value:
+          date: 2024-08-01
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: MSMEs Exporters
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1747_Ccjl9N.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 1747.
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Extension of National Waterways-3
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1909_5xcnoO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 1909, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Salary Component for Programme Officers of ICDS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2051_OcaWEG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 2051.
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Government Job Opportunities for Medal Winner Sportspersons
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2108_Yb8ZJP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2108, asked jointly with 5 other member(s).
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Steps to Check Wild Animal Attacks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2179_LOKf8w.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2179, asked jointly with 2 other member(s).
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Conservation and Management of Mangroves
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2181_X5ewDN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2181.
+      - value:
+          date: 2024-08-06
+          type: unstarred
+          ministry: Rural Development
+          subject: Annapurna Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2304_2jfqj4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-08-06
+        checked: 2026-12-05
+        note: Question No. 2304.
+      - value:
+          date: 2024-08-08
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Toll Collection Operations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2862_VRcW4E.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-08-08
+        checked: 2026-12-05
+        note: Question No. 2862, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-11-25
+          type: unstarred
+          ministry: Education
+          subject: Scheme to Develop Green Schools
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU89_ljmLVt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 89.
+      - value:
+          date: 2024-11-25
+          type: unstarred
+          ministry: Culture
+          subject: Zonal Cultural Centres
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU214_VlsttD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-11-25
+        checked: 2026-12-05
+        note: Question No. 214.
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Earth Sciences
+          subject: IMD's observation on Weather Forecasting for Coastal Areas of Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU250_UXBdo4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 250.
+      - value:
+          date: 2024-11-28
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Krishi Udan 2.0 Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU569_EJStuw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 569.
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Women and Child Development
+          subject: SANKALP Initiative
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU738_5vJnh0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 738, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Production of Quality Medicines
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU778_0SzL3D.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 778.
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Tourism
+          subject: PRASHAD Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU938_tm9R2V.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 938, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Finance
+          subject: Decline in Indian Rupee
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU989_eOqaiJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 989, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-12-03
+          type: starred
+          ministry: Rural Development
+          subject: Wage Disbursement under MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS108_6oKx5L.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 108, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-03
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Beneficiary under Pradhan Mantri Kisan Samman Nidhi
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1370_Diqd2r.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-03
+        checked: 2026-12-05
+        note: Question No. 1370, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-12-04
+          type: unstarred
+          ministry: Coal
+          subject: Cost of Coal Transportation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1411_ylWQFo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-04
+        checked: 2026-12-05
+        note: Question No. 1411.
+      - value:
+          date: 2024-12-05
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Challenges Faced by MSMEs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1738_LBfUYq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-05
+        checked: 2026-12-05
+        note: Question No. 1738.
+      - value:
+          date: 2024-12-06
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Digital Healthcare System
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1848_XZjLC3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-06
+        checked: 2026-12-05
+        note: Question No. 1848.
+      - value:
+          date: 2024-12-06
+          type: unstarred
+          ministry: Law and Justice
+          subject: Litigations in Courts
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2054_8iLVAc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-06
+        checked: 2026-12-05
+        note: Question No. 2054.
+      - value:
+          date: 2024-12-09
+          type: unstarred
+          ministry: Finance
+          subject: Complaints Received on Jan Samarth Portal
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2096_y1jbjI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-09
+        checked: 2026-12-05
+        note: Question No. 2096.
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Steel
+          subject: Steps towards Decarbonisation
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2357_hMsQtf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2357, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Rural Development
+          subject: Pension to Marginalized Groups
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2451_B3Dt7z.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2451.
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Earth Sciences
+          subject: Expansion of Weather Radars Network under Mission Mausam
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2571_o8FwS5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2571, asked jointly with 4 other member(s).
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Coal
+          subject: Supply of Coal to Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2657_YfJPBz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2657.
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Shortage of Fertilizers in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3072_KjfsqX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 3072.
+      - value:
+          date: 2024-12-16
+          type: unstarred
+          ministry: Finance
+          subject: Disinvestment Targets
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3324_nPYTcG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-16
+        checked: 2026-12-05
+        note: Question No. 3324.
+      - value:
+          date: 2024-12-17
+          type: unstarred
+          ministry: Steel
+          subject: Decline in Steel Exports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3472_3SOVOi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-17
+        checked: 2026-12-05
+        note: Question No. 3472.
+      - value:
+          date: 2024-12-18
+          type: unstarred
+          ministry: Statistics and Programme Implementation
+          subject: Delays in Publication of Consumer Expenditure Survey and Economic Census
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3726_0rEAZj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-18
+        checked: 2026-12-05
+        note: Question No. 3726.
+      - value:
+          date: 2024-12-19
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Promotion of MSMEs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3956_Rzq5jY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-19
+        checked: 2026-12-05
+        note: Question No. 3956.
+      - value:
+          date: 2024-12-20
+          type: unstarred
+          ministry: Law and Justice
+          subject: Conducting Cases in Regional Languages
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4235_h9m83i.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2024-12-20
+        checked: 2026-12-05
+        note: Question No. 4235.
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Culture
+          subject: Illicit Trafficking of Cultural Property
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU85_Y6O3D4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 85.
+      - value:
+          date: 2025-02-04
+          type: unstarred
+          ministry: Cooperation
+          subject: Multi-State Co-operatives, Environmental and Social Responsibility
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU258_fVVmIQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-02-04
+        checked: 2026-12-05
+        note: Question No. 258.
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Invoice Management System
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU572_gIrxlB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 572.
+      - value:
+          date: 2025-02-07
+          type: unstarred
+          ministry: Ayush
+          subject: AYUSH Health and Wellness Centres in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU791_O3Crcc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-02-07
+        checked: 2026-12-05
+        note: Question No. 791.
+      - value:
+          date: 2025-02-10
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Sports Infrastructure in Tier-2/3 Cities of Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1002_6x7teu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-02-10
+        checked: 2026-12-05
+        note: Question No. 1002.
+      - value:
+          date: 2025-02-11
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Social Welfare Schemes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1249_PwzGig.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-02-11
+        checked: 2026-12-05
+        note: Question No. 1249.
+      - value:
+          date: 2025-02-13
+          type: unstarred
+          ministry: Food Processing Industries
+          subject: Establishment of Mega Food Parks in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1460_apfkfF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-02-13
+        checked: 2026-12-05
+        note: Question No. 1460.
+      - value:
+          date: 2025-03-10
+          type: unstarred
+          ministry: Skill Development and Entrepreneurship
+          subject: Promoting of Entrepreneurship in Technical and Professional Education
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1660_HNWqQO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-10
+        checked: 2026-12-05
+        note: Question No. 1660.
+      - value:
+          date: 2025-03-11
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Budget Allocation for RGM
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1955_wygFVk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-11
+        checked: 2026-12-05
+        note: Question No. 1955.
+      - value:
+          date: 2025-03-12
+          type: unstarred
+          ministry: Railways
+          subject: Stampede at New Delhi Railway Station
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2090_d8PBWT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-12
+        checked: 2026-12-05
+        note: Question No. 2090, asked jointly with 16 other member(s).
+      - value:
+          date: 2025-03-12
+          type: unstarred
+          ministry: Space
+          subject: ISRO's Collaboration with Other Space Agencies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2206_TFS4cW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-12
+        checked: 2026-12-05
+        note: Question No. 2206.
+      - value:
+          date: 2025-03-13
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: National Highways Fee (Determination of Rates and Collection) Rules, 2008
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2315_qdiInc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-13
+        checked: 2026-12-05
+        note: Question No. 2315.
+      - value:
+          date: 2025-03-17
+          type: starred
+          ministry: Environment, Forest and Climate Change
+          subject: Proposal for Auction of Sand Blocks for offshore Mining in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS225_GR1qTC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-17
+        checked: 2026-12-05
+        note: Question No. 225.
+      - value:
+          date: 2025-03-18
+          type: unstarred
+          ministry: Home Affairs
+          subject: Casualties in Kumbh Mela
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2886_yZbEVH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-18
+        checked: 2026-12-05
+        note: Question No. 2886, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-03-19
+          type: starred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Dark Patterns used by Online Platforms
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS267_LAuMdN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-19
+        checked: 2026-12-05
+        note: Question No. 267.
+      - value:
+          date: 2025-03-20
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Assistance under PMEGP
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3271_tLSWat.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-20
+        checked: 2026-12-05
+        note: Question No. 3271.
+      - value:
+          date: 2025-03-21
+          type: unstarred
+          ministry: External Affairs
+          subject: Illegal Immigration of Indian Citizens
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3488_UuZydT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-21
+        checked: 2026-12-05
+        note: Question No. 3488, asked jointly with 6 other member(s).
+      - value:
+          date: 2025-03-21
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Closure of First Transgender Clinic
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3535_oX0NJR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-21
+        checked: 2026-12-05
+        note: Question No. 3535.
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Education
+          subject: Mental Health Counsellors in Government Schools
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3819_lxRFdS.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3819.
+      - value:
+          date: 2025-03-25
+          type: unstarred
+          ministry: Rural Development
+          subject: Delay in Wage Payment
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4052_piEcTR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-25
+        checked: 2026-12-05
+        note: Question No. 4052.
+      - value:
+          date: 2025-03-27
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Implementation of Bharatmala Pariyojana Programme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4421_Ev4MOJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-27
+        checked: 2026-12-05
+        note: Question No. 4421, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-03-27
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Airports on Renewable Energy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4497_il8MfT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-27
+        checked: 2026-12-05
+        note: Question No. 4497.
+      - value:
+          date: 2025-03-28
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Multimodal Logistics Parks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4718_SrZ8WB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 4718.
+      - value:
+          date: 2025-04-02
+          type: starred
+          ministry: Railways
+          subject: Pending Railway Proposals
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS454_u3vQFC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-04-02
+        checked: 2026-12-05
+        note: Question No. 454, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-04-03
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Projects under MSE-CDP
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5319_mtke9n.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-04-03
+        checked: 2026-12-05
+        note: Question No. 5319.
+      - value:
+          date: 2025-04-04
+          type: unstarred
+          ministry: Women and Child Development
+          subject: One Stop Centres
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5587_GGoeg5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-04-04
+        checked: 2026-12-05
+        note: Question No. 5587.
+      - value:
+          date: 2025-04-04
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Drug Price Hikes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5748_A31Yp5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-04-04
+        checked: 2026-12-05
+        note: Question No. 5748.
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Social Security Benefits for Gig Workers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU27_Cu9wOA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 27.
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Culture
+          subject: Upkeep of Delisted Monuments
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU220_8k4cAi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 220, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-22
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Fisheries Crisis in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU357_5odCp1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-07-22
+        checked: 2026-12-05
+        note: Question No. 357.
+      - value:
+          date: 2025-07-23
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Delay in Stipend Disbursement under Maulana Azad National Fellowship
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU507_fM2wUA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-07-23
+        checked: 2026-12-05
+        note: Question No. 507, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-23
+          type: unstarred
+          ministry: Information and Broadcasting
+          subject: Applications Pending for CRS License
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU529_5MFiqh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-07-23
+        checked: 2026-12-05
+        note: Question No. 529.
+      - value:
+          date: 2025-07-24
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Ongoing NH Construction in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU835_XJGlDt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-07-24
+        checked: 2026-12-05
+        note: Question No. 835.
+      - value:
+          date: 2025-07-25
+          type: unstarred
+          ministry: Ayush
+          subject: Misleading Advertisements of AYUSH Products
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU993_qpeaAf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-07-25
+        checked: 2026-12-05
+        note: Question No. 993.
+      - value:
+          date: 2025-07-28
+          type: unstarred
+          ministry: Finance
+          subject: Proposal of 5-day Week for Banks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1237_qZTAf4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-07-28
+        checked: 2026-12-05
+        note: Question No. 1237.
+      - value:
+          date: 2025-07-29
+          type: starred
+          ministry: Home Affairs
+          subject: Cases under NDPS Act
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS131_rM5X7c.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-07-29
+        checked: 2026-12-05
+        note: Question No. 131.
+      - value:
+          date: 2025-07-30
+          type: unstarred
+          ministry: Railways
+          subject: Vande Bharat trains between Ernakulam-Kollam
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1767_XQlluP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-07-30
+        checked: 2026-12-05
+        note: Question No. 1767.
+      - value:
+          date: 2025-07-31
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Safety Measure and Toll Collection on NHs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1889_XbE4ju.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-07-31
+        checked: 2026-12-05
+        note: Question No. 1889.
+      - value:
+          date: 2025-08-01
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Programmes to Combat Nipah Virus
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2136_Dltyvz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-08-01
+        checked: 2026-12-05
+        note: Question No. 2136, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-08-04
+          type: unstarred
+          ministry: Finance
+          subject: Investigation by ED
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2364_D1ICAU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-08-04
+        checked: 2026-12-05
+        note: Question No. 2364.
+      - value:
+          date: 2025-08-05
+          type: unstarred
+          ministry: Rural Development
+          subject: Deletion of Job Cards
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2592_XB1cNN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-08-05
+        checked: 2026-12-05
+        note: Question No. 2592, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-08-06
+          type: unstarred
+          ministry: Railways
+          subject: Mumbai Suburban Railway Network
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2877_HW1vU9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-08-06
+        checked: 2026-12-05
+        note: Question No. 2877.
+      - value:
+          date: 2025-08-07
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Impact of Flight Cancellations on Air Travel
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3060_439BBC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-08-07
+        checked: 2026-12-05
+        note: Question No. 3060, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-08-07
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Damages to New Roads, Bridges and Expressways
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3095_l6NtfH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-08-07
+        checked: 2026-12-05
+        note: Question No. 3095, asked jointly with 3 other member(s).
+      - value:
+          date: 2025-08-08
+          type: unstarred
+          ministry: External Affairs
+          subject: Renunciation of Citizenship
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3223_krZRo1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-08-08
+        checked: 2026-12-05
+        note: Question No. 3223.
+      - value:
+          date: 2025-08-12
+          type: unstarred
+          ministry: Home Affairs
+          subject: Utilization of NDRF and SDRF Funds
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3805_OVJByl.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-08-12
+        checked: 2026-12-05
+        note: Question No. 3805.
+      - value:
+          date: 2025-12-01
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Shell Companies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU87_9upoGr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-12-01
+        checked: 2026-12-05
+        note: Question No. 87.
+      - value:
+          date: 2025-12-02
+          type: unstarred
+          ministry: Rural Development
+          subject: Budget Allocation under MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU252_a865to.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-12-02
+        checked: 2026-12-05
+        note: Question No. 252.
+      - value:
+          date: 2025-12-03
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Crackdown on FinTech Apps
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU582_98A9sa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-12-03
+        checked: 2026-12-05
+        note: Question No. 582, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-04
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Fatal Accidents at Aroor-Thuravoor, NH-66 Stretch in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU856_sPrBK4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-12-04
+        checked: 2026-12-05
+        note: Question No. 856, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Setting up of AIIMS in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU983_zmS24h.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 983, asked jointly with 5 other member(s).
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Cases of Amoebic Meningoencephalitis
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU989_2qWPTd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 989, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-12-08
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Cloud-Seeding to curb Air Pollution
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1266_AE7mft.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-12-08
+        checked: 2026-12-05
+        note: Question No. 1266, asked jointly with 5 other member(s).
+      - value:
+          date: 2025-12-08
+          type: unstarred
+          ministry: Education
+          subject: Enrolment in Post-Graduate and Ph.D. Programmes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1365_StVRn6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-12-08
+        checked: 2026-12-05
+        note: Question No. 1365.
+      - value:
+          date: 2025-12-09
+          type: unstarred
+          ministry: Home Affairs
+          subject: Human Organ Trafficking
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1457_LrCrcy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-12-09
+        checked: 2026-12-05
+        note: Question No. 1457.
+      - value:
+          date: 2025-12-10
+          type: unstarred
+          ministry: Railways
+          subject: Women Safety on Trains
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1809_IqUdfu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-12-10
+        checked: 2026-12-05
+        note: Question No. 1809.
+      - value:
+          date: 2025-12-11
+          type: unstarred
+          ministry: Civil Aviation
+          subject: GNSS Spoofing Incidents
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1863_MRrh9T.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-12-11
+        checked: 2026-12-05
+        note: Question No. 1863, asked jointly with 2 other member(s).
+      - value:
+          date: 2025-12-12
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Rate of Exit of Empanelled Hospitals under CGHS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2230_zkJEeP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-12-12
+        checked: 2026-12-05
+        note: Question No. 2230.
+      - value:
+          date: 2025-12-15
+          type: unstarred
+          ministry: Education
+          subject: Negotiations of MoU for the PM SHRI Scheme in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2373_9Jt55k.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-12-15
+        checked: 2026-12-05
+        note: Question No. 2373.
+      - value:
+          date: 2025-12-16
+          type: unstarred
+          ministry: Textiles
+          subject: Remove Quality Control Order
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2605_AsScIO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-12-16
+        checked: 2026-12-05
+        note: Question No. 2605.
+      - value:
+          date: 2025-12-18
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Air Fare Regulation for Festive Seasons
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3050_RmKi4b.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2025-12-18
+        checked: 2026-12-05
+        note: Question No. 3050.
+      - value:
+          date: 2026-01-29
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Flight Cancellations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU52_Dr1X33.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-01-29
+        checked: 2026-12-05
+        note: Question No. 52, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Work-Life Balance for Employees
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU310_WXSQFd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 310.
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Measures to address Air Pollution in Delhi-NCR
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU431_XHqgFW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 431, asked jointly with 5 other member(s).
+      - value:
+          date: 2026-02-03
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Fertiliser Shortage in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU618_P4pvvx.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-02-03
+        checked: 2026-12-05
+        note: Question No. 618.
+      - value:
+          date: 2026-02-04
+          type: starred
+          ministry: Railways
+          subject: Vande Bharat Sleeper Trains in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS63_EhH317.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-02-04
+        checked: 2026-12-05
+        note: Question No. 63, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-02-05
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Cashless Treatment for Road Accident Victims
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1010_bLJl69.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-02-05
+        checked: 2026-12-05
+        note: Question No. 1010, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-02-05
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Road Accidents and Safety Measures on NHs in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1060_zG1NRJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-02-05
+        checked: 2026-12-05
+        note: Question No. 1060.
+      - value:
+          date: 2026-02-06
+          type: unstarred
+          ministry: External Affairs
+          subject: Trafficking of Indians for Cyber Fraud in the Overseas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1259_Tc6uSu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-02-06
+        checked: 2026-12-05
+        note: Question No. 1259.
+      - value:
+          date: 2026-02-09
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Utilisation of Funds under Prime Minister’s Internship Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1568_Tb7QSv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-02-09
+        checked: 2026-12-05
+        note: Question No. 1568.
+      - value:
+          date: 2026-02-10
+          type: unstarred
+          ministry: Home Affairs
+          subject: PDNA Report
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1664_vokFM3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-02-10
+        checked: 2026-12-05
+        note: Question No. 1664.
+      - value:
+          date: 2026-02-11
+          type: unstarred
+          ministry: Railways
+          subject: Vulnerable Railway Sections in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1998_rePU0m.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-02-11
+        checked: 2026-12-05
+        note: Question No. 1998.
+      - value:
+          date: 2026-02-12
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Safety Infrastructure under UDAN
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2182_WQc6bp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-02-12
+        checked: 2026-12-05
+        note: Question No. 2182.
+      - value:
+          date: 2026-03-09
+          type: unstarred
+          ministry: Finance
+          subject: Kerala Fiscal Capacity
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2569_fGvfhG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-03-09
+        checked: 2026-12-05
+        note: Question No. 2569.
+      - value:
+          date: 2026-03-10
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: MSP Bonus for Paddy Farmers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2773_RDayZu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-03-10
+        checked: 2026-12-05
+        note: Question No. 2773, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-10
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Employment Generation for Fishermen
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2801_mhYmgA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-03-10
+        checked: 2026-12-05
+        note: Question No. 2801.
+      - value:
+          date: 2026-03-11
+          type: unstarred
+          ministry: Science and Technology
+          subject: Marine and Space Biotechnology
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3089_40519q.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-03-11
+        checked: 2026-12-05
+        note: Question No. 3089.
+      - value:
+          date: 2026-03-12
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Extension of Deadline of Jal Jeevan Mission
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3328_zMdMNK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-03-12
+        checked: 2026-12-05
+        note: Question No. 3328.
+      - value:
+          date: 2026-03-13
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Hypertension among Children
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3464_2F9YFB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-03-13
+        checked: 2026-12-05
+        note: Question No. 3464.
+      - value:
+          date: 2026-03-16
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Animal Relocation Programme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3727_Spj7jm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-03-16
+        checked: 2026-12-05
+        note: Question No. 3727, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-16
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Role of Structured Skill Gaps
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3817_XS2gVg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-03-16
+        checked: 2026-12-05
+        note: Question No. 3817.
+      - value:
+          date: 2026-03-19
+          type: unstarred
+          ministry: Food Processing Industries
+          subject: Integrated Fish Marketing Infrastructure
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4393_joxMxm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-03-19
+        checked: 2026-12-05
+        note: Question No. 4393.
+      - value:
+          date: 2026-03-20
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Violations under the Food Safety and Standards Act, 2006
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4604_x5rN3m.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-03-20
+        checked: 2026-12-05
+        note: Question No. 4604, asked jointly with 4 other member(s).
+      - value:
+          date: 2026-03-23
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Setting up of ESI Dispensaries
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5049_bHVlM9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 5049.
+      - value:
+          date: 2026-03-24
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Avian Influenza (Bird Flu) in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5212_jWjBX2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-03-24
+        checked: 2026-12-05
+        note: Question No. 5212, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-03-25
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Challenges in Public Distribution System
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5416_pc5RPt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-03-25
+        checked: 2026-12-05
+        note: Question No. 5416.
+      - value:
+          date: 2026-07-20
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Four Labour Codes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU9_K35TXw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-07-20
+        checked: 2026-12-05
+        note: Question No. 9, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Home Affairs
+          subject: Suicides by Children
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU422_W9Hguy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 422, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-22
+          type: unstarred
+          ministry: Coal
+          subject: Restoration of Abandoned Coal Mines
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU535_ZrCJDH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-07-22
+        checked: 2026-12-05
+        note: Question No. 535, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-23
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Complaints against Toll Plazas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU807_hSegtd.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-07-23
+        checked: 2026-12-05
+        note: Question No. 807.
+      - value:
+          date: 2026-07-24
+          type: unstarred
+          ministry: External Affairs
+          subject: Hike in Passport Fees
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU938_YyJNPG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-07-24
+        checked: 2026-12-05
+        note: Question No. 938, asked jointly with 4 other member(s).
+      - value:
+          date: 2026-07-24
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Stock Position of Fertilizers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU971_IkzV16.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-07-24
+        checked: 2026-12-05
+        note: Question No. 971, asked jointly with 2 other member(s).
+      - value:
+          date: 2026-07-24
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Market Access Programmes by Pharma Companies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU981_sBgfKX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-07-24
+        checked: 2026-12-05
+        note: Question No. 981.
+      - value:
+          date: 2026-07-27
+          type: unstarred
+          ministry: Youth Affairs and Sports
+          subject: Indian Men's Football Team
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1158_rOYxbB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-07-27
+        checked: 2026-12-05
+        note: Question No. 1158.
+      - value:
+          date: 2026-07-28
+          type: starred
+          ministry: Rural Development
+          subject: Deletion of Job Cards under MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS133_WNHf9D.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-07-28
+        checked: 2026-12-05
+        note: Question No. 133, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-07-29
+          type: unstarred
+          ministry: New and Renewable Energy
+          subject: Funds Raising by IREDA
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1659_4BrzgG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-07-29
+        checked: 2026-12-05
+        note: Question No. 1659.
+      - value:
+          date: 2026-07-30
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Increase in Petrol and Diesel Prices
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1923_9Xo6W6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-07-30
+        checked: 2026-12-05
+        note: Question No. 1923.
+      - value:
+          date: 2026-07-31
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Nipah Virus Outbreaks in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2167_zVAXAn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-07-31
+        checked: 2026-12-05
+        note: Question No. 2167.
+      - value:
+          date: 2026-08-03
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Insolvency Cases under IBC
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2446_c3V931.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-08-03
+        checked: 2026-12-05
+        note: Question No. 2446.
+      - value:
+          date: 2026-08-04
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Sugamya Bharat Abhiyan
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2601_SXdT5v.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-08-04
+        checked: 2026-12-05
+        note: Question No. 2601, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-08-04
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: MSP for all Crops
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2602_nHDLqJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-08-04
+        checked: 2026-12-05
+        note: Question No. 2602.
+      - value:
+          date: 2026-08-05
+          type: unstarred
+          ministry: Railways
+          subject: Developments Works under ABSS for Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2836_HyaLEi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-08-05
+        checked: 2026-12-05
+        note: Question No. 2836.
+      - value:
+          date: 2026-08-06
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Structural Failures on NH-66 in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3134_NLwwV7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-08-06
+        checked: 2026-12-05
+        note: Question No. 3134.
+      - value:
+          date: 2026-08-10
+          type: unstarred
+          ministry: Education
+          subject: Alignment of NCERT Syllabus with National Education Policy 2020
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3610_bXcARV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-08-10
+        checked: 2026-12-05
+        note: Question No. 3610.
+      - value:
+          date: 2026-08-11
+          type: unstarred
+          ministry: Steel
+          subject: Impact of West Asia Conflict on Steel Production
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3774_M4E7Qg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-08-11
+        checked: 2026-12-05
+        note: Question No. 3774.
+      - value:
+          date: 2026-08-12
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Hostels for Minorities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4063_YnQQCV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: K C Venugopal, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4567
+          tier: 1
+        as_of: 2026-08-12
+        checked: 2026-12-05
+        note: Question No. 4063.
+    debates:
+      - value:
+          date: 2024-07-02
+          title: Motion of Thanks on the President's Address
+          type: Motion of Thanks on the President's Address
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-07-02
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-22
+          title: Raised the issue of nvasion by wild animals in human habitation in Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-07-22
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-22
+          title: Regarding implementation of Coastal Regulation Zone (CRZ) in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-07-22
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-25
+          title: Urge upon to govt to intervene urgently in the issue relating to the US ban on the import of sea shrimp from india
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-07-25
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-30
+          title: Request to minister to have a design to protect the major cities of kerala that are affecting by widening of the national highway work
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-31
+          title: Regarding Wayanad landslide tragedy in Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-07-31
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-31
+          title: Regarding loss of lives and property due to landslides and floods in various parts of the country
+          type: LS - Calling Attention (Rule-197)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-07-31
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-05
+          title: Regarding construction of two additional platforms at Alappuzha
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-08-05
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-08
+          title: Opposed the introduction of The Waqf (Amendment) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-08-08
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-09
+          title: Request to govt. at least Rs.1,000 crore should be given as revival package to the cashew industries in Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-08-09
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-09
+          title: Request to govt. reintroduce the subsidy for the poor fishermen
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-08-09
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-06
+          title: Regarding decision of Dental Council of India for withdrawal of recognition to Alappuzha Dental College in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-12-06
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-12
+          title: Clarification on Parliamentary Proceedings and Fair Application of House Rules
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-12-12
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Demand to sanction additional special trains for Kerala for the festive season
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Supplementary Demands for Grants - First Batch for 2024-25
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Demand for the enhancement of the minimum pension under EPFO
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-11
+          title: Urgent Appeal to Withdraw Offshore Sand Mining Order to Protect Fishermen and Coastal Environment
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: Request for Uniform Remuneration, Retirement Benefits, and Resolution of ASHA Workers' Agitation
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-12
+          title: Request for Immediate Action to Combat the Growing Drug Menace and Violence in Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-03-12
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: Request for Discussion on Judicial Accountability and Transparency Following Alleged Incident Involving Delhi High Court Judge
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: The Finance Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-26
+          title: Request for Addressing Challenges Faced by Nurses in India
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-03-26
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-28
+          title: Resolution regarding appropriate measures to regulate airfare in the country
+          type: Private Members' Resolutions
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-03-28
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-28
+          title: Regarding need to include the work pertaining to preservation and maintenance of water resources under operational framework of MGNREGA
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-03-28
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-01
+          title: Regarding hardships faced by fishermen community
+          type: LS - Calling Attention (Rule-197)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-04-01
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-02
+          title: (i) The Waqf (Amendment) Bill, 2025 and (ii) The Mussalman Wakf (Repeal) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-04-02
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-03
+          title: Request for Government Action to Protect Freedom of Expression and Democratic Values Amid Rising Censorship and Intimidation
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-04-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-29
+          title: Discussion on India's strong, successful and decisive 'Operation Sindoor' in response to terrorist attack in Pahalgam
+          type: LS - Short Duration Discussions (Rule-193)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-07-29
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Demand to waive loans for the flood and landslide victims of Wayanad
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-30
+          title: Regarding the issue of atrocities on minorities in Durg, Chhattisgarh
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-07-30
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-20
+          title: Opposed the introduction of (i)The Constitution (130th Amendment) Bill, 2025 (ii) The Government of UT (A) Bill, 2025 (iii) The J&K Reorganisation (A) Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-08-20
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-10
+          title: Discussion on Election Reforms
+          type: LS - Short Duration Discussions (Rule-193)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-12-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-11
+          title: Appeal to establish SIT in gold scandal at Sabarimala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-12-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-12
+          title: Demand to issuing a commemorative postage stamp and coin marking Gandhi-Sree Narayan Guru meeting
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-12-12
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-15
+          title: Supplementary Demands for Grants � First Batch for 2025-26
+          type: Demands for Grants
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-12-15
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-16
+          title: "Opposed the introduction of The Viksit Bharat � Guarantee for Rozgar and Ajeevika Mission (Gramin): VB � G RAM G ( ?????? ???? - ?? ??? ??) Bill, 2025"
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2025-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-09
+          title: Regarding need to expedite completion of doubling of Ernakulam-Ambalappuzha rail corridor and other railway projects in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2026-02-09
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-11
+          title: General Discussion on the Union Budget for 2026-2027
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2026-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-11
+          title: Resolution regarding Removal of Speaker
+          type: Other
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2026-03-11
+        checked: 2026-12-05
+      - value:
+          date: 2026-04-16
+          title: Opposed the introduction of i) The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The Delimitation Bill, 2026.
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2026-04-16
+        checked: 2026-12-05
+      - value:
+          date: 2026-04-16
+          title: The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The Delimitation Bill, 2026.
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2026-04-16
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-22
+          title: Discussion on irregularities in NEET and other competitive examinations in the country
+          type: Submissions by Members
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2026-07-22
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-28
+          title: The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2026-07-28
+        checked: 2026-12-05
+      - value:
+          date: 2026-08-12
+          title: The Foreign Contribution (Regulation) Amendment Bill, 2026 for Reference to Joint Committee
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2026-08-12
+        checked: 2026-12-05
+      - value:
+          date: 2026-11-30
+          title: Opposed the introduction of The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2026-11-30
+        checked: 2026-12-05
+      - value:
+          date: 2026-12-01
+          title: The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: K C Venugopal"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/k-c-venugopal
+          tier: 2
+          locator: Debates (Participated in 46 Debates)
+        as_of: 2026-12-01
+        checked: 2026-12-05
+    bills: []
+    committees:
+      - value:
+          committee: India– Portugal Parliamentary Friendship Group
+          role: President
+          from: 2026-02-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+          tier: 1
+          locator: "'President, India– Portugal Parliamentary Friendship Group', period '25 Feb 2026 Onwards'"
+        as_of: 2026-02-25
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on Transport, Tourism and Culture
+          role: Member
+          from: 2024-09-26
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+          tier: 1
+          locator: "'Member, Committee on Transport, Tourism and Culture', period '26-Sep-2024 onwards'"
+        as_of: 2024-09-26
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on Public Accounts
+          role: Chairperson
+          from: 2024-08-14
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (K C Venugopal)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4567&locale=en
+          tier: 1
+          locator: "'Chairperson, Committee on Public Accounts', period '14-Aug-2024 -'"
+        as_of: 2024-08-14
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+  - lok_sabha: 16
+    attendance_pct:
+      value: 83
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: K. C. Venugopal"
+        url: https://prsindia.org/mptrack/16-lok-sabha/kcvenugopal
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2014-06-01 to 2019-02-13."
+    attendance_state_avg:
+      value: 77
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: K. C. Venugopal"
+        url: https://prsindia.org/mptrack/16-lok-sabha/kcvenugopal
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2019-02-13
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 80
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: K. C. Venugopal"
+        url: https://prsindia.org/mptrack/16-lok-sabha/kcvenugopal
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2019-02-13
+      checked: 2026-12-05
+    debates_count:
+      value: 135
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: K. C. Venugopal"
+        url: https://prsindia.org/mptrack/16-lok-sabha/kcvenugopal
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 142.5, national average 67.1.
+    questions_count:
+      value: 353
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: K. C. Venugopal"
+        url: https://prsindia.org/mptrack/16-lok-sabha/kcvenugopal
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 424, national average 293.
+    private_bills_count:
+      value: 0
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: K. C. Venugopal"
+        url: https://prsindia.org/mptrack/16-lok-sabha/kcvenugopal
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 4.7, national average 2.3.
+  - lok_sabha: 15
+    attendance_pct:
+      value: 84
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: K. C. Venugopal"
+        url: https://prsindia.org/mptrack/15-lok-sabha/kcvenugopal
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2009-06-03 to 2014-02-21. PRS: this MP was appointed a minister in Jan, 2011; participation and attendance details are available only till 13th Dec, 2010."
+    attendance_state_avg:
+      value: 79
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: K. C. Venugopal"
+        url: https://prsindia.org/mptrack/15-lok-sabha/kcvenugopal
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2014-02-21
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 76
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: K. C. Venugopal"
+        url: https://prsindia.org/mptrack/15-lok-sabha/kcvenugopal
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2014-02-21
+      checked: 2026-12-05
+    debates_count:
+      value: 39
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: K. C. Venugopal"
+        url: https://prsindia.org/mptrack/15-lok-sabha/kcvenugopal
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: "PRS state average 24.6, national average 12.5. PRS: participation details for this MP are available only till 13th Dec, 2010 (appointed a minister in Jan, 2011)."
+    questions_count:
+      value: 235
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: K. C. Venugopal"
+        url: https://prsindia.org/mptrack/15-lok-sabha/kcvenugopal
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: "PRS state average 157, national average 103. PRS: participation details for this MP are available only till 13th Dec, 2010 (appointed a minister in Jan, 2011)."
+    private_bills_count:
+      value: 0
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: K. C. Venugopal"
+        url: https://prsindia.org/mptrack/15-lok-sabha/kcvenugopal
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 0.3, national average 0.3.

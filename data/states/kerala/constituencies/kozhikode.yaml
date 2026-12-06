@@ -1,0 +1,70 @@
+pc_id: kozhikode
+state: kerala
+number:
+  value: 5
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B (Parliamentary Constituencies), Kerala, entry '5-Kozhikode' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-05'
+name:
+  value: Kozhikode
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B (Parliamentary Constituencies), Kerala, entry '5-Kozhikode' (PDF page 224)"
+  as_of: '2008'
+  checked: '2026-12-05'
+reservation:
+  value: GEN
+  source:
+    name: 'ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary'
+    url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+    tier: 1
+    locator: Sheet S11-5 header 'Kozhikode-GEN'
+  as_of: '2024-06-04'
+  checked: '2026-12-05'
+assembly_segments:
+  value:
+  - number: 25
+    name: Balusseri (SC)
+    district: Kozhikode
+  - number: 26
+    name: Elathur
+    district: Kozhikode
+  - number: 27
+    name: Kozhikode North
+    district: Kozhikode
+  - number: 28
+    name: Kozhikode South
+    district: Kozhikode
+  - number: 29
+    name: Beypore
+    district: Kozhikode
+  - number: 30
+    name: Kunnamangalam
+    district: Kozhikode
+  - number: 31
+    name: Koduvally
+    district: Kozhikode
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Part B entry '5-Kozhikode' (PDF page 224): '25-Balusseri (SC), 26- Elathur, 27- Kozhikode North, 28- Kozhikode South, 29- Beypore, 30- Kunnamangalam and 31- Koduvally'; 25-31 listed under '4 - District : Kozhikode' in Part A (PDF pages 211-212)"
+  as_of: '2008'
+  checked: '2026-12-05'
+  note: Segment names as spelled in the 2008 order; '(SC)' marks a seat reserved for Scheduled Castes. District names are those in the 2008 order.
+districts:
+  value:
+  - Kozhikode
+  source:
+    name: ECI, Delimitation of Parliamentary and Assembly Constituencies Order, 2008
+    url: https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008(English).pdf
+    tier: 1
+    locator: "Assembly constituencies 25-31 under '4 - District : Kozhikode' (PDF pages 211-212)"
+  as_of: '2008'
+  checked: '2026-12-05'

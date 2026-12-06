@@ -1,0 +1,19 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: Wayanad
+      party: INC
+      result: won
+    source:
+      name: "MyNeta (ADR), Lok Sabha 2024 (Wayanad bye-election 13-11-2024) affidavit:
+        Priyanka Gandhi Vadra"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=9673
+      tier: 2
+      locator: "Candidate header: (Winner); constituency: WAYANAD : BYE ELECTION ON
+        13-11-2024"
+    as_of: 2024-11-13
+    checked: 2026-12-05
+    note: "Bye-election; date is the poll date shown in the MyNeta page title.
+      Votes, vote share, margin, turnout, electors and NOTA not recorded: no
+      approved source fetched (see gaps.yaml)."

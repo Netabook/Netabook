@@ -1,0 +1,144 @@
+# Written by tools/ingest (roster stage). verified: false until a reviewer checks the MP against Sansad / ECI.
+state: kerala
+lok_sabha: 18
+mps:
+  - mp_id: rajmohan-unnithan
+    name: Rajmohan Unnithan
+    pc_number: 1
+    constituency: Kasaragod
+    party: INC
+    union_minister: false
+    verified: true
+  - mp_id: k-sudhakaran
+    name: K Sudhakaran
+    pc_number: 2
+    constituency: Kannur
+    party: INC
+    union_minister: false
+    verified: false
+  - mp_id: shafi-parambil
+    name: Shafi Parambil
+    pc_number: 3
+    constituency: Vadakara
+    party: INC
+    union_minister: false
+    verified: true
+  - mp_id: priyanka-gandhi-vadra
+    name: Priyanka Gandhi Vadra
+    pc_number: 4
+    constituency: Wayanad
+    party: INC
+    union_minister: false
+    verified: false
+  - mp_id: m-k-raghavan
+    name: M K Raghavan
+    pc_number: 5
+    constituency: Kozhikode
+    party: INC
+    union_minister: false
+    verified: false
+  - mp_id: e-t-mohammed-basheer
+    name: E T Mohammed Basheer
+    pc_number: 6
+    constituency: Malappuram
+    party: IUML
+    union_minister: false
+    verified: true
+  - mp_id: m-p-abdussamad-samadani
+    name: M P Abdussamad Samadani
+    pc_number: 7
+    constituency: Ponnani
+    party: IUML
+    union_minister: false
+    verified: false
+  - mp_id: v-k-sreekandan
+    name: V K Sreekandan
+    pc_number: 8
+    constituency: Palakkad
+    party: INC
+    union_minister: false
+    verified: false
+  - mp_id: k-radhakrishnan
+    name: K Radhakrishnan
+    pc_number: 9
+    constituency: Alathur
+    party: CPI(M)
+    union_minister: false
+    verified: false
+  - mp_id: suresh-gopi
+    name: Suresh Gopi
+    pc_number: 10
+    constituency: Thrissur
+    party: BJP
+    union_minister: true
+    verified: true
+  - mp_id: benny-behanan
+    name: Benny Behanan
+    pc_number: 11
+    constituency: Chalakudy
+    party: INC
+    union_minister: false
+    verified: false
+  - mp_id: hibi-eden
+    name: Hibi Eden
+    pc_number: 12
+    constituency: Ernakulam
+    party: INC
+    union_minister: false
+    verified: false
+  - mp_id: dean-kuriakose
+    name: Dean Kuriakose
+    pc_number: 13
+    constituency: Idukki
+    party: INC
+    union_minister: false
+    verified: false
+  - mp_id: k-francis-george
+    name: K. Francis George
+    pc_number: 14
+    constituency: Kottayam
+    party: KEC
+    union_minister: false
+    verified: true
+  - mp_id: k-c-venugopal
+    name: K C Venugopal
+    pc_number: 15
+    constituency: Alappuzha
+    party: INC
+    union_minister: false
+    verified: true
+  - mp_id: kodikunnil-suresh
+    name: Kodikunnil Suresh
+    pc_number: 16
+    constituency: Mavelikkara
+    party: INC
+    union_minister: false
+    verified: true
+  - mp_id: anto-antony
+    name: Anto Antony
+    pc_number: 17
+    constituency: Pathanamthitta
+    party: INC
+    union_minister: false
+    verified: false
+  - mp_id: n-k-premachandran
+    name: N K Premachandran
+    pc_number: 18
+    constituency: Kollam
+    party: RSP
+    union_minister: false
+    verified: false
+  - mp_id: adoor-prakash
+    name: Adoor Prakash
+    pc_number: 19
+    constituency: Attingal
+    party: INC
+    union_minister: false
+    verified: true
+  - mp_id: shashi-tharoor
+    name: Shashi Tharoor
+    pc_number: 20
+    constituency: Thiruvananthapuram
+    party: INC
+    union_minister: false
+    verified: true

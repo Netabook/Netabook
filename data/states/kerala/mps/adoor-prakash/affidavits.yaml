@@ -1,0 +1,912 @@
+affidavits:
+  - election_year: 2016
+    house: assembly
+    constituency: Konni
+    document:
+      name: "MyNeta (ADR), Kerala 2016 affidavit: Adoor Prakash, Konni"
+      url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=1316
+      tier: 2
+    education:
+      value:
+        qualification: Kerala University
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: Adoor Prakash, Konni"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=1316
+        tier: 2
+        locator: Educational Details
+      as_of: "2016"
+      checked: 2026-12-05
+      note: "Declared: 'Kerala University'. MyNeta category: Post Graduate."
+    occupation_self:
+      value: advocate
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: Adoor Prakash, Konni"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=1316
+        tier: 2
+        locator: Self Profession
+      as_of: "2016"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: business
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: Adoor Prakash, Konni"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=1316
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2016"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 44525178
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Adoor Prakash, Konni"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=1316
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2016"
+        checked: 2026-12-05
+      immovable:
+        value: 56839726
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Adoor Prakash, Konni"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=1316
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2016"
+        checked: 2026-12-05
+      total:
+        value: 101364904
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Adoor Prakash, Konni"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=1316
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2016"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 20000
+          bank_deposits: 1765980
+          investments: 21044467
+          vehicles: 750000
+          jewellery: 2780000
+          other: 17822784
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Adoor Prakash, Konni"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=1316
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2016"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 21,500; (b) LIC or other insurance Policies: 3,20,445."
+    liabilities:
+      value: 15174875
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: Adoor Prakash, Konni"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=1316
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2016"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Kerala 2016 affidavit: Adoor Prakash, Konni"
+        url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=1316
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2016"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2014-2015
+          self: 2716619
+          spouse: 222999
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Adoor Prakash, Konni"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=1316
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2016"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 1
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Adoor Prakash, Konni"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=1316
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2016"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Kerala 2016 affidavit: Adoor Prakash, Konni"
+          url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=1316
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2016"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: Section 7, 15, 13 (1D) of PC Act, Section 12 RW, Court taking Cognizance- Enquiry Commissioner and Special Judge Kozhikode, CC No. 6/2011
+            sections:
+              - act: Indian Penal Code
+                section: 120B
+                description: Punishment of criminal conspiracy
+            charges_framed: null
+            status: pending
+          source:
+            name: "MyNeta (ADR), Kerala 2016 affidavit: Adoor Prakash, Konni"
+            url: https://www.myneta.info/kerala2016/candidate.php?candidate_id=1316
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Cognizance taken, serial 1"
+          as_of: "2016"
+          checked: 2026-12-05
+          note: Declared as 'Date of Cognizance- April 2011 (taken bail)'. Listed by MyNeta under 'Cases where Cognizance taken'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+  - election_year: 2019
+    house: lok_sabha
+    constituency: Attingal
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+      url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+      tier: 2
+    education:
+      value:
+        qualification: LLB From Kerala University In 1982 & BA From Kerala University
+        year: "1977"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+        tier: 2
+        locator: Educational Details
+      as_of: "2019"
+      checked: 2026-12-05
+      note: "Declared: 'LLB From Kerala University In 1982 & BA From Kerala University In 1977'. MyNeta category: Graduate Professional."
+    occupation_self:
+      value: Lawyer
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+        tier: 2
+        locator: Self Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Business
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2019"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Salary of MLA, Business income and Agricultural Income. Spouse: Business. Dependent: Business."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2019"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 78166176
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      immovable:
+        value: 65932436
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2019"
+        checked: 2026-12-05
+      total:
+        value: 144098612
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2019"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 24750
+          bank_deposits: 1970745
+          investments: 22493257
+          vehicles: 2715798
+          jewellery: 2500000
+          other: 48172556
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2019"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 2,89,060."
+    liabilities:
+      value: 27622685
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+        url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2019"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2017-2018
+          self: 3759648
+          spouse: 378305
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2016-2017
+          self: 5427041
+          spouse: 3708477
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2015-2016
+          self: 825947
+          spouse: 1886546
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2014-2015
+          self: 2733521
+          spouse: 275641
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2013-2014
+          self: 774456
+          spouse: 698456
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2019"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 7
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+          tier: 2
+          locator: "Crime-O-Meter: Number of Criminal Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      convicted_count:
+        value: 0
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+          tier: 2
+          locator: "Cases where Convicted: No Cases"
+        as_of: "2019"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: FIR 141/19 Crime Branch Police Station, Thiruvananthapuram
+            court: The Hon. Special Additional Chief Judicial Magistrates Court (MPs, MLAs) Ernakulam
+            sections:
+              - act: Indian Penal Code
+                section: "354"
+                description: Assault or criminal force to woman with intent to outrage her modesty
+              - act: Indian Penal Code
+                section: 354A
+                description: Sexual harassment (unwelcome physical contact,advances,demand,request for sexual favours, showing pornography, sexually coloured remark)
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '141/19 Crime Branch Police Station, Thiruvananthapuram'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 120(O) Kerala Police Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: FIR 256/2019, Police Station Pathanamthitta, Dt. 23-1-2019
+            court: The Hon. Judicial First Class Magistrates Court-1, Pathanamthitta(JMFC)
+            sections:
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '256/2019, Police Station Pathanamthitta, Dt. 23-1-2019'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No 342/19
+            court: The Hon. Judicial First Class Magistrates Court, Varakala
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 3"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1993/18, Police Station Varkala'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: ST. 360/2019
+            court: The Hon. Gram Nyayalaya Ranni
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 4"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '295/2018, Police Station Pampa, Date 20.11.2018'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC No 270/2019
+            court: The Hon. Judicial First Class Magistrate Court-I, Pathanamthitta
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "353"
+                description: Assault or criminal force to deter public servant from discharge of his duty
+              - act: Indian Penal Code
+                section: "427"
+                description: Mischief causing damage to the amount of fifty rupees
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2019 affidavit: Adoor Prakash, Attingal"
+            url: https://www.myneta.info/LokSabha2019/candidate.php?candidate_id=9108
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 5"
+          as_of: "2019"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '900/2018 Police Station Konni, Date 08.06.2018'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+  - election_year: 2024
+    house: lok_sabha
+    constituency: Attingal
+    document:
+      name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+      url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+      tier: 2
+    education:
+      value:
+        qualification: LLB Kerala University
+        year: "1982"
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+        tier: 2
+        locator: Educational Details
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "Declared: 'LLB Kerala University 1982'. MyNeta category: Graduate Professional."
+    occupation_self:
+      value: Lawer
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+        tier: 2
+        locator: Self Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    occupation_spouse:
+      value: Business
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+        tier: 2
+        locator: Spouse Profession
+      as_of: "2024"
+      checked: 2026-12-05
+    income_sources:
+      value: "Self: Salary of MP, Business Income and Agricultural Income. Spouse: Business. Dependent: Business."
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+        tier: 2
+        locator: Sources Of Income (Details)
+      as_of: "2024"
+      checked: 2026-12-05
+    assets:
+      movable:
+        value: 104740277
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+          tier: 2
+          locator: "Details of Movable Assets: Gross Total Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      immovable:
+        value: 76193586
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+          tier: 2
+          locator: "Details of Immovable Assets: Total Current Market Value (as per Affidavit)"
+        as_of: "2024"
+        checked: 2026-12-05
+      total:
+        value: 180933863
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+          tier: 2
+          locator: "Assets & Liabilities: Assets"
+        as_of: "2024"
+        checked: 2026-12-05
+      breakdown:
+        value:
+          cash: 15000
+          bank_deposits: 7030692
+          investments: 86769645
+          vehicles: 3625088
+          jewellery: 7600000
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+          tier: 2
+          locator: "Details of Movable Assets: category totals, 'Rs' total column"
+        as_of: "2024"
+        checked: 2026-12-05
+        note: "Movable categories from 'Details of Movable Assets' (rows as listed on MyNeta, all holders): Cash: row i; Bank deposits: row ii; Investments: row iii (bonds, debentures, shares); Vehicles: motor vehicles; Jewellery: jewellery row; Other: other assets. Declared 'Nil': other. Rows not mapped to a category and not included: (a) NSS, Postal Savings etc: 8,65,489."
+    liabilities:
+      value: 36802602
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of Liabilities (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: "MyNeta's summary header shows Rs 3,68,02,599; the 'Grand Total of Liabilities (as per affidavit)' row, recorded here, shows Rs 3,68,02,602."
+    government_dues:
+      value: 0
+      unit: inr
+      source:
+        name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+        url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+        tier: 2
+        locator: "Details of Liabilities: Grand Total of all Govt Dues (as per affidavit)"
+      as_of: "2024"
+      checked: 2026-12-05
+      note: Declared 'Nil'.
+    itr_income:
+      - value:
+          financial_year: 2023-2024
+          self: 1962420
+          spouse: 682360
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2022-2023
+          self: 920240
+          spouse: 23950
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2021-2022
+          self: 1072050
+          spouse: 648080
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2020-2021
+          self: 1226120
+          spouse: 360070
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+      - value:
+          financial_year: 2019-2020
+          self: 697263
+          spouse: 15490
+        unit: inr
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+          tier: 2
+          locator: Details of PAN and status of Income Tax return
+        as_of: "2024"
+        checked: 2026-12-05
+    cases:
+      pending_count:
+        value: 10
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Pending (serials 1 to 10)"
+        as_of: "2024"
+        checked: 2026-12-05
+      convicted_count:
+        value: 3
+        source:
+          name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+          url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+          tier: 2
+          locator: "Details of Criminal Cases: Cases where Convicted"
+        as_of: "2024"
+        checked: 2026-12-05
+      items:
+        - value:
+            case_number: 297/22
+            court: JFMC III TVPM CC
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Contonment Thiruvananthapuram 253/2022'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 4(2)(e) 4(2)(f) KEDO, Section 77(B) KP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: 1304/2021
+            court: JFMC III, TVPM/CC
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Contonment Thiruvananthapuram 1329/2021'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 39,121 KP Act 4 (2) (e )'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 2366/2020, New CC No. 1026/2023
+            court: JFMC II Attingal
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+              - act: Indian Penal Code
+                section: "270"
+                description: Malignant act likely to spread infection of disease dangerous to life
+              - act: Indian Penal Code
+                section: "271"
+                description: Disobedience to quarantine rule
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 3"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Mangalapuram 973/2020'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 118E of KP Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 3820/20
+            court: JEMC II, Nedumangad
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 4"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Nedumangad 1799/2020'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 118 (e ) of KP Act & Sec 4(2) (a) 5 of KEDO Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 1131/2021
+            court: JFMC II Nedumangad
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 5"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: 'Nedumangad 2233/2020'. Charges framed: 'No'. Other Details / Other Acts as declared: 'Section 118(e) KP Act Sec 4(2)(a), 5 of KEDO Act'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: CC 342/19 Now CC 6275/2021 Now CC /249/2022
+            court: JFMC Varkala
+            sections:
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: false
+            status: pending
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Pending, serial 6"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "FIR No. as declared: '1993/2018 Varkale Police station'. Charges framed: 'No'. Descriptions are MyNeta's wording of the sections."
+        - value:
+            case_number: ST/1845/19 Crime 256/19
+            court: JFCM 1 Pathanamthitta
+            sections:
+              - act: Indian Penal Code
+                section: "147"
+                description: Punishment for Rioting
+              - act: Indian Penal Code
+                section: "143"
+                description: Punishment for Being member of an unlawful assembly
+              - act: Indian Penal Code
+                section: "149"
+                description: Every member of unlawful assembly guilty of offence committed in prosecution of common object
+              - act: Indian Penal Code
+                section: "283"
+                description: Danger or obstruction in public way or line of navigation
+            charges_framed: null
+            status: convicted
+            sentence: Remitted fine Rs 600
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 1"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Descriptions are MyNeta's wording of the sections.
+        - value:
+            case_number: 78/2022
+            court: CJM Thiruvananthapuram
+            sections:
+              - act: Indian Penal Code
+                section: "188"
+                description: Disobedience to order duly promulgated by public servant
+              - act: Indian Penal Code
+                section: "269"
+                description: Negligent act likely to spread infection of disease dangerous to life
+            charges_framed: null
+            status: convicted
+            sentence: Remitted fine Rs.500/
+          source:
+            name: "MyNeta (ADR), Lok Sabha 2024 affidavit: Adoor Prakash, Attingal"
+            url: https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=3084
+            tier: 2
+            locator: "Details of Criminal Cases: Cases where Convicted, serial 2"
+          as_of: "2024"
+          checked: 2026-12-05
+          note: "Listed by MyNeta under 'Cases where Convicted'; charges framed not stated. Other Details / Other Acts as declared: 'Section 118E KP Net KEDO Act'. Descriptions are MyNeta's wording of the sections."
+asset_change:
+  - value: 42733708
+    derived: true
+    formula: affidavits[1].assets.total - affidavits[0].assets.total (rupees, 2019 minus 2016)
+    inputs:
+      - affidavits[1].assets.total
+      - affidavits[0].assets.total
+  - value: 36835251
+    derived: true
+    formula: affidavits[2].assets.total - affidavits[1].assets.total (rupees, 2024 minus 2019)
+    inputs:
+      - affidavits[2].assets.total
+      - affidavits[1].assets.total

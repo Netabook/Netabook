@@ -1,0 +1,2505 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      value: 89
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2024-06-24 to 2026-12-03."
+    attendance_state_avg:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      value: 37
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 35, national average 21.7.
+    questions_count:
+      value: 138
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 141, national average 120. Sansad questions search returns 135 questions for this member in the 18th Lok Sabha; those 135 are listed below.
+    private_bills_count:
+      value: 6
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 1.4, national average 0.4.
+    questions:
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Reduction of Green Cover in the Cauvery Basin
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU57_SpP5EX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 57.
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Tourism
+          subject: Caravan Tourism in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU167_wSgDBC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 167.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Railways
+          subject: Operations of Vande Bharat Trains in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU308_gOJura.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 308.
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Communication
+          subject: Internet Shutdown in the world in 2023
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU408_pNuirq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 408, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-24
+          type: unstarred
+          ministry: Railways
+          subject: Widespread Encroachment of Railways Land
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU414_7GcDHb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 414.
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Funds to JJM in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU527_mn9YY2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 527.
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Geospatial Technologies
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU663_MSGLrK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 663.
+      - value:
+          date: 2024-07-26
+          type: starred
+          ministry: Health and Family Welfare
+          subject: Violence against Medical Professionals
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS69_2rj7zD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 69.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: One Nation One Fertilizer Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU850_ZsdgMQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 850.
+      - value:
+          date: 2024-07-29
+          type: starred
+          ministry: Education
+          subject: Students Migration to Foreign Countries
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS84_c9pA01.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 84, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Health Insurance
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1111_uBaK6e.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 1111.
+      - value:
+          date: 2024-07-30
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Environment-Friendly Crops
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1255_dOfPa2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-07-30
+        checked: 2026-12-05
+        note: Question No. 1255.
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Communication
+          subject: Internet Shutdowns
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1403_T5DV19.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1403.
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Kerala Foodgrains Allocation Crisis
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1602_Plziry.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1602, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-01
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Concerns of Fishing Community over Greenfield Highway NH-744
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS150_i2oPmv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 150.
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Overcharged by Private Hospitals
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1943_ZzIaJ5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 1943.
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Labour and Employment
+          subject: National Urban Youth Employment Programme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2101_ey78O9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2101, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Education
+          subject: Disbursement of Funds under Samagra Shiksha Abhiyan/PM SHRI
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2142_sUmQIF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2142, asked jointly with 1 other member(s).
+      - value:
+          date: 2024-08-06
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Manual Scavenging
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2359_CHtf0v.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-08-06
+        checked: 2026-12-05
+        note: Question No. 2359.
+      - value:
+          date: 2024-08-07
+          type: unstarred
+          ministry: Communication
+          subject: Modernisation of Bharat Net Project
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2535_cuUwTn.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-08-07
+        checked: 2026-12-05
+        note: Question No. 2535.
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Cases of Mental Health Issues in Youth
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2996_lP030e.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 2996.
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: One Nation One Fertilizer Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3162_f5Nrmq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 3162.
+      - value:
+          date: 2024-11-27
+          type: unstarred
+          ministry: Railways
+          subject: Construction of Identified Railway Lines
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU259_blBg5l.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-11-27
+        checked: 2026-12-05
+        note: Question No. 259.
+      - value:
+          date: 2024-11-28
+          type: starred
+          ministry: Civil Aviation
+          subject: Digi Yatra Policy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS44_OITDDG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 44.
+      - value:
+          date: 2024-11-28
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Replacement/Upgradation of the Radio Altimeters in Aircrafts
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU676_H8xmT4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-11-28
+        checked: 2026-12-05
+        note: Question No. 676.
+      - value:
+          date: 2024-11-29
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Treatment of Sickle Cell Disease
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU789_rmzE83.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-11-29
+        checked: 2026-12-05
+        note: Question No. 789.
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Education
+          subject: Number of Suicides among Students in Various Coaching Institutions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1007_M7oAmG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 1007.
+      - value:
+          date: 2024-12-04
+          type: unstarred
+          ministry: Earth Sciences
+          subject: Irregular Weather Patterns in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1384_ehJHcm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-12-04
+        checked: 2026-12-05
+        note: Question No. 1384.
+      - value:
+          date: 2024-12-05
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: LPG Cylinders under Pradhan Mantri Ujjwala Yojana
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1618_SJQMN1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-12-05
+        checked: 2026-12-05
+        note: Question No. 1618.
+      - value:
+          date: 2024-12-06
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Impact of Hidden Hunger
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1918_iBssqh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-12-06
+        checked: 2026-12-05
+        note: Question No. 1918.
+      - value:
+          date: 2024-12-09
+          type: starred
+          ministry: Finance
+          subject: Women Account Holders under PMMY
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AS198_QQ60FG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-12-09
+        checked: 2026-12-05
+        note: Question No. 198.
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Rural Development
+          subject: Status of PMGSY-III
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2306_ptE5oc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2306.
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Railways
+          subject: Construction Work halted at Nemom Terminal
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2676_h6bCYq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2676.
+      - value:
+          date: 2024-12-12
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Usage of Seaplanes to Boost Connectivity
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2785_k7XM8R.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-12-12
+        checked: 2026-12-05
+        note: Question No. 2785.
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Medical Device Industry
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3014_phs3xa.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 3014, asked jointly with 3 other member(s).
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Funds Crisis under NHM in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3076_lflUYz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 3076.
+      - value:
+          date: 2024-12-16
+          type: unstarred
+          ministry: Finance
+          subject: Study on the Sources of Loans in Rural Areas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3316_lcs1Fe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-12-16
+        checked: 2026-12-05
+        note: Question No. 3316.
+      - value:
+          date: 2024-12-17
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Rubber Farming Crisis
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3520_0SixzL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-12-17
+        checked: 2026-12-05
+        note: Question No. 3520.
+      - value:
+          date: 2024-12-18
+          type: unstarred
+          ministry: Atomic Energy
+          subject: Net-Zero Emissions
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3683_nweNT0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-12-18
+        checked: 2026-12-05
+        note: Question No. 3683.
+      - value:
+          date: 2024-12-20
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Children of Prisoners
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4264_iuNtpB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2024-12-20
+        checked: 2026-12-05
+        note: Question No. 4264.
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Finance
+          subject: Devolution of Taxes to States
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU49_1u8LaD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 49.
+      - value:
+          date: 2025-02-03
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: National Adaptation Fund for Climate Change (NAFCC)
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU181_tfAGnj.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-02-03
+        checked: 2026-12-05
+        note: Question No. 181.
+      - value:
+          date: 2025-02-04
+          type: unstarred
+          ministry: Textiles
+          subject: Balaramapuram Handloom
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU265_LNEl40.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-02-04
+        checked: 2026-12-05
+        note: Question No. 265.
+      - value:
+          date: 2025-02-04
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Decline in Fish Catch on Kerala's Coast
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU441_zLBD9W.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-02-04
+        checked: 2026-12-05
+        note: Question No. 441.
+      - value:
+          date: 2025-02-06
+          type: unstarred
+          ministry: Power
+          subject: Power Demand of Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU582_T97dlZ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-02-06
+        checked: 2026-12-05
+        note: Question No. 582.
+      - value:
+          date: 2025-02-07
+          type: unstarred
+          ministry: External Affairs
+          subject: Complaints from Migrant Labourers in GCC Countries
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU844_ZNuTFU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-02-07
+        checked: 2026-12-05
+        note: Question No. 844.
+      - value:
+          date: 2025-02-10
+          type: unstarred
+          ministry: Labour and Employment
+          subject: ELI Schemes
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1019_Gs9aaz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-02-10
+        checked: 2026-12-05
+        note: Question No. 1019.
+      - value:
+          date: 2025-02-11
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Financial Assistance to Cardamom Farmers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1239_haKkAz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-02-11
+        checked: 2026-12-05
+        note: Question No. 1239.
+      - value:
+          date: 2025-02-13
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Share of Natural Gas in Primary Energy Basket
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1503_gOHASr.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-02-13
+        checked: 2026-12-05
+        note: Question No. 1503.
+      - value:
+          date: 2025-03-10
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Peacock Poaching and Killing
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1643_s0oOto.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-03-10
+        checked: 2026-12-05
+        note: Question No. 1643.
+      - value:
+          date: 2025-03-11
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Offshore Mining
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1912_s7fMVf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-03-11
+        checked: 2026-12-05
+        note: Question No. 1912.
+      - value:
+          date: 2025-03-12
+          type: unstarred
+          ministry: Railways
+          subject: Overcrowding Trains in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2235_aPGBKP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-03-12
+        checked: 2026-12-05
+        note: Question No. 2235.
+      - value:
+          date: 2025-03-13
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Security Threat Messages to Airlines
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2345_NRoUmX.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-03-13
+        checked: 2026-12-05
+        note: Question No. 2345.
+      - value:
+          date: 2025-03-17
+          type: unstarred
+          ministry: Education
+          subject: Integrate Technology with Education
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2590_0uDGND.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-03-17
+        checked: 2026-12-05
+        note: Question No. 2590.
+      - value:
+          date: 2025-03-18
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Central Marine Fisheries Research Institute
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2841_o9SG3U.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-03-18
+        checked: 2026-12-05
+        note: Question No. 2841.
+      - value:
+          date: 2025-03-20
+          type: unstarred
+          ministry: Power
+          subject: Power Capacity Expansion
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3255_i7dImh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-03-20
+        checked: 2026-12-05
+        note: Question No. 3255.
+      - value:
+          date: 2025-03-24
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Location of New ESIC Hospitals
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3827_fdiqCv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 3827.
+      - value:
+          date: 2025-03-25
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Beneficiaries of PM-KISAN in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4011_3bpjHN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-03-25
+        checked: 2026-12-05
+        note: Question No. 4011.
+      - value:
+          date: 2025-03-26
+          type: unstarred
+          ministry: Railways
+          subject: MEMU Trains from Thiruvananthapuram
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4246_6t8xp3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-03-26
+        checked: 2026-12-05
+        note: Question No. 4246.
+      - value:
+          date: 2025-03-27
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Top Five Polluted Rivers in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4445_70hW0g.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-03-27
+        checked: 2026-12-05
+        note: Question No. 4445.
+      - value:
+          date: 2025-03-28
+          type: unstarred
+          ministry: External Affairs
+          subject: Protection of Non-ECR Passport Holders
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4722_OGy0S3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 4722.
+      - value:
+          date: 2025-04-01
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Ineligible Beneficiaries under PM-KISAN
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4935_mI06tQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-04-01
+        checked: 2026-12-05
+        note: Question No. 4935.
+      - value:
+          date: 2025-04-04
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Nationwide Data on Menstrual Health related Issues
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5522_UnNwjT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-04-04
+        checked: 2026-12-05
+        note: Question No. 5522.
+      - value:
+          date: 2025-04-04
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Children in Conflict with Law
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5750_phOs4g.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-04-04
+        checked: 2026-12-05
+        note: Question No. 5750.
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Current Status of the Draft Digital Competition Bill
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU91_YsV2C2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 91, asked jointly with 1 other member(s).
+      - value:
+          date: 2025-07-22
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Garima Grehs for Transgender Persons
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU317_FrB1Mi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-07-22
+        checked: 2026-12-05
+        note: Question No. 317.
+      - value:
+          date: 2025-07-23
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Enhancement of Critical AI Infrastructure
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU531_x1Pyp0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-07-23
+        checked: 2026-12-05
+        note: Question No. 531.
+      - value:
+          date: 2025-07-24
+          type: unstarred
+          ministry: Power
+          subject: Installed Power Disparities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU800_HKLEG1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-07-24
+        checked: 2026-12-05
+        note: Question No. 800.
+      - value:
+          date: 2025-07-25
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Benefits to AWWs and AWHs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1054_71qFFu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-07-25
+        checked: 2026-12-05
+        note: Question No. 1054.
+      - value:
+          date: 2025-07-28
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Notification on Ecologically Sensitive Areas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1197_sB2Lnb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-07-28
+        checked: 2026-12-05
+        note: Question No. 1197.
+      - value:
+          date: 2025-07-30
+          type: unstarred
+          ministry: Communication
+          subject: Digital and Broadband Connectivity
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1702_loNACb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-07-30
+        checked: 2026-12-05
+        note: Question No. 1702.
+      - value:
+          date: 2025-07-31
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Domestic Crude Oil Production
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1856_VOvFop.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-07-31
+        checked: 2026-12-05
+        note: Question No. 1856.
+      - value:
+          date: 2025-08-01
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Threats from Abandoned Ships
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2083_qdkobg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-08-01
+        checked: 2026-12-05
+        note: Question No. 2083.
+      - value:
+          date: 2025-08-05
+          type: unstarred
+          ministry: Rural Development
+          subject: Pradhan Mantri Gram Sadak Yojana-III
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2708_1PpQc3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-08-05
+        checked: 2026-12-05
+        note: Question No. 2708.
+      - value:
+          date: 2025-08-07
+          type: unstarred
+          ministry: Power
+          subject: Contribution of CCUS in Carbon Reduction
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2994_iUjFOw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-08-07
+        checked: 2026-12-05
+        note: Question No. 2994.
+      - value:
+          date: 2025-08-08
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: National Programme for Encephalitis Control
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3257_SLqGUW.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-08-08
+        checked: 2026-12-05
+        note: Question No. 3257.
+      - value:
+          date: 2025-08-11
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Registration on e-Shram Portal
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3597_GHA5fR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-08-11
+        checked: 2026-12-05
+        note: Question No. 3597.
+      - value:
+          date: 2025-08-18
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Welfare of Construction Workers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4020_vquQ2V.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-08-18
+        checked: 2026-12-05
+        note: Question No. 4020.
+      - value:
+          date: 2025-08-19
+          type: unstarred
+          ministry: Panchayati Raj
+          subject: SVAMITVA Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4220_9BqCaH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-08-19
+        checked: 2026-12-05
+        note: Question No. 4220.
+      - value:
+          date: 2025-08-21
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: PVTGs in EMRSs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU4701_d6ijVN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-08-21
+        checked: 2026-12-05
+        note: Question No. 4701.
+      - value:
+          date: 2025-12-01
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: CCI Green Channel filings
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU223_o4WbZy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-12-01
+        checked: 2026-12-05
+        note: Question No. 223.
+      - value:
+          date: 2025-12-02
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Performance of PMFBY in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU339_3hmQXK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-12-02
+        checked: 2026-12-05
+        note: Question No. 339.
+      - value:
+          date: 2025-12-03
+          type: starred
+          ministry: Atomic Energy
+          subject: Amendments to the Civil Liability for Nuclear Damage Act, 2010 and the Atomic Energy Act, 1962
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS52_fl0Ka9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-12-03
+        checked: 2026-12-05
+        note: Question No. 52.
+      - value:
+          date: 2025-12-04
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Implementation of PMAY-U in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU787_k6LPLo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-12-04
+        checked: 2026-12-05
+        note: Question No. 787.
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Regulatory Actions on Contaminated Medicines
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1094_lBx885.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 1094.
+      - value:
+          date: 2025-12-08
+          type: starred
+          ministry: Environment, Forest and Climate Change
+          subject: Allocation of Funds under MISHTI Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AS119_F0Gid2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-12-08
+        checked: 2026-12-05
+        note: Question No. 119.
+      - value:
+          date: 2025-12-09
+          type: unstarred
+          ministry: Rural Development
+          subject: Monitoring of MGNREGS in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1419_FRpIuy.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-12-09
+        checked: 2026-12-05
+        note: Question No. 1419.
+      - value:
+          date: 2025-12-10
+          type: unstarred
+          ministry: Earth Sciences
+          subject: Offshore Deep-sea Mining in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1707_6tiZG7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-12-10
+        checked: 2026-12-05
+        note: Question No. 1707.
+      - value:
+          date: 2025-12-11
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Relocation of Forest Dwellers from Tiger Reserves
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2012_FWSXkU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-12-11
+        checked: 2026-12-05
+        note: Question No. 2012.
+      - value:
+          date: 2025-12-12
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Social Security for ASHA Workers in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2227_Wd8ELU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-12-12
+        checked: 2026-12-05
+        note: Question No. 2227.
+      - value:
+          date: 2025-12-15
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Investor Education and Protection Fund
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2320_R1RQpF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-12-15
+        checked: 2026-12-05
+        note: Question No. 2320.
+      - value:
+          date: 2025-12-16
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Generative AI and Copyright Act
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2699_Q5lh0b.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-12-16
+        checked: 2026-12-05
+        note: Question No. 2699.
+      - value:
+          date: 2025-12-18
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Implementation of the LIFE Mission in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3135_eWVFYL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2025-12-18
+        checked: 2026-12-05
+        note: Question No. 3135.
+      - value:
+          date: 2026-01-29
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Drinking Water Issues in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU48_PcR0i8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-01-29
+        checked: 2026-12-05
+        note: Question No. 48.
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Migrant Labour in Marine Fisheries Sector of Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU274_IhznVI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 274.
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Culture
+          subject: Gyan Bharatam Mission
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU455_tCisT5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 455, asked jointly with 1 other member(s).
+      - value:
+          date: 2026-02-03
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Integrated Paddy-Fish Farming in Pokkali Fields
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU586_mhBkXT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-02-03
+        checked: 2026-12-05
+        note: Question No. 586.
+      - value:
+          date: 2026-02-05
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Community Forest Resource Management Committees
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1058_CyhQRY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-02-05
+        checked: 2026-12-05
+        note: Question No. 1058.
+      - value:
+          date: 2026-02-06
+          type: unstarred
+          ministry: Ayush
+          subject: Global Standardisation of AYUSH Systems
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1315_bFnA3L.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-02-06
+        checked: 2026-12-05
+        note: Question No. 1315.
+      - value:
+          date: 2026-02-09
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Social Security Benefits to Gig Workers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1429_RGwIH8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-02-09
+        checked: 2026-12-05
+        note: Question No. 1429.
+      - value:
+          date: 2026-02-10
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Dairy Farming
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1748_E5clNw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-02-10
+        checked: 2026-12-05
+        note: Question No. 1748.
+      - value:
+          date: 2026-02-11
+          type: unstarred
+          ministry: Planning
+          subject: Borrowing Limits, Fiscal Space and Planning Support to Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1890_juixvz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-02-11
+        checked: 2026-12-05
+        note: Question No. 1890.
+      - value:
+          date: 2026-02-12
+          type: starred
+          ministry: Civil Aviation
+          subject: Redressal of Urgent Passenger Grievances
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS198_UGRDZt.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-02-12
+        checked: 2026-12-05
+        note: Question No. 198.
+      - value:
+          date: 2026-02-13
+          type: unstarred
+          ministry: Chemicals and Fertilizers
+          subject: Fertilizer Subsidy Regime
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2433_WYdlTB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-02-13
+        checked: 2026-12-05
+        note: Question No. 2433.
+      - value:
+          date: 2026-03-10
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: Funds for Persons with Disabilities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2905_l4S4dR.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-03-10
+        checked: 2026-12-05
+        note: Question No. 2905.
+      - value:
+          date: 2026-03-12
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Delay in Payment to MSMEs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3245_fJ4sh4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-03-12
+        checked: 2026-12-05
+        note: Question No. 3245.
+      - value:
+          date: 2026-03-13
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Unsafe Drinking Water
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3605_31EvUG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-03-13
+        checked: 2026-12-05
+        note: Question No. 3605.
+      - value:
+          date: 2026-03-16
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Penalties under Environmental Protection Fund Rules, 2026
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3731_ahwi4u.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-03-16
+        checked: 2026-12-05
+        note: Question No. 3731.
+      - value:
+          date: 2026-03-17
+          type: unstarred
+          ministry: Cooperation
+          subject: Implementation of PACS Computerisation Project
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4066_MqKV1T.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-03-17
+        checked: 2026-12-05
+        note: Question No. 4066.
+      - value:
+          date: 2026-03-18
+          type: unstarred
+          ministry: Minority Affairs
+          subject: Delay in Key Appointments to the National Commission for Minorities
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4153_5Ou2tO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-03-18
+        checked: 2026-12-05
+        note: Question No. 4153.
+      - value:
+          date: 2026-03-19
+          type: unstarred
+          ministry: Food Processing Industries
+          subject: Implementation of PMFME Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4511_dW1hhL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-03-19
+        checked: 2026-12-05
+        note: Question No. 4511.
+      - value:
+          date: 2026-03-20
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: West Coast Canal Development Project
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4606_XyPpx0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-03-20
+        checked: 2026-12-05
+        note: Question No. 4606.
+      - value:
+          date: 2026-03-23
+          type: unstarred
+          ministry: Education
+          subject: Impact of Social Media Usage on Students
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4877_TIez3w.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 4877.
+      - value:
+          date: 2026-03-24
+          type: unstarred
+          ministry: Home Affairs
+          subject: Cybercrime Proceeds linked to Money Laundering Networks
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5184_xQaIto.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-03-24
+        checked: 2026-12-05
+        note: Question No. 5184.
+      - value:
+          date: 2026-03-25
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Manufacturing of Graphics Processing Units
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5369_8dW7hB.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-03-25
+        checked: 2026-12-05
+        note: Question No. 5369.
+      - value:
+          date: 2026-03-30
+          type: unstarred
+          ministry: Education
+          subject: Migration of Students to Tier-1 Cities for Higher Education
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5878_NaZDWi.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-03-30
+        checked: 2026-12-05
+        note: Question No. 5878.
+      - value:
+          date: 2026-04-02
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Norms for Setting up of New Airports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6358_bVuzQK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-04-02
+        checked: 2026-12-05
+        note: Question No. 6358.
+      - value:
+          date: 2026-07-20
+          type: unstarred
+          ministry: Education
+          subject: Inadequate Availability of UGC Research Fellowships
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU88_PwlUbb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-07-20
+        checked: 2026-12-05
+        note: Question No. 88.
+      - value:
+          date: 2026-07-21
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Fertilizer Shortage in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU292_VxuaE5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-07-21
+        checked: 2026-12-05
+        note: Question No. 292.
+      - value:
+          date: 2026-07-22
+          type: unstarred
+          ministry: Electronics and Information Technology
+          subject: Projects approved under DLI Scheme
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU479_aSu6Tz.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-07-22
+        checked: 2026-12-05
+        note: Question No. 479.
+      - value:
+          date: 2026-07-23
+          type: unstarred
+          ministry: Micro, Small and Medium Enterprises
+          subject: Access to Formal Credit for MSMEs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU787_4lnqxA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-07-23
+        checked: 2026-12-05
+        note: Question No. 787.
+      - value:
+          date: 2026-07-24
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: Prevalence of Japanese Encephalitis
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1019_ebxFQm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-07-24
+        checked: 2026-12-05
+        note: Question No. 1019.
+      - value:
+          date: 2026-07-27
+          type: unstarred
+          ministry: Finance
+          subject: Grievance Redressal through the Bima Bharosa Portal
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1203_Z7OCVp.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-07-27
+        checked: 2026-12-05
+        note: Question No. 1203.
+      - value:
+          date: 2026-07-28
+          type: unstarred
+          ministry: Rural Development
+          subject: Outstanding Liabilities under MGNREGS
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1429_tdGWvf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-07-28
+        checked: 2026-12-05
+        note: Question No. 1429.
+      - value:
+          date: 2026-07-29
+          type: unstarred
+          ministry: Statistics and Programme Implementation
+          subject: Evidence-based Urban Planning
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1778_OnWjlk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-07-29
+        checked: 2026-12-05
+        note: Question No. 1778.
+      - value:
+          date: 2026-07-30
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Implementation of PM-JANMAN in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1955_oKVoYD.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-07-30
+        checked: 2026-12-05
+        note: Question No. 1955.
+      - value:
+          date: 2026-07-31
+          type: unstarred
+          ministry: Health and Family Welfare
+          subject: De-empanelment of PM-JAY Hospital in Kerala
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2148_LmQKIA.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-07-31
+        checked: 2026-12-05
+        note: Question No. 2148.
+      - value:
+          date: 2026-08-03
+          type: unstarred
+          ministry: Corporate Affairs
+          subject: Market Study on Digital Competition Bill
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2377_t2pMc7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-08-03
+        checked: 2026-12-05
+        note: Question No. 2377.
+      - value:
+          date: 2026-08-04
+          type: unstarred
+          ministry: Social Justice and Empowerment
+          subject: High-Powered Committee on LGBTQIA
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2622_T9ZoDF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-08-04
+        checked: 2026-12-05
+        note: Question No. 2622.
+      - value:
+          date: 2026-08-05
+          type: unstarred
+          ministry: Railways
+          subject: SilverLine Project
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2966_aNXv4R.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-08-05
+        checked: 2026-12-05
+        note: Question No. 2966.
+      - value:
+          date: 2026-08-06
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: NITI Aayog Report on empowering City Governments
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3158_fWM8rU.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-08-06
+        checked: 2026-12-05
+        note: Question No. 3158.
+      - value:
+          date: 2026-08-07
+          type: unstarred
+          ministry: Women and Child Development
+          subject: Review of the Prohibition of Child Marriage (Amendment) Bill, 2021
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3290_20BSSc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-08-07
+        checked: 2026-12-05
+        note: Question No. 3290.
+      - value:
+          date: 2026-08-10
+          type: unstarred
+          ministry: Education
+          subject: Faculty-to-Student Ratio in IITs
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3611_yzRU8v.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-08-10
+        checked: 2026-12-05
+        note: Question No. 3611.
+      - value:
+          date: 2026-08-11
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Import of Rubber
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3702_OcLd07.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-08-11
+        checked: 2026-12-05
+        note: Question No. 3702.
+      - value:
+          date: 2026-08-12
+          type: unstarred
+          ministry: Communications
+          subject: Pending Spectrum Assignment for Licenced NGSO Satellite Operators
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU4036_woLUIc.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Shashi Tharoor, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=4569
+          tier: 1
+        as_of: 2026-08-12
+        checked: 2026-12-05
+        note: Question No. 4036.
+    debates:
+      - value:
+          date: 2024-07-01
+          title: Regarding need to take steps to check coastal erosion in Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-07-01
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-24
+          title: (i) General Discussion on the Budget-2024-25; (ii) General Discussion on the Budget of Union Territory of Jammu and Kashmir for 2024-25; and (iii) Demands for Grants in respect of Union Territory of Jammu and Kashmir-2024-25.
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-07-24
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-24
+          title: Regarding plight of handloom sector in the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-07-24
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-25
+          title: Request to minister to provide other kind of engines to our fisher people with genuine subsidy otherwise they should provide more kerosene
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-07-25
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-29
+          title: Request to govt an inquiry should be set up against the delhi govt. in the incident of 3 student deaths in old rajinder nagar
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-07-29
+        checked: 2026-12-05
+      - value:
+          date: 2024-11-27
+          title: Regarding situation arising out of merger of Ananthpuri FM with Akashvani AM
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-11-27
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-03
+          title: Regarding need to take stringent measures to control the production and distribution of banned narcotic substances in Kerala and other parts of country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-12-03
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-04
+          title: Request to govt take an action to promote work-life balance and enforce working hour restrictions
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-12-04
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-11
+          title: The Disaster Management (Amendment) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-12-11
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-13
+          title: Regarding need to reopen the National Film Development Corporation (NFDC) Centre in Thiruvananthapuram, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2024-12-13
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-11
+          title: Request for Immediate Action on Vijayamohini Mills Crisis and Workers� Pending Wages
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-11
+          title: Urgent Request to Stop Offshore Sand Mining to Protect Fishermen and Coastal Ecosystem
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-13
+          title: Regarding need to restore allocation of funds under various scholarship schemes meant for students belonging to marginalized communities
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-02-13
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: Request for Better Wages, Recognition, and Social Security for ASHA Workers
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-12
+          title: Regarding need to address the problems being faced by ASHA Workers in Kerala and other parts of the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-12
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-24
+          title: The Finance Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-24
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: Request for Discussion on Judicial Accountability and Transparency Following Alleged Incident Involving Delhi High Court Judge
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-25
+          title: Urgent Action Needed to Curb Illegal Fishing Practices in Kerala's Territorial Waters
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-25
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-26
+          title: Regarding need for GST exemption on all products of Khadi & Village Industries
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-03-26
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-01
+          title: Regarding hardships faced by fishermen community
+          type: LS - Calling Attention (Rule-197)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-04-01
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-02
+          title: Statutory Resolution on the proclamation of the President�s Rule in Manipur
+          type: Others
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-04-02
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-21
+          title: Regarding need to accord �Institution of National Importance� status to Indian Institute of Space Science and Technology (IIST), Thiruvananthapuram
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-07-21
+        checked: 2026-12-05
+      - value:
+          date: 2025-07-29
+          title: Regarding situation arising out of the decision to delink Brahmos Aerospace Thiruvananthapuram Limited (BATL) from Brahmos Aerospace Private Limited (BAPL)
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-07-29
+        checked: 2026-12-05
+      - value:
+          date: 2025-08-08
+          title: Regarding need for an Integrated Framework to address maritime issues including situations arising out of accidents of vessels carrying hazardous cargo
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-08-08
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-05
+          title: Urgent Call for Safety Audit and Accountability in the NH-66 Aroor�Thuravoor Corridor Construction in Kerala
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-12-05
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-05
+          title: Regarding need to provide Ex-Servicemen status to former Military Nursing Service (MNS) Officers
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-12-05
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-15
+          title: Regarding need to address the severe macro-economic and public health crisis arising out of acute air pollution in the country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-12-15
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-16
+          title: "Opposed the introduction of The Viksit Bharat � Guarantee for Rozgar and Ajeevika Mission (Gramin): VB � G RAM G ( ?????? ???? - ?? ??? ??) Bill, 2025"
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-17
+          title: The Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India Bill, 2025
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2025-12-17
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-10
+          title: General discussion on the Union Budget for 2026-2027
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2026-02-10
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-09
+          title: Regarding need for comprehensive measures to control production and distribution of Narcotic and psychotropic substances in Kerala and other parts of country
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2026-03-09
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-17
+          title: Regarding need to include Thiruvananthapuram, Kerala in the vision 2030 Infrastructure Upgrade Initiative
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2026-03-17
+        checked: 2026-12-05
+      - value:
+          date: 2026-04-17
+          title: The Constitution (131st Amendment) Bill, 2026. ii) The Union Territories Laws (Amendment) Bill, 2026. iii) The Delimitation Bill, 2026.
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2026-04-17
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-22
+          title: Regarding need to ensure timely compensation to affected landowners and environmental clearance for the Outer Ring Road (NH 866) Project in Thiruvananthapuram, Kerala
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2026-07-22
+        checked: 2026-12-05
+      - value:
+          date: 2026-07-28
+          title: The Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2026-07-28
+        checked: 2026-12-05
+      - value:
+          date: 2026-08-10
+          title: Regarding need to revise the funding pattern under Ayushman Vaya Vandana to support States with aging population
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2026-08-10
+        checked: 2026-12-05
+      - value:
+          date: 2026-11-30
+          title: The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Debates (Participated in 37 Debates)
+        as_of: 2026-11-30
+        checked: 2026-12-05
+    bills:
+      - value:
+          title: The States and Union Territories Reorganization Commission Bill, 2024
+          introduced: 2025-12-05
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2025-12-05
+        checked: 2026-12-05
+      - value:
+          title: The Bharatiya Nyaya Sanhita (Amendment) Bill, 2024 (Amendment of section 63)
+          introduced: 2025-12-05
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2025-12-05
+        checked: 2026-12-05
+      - value:
+          title: The Occupational Safety, Health and Working Conditions Code (Amendment) Bill, 2025 (Amendment of section 2, etc.)
+          introduced: 2025-12-05
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2025-12-05
+        checked: 2026-12-05
+      - value:
+          title: The High Court of Kerala (Establishment of a Permanent Bench at Thiruvananthapuram) Bill, 2024
+          introduced: 2024-07-26
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2024-07-26
+        checked: 2026-12-05
+      - value:
+          title: The Transgender Persons (Protection of Rights) Amendment Bill, 2024 (Insertion of new sections 8A and 13A)
+          introduced: 2024-07-26
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2024-07-26
+        checked: 2026-12-05
+      - value:
+          title: The Constitution (Amendment) Bill, 2024 (Amendment of article 81)
+          introduced: 2024-07-26
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shashi Tharoor"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/shashi-tharoor
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2024-07-26
+        checked: 2026-12-05
+    committees:
+      - value:
+          committee: India-France Parliamentary Friendship Group
+          role: President
+          from: 2026-02-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Shashi Tharoor)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4569&locale=en
+          tier: 1
+          locator: "'President, India-France Parliamentary Friendship Group', period '25 Feb 2026 onwards'"
+        as_of: 2026-02-25
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on External Affairs
+          role: Chairperson
+          from: 2024-09-26
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Shashi Tharoor)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=4569&locale=en
+          tier: 1
+          locator: "'Chairperson of the Committee on External Affairs', period '26-Sep-2024 onwards'"
+        as_of: 2024-09-26
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+  - lok_sabha: 17
+    attendance_pct:
+      value: 93
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/17-lok-sabha/shashi-tharoor
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2019-06-01 to 2024-02-10."
+    attendance_state_avg:
+      value: 83
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/17-lok-sabha/shashi-tharoor
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 79
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/17-lok-sabha/shashi-tharoor
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    debates_count:
+      value: 101
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/17-lok-sabha/shashi-tharoor
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 78.5, national average 46.7.
+    questions_count:
+      value: 275
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/17-lok-sabha/shashi-tharoor
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 275, national average 210.
+    private_bills_count:
+      value: 13
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/17-lok-sabha/shashi-tharoor
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2024-02-10
+      checked: 2026-12-05
+      note: PRS state average 4.8, national average 1.5.
+  - lok_sabha: 16
+    attendance_pct:
+      value: 86
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/16-lok-sabha/shashitharoor
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2014-06-01 to 2019-02-13."
+    attendance_state_avg:
+      value: 77
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/16-lok-sabha/shashitharoor
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2019-02-13
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 80
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/16-lok-sabha/shashitharoor
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2019-02-13
+      checked: 2026-12-05
+    debates_count:
+      value: 90
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/16-lok-sabha/shashitharoor
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 142.5, national average 67.1.
+    questions_count:
+      value: 481
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/16-lok-sabha/shashitharoor
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 424, national average 293.
+    private_bills_count:
+      value: 16
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/16-lok-sabha/shashitharoor
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2019-02-13
+      checked: 2026-12-05
+      note: PRS state average 4.7, national average 2.3.
+  - lok_sabha: 15
+    attendance_pct:
+      value: 87
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/15-lok-sabha/shashitharoor
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2009-06-03 to 2014-02-21."
+    attendance_state_avg:
+      value: 83
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/15-lok-sabha/shashitharoor
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2014-02-21
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 78
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/15-lok-sabha/shashitharoor
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2014-02-21
+      checked: 2026-12-05
+    debates_count:
+      value: 12
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/15-lok-sabha/shashitharoor
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 40, national average 23.1.
+    questions_count:
+      value: 88
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/15-lok-sabha/shashitharoor
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 251, national average 181.
+    private_bills_count:
+      value: 1
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Shashi Tharoor"
+        url: https://prsindia.org/mptrack/15-lok-sabha/shashitharoor
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 1, national average 0.5.
