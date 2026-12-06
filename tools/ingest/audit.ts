@@ -12,7 +12,19 @@ import { normPlace, normState } from "./lib/text.ts";
 export type AuditResult = { lines: string[]; errors: number; warnings: number; checked: number };
 
 const present = (formatted: string, text: string) => new RegExp(`(?<![\\d,])${formatted.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?!,?\\d)`).test(text);
-const paiseOnPage = (formatted: string, text: string) => text.match(new RegExp(`(?<![\\d,])${formatted.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\.(\\d{2})(?!\\d)`))?.[1];
+const escRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+/**
+ * Paise shown on the page for an integer amount, but only when EVERY occurrence of the amount carries paise.
+ * If the plain figure also appears (e.g. the 'Gross Total Value (as per Affidavit)' row shows 24,92,001 while the
+ * 'Totals (Calculated as Sum of Values)' row shows 24,92,001.16), the recorded integer is what the page shows
+ * for that row and nothing was dropped.
+ */
+export const paiseOnPage = (formatted: string, text: string): string | undefined => {
+  const base = `(?<![\\d,])${escRe(formatted)}`;
+  if (new RegExp(`${base}(?!\\d|,\\d|\\.\\d)`).test(text)) return undefined;
+  return text.match(new RegExp(`${base}\\.(\\d{2})(?!\\d)`))?.[1];
+};
 
 /** One-digit-removed candidates that do appear on the page: evidence of an extra digit typed into the value. */
 export function extraDigitCandidates(n: number, text: string): string[] {
