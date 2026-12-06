@@ -1,0 +1,186 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shripad-yesso-naik
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; Attendance"
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shripad-yesso-naik
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; No. of Debates"
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    questions_count:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shripad-yesso-naik
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; No. of Questions"
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    private_bills_count:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/shripad-yesso-naik
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; Private Member's Bills"
+      as_of: 2026-12-03
+      checked: 2026-12-05
+  - lok_sabha: 17
+    attendance_pct:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/17-lok-sabha/shripad-yesso-naik
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; Attendance"
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    debates_count:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/17-lok-sabha/shripad-yesso-naik
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; No. of Debates"
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    questions_count:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/17-lok-sabha/shripad-yesso-naik
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; No. of Questions"
+      as_of: 2024-02-10
+      checked: 2026-12-05
+    private_bills_count:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/17-lok-sabha/shripad-yesso-naik
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; Private Member's Bills"
+      as_of: 2024-02-10
+      checked: 2026-12-05
+  - lok_sabha: 16
+    attendance_pct:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/16-lok-sabha/shripadyessonaik
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; Attendance"
+      as_of: 2019-02-13
+      checked: 2026-12-05
+    debates_count:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/16-lok-sabha/shripadyessonaik
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; No. of Debates"
+      as_of: 2019-02-13
+      checked: 2026-12-05
+    questions_count:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/16-lok-sabha/shripadyessonaik
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; No. of Questions"
+      as_of: 2019-02-13
+      checked: 2026-12-05
+    private_bills_count:
+      not_applicable: true
+      reason: "PRS MP Track: 'This MP is a minister. Ministers represent the government in debates, so we do not report their participation. They do not sign the attendance register, ask questions, or introduce private member bills.'"
+      source:
+        name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/16-lok-sabha/shripadyessonaik
+        tier: 2
+        locator: "Banner: 'This MP is a minister.'; Private Member's Bills"
+      as_of: 2019-02-13
+      checked: 2026-12-05
+  - lok_sabha: 15
+    attendance_pct:
+      value: 81
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/15-lok-sabha/shripadyessonaik
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2009-06-03 to 2014-02-21."
+    attendance_state_avg:
+      value: 88
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/15-lok-sabha/shripadyessonaik
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2014-02-21
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 76
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/15-lok-sabha/shripadyessonaik
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2014-02-21
+      checked: 2026-12-05
+    debates_count:
+      value: 34
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/15-lok-sabha/shripadyessonaik
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 23.5, national average 37.9.
+    questions_count:
+      value: 140
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/15-lok-sabha/shripadyessonaik
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 214, national average 300.
+    private_bills_count:
+      value: 0
+      source:
+        name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Shripad Yesso Naik"
+        url: https://prsindia.org/mptrack/15-lok-sabha/shripadyessonaik
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2014-02-21
+      checked: 2026-12-05
+      note: PRS state average 0.5, national average 0.8.

@@ -1,0 +1,14 @@
+tenures:
+- value:
+    ministry: Power; and New and Renewable Energy
+    role: mos
+    from: '2024-06-09'
+  source:
+    name: 'Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)'
+    url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+    tier: 1
+    locator: "Positions held: 'Union Minister of State in the Ministry of Power; and  Minister of State in the Ministry of New and Renewable  Energy', period '09-Jun-2024 - '"
+  as_of: '2024-06-09'
+  checked: '2026-12-05'
+  note: Sansad lists no end date for this position.
+commitments: []

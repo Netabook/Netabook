@@ -1,0 +1,36 @@
+elections:
+  - value:
+      year: 2024
+      house: lok_sabha
+      constituency: South Goa
+      party: INC
+      result: won
+      votes: 217836
+      vote_pct: 48.88
+      margin: 13535
+      position: 1
+      turnout_pct: 75.29
+      electors: 598934
+      nota_votes: 4837
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S05-2 (Goa, South Goa-GEN): Electors Total, Polling Percentage, NOTA, Result Winner, Margin"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+    note: Votes (217836) and vote share over total valid votes polled (48.88%) from Statistical Report 33 (https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls), row Goa / South Goa / CAPTAIN VIRIATO FERNANDES. Position 1 = 'Winner' row in Report 32.
+  - value:
+      year: 2022
+      house: assembly
+      constituency: Dabolim
+      party: INC
+      result: lost
+    source:
+      name: "MyNeta (ADR), Goa 2022 affidavit: Captain Viriato Fernandes, Dabolim"
+      url: https://www.myneta.info/goa2022/candidate.php?candidate_id=85
+      tier: 2
+      locator: "Candidate header: (no Winner mark)"
+    as_of: "2022"
+    checked: 2026-12-05
+    note: "Votes, vote share, margin, turnout, electors and NOTA not recorded: the ECI statistical report for this election is not read by this tool (see gaps.yaml)."

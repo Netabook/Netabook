@@ -1,0 +1,1499 @@
+terms:
+  - lok_sabha: 18
+    attendance_pct:
+      value: 87
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+        tier: 2
+        locator: Attendance, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: "PRS: data corresponds to the period 2024-06-24 to 2026-12-03."
+    attendance_state_avg:
+      value: 87
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+        tier: 2
+        locator: Attendance, State Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    attendance_national_avg:
+      value: 85
+      unit: percent
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+        tier: 2
+        locator: Attendance, National Average
+      as_of: 2026-12-03
+      checked: 2026-12-05
+    debates_count:
+      value: 29
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+        tier: 2
+        locator: No. of Debates, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 29, national average 21.7.
+    questions_count:
+      value: 84
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+        tier: 2
+        locator: No. of Questions, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 84, national average 120. Sansad questions search returns 82 questions for this member in the 18th Lok Sabha; those 82 are listed below.
+    private_bills_count:
+      value: 1
+      source:
+        name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+        url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+        tier: 2
+        locator: Private Member's Bills, Selected MP
+      as_of: 2026-12-03
+      checked: 2026-12-05
+      note: PRS state average 1, national average 0.4.
+    questions:
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Mhadei Wildlife Sanctuary
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU33_yX45mK.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 33.
+      - value:
+          date: 2024-07-22
+          type: unstarred
+          ministry: Finance
+          subject: Gold Smuggling at Goa Airports and its Detrimental effect on the Economy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU229_2qI2b8.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-07-22
+        checked: 2026-12-05
+        note: Question No. 229.
+      - value:
+          date: 2024-07-24
+          type: starred
+          ministry: Earth Sciences
+          subject: Coastal Erosion along Goa Coast
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AS32_R0Xlbg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-07-24
+        checked: 2026-12-05
+        note: Question No. 32.
+      - value:
+          date: 2024-07-25
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Operations of Flight from Dabolim Airport
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU581_qsIzG4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-07-25
+        checked: 2026-12-05
+        note: Question No. 581.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: New Fishing Jetty at Vasco Da Gama
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU798_TpAkwe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 798.
+      - value:
+          date: 2024-07-26
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Lease Rent Collection
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU917_LIrIJv.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-07-26
+        checked: 2026-12-05
+        note: Question No. 917.
+      - value:
+          date: 2024-07-29
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Impact of Diversion of Mhadei River
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1070_OD13ex.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-07-29
+        checked: 2026-12-05
+        note: Question No. 1070.
+      - value:
+          date: 2024-07-31
+          type: unstarred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Foodgrains to Ration Card Holders
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1534_SZ5Utk.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-07-31
+        checked: 2026-12-05
+        note: Question No. 1534.
+      - value:
+          date: 2024-08-01
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Proposed Elevated Highway in Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1655_tsTn8J.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-08-01
+        checked: 2026-12-05
+        note: Question No. 1655.
+      - value:
+          date: 2024-08-02
+          type: unstarred
+          ministry: External Affairs
+          subject: Renewal of Passports to Minors
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU1988_QK7bKg.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-08-02
+        checked: 2026-12-05
+        note: Question No. 1988.
+      - value:
+          date: 2024-08-05
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Utilisation of CAMPA Fund
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2192_CbFTXG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-08-05
+        checked: 2026-12-05
+        note: Question No. 2192.
+      - value:
+          date: 2024-08-08
+          type: unstarred
+          ministry: Tribal Affairs
+          subject: Reservation of ST Community in Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU2908_Sc1LHC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-08-08
+        checked: 2026-12-05
+        note: Question No. 2908.
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Indian Maritime University Common Entrance Test
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3034_f8oQ9y.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 3034.
+      - value:
+          date: 2024-08-09
+          type: unstarred
+          ministry: External Affairs
+          subject: Fair Treatment of Seafarers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/182/AU3182_x6QMEL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-08-09
+        checked: 2026-12-05
+        note: Question No. 3182.
+      - value:
+          date: 2024-12-02
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Exclusion of Villages from ESA
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1058_DhfU7M.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-12-02
+        checked: 2026-12-05
+        note: Question No. 1058.
+      - value:
+          date: 2024-12-04
+          type: unstarred
+          ministry: Communication
+          subject: Satellite Spectrum
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1577_pXl7qe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-12-04
+        checked: 2026-12-05
+        note: Question No. 1577.
+      - value:
+          date: 2024-12-05
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Survey for Identification of Beneficiaries under DAY-NULM
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU1754_hm71aC.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-12-05
+        checked: 2026-12-05
+        note: Question No. 1754.
+      - value:
+          date: 2024-12-09
+          type: unstarred
+          ministry: Tourism
+          subject: Encourage Tourism in Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2155_MCOVSo.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-12-09
+        checked: 2026-12-05
+        note: Question No. 2155.
+      - value:
+          date: 2024-12-10
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Bull Trawling and LED Fishing
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2492_9LPsmJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-12-10
+        checked: 2026-12-05
+        note: Question No. 2492.
+      - value:
+          date: 2024-12-11
+          type: unstarred
+          ministry: Communication
+          subject: Employment in Post Offices of Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2649_4ZIPjf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-12-11
+        checked: 2026-12-05
+        note: Question No. 2649.
+      - value:
+          date: 2024-12-12
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Saving Religious Structures/houses/Temple Ponds at Bhoma
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2945_4QAgnN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-12-12
+        checked: 2026-12-05
+        note: Question No. 2945.
+      - value:
+          date: 2024-12-13
+          type: unstarred
+          ministry: Law and Justice
+          subject: Appointment of Notaries
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU2999_czANOm.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-12-13
+        checked: 2026-12-05
+        note: Question No. 2999.
+      - value:
+          date: 2024-12-16
+          type: unstarred
+          ministry: Education
+          subject: Expenditure incurred on New Education Policy
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3367_5nlmUO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-12-16
+        checked: 2026-12-05
+        note: Question No. 3367.
+      - value:
+          date: 2024-12-18
+          type: unstarred
+          ministry: Railways
+          subject: Plans to increase Railway Revenue by Transportation of Coal from Mormugao Port Authority
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU3856_tNXC1F.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-12-18
+        checked: 2026-12-05
+        note: Question No. 3856.
+      - value:
+          date: 2024-12-19
+          type: unstarred
+          ministry: Housing and Urban Affairs
+          subject: Funds Sanctioned and Disbursed to Goa under SCM
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4108_SdEPe3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-12-19
+        checked: 2026-12-05
+        note: Question No. 4108.
+      - value:
+          date: 2024-12-20
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Revenue / Financial Information of Port Authority
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/183/AU4352_MwWwxT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2024-12-20
+        checked: 2026-12-05
+        note: Question No. 4352.
+      - value:
+          date: 2025-02-10
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Proposed Ecological Sensitive Areas in Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU1035_wDyhsf.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-02-10
+        checked: 2026-12-05
+        note: Question No. 1035.
+      - value:
+          date: 2025-03-13
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Funds for Water Bodies under Mission Amrut Sarovar
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2436_OH3DiL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-03-13
+        checked: 2026-12-05
+        note: Question No. 2436.
+      - value:
+          date: 2025-03-17
+          type: unstarred
+          ministry: Culture
+          subject: Central Book Selection Scheme under RRRLF
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2641_5MmBAO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-03-17
+        checked: 2026-12-05
+        note: Question No. 2641.
+      - value:
+          date: 2025-03-18
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Cashew Productivity Enhancement Program
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU2828_qwawru.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-03-18
+        checked: 2026-12-05
+        note: Question No. 2828.
+      - value:
+          date: 2025-03-21
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Environmental Concerns in Mormugao Port Authority Region
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU3490_dJGUc7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-03-21
+        checked: 2026-12-05
+        note: Question No. 3490.
+      - value:
+          date: 2025-03-24
+          type: starred
+          ministry: Environment, Forest and Climate Change
+          subject: Coastal Zone Management Plan and Coastal Regulation Zone
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AS335_u2voK1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-03-24
+        checked: 2026-12-05
+        note: Question No. 335.
+      - value:
+          date: 2025-03-25
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Diseases affecting Coconut and Arecanut Plantations
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4018_nsmu25.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-03-25
+        checked: 2026-12-05
+        note: Question No. 4018.
+      - value:
+          date: 2025-03-27
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: e- Challan
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4550_H8s0yL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-03-27
+        checked: 2026-12-05
+        note: Question No. 4550.
+      - value:
+          date: 2025-03-28
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Status of Mormugao Port Authority
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU4751_50bc6s.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-03-28
+        checked: 2026-12-05
+        note: Question No. 4751.
+      - value:
+          date: 2025-04-04
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Dredging and De-Silting of River Sal and Zuari
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/184/AU5689_8n9ICQ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-04-04
+        checked: 2026-12-05
+        note: Question No. 5689.
+      - value:
+          date: 2025-07-21
+          type: unstarred
+          ministry: Labour and Employment
+          subject: Traditional Occupations of Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU102_3JUG7R.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-07-21
+        checked: 2026-12-05
+        note: Question No. 102.
+      - value:
+          date: 2025-07-22
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: Illegal Fish Farming
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU274_bdlrz3.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-07-22
+        checked: 2026-12-05
+        note: Question No. 274.
+      - value:
+          date: 2025-07-23
+          type: starred
+          ministry: Consumer Affairs, Food and Public Distribution
+          subject: Support for Fair Price Shops
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AS59_cB98NF.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-07-23
+        checked: 2026-12-05
+        note: Question No. 59.
+      - value:
+          date: 2025-07-24
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Saline Intrusion into South Goa Agricultural Lands
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU695_3EN7R2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-07-24
+        checked: 2026-12-05
+        note: Question No. 695.
+      - value:
+          date: 2025-07-25
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Handling of Imported Cargo at MPA
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU996_aTQg2i.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-07-25
+        checked: 2026-12-05
+        note: Question No. 996.
+      - value:
+          date: 2025-07-28
+          type: unstarred
+          ministry: Education
+          subject: Efforts to Promote and Preserve Konkani
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1275_pGrdCT.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-07-28
+        checked: 2026-12-05
+        note: Question No. 1275.
+      - value:
+          date: 2025-07-29
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Support to Cashew and Sugarcane Farmers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1517_r78LhN.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-07-29
+        checked: 2026-12-05
+        note: Question No. 1517.
+      - value:
+          date: 2025-07-30
+          type: unstarred
+          ministry: Science and Technology
+          subject: Availability of Contour Plans for Public Use
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1792_kdKdWP.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-07-30
+        checked: 2026-12-05
+        note: Question No. 1792.
+      - value:
+          date: 2025-07-31
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Flyover on NH-66 in Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU1948_mOUnnV.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-07-31
+        checked: 2026-12-05
+        note: Question No. 1948.
+      - value:
+          date: 2025-08-01
+          type: unstarred
+          ministry: External Affairs
+          subject: Participation of Goa in International Conferences
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2192_brCD6p.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-08-01
+        checked: 2026-12-05
+        note: Question No. 2192.
+      - value:
+          date: 2025-08-04
+          type: unstarred
+          ministry: Finance
+          subject: Repeal of Sub-Section(2) of Section 5A of IT Act
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2386_Bu28LE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-08-04
+        checked: 2026-12-05
+        note: Question No. 2386.
+      - value:
+          date: 2025-08-06
+          type: unstarred
+          ministry: Mines
+          subject: Violation of Mining Regulations in Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU2960_ulQHJG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-08-06
+        checked: 2026-12-05
+        note: Question No. 2960.
+      - value:
+          date: 2025-08-18
+          type: unstarred
+          ministry: Culture
+          subject: Heritage Bye-laws for Protected Monuments in Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/185/AU3935_hJejE2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-08-18
+        checked: 2026-12-05
+        note: Question No. 3935.
+      - value:
+          date: 2025-12-02
+          type: unstarred
+          ministry: Home Affairs
+          subject: Procedure for OCI Cards
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU241_PDhNEH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-12-02
+        checked: 2026-12-05
+        note: Question No. 241.
+      - value:
+          date: 2025-12-03
+          type: unstarred
+          ministry: Atomic Energy
+          subject: Nuclear Plant in Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU577_fPdTZY.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-12-03
+        checked: 2026-12-05
+        note: Question No. 577.
+      - value:
+          date: 2025-12-04
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: NH Expansion in Ponda Taluka, Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU908_NFXZgh.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-12-04
+        checked: 2026-12-05
+        note: Question No. 908.
+      - value:
+          date: 2025-12-05
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Policies for Port Limits
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1099_BAjaH0.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-12-05
+        checked: 2026-12-05
+        note: Question No. 1099.
+      - value:
+          date: 2025-12-08
+          type: unstarred
+          ministry: Culture
+          subject: Protection of Temples and Heritage Structures
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1297_n9wKPG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-12-08
+        checked: 2026-12-05
+        note: Question No. 1297.
+      - value:
+          date: 2025-12-09
+          type: unstarred
+          ministry: Fisheries, Animal Husbandry and Dairying
+          subject: PMMSY in South Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1447_QfpSBI.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-12-09
+        checked: 2026-12-05
+        note: Question No. 1447.
+      - value:
+          date: 2025-12-10
+          type: unstarred
+          ministry: Mines
+          subject: Resumption of Mining Activity in Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1762_2aBhDw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-12-10
+        checked: 2026-12-05
+        note: Question No. 1762.
+      - value:
+          date: 2025-12-11
+          type: unstarred
+          ministry: Road Transport and Highways
+          subject: Construction of Revolving Restaurant on New Zuari Bridge
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU1983_nzQNNb.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-12-11
+        checked: 2026-12-05
+        note: Question No. 1983.
+      - value:
+          date: 2025-12-15
+          type: unstarred
+          ministry: Culture
+          subject: Functioning of the National Monuments Authority
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU2490_g36PO7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-12-15
+        checked: 2026-12-05
+        note: Question No. 2490.
+      - value:
+          date: 2025-12-18
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Approval of Funds for Jal Jeevan Mission
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/186/AU3167_4j6Nke.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2025-12-18
+        checked: 2026-12-05
+        note: Question No. 3167.
+      - value:
+          date: 2026-01-29
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Construction of Flyover in Dabolim
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS13_iP5T2E.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-01-29
+        checked: 2026-12-05
+        note: Question No. 13.
+      - value:
+          date: 2026-01-29
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Annaul Action Plans under JJM
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU193_NjwYRH.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-01-29
+        checked: 2026-12-05
+        note: Question No. 193.
+      - value:
+          date: 2026-02-02
+          type: unstarred
+          ministry: Culture
+          subject: Prevention of Illegal Construction in Protected Zones under ASI
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU396_KcDlHG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-02-02
+        checked: 2026-12-05
+        note: Question No. 396.
+      - value:
+          date: 2026-02-04
+          type: unstarred
+          ministry: Railways
+          subject: Reclamation of Water Bodies in Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU898_S8rdaw.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-02-04
+        checked: 2026-12-05
+        note: Question No. 898.
+      - value:
+          date: 2026-02-05
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Allocation of Funds under JJM
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1127_FMMQ6R.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-02-05
+        checked: 2026-12-05
+        note: Question No. 1127.
+      - value:
+          date: 2026-02-09
+          type: starred
+          ministry: Culture
+          subject: Preservation of Folk Dance Forms of Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AS133_LaqWf4.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-02-09
+        checked: 2026-12-05
+        note: Question No. 133.
+      - value:
+          date: 2026-02-10
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Construction of PM Shri Ekta Mall in Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU1728_BHOSd5.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-02-10
+        checked: 2026-12-05
+        note: Question No. 1728.
+      - value:
+          date: 2026-02-12
+          type: unstarred
+          ministry: Jal Shakti
+          subject: Audit of Rashtriya Jal Jeevan Kosh Accounts
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2210_hxEwn6.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-02-12
+        checked: 2026-12-05
+        note: Question No. 2210.
+      - value:
+          date: 2026-03-09
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Projects approved inside Goa's Protected Areas
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU2580_gG8keG.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-03-09
+        checked: 2026-12-05
+        note: Question No. 2580.
+      - value:
+          date: 2026-03-11
+          type: unstarred
+          ministry: Railways
+          subject: Double Tracking Project (South Western Railways)
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3209_yXsVD7.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-03-11
+        checked: 2026-12-05
+        note: Question No. 3209.
+      - value:
+          date: 2026-03-16
+          type: unstarred
+          ministry: Finance
+          subject: Smuggling Activities at Dabolim International Airport
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3859_bjFNQs.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-03-16
+        checked: 2026-12-05
+        note: Question No. 3859.
+      - value:
+          date: 2026-03-19
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Operational Status of Airports
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU4585_pCWif1.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-03-19
+        checked: 2026-12-05
+        note: Question No. 4585.
+      - value:
+          date: 2026-03-23
+          type: unstarred
+          ministry: Education
+          subject: Implementation of NEP related to School Instructional Hours
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5010_36tFbq.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-03-23
+        checked: 2026-12-05
+        note: Question No. 5010.
+      - value:
+          date: 2026-03-24
+          type: unstarred
+          ministry: Commerce and Industry
+          subject: Export of Beef
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5265_Oreasu.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-03-24
+        checked: 2026-12-05
+        note: Question No. 5265.
+      - value:
+          date: 2026-03-30
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: New Goa Coastal Zone Management Authority
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5824_EhhNn9.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-03-30
+        checked: 2026-12-05
+        note: Question No. 5824.
+      - value:
+          date: 2026-04-02
+          type: unstarred
+          ministry: Civil Aviation
+          subject: Civil Aircraft Operations at Dabolim Airport
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU6382_Lu7gYe.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-04-02
+        checked: 2026-12-05
+        note: Question No. 6382.
+      - value:
+          date: 2026-07-23
+          type: unstarred
+          ministry: Petroleum and Natural Gas
+          subject: Temporary COCOs Inherited from IBP
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU733_yaB6XJ.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-07-23
+        checked: 2026-12-05
+        note: Question No. 733.
+      - value:
+          date: 2026-07-31
+          type: unstarred
+          ministry: Ports, Shipping and Waterways
+          subject: Competency Examination in MMD, Goa
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2130_5ec24x.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-07-31
+        checked: 2026-12-05
+        note: Question No. 2130.
+      - value:
+          date: 2026-08-03
+          type: unstarred
+          ministry: Culture
+          subject: Conservation and Maintenance of Protected Monuments
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2331_JmA9TO.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-08-03
+        checked: 2026-12-05
+        note: Question No. 2331, asked jointly with 3 other member(s).
+      - value:
+          date: 2026-08-03
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Environmental Clearance for Handling of Coal/Coke
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2346_ZnI4QE.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-08-03
+        checked: 2026-12-05
+        note: Question No. 2346.
+      - value:
+          date: 2026-08-04
+          type: unstarred
+          ministry: Agriculture and Farmers Welfare
+          subject: Protection of Agricultural Land
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2737_n3rXi2.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-08-04
+        checked: 2026-12-05
+        note: Question No. 2737.
+      - value:
+          date: 2026-08-06
+          type: starred
+          ministry: Road Transport and Highways
+          subject: Damage to Roads and Flyovers
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS280_wRJt0T.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-08-06
+        checked: 2026-12-05
+        note: Question No. 280.
+      - value:
+          date: 2026-08-10
+          type: unstarred
+          ministry: Environment, Forest and Climate Change
+          subject: Impact Assessment of Diversion of Mhadei River
+          url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3566_b3abYL.pdf?source=lsapps
+        source:
+          name: "Sansad, Lok Sabha questions search (member: Captain Viriato Fernandes, 18th Lok Sabha)"
+          url: https://sansad.in/api_ls/question/qetFilteredQuestionsAns?loksabhaNo=18&pageNo=1&pageSize=300&locale=en&memberCode=5710
+          tier: 1
+        as_of: 2026-08-10
+        checked: 2026-12-05
+        note: Question No. 3566.
+    debates:
+      - value:
+          date: 2024-07-22
+          title: Request to govt not to convert goa into a coal hub
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-07-22
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-26
+          title: Resolution regarding appropriate measures to regulate airfare in the country
+          type: Private Members' Resolutions
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-07-26
+        checked: 2026-12-05
+      - value:
+          date: 2024-07-31
+          title: Discussion on the Demand for Grant No. 85 under the control of the Ministry of Railways
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-07-31
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-01
+          title: Discussion on the Demands for Grants Nos. 25 and 26 under the control of the Ministry of Education
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-08-01
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-02
+          title: Request to introduce the Readjustment of Representation of Scheduled Tribes in Assembly Constituencies of the State of Goa Bill, 2024 at the earliest and kindly give justice to the Scheduled Tribe communities of Goa
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-08-02
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-02
+          title: Discussion on the Demands for Grants Nos. 46 and 47 under the control of the Ministry of Health and Family Welfare
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-08-02
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-05
+          title: Discussion on the Demands for Grants Nos. 43 and 44 under the control of the Ministry of Fisheries, Animal Husbandry and Dairying
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-08-05
+        checked: 2026-12-05
+      - value:
+          date: 2024-08-09
+          title: Regarding poor condition of the national Highway stretching from Canacona to Pernem in Goa
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-08-09
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-04
+          title: Observance of Indian Navy Day and Tribute to the Indian Navy's Role
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-12-04
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-12
+          title: The Disaster Management (Amendment) Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-12-12
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-16
+          title: Regarding Vijay Diwas
+          type: Submissions by Members
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-12-16
+        checked: 2026-12-05
+      - value:
+          date: 2024-12-17
+          title: The Readjustment of Representation of Scheduled Tribes in Assembly Constituencies of the State of Goa Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2024-12-17
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-04
+          title: Motion of Thanks on the President's Address
+          type: Motion of Thanks on the President's Address
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-02-04
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-11
+          title: Text not available
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-02-11
+          title: Discussion on The Union Budget � 2025-2026
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-02-11
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-10
+          title: The Bills of Lading Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-03-10
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-12
+          title: Request to Protect Property Rights of Velsao Residents and Uphold Powers of Local Governance
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-03-12
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-17
+          title: Request for Immediate Implementation of the 73rd Amendment in Goa
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-03-17
+        checked: 2026-12-05
+      - value:
+          date: 2025-03-21
+          title: Regarding alleged encroachment on private land by Rail Vikash Nigam Limited in South Goa Parliamentary Constituency
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-03-21
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-01
+          title: The Coastal Shipping Bill, 2024
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-04-01
+        checked: 2026-12-05
+      - value:
+          date: 2025-04-03
+          title: Appeal for UNESCO Recognition and Preservation of Goa's Tiatr Theatre Tradition
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-04-03
+        checked: 2026-12-05
+      - value:
+          date: 2025-12-04
+          title: Request for Immediate Release of ECHS Funds to Restore Medical Facilities for Defence Veterans
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2025-12-04
+        checked: 2026-12-05
+      - value:
+          date: 2026-02-10
+          title: General discussion on the Union Budget for 2026-2027
+          type: Budget (General)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2026-02-10
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-16
+          title: Regarding need to reconsider the proposed construction of a dam on river Kushavati in Goa
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2026-03-16
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-17
+          title: Discussion on the Demands for Grant No. 85 under the control of the Ministry of Railways
+          type: Demands for Grants
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2026-03-17
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-18
+          title: Discussion on the Demands for Grants Nos. 1 and 2 under the control of the Ministry of Agriculture and Farmers Welfare
+          type: Demands for Grants
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2026-03-18
+        checked: 2026-12-05
+      - value:
+          date: 2026-03-27
+          title: Demand for Investigation into Drug Peddling Near Educational Institutions in Goa.
+          type: Special Mention
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2026-03-27
+        checked: 2026-12-05
+      - value:
+          date: 2026-04-01
+          title: Regarding need to take stringent measures to control drug menace in Goa
+          type: LS - Matters under (Rule-377)
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2026-04-01
+        checked: 2026-12-05
+      - value:
+          date: 2026-11-30
+          title: The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Union Territories Laws (Amendment) Second Bill, 2026 and The Delimitation (Second) Bill, 2026
+          type: Government Bills
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Debates (Participated in 29 Debates)
+        as_of: 2026-11-30
+        checked: 2026-12-05
+    bills:
+      - value:
+          title: The Constitution (Amendment) Bill, 2025 (Insertion of new article 371IA)
+          introduced: 2025-12-05
+          status: Pending
+        source:
+          name: "PRS Legislative Research, MP Track, 18th Lok Sabha: Viriato Fernandes"
+          url: https://prsindia.org/mptrack/18th-lok-sabha/captain-viriato-fernandes
+          tier: 2
+          locator: Private Member Bills
+        as_of: 2025-12-05
+        checked: 2026-12-05
+    committees:
+      - value:
+          committee: Joint Committee on the Foreign Contribution (Regulation) Amendment Bill, 2026
+          role: Member
+          from: 2026-09-03
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Captain Viriato Fernandes)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5710&locale=en
+          tier: 1
+          locator: "'Member, Joint Committee on the Foreign Contribution (Regulation) Amendment Bill, 2026', period '03 Sep 2026 onwards'"
+        as_of: 2026-09-03
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: India-Greece Parliamentary Friendship Group
+          role: Member
+          from: 2026-02-25
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Captain Viriato Fernandes)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5710&locale=en
+          tier: 1
+          locator: "'Member, India-Greece Parliamentary Friendship Group', period '25 Feb 2026 onwards'"
+        as_of: 2026-02-25
+        checked: 2026-12-05
+        note: Sansad lists no end date.
+      - value:
+          committee: Committee on Defence
+          role: Member
+          from: 2024-09-26
+        source:
+          name: "Sansad, Lok Sabha member profile: positions held (Captain Viriato Fernandes)"
+          url: https://sansad.in/api_ls/member/positionHeld?mpCode=5710&locale=en
+          tier: 1
+          locator: "'Member, Committee on Defence', period '26-Sep-2024 onwards'"
+        as_of: 2024-09-26
+        checked: 2026-12-05
+        note: Sansad lists no end date.

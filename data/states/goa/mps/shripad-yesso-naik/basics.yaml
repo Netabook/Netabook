@@ -1,0 +1,321 @@
+mp_id: shripad-yesso-naik
+name:
+  value: Shripad Yesso Naik
+  source:
+    name: Sansad, Lok Sabha member biography (Shripad Yesso Naik)
+    url: https://sansad.in/api_ls/member/273?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: "Sansad lists the member as 'Shri Shripad Yesso Naik'. MyNeta (ADR) and ECI (2024 Statistical Report 33) spell the name 'SHRIPAD YESSO NAIK'; the same spelling without the honorific."
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Naik&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1952-10-04
+  source:
+    name: Sansad, Lok Sabha member biography (Shripad Yesso Naik)
+    url: https://sansad.in/api_ls/member/273?locale=en
+    tier: 1
+    locator: "Date of birth: 04-Oct-1952"
+  as_of: 1952-10-04
+  checked: 2026-12-05
+party:
+  value: Bharatiya Janata Party
+  source:
+    name: Sansad, Lok Sabha member biography (Shripad Yesso Naik)
+    url: https://sansad.in/api_ls/member/273?locale=en
+    tier: 1
+    locator: "Party: Bharatiya Janata Party (BJP)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: North Goa
+    source:
+      name: Sansad, Lok Sabha member biography (Shripad Yesso Naik)
+      url: https://sansad.in/api_ls/member/273?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 1
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S05-1 (State code S05 Goa, PC 1); header 'North Goa-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S05-1 header 'Constituency Name & Code: North Goa-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/273?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/273?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+official_accounts:
+  - value: https://facebook.com/Shripad.Naik
+    source:
+      name: Sansad, Lok Sabha member biography (Shripad Yesso Naik)
+      url: https://sansad.in/api_ls/member/273?locale=en
+      tier: 1
+      locator: Facebook field
+    as_of: 2024-06
+    checked: 2026-12-05
+    note: "Sansad lists the page as 'http://www.facebook.com/Shripad.Naik'; recorded as https://facebook.com/Shripad.Naik."
+  - value: https://x.com/Shripadynaik
+    source:
+      name: Sansad, Lok Sabha member biography (Shripad Yesso Naik)
+      url: https://sansad.in/api_ls/member/273?locale=en
+      tier: 1
+      locator: Twitter field
+    as_of: 2024-06
+    checked: 2026-12-05
+    note: "Sansad lists the handle as 'http://www.twitter.com/@Shripadynaik'; recorded as https://x.com/Shripadynaik."
+earlier_offices:
+  - value:
+      office: Union Minister of State (Independent Charge) Ministry of Ayurveda, Yoga & Naturopathy, Unani, Siddha and Homoeopathy (AYUSH); and Union Minister of State, Ministry of Defence
+      from: 2019-05-30
+      to: 2021-07-07
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+      tier: 1
+      locator: "Positions held: 'Union Minister of State (Independent Charge) Ministry of Ayurveda, Yoga & Naturopathy, Unani, Siddha and Homoeopathy (AYUSH); and Union Minister of State, Ministry of Defence', period '30 May 2019 - 7 July 2021'"
+    as_of: 2021-07-07
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 17th Lok Sabha (North Goa)
+      from: 2019-05-23
+      to: 2024-06-05
+    source:
+      name: "PRS Legislative Research, MP Track, 17th Lok Sabha: Shripad Yesso Naik"
+      url: https://prsindia.org/mptrack/17-lok-sabha/shripad-yesso-naik
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2024-06-05
+    checked: 2026-12-05
+  - value:
+      office: Union Minister of State (Independent Charge) Ministry of Ayurveda, Yoga & Naturopathy, Unani, Siddha and Homoeopathy (AYUSH)
+      from: 2016-07-05
+      to: 2019-05-25
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+      tier: 1
+      locator: "Positions held: 'Union Minister of State (Independent Charge) Ministry of Ayurveda, Yoga & Naturopathy, Unani, Siddha and Homoeopathy (AYUSH)', period '5 July 2016 - 25 May 2019'"
+    as_of: 2019-05-25
+    checked: 2026-12-05
+  - value:
+      office: Union Minister of State (Independent Charge) Ministry of Ayurveda, Yoga & Naturopathy, Unani, Siddha and Homoeopathy (AYUSH); Union Minister of State, Ministry of Health and Family Welfare
+      from: 2014-11-09
+      to: 2016-07-05
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+      tier: 1
+      locator: "Positions held: 'Union Minister of State (Independent Charge) Ministry of Ayurveda, Yoga & Naturopathy, Unani, Siddha and Homoeopathy (AYUSH); Union Minister of State, Ministry of Health and Family Welfare', period '9 Nov. 2014 - 5 July 2016'"
+    as_of: 2016-07-05
+    checked: 2026-12-05
+  - value:
+      office: Union Minister of State (Independent Charge) Ministry of Culture; and Ministry of Tourism.
+      from: 2014-05-27
+      to: 2014-11-09
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+      tier: 1
+      locator: "Positions held: 'Union Minister of State (Independent Charge) Ministry of Culture; and Ministry of Tourism.', period '27 May 2014 - 9 Nov. 2014'"
+    as_of: 2014-11-09
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 16th Lok Sabha (North Goa)
+      from: 2014-05-18
+      to: 2019-05-20
+    source:
+      name: "PRS Legislative Research, MP Track, 16th Lok Sabha: Shripad Yesso Naik"
+      url: https://prsindia.org/mptrack/16-lok-sabha/shripadyessonaik
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2019-05-20
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 15th Lok Sabha (North Goa)
+      from: 2009-05-18
+      to: 2014-05-16
+    source:
+      name: "PRS Legislative Research, MP Track, 15th Lok Sabha: Shripad Yesso Naik"
+      url: https://prsindia.org/mptrack/15-lok-sabha/shripadyessonaik
+      tier: 2
+      locator: Start of Term / End of Term
+    as_of: 2014-05-16
+    checked: 2026-12-05
+  - value:
+      office: Member, Committee on Members of Parliament Local Area Development Scheme (MPLADS)
+      from: 2009-10-07
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Members of Parliament Local Area Development Scheme (MPLADS)', period '7 Oct. 2009'"
+    as_of: 2009-10-07
+    checked: 2026-12-05
+    note: Sansad gives one date ('7 Oct. 2009') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member, Standing Committee on Energy
+      from: 2009-08-31
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Energy', period '31 Aug. 2009'"
+    as_of: 2009-08-31
+    checked: 2026-12-05
+    note: Sansad gives one date ('31 Aug. 2009') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member, Committee on Members of Parliament Local Area Development Scheme (MPLADS)
+      from: 2007-08-07
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Members of Parliament Local Area Development Scheme (MPLADS)', period '7 Aug. 2007'"
+    as_of: 2007-08-07
+    checked: 2026-12-05
+    note: Sansad gives one date ('7 Aug. 2007') and no end date for this position; it is recorded as the 'from' date as listed, and no end date is stated.
+  - value:
+      office: Member of Parliament, 14th Lok Sabha
+      from: "2004"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+      tier: 1
+      locator: "Positions held: 'Elected to 14th Lok Sabha', period '2004'"
+    as_of: "2004"
+    checked: 2026-12-05
+    note: Sansad gives the year only.
+  - value:
+      office: Union Minister of State, Finance
+      from: 2003-09-08
+      to: 2004-05-22
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+      tier: 1
+      locator: "Positions held: 'Union Minister of State, Finance', period '8 Sep. 2003 - 22 May 2004'"
+    as_of: 2004-05-22
+    checked: 2026-12-05
+  - value:
+      office: Union Minister of State, Civil Aviation
+      from: "2002"
+      to: "2003"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+      tier: 1
+      locator: "Positions held: 'Union Minister of State, Civil Aviation', period '2002-2003'"
+    as_of: "2003"
+    checked: 2026-12-05
+  - value:
+      office: Union Minister of State, Shipping
+      from: 2001-11-02
+      to: 2002-05-14
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+      tier: 1
+      locator: "Positions held: 'Union Minister of State, Shipping', period '2 Nov. 2001 - 14 May 2002'"
+    as_of: 2002-05-14
+    checked: 2026-12-05
+  - value:
+      office: Union Minister of State, Agriculture
+      from: 2000-09-30
+      to: 2001-11-02
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+      tier: 1
+      locator: "Positions held: 'Union Minister of State, Agriculture', period '30 Sep. 2000 - 2 Nov. 2001'"
+    as_of: 2001-11-02
+    checked: 2026-12-05
+  - value:
+      office: Member of Parliament, 13th Lok Sabha
+      from: "1999"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+      tier: 1
+      locator: "Positions held: 'Elected to 13th Lok Sabha', period '1999'"
+    as_of: "1999"
+    checked: 2026-12-05
+    note: Sansad gives the year only.
+  - value:
+      office: Member, Standing Committee on Transport and Tourism
+      from: "1999"
+      to: "2000"
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Standing Committee on Transport and Tourism', period '1999 - 2000'"
+    as_of: "2000"
+    checked: 2026-12-05
+current_roles:
+  - value:
+      role: Union Minister
+      body: State in the Ministry of Power; and State in the Ministry of New and Renewable Energy
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Shripad Yesso Naik)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=273&locale=en
+      tier: 1
+      locator: "Positions held: 'Union Minister of State in the Ministry of Power; and Minister of State in the Ministry of New and Renewable Energy', period '09-Jun-2024 -'"
+    as_of: 2024-06-09
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: shripad.naik@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Shripad Yesso Naik)
+      url: https://sansad.in/api_ls/member/273?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+  address:
+    value: 1, Lodhi Estate, City New Delhi, NCT of Delhi 110003
+    source:
+      name: Sansad, Lok Sabha member biography (Shripad Yesso Naik)
+      url: https://sansad.in/api_ls/member/273?locale=en
+      tier: 1
+      locator: Present address
+    as_of: 2026-12-05
+    checked: 2026-12-05
+photo:
+  image_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Shripad_Yasso_Naik_-_Kolkata_2014-10-12_7755.JPG/500px-Shripad_Yasso_Naik_-_Kolkata_2014-10-12_7755.JPG
+  file_page: https://commons.wikimedia.org/wiki/File:Shripad_Yasso_Naik_-_Kolkata_2014-10-12_7755.JPG
+  license: CC BY 3.0
+  license_url: https://creativecommons.org/licenses/by/3.0
+  author: Biswarup Ganguly
+  checked: 2026-12-05

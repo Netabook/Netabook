@@ -1,0 +1,138 @@
+mp_id: viriato-fernandes
+name:
+  value: Captain Viriato Fernandes
+  source:
+    name: Sansad, Lok Sabha member biography (Captain Viriato Fernandes)
+    url: https://sansad.in/api_ls/member/5710?locale=en
+    tier: 1
+    locator: Name
+  as_of: 2024-06
+  checked: 2026-12-05
+  note: "Sansad lists the member as 'Shri Captain Viriato Fernandes'. ECI (2024 Statistical Report 32 and 33) and MyNeta (Lok Sabha 2024) list 'CAPTAIN VIRIATO FERNANDES'. MyNeta (Goa 2022) lists 'Captain Viriato Hipolito Mendonca Fernandes'."
+gender:
+  value: male
+  source:
+    name: Sansad, Lok Sabha members list (18th Lok Sabha)
+    url: https://sansad.in/api_ls/member?loksabha=18&searchText=Fernandes&page=1&size=20&locale=en
+    tier: 1
+    locator: gender field
+  as_of: 2024-06
+  checked: 2026-12-05
+date_of_birth:
+  value: 1969-02-04
+  source:
+    name: Sansad, Lok Sabha member biography (Captain Viriato Fernandes)
+    url: https://sansad.in/api_ls/member/5710?locale=en
+    tier: 1
+    locator: "Date of birth: 04-Feb-1969"
+  as_of: 1969-02-04
+  checked: 2026-12-05
+party:
+  value: Indian National Congress
+  source:
+    name: Sansad, Lok Sabha member biography (Captain Viriato Fernandes)
+    url: https://sansad.in/api_ls/member/5710?locale=en
+    tier: 1
+    locator: "Party: Indian National Congress (INC)"
+  as_of: 2024-06
+  checked: 2026-12-05
+constituency:
+  name:
+    value: South Goa
+    source:
+      name: Sansad, Lok Sabha member biography (Captain Viriato Fernandes)
+      url: https://sansad.in/api_ls/member/5710?locale=en
+      tier: 1
+      locator: Constituency
+    as_of: 2024-06
+    checked: 2026-12-05
+  number:
+    value: 2
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: Sheet S05-2 (State code S05 Goa, PC 2); header 'South Goa-GEN'
+    as_of: 2024-06-04
+    checked: 2026-12-05
+  reservation:
+    value: GEN
+    source:
+      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 32: Constituency Data Summary"
+      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/32-Constituency-Data-Summery-Report.xls
+      tier: 1
+      locator: "Sheet S05-2 header 'Constituency Name & Code: South Goa-GEN'"
+    as_of: 2024-06-04
+    checked: 2026-12-05
+house: lok_sabha
+lok_sabha: 18
+official_profile:
+  value: https://sansad.in/ls/members/biography/5710?from=members
+  source:
+    name: Sansad, Lok Sabha member biography
+    url: https://sansad.in/ls/members/biography/5710?from=members
+    tier: 1
+  as_of: 2024-06
+  checked: 2026-12-05
+earlier_offices: []
+current_roles:
+  - value:
+      role: Member
+      body: Joint Committee on the Foreign Contribution (Regulation) Amendment Bill, 2026
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Captain Viriato Fernandes)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5710&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Joint Committee on the Foreign Contribution (Regulation) Amendment Bill, 2026', period '03 Sep 2026 onwards'"
+    as_of: 2026-09-03
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: India-Greece Parliamentary Friendship Group
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Captain Viriato Fernandes)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5710&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, India-Greece Parliamentary Friendship Group', period '25 Feb 2026 onwards'"
+    as_of: 2026-02-25
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+  - value:
+      role: Member
+      body: Committee on Defence
+    source:
+      name: "Sansad, Lok Sabha member profile: positions held (Captain Viriato Fernandes)"
+      url: https://sansad.in/api_ls/member/positionHeld?mpCode=5710&locale=en
+      tier: 1
+      locator: "Positions held: 'Member, Committee on Defence', period '26-Sep-2024 onwards'"
+    as_of: 2024-09-26
+    checked: 2026-12-05
+    note: Sansad lists no end date for this position.
+contact:
+  email:
+    value: captain.viriato@mpls.sansad.in
+    source:
+      name: Sansad, Lok Sabha member biography (Captain Viriato Fernandes)
+      url: https://sansad.in/api_ls/member/5710?locale=en
+      tier: 1
+      locator: E-mail
+    as_of: 2026-12-05
+    checked: 2026-12-05
+    note: Sansad also lists vhmf_1@yahoo.co.in.
+  address:
+    value: 1001, 10th Floor, Tower-2, B.K.S. Marg, New Delhi 110001
+    source:
+      name: Sansad, Lok Sabha member biography (Captain Viriato Fernandes)
+      url: https://sansad.in/api_ls/member/5710?locale=en
+      tier: 1
+      locator: Present address
+    as_of: 2026-12-05
+    checked: 2026-12-05
+photo:
+  image_url: https://upload.wikimedia.org/wikipedia/commons/7/7e/Viriato_Fernandes_at_SAVE_MHADEI_SAVE_GOA_PROTEST_%28cropped%29.jpg
+  file_page: https://commons.wikimedia.org/wiki/File:Viriato_Fernandes_at_SAVE_MHADEI_SAVE_GOA_PROTEST_(cropped).jpg
+  license: CC BY-SA 2.0
+  license_url: https://creativecommons.org/licenses/by-sa/2.0
+  author: Joegoauk Goa
+  checked: 2026-12-05

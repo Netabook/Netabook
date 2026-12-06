@@ -1,0 +1,18 @@
+# Written by tools/ingest (roster stage). verified: false until a reviewer checks the MP against Sansad / ECI.
+state: goa
+lok_sabha: 18
+mps:
+  - mp_id: shripad-yesso-naik
+    name: Shripad Yesso Naik
+    pc_number: 1
+    constituency: North Goa
+    party: BJP
+    union_minister: true
+    verified: false
+  - mp_id: viriato-fernandes
+    name: Captain Viriato Fernandes
+    pc_number: 2
+    constituency: South Goa
+    party: INC
+    union_minister: false
+    verified: true
