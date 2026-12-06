@@ -5,6 +5,7 @@ elections:
       constituency: Pathanamthitta
       party: INC
       result: won
+      votes: 367623
       margin: 66119
       position: 1
       turnout_pct: 64.27
@@ -17,22 +18,7 @@ elections:
       locator: "Sheet S11-17 (Kerala, Pathanamthitta-GEN): Electors Total, Polling Percentage, NOTA, Result Winner, Margin"
     as_of: 2024-06-04
     checked: 2026-12-05
-    note: Position 1 = 'Winner' row in Report 32. Votes and vote share for this election are in the next entry, from Statistical Report 33.
-  - value:
-      year: 2024
-      house: lok_sabha
-      constituency: Pathanamthitta
-      party: INC
-      result: won
-      votes: 367623
-      vote_pct: 40.35
-    source:
-      name: "ECI, General Election to Lok Sabha 2024, Statistical Report 33: Constituency Wise Detailed Result"
-      url: https://www.eci.gov.in/eci-backend/public/all_files/GE-2024-statistical-report/33-Constituency-Wise-Detailed-Result.xls
-      tier: 1
-      locator: "Row Kerala / Pathanamthitta / ANTO ANTONY: Total Votes (367623) and % of Votes Polled to Total Valid Votes (40.35)"
-    as_of: 2024-06-04
-    checked: 2026-12-05
+    note: Position 1 = 'Winner' row in Report 32. Vote share is not recorded here (see gaps.yaml).
   - value:
       year: 2019
       house: lok_sabha
